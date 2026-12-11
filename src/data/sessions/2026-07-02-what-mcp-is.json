@@ -1,0 +1,272 @@
+{
+ "slug": "2026-07-02-what-mcp-is",
+ "date": "2026-07-02",
+ "title": "What MCP is, and using it to turn Hootsuite data into a dashboard",
+ "oneLiner": "After answering questions about finding old chats and artifacts, Dominique explained MCP in plain terms and used it live to pull social media data from Hootsuite and build a shareable dashboard.",
+ "type": "office-hours",
+ "durationMin": 54,
+ "topics": [
+  "mcp",
+  "data"
+ ],
+ "summary": "The call opened with practical questions. One participant couldn't find old chats in VS Code, so Dominique simply asked the AI, and it pointed to a chat history icon Dominique hadn't known about either. Another participant couldn't find the mini-apps (artifacts) previously built in the VA Claude pilot. Dominique showed that the VA version hides the artifacts list, and shared a workaround: search your chats for 'artifact,' then bookmark each artifact's share link. The main topic was MCP (Model Context Protocol). Dominique explained that AI chatbots are great at answering questions but can't act on their own. MCP is a standard 'plug,' like USB-C for AI, that lets an AI ask an online service 'What can you do?' and then use those abilities. Dominique's analogy: VS Code is the kitchen, GitHub Copilot is the chef, Claude is the chef's training, and the Hootsuite MCP server is the pantry full of your data. The mindset shift is to 'stop being a data exporter and become a data director.' Instead of exporting spreadsheets from Hootsuite and dragging them into a dashboard, you tell the AI what you want and it fetches the data. In a live demo, a participant asked to compare their site's Facebook performance with two others. The AI pulled a month of data, made a table, built a React dashboard on Dominique's computer, saved a PDF, and published the dashboard to GitHub as a web page. Dominique closed with practical warnings: think carefully about approval settings, plan ahead for IT software requests, and save AI credits by using cheaper models like Sonnet and not connecting more MCPs than you need.",
+ "chapters": [
+  {
+   "time": "00:04",
+   "title": "Finding old chats in VS Code",
+   "explanation": "A participant said there was no way to get back to previous chats in VS Code. Dominique admitted never having looked, and assumed they were gone. So Dominique did what Dominique always recommends: asked the AI (Claude Sonnet) 'Where do I find previous chats?' It pointed to a chat history icon, and the list of past sessions appeared. Dominique also warned that typing /clear starts a completely fresh chat and wipes the current conversation. The lesson: when you don't know how to do something in an AI tool, ask the AI."
+  },
+  {
+   "time": "03:08",
+   "title": "Where did my artifacts go?",
+   "explanation": "An artifact is a mini app or web page Claude builds in the chat. Dominique showed that personal Claude has an 'Artifacts' section in the sidebar, but the VA Claude pilot hides it. Dominique's personal examples included a 'College Decision Compass' that gave weighted scores to each college's features so family members could compare choices, a brand color palette helper, and a product requirements document (PRD). The workaround: search your chats for the word 'artifact.' Then, for each one, click Share, copy the link, and save it as a bookmark in a browser folder named 'Artifacts' so you can always get back to it."
+  },
+  {
+   "time": "09:21",
+   "title": "Why the AI doesn't remember other chats",
+   "explanation": "The participant had tried asking a brand-new chat to list all the artifacts it had made with them, and it said it hadn't made any. Dominique explained the difference. Searching your chat list is a feature of the app, but asking the AI is asking a fresh conversation that can't see your other chats. The VA pilot doesn't carry memory between chats. Personal versions of Claude and ChatGPT can remember some things. Dominique's personal AI once recalled the brand of washer they'd discussed in an earlier chat about a squealing dryer."
+  },
+  {
+   "time": "11:03",
+   "title": "Can other people save data in a shared artifact?",
+   "explanation": "A participant built a dashboard artifact for others to fill in, but each person's entries saved only in their own browser's local storage, so nobody saw anyone else's data. Dominique said a new feature for sharing artifacts was rolling out from Anthropic and OpenAI, but VA didn't have it yet. Reading the announcement live, Dominique noted that shared artifacts can be opened by specific people or by everyone in your organization once they sign in. They're view-only, though, not editable together, and can't be shared outside the organization. To share outside, you'd ask Claude for the HTML file and send that."
+  },
+  {
+   "time": "14:44",
+   "title": "Can AI connect to Google Analytics?",
+   "explanation": "A participant asked if there's an MCP for Google Analytics. Dominique searched and found that Google offers a Google Analytics MCP server through its developer site, along with video tutorials on setting it up. That means an AI could reach into Google Analytics, pull your website traffic data itself, and turn it into tables or dashboards, without you exporting anything first."
+  },
+  {
+   "time": "16:10",
+   "title": "MCP explained: why AI needed a new kind of plug",
+   "explanation": "Dominique said up front: 'I'm not a computer scientist.' MCP was created by Anthropic, the company that makes Claude. Large language models (LLMs) like Claude are trained on enormous amounts of text and are great at answering questions, but on their own they can't do anything with those answers or reach other tools. Traditional APIs let software talk to other software, but only with fixed, pre-written requests. An AI thinks and decides on the fly, so it needed a flexible way to ask a service 'What can you do?' The MCP server replies with a list of abilities, and the AI picks what it needs. A colleague noted Google has its own competing standard, but MCP is the most popular today."
+  },
+  {
+   "time": "20:51",
+   "title": "MCP is like a USB-C port for AI",
+   "explanation": "Dominique read from an explainer website Dominique built with AI in VS Code. Before USB-C, every device needed its own special plug. USB-C created one shape that everything fits. MCP does the same for AI: a company builds a connector once, and any AI tool that understands MCP can use it. Without MCP you copy and paste data into chats by hand, every AI tool needs custom code, and every report starts from scratch. With MCP, the AI pulls live data through one reusable connection."
+  },
+  {
+   "time": "21:51",
+   "title": "From data exporter to data director",
+   "explanation": "Communications teams juggle many social accounts and constant reporting, and the data already sits in Hootsuite, just 'locked behind manual exports.' Before MCP, the dashboards Dominique built with teammates required exporting a file from Hootsuite and dragging it into the dashboard. Even exporting required first building a report in Hootsuite. With MCP, you just tell the AI what information you want, and it goes and gets it. As Dominique put it: 'You stop being a data exporter and become a data director.' The AI asks the MCP server what it can do, picks the right ability, and gets to work."
+  },
+  {
+   "time": "24:25",
+   "title": "The toolchain and the kitchen analogy",
+   "explanation": "Four pieces work together. VS Code (VA-approved) is the workspace that hosts the connection. GitHub Copilot Enterprise is the AI assistant inside VS Code, giving access to models like Claude and ChatGPT. Claude is the reasoning model. The Hootsuite MCP server is the data connector. Dominique's analogy: VS Code is the kitchen, Copilot is the chef, Claude is the chef's training, and Hootsuite's MCP server is the pantry of fresh ingredients (your data). Hootsuite has three servers: Perch (publishing and analytics), Nest (conversations and inbox) and Parliament (employee communications). Dominique only connected Perch, since sending messages isn't part of Dominique's job."
+  },
+  {
+   "time": "27:29",
+   "title": "How a request flows, and approval settings",
+   "explanation": "Here's what happens when you ask something like 'How many impressions did our top post get last week?' The AI realizes it needs Hootsuite data, picks the right tool, asks your permission, the server fetches real data, and the AI does any math and answers or makes a chart. Key terms: the server is the connector, the host is the AI app (VS Code with Copilot), and a tool is one action the server offers. Dominique said not to worry about technical words like 'STDIO.' In VS Code, default approvals ask before actions, autopilot asks only about important things, and bypass never stops. Dominique uses autopilot but warned that an unwatched AI can go off on a tangent and burn tokens."
+  },
+  {
+   "time": "30:11",
+   "title": "Setting up: install first, then just ask the AI",
+   "explanation": "Getting the software installed is the hardest part. Dominique pointed to a recorded walkthrough, done with a participant, of installing VS Code, Python, Git, the GitHub command-line tool and Node.js, with part two coming. Plan ahead: software requests need approval from your supervisor and then IT, which can take days. Check which mode you're in. Agent mode takes actions, Ask mode only answers, and Plan mode lays out a plan first. MCP tools only work in Agent mode. There's a technical way to add MCP servers through menus, but Dominique said you don't need it. Just tell the AI 'I want to connect an MCP for Hootsuite, can you help me?' Dominique's own prompt was 'Let's connect to the Hootsuite Perch via MCP.'"
+  },
+  {
+   "time": "35:22",
+   "title": "Live demo: comparing three social media accounts",
+   "explanation": "A participant asked Dominique to compare their location's Facebook performance against two nearby locations over the past month. Dominique typed the request in plain English, and the AI even worked out one location's long official name on its own. It pulled the key numbers and made a table that declared a 'clear winner.' Dominique laughed that it was a bit awkward to rank colleagues live. Participants pointed out context the numbers alone don't show: a big city location naturally reaches more people than a small rural one. That's a good reminder that you still have to interpret the data yourself."
+  },
+  {
+   "time": "38:23",
+   "title": "Turning the data into a dashboard and putting it online",
+   "explanation": "Dominique asked the AI to build a custom React dashboard viewable on 'localhost,' modeled on an existing dashboard in the project folder. Dominique explained that localhost is a real web server running only on your own computer, which is why you install tools like Node.js. You could ask for plain HTML, CSS and JavaScript instead, but Dominique thinks React looks nicer. The dashboard copied a print-to-PDF feature from Dominique's team dashboard that keeps tables from splitting across pages. Then Dominique asked, 'Can you put it on my GitHub and serve it as a static page?' Using the GitHub command-line tool, the AI created a repository (like an online folder) and published a shareable link."
+  },
+  {
+   "time": "46:38",
+   "title": "Access errors, waitlists, and saving AI credits",
+   "explanation": "A newcomer got an 'administrator has blocked access' error opening the VA Claude pilot link. Dominique explained that access was mainly for people who already had an earlier VA AI account, and suggested asking in the internal community channel and joining the waitlist soon. Dominique also shared news that the monthly GitHub Copilot AI credit allowance was being reduced. 'Don't be like Dominique,' who leaves it on the most powerful model. Use Sonnet, or even Haiku, for everyday work and save Opus for complicated builds. Each MCP you connect also adds to the conversation's context and uses more tokens, so don't connect more than you need."
+  }
+ ],
+ "keyTakeaways": [
+  "If you can't find something in an AI tool, ask the AI where it is. That's how Dominique found VS Code's chat history.",
+  "In the VA Claude pilot, find old artifacts by searching your chats for 'artifact,' then bookmark each one's share link.",
+  "A new chat can't see your other chats, so ask it to search your history instead of asking it to remember.",
+  "MCP is a universal plug that lets an AI ask a service what it can do and then do it, like USB-C for AI.",
+  "With MCP you become a 'data director': tell the AI what data you want instead of exporting files and uploading them yourself.",
+  "You don't need to understand MCP setup details. In VS Code's Agent mode, tell the AI which service you want to connect.",
+  "Numbers need context. Check AI comparisons against what you know before drawing conclusions.",
+  "The AI can build a dashboard on your computer (localhost) and publish it to GitHub as a shareable web page.",
+  "Save AI credits: use Sonnet or Haiku for routine work, keep Opus for complex builds, and connect only the MCPs you need.",
+  "Submit IT software requests early. They need supervisor and IT approval and can take days."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free, VA-approved app from Microsoft where you work with files and chat with an AI assistant.",
+   "howItWasUsed": "It hosted the Hootsuite MCP connection and was where the dashboard was built."
+  },
+  {
+   "name": "GitHub Copilot Enterprise",
+   "whatItIs": "The AI assistant inside VS Code that lets you choose models like Claude or ChatGPT.",
+   "howItWasUsed": "Used with Claude Sonnet to find chat history and with Claude Opus for the live demo."
+  },
+  {
+   "name": "Claude (VA pilot and personal)",
+   "whatItIs": "Anthropic's AI assistant.",
+   "howItWasUsed": "Dominique compared the VA pilot (hidden artifacts list, no cross-chat memory) with personal Claude (artifacts section, some memory)."
+  },
+  {
+   "name": "Claude artifacts",
+   "whatItIs": "Mini apps or web pages Claude builds inside a chat.",
+   "howItWasUsed": "Dominique showed personal examples and how to find and bookmark them in the VA pilot."
+  },
+  {
+   "name": "Hootsuite and its MCP servers",
+   "whatItIs": "A social media management tool. Its MCP servers let an AI read analytics, publish and manage the inbox.",
+   "howItWasUsed": "Dominique connected to the Perch server to pull a month of Facebook data for three accounts."
+  },
+  {
+   "name": "Google Analytics MCP server",
+   "whatItIs": "Google's connector that lets an AI pull website traffic data from Google Analytics.",
+   "howItWasUsed": "Found live in answer to a participant's question."
+  },
+  {
+   "name": "React",
+   "whatItIs": "A popular toolkit for building interactive web pages.",
+   "howItWasUsed": "The AI used it to build the comparison dashboard."
+  },
+  {
+   "name": "Node.js",
+   "whatItIs": "Free software that lets your computer run a website locally.",
+   "howItWasUsed": "Powers the localhost preview of the dashboard."
+  },
+  {
+   "name": "GitHub and GitHub CLI",
+   "whatItIs": "GitHub stores projects online. The CLI lets the AI control GitHub by typing commands.",
+   "howItWasUsed": "The AI created a repository and published the dashboard as a static web page."
+  },
+  {
+   "name": "Python and Git",
+   "whatItIs": "Free tools the AI uses to run scripts and track file changes.",
+   "howItWasUsed": "Part of the recommended VS Code setup."
+  },
+  {
+   "name": "ChatGPT",
+   "whatItIs": "OpenAI's AI assistant.",
+   "howItWasUsed": "Mentioned as also getting a shared-artifacts feature and having memory across chats in personal accounts."
+  }
+ ],
+ "tips": [
+  "To find old chats in VS Code, click the chat history (sessions) icon at the top of the chat panel.",
+  "Be careful with /clear in VS Code. It wipes the current chat.",
+  "In the VA Claude pilot, search your chats for 'artifact,' click Share, copy the link, and bookmark it in a browser folder named 'Artifacts.'",
+  "To share an artifact with someone outside your organization, ask Claude for the HTML file and send that.",
+  "Make sure you're in Agent mode before using MCP tools in VS Code.",
+  "Skip the technical setup menus. Just tell the AI, 'I want to connect an MCP for [service]. Can you help me?'",
+  "Only connect the MCP servers you need. Dominique uses only Hootsuite's Perch server, not the messaging one.",
+  "Ask the AI to model a new dashboard on one you already have in your project folder so it reuses features like print-to-PDF.",
+  "Ask the AI to publish a finished dashboard to GitHub as a static page so you can share a link.",
+  "Use Sonnet, or even Haiku, for everyday tasks. Switch to Opus only for complicated builds, then switch back.",
+  "If you're cautious, keep default approvals on. Autopilot is faster but needs you to watch the AI.",
+  "Put in IT software requests early, especially around holidays.",
+  "If you get an access error for the VA Claude pilot, ask in the community channel and join the waitlist."
+ ],
+ "examplePrompts": [
+  "I want to find my previous chats. Where do I find them?",
+  "Let's connect to the Hootsuite Perch via MCP.",
+  "I want to connect an MCP for Hootsuite. Can you help me?",
+  "How many impressions did our top post get last week?",
+  "Compare the Facebook performance of these three accounts over the past month.",
+  "Please build me a custom dashboard using React that I can open on localhost. I think there is already a dashboard format in the project folder you could model.",
+  "Can you put it on my GitHub and serve it as a static page?"
+ ],
+ "cautions": [
+  "Typing /clear in VS Code wipes your current chat.",
+  "The VA Claude pilot hides the artifacts list and doesn't remember between chats. Save your artifact links.",
+  "Artifacts that collect data save it only in each person's own browser, so they don't work as shared trackers.",
+  "Shared artifacts, where available, are view-only and limited to people in your organization.",
+  "Autopilot or bypass approval settings let the AI keep going without you. It can go off track and burn tokens if you aren't watching.",
+  "Think before giving an AI permission to send messages for you. Dominique only connected the analytics and publishing server.",
+  "Every connected MCP adds to the conversation and uses more tokens. Don't connect too many.",
+  "Your monthly GitHub Copilot AI credit allowance is limited. Don't leave it on the most expensive model.",
+  "VPN or network settings can block MCP connections.",
+  "Software installs on VA computers need supervisor and IT approval and can take days.",
+  "Rankings and comparisons can be misleading without context, like the size of the area each account serves. Be thoughtful before sharing them.",
+  "Access to the VA Claude pilot is limited, and the pilot is temporary."
+ ],
+ "qa": [
+  {
+   "question": "Why can't I see my previous chats in VS Code?",
+   "answer": "They're in the chat history (sessions) panel. Dominique found the icon by asking the AI. Note that /clear wipes the current chat."
+  },
+  {
+   "question": "Is there a way to see all the artifacts Claude made for me in the VA version?",
+   "answer": "The VA pilot hides the artifacts section. Search your chats for 'artifact,' then bookmark each artifact's share link."
+  },
+  {
+   "question": "I asked a new chat to list my artifacts and it said it hadn't made any. Why?",
+   "answer": "A new chat can't see your other chats in the VA pilot. Use the app's chat search instead of asking the AI to remember."
+  },
+  {
+   "question": "When others use my dashboard artifact, their entries only save locally. Is there a workaround?",
+   "answer": "Not yet at VA. A new shared-artifact feature is rolling out elsewhere, but it's view-only within your organization."
+  },
+  {
+   "question": "Is there an MCP for Google Analytics?",
+   "answer": "Yes. Google provides a Google Analytics MCP server and setup tutorials."
+  },
+  {
+   "question": "Doesn't Google have its own standard too?",
+   "answer": "Possibly, and other standards may appear, but MCP was first and is currently the most popular."
+  },
+  {
+   "question": "Can you compare my location's Facebook posts against two nearby locations this month?",
+   "answer": "Yes. Dominique asked the AI live, and it pulled the data, built a comparison table and then a dashboard."
+  },
+  {
+   "question": "Are you hosting your files on GitHub?",
+   "answer": "Yes, many of them. But the AI builds everything on your own computer first and serves it on localhost, then you can upload it to GitHub."
+  },
+  {
+   "question": "I got an 'administrator has blocked access' error opening the VA Claude link. What do I do?",
+   "answer": "Access went mainly to people with an earlier VA AI account. Ask in the internal community channel and join the waitlist."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Finding chat history in VS Code by asking the AI",
+   "steps": [
+    "Ask Claude Sonnet in VS Code, 'Where do I find my previous chats?'",
+    "Follow its directions to the chat history icon.",
+    "Open the list of past sessions."
+   ],
+   "outcome": "Old chats found. Dominique learned something new too."
+  },
+  {
+   "what": "Finding and bookmarking artifacts in the VA Claude pilot",
+   "steps": [
+    "Use the chat search and type 'artifact.'",
+    "Open the chat that has the artifact.",
+    "Click Share and copy the link.",
+    "Save it as a bookmark in an 'Artifacts' folder."
+   ],
+   "outcome": "A reliable way back to every artifact, even though the sidebar hides them."
+  },
+  {
+   "what": "Pulling Hootsuite data through MCP and building a dashboard",
+   "steps": [
+    "Open the Hootsuite project folder in VS Code and say, 'Let's connect to the Hootsuite Perch via MCP.'",
+    "Confirm the connection and choose the organization workspace.",
+    "Ask the AI to compare three accounts' Facebook performance over the past month.",
+    "Ask for a custom React dashboard on localhost, modeled on an existing dashboard.",
+    "Let the AI install what it needs and start the local server.",
+    "Save the dashboard as a PDF.",
+    "Ask the AI to put it on GitHub as a static page and share the link."
+   ],
+   "outcome": "A comparison table, an interactive dashboard with print-to-PDF, and a shareable GitHub web page, built during the call."
+  }
+ ],
+ "publicLinks": [
+  "https://claude.ai",
+  "https://developers.google.com"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260702_130752-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

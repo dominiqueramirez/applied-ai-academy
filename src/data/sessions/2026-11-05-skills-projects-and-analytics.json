@@ -1,0 +1,258 @@
+{
+ "slug": "2026-11-05-skills-projects-and-analytics",
+ "date": "2026-11-05",
+ "title": "Skills, projects, and letting AI fix a website and pull Google Analytics numbers",
+ "oneLiner": "Participants showed off Claude Desktop skills, projects, and artifacts, and Dominique showed how VS Code plus browser control fixed a broken website redirect and pulled Google Analytics numbers through an API.",
+ "type": "office-hours",
+ "durationMin": 59,
+ "topics": [
+  "skills",
+  "data",
+  "safety"
+ ],
+ "summary": "This office hours started with Dominique showing the Claude Desktop app, which had just become available on VA Macs. Dominique pointed out its big advantage: it is labeled as approved for PHI and PII (Veteran personal and health data), while VS Code with GitHub Copilot is not. The downside is that the VA version does not yet include Claude Code, the coding part. A participant who works on contracts then showed how they use 'skills' (saved instruction sets you call with a slash, like /VA to rewrite text in VA writing style) and 'projects' (a workspace where Claude can read a whole folder of related documents and answer questions across them). They also showed 'artifacts', small web apps Claude builds, such as a tracker that counts completed training from uploaded certificates. Another participant showed a simple email-generator app they built even though they are not a programmer. Dominique then demonstrated two real work wins: using VS Code with Playwright (a tool that lets the AI drive a web browser) to find and turn off a hidden redirect on a WordPress website, and connecting VS Code to the Google Analytics API so the AI could pull page-view numbers for any VA News post on request. A live attempt to set this up on a participant's computer got bogged down in screen-sharing and window-resizing trouble, which is a realistic reminder that the hardest part for beginners is often just finding buttons. The session ended with ideas for connecting to other APIs, like GovDelivery, and an explanation that VS Code is free but needs a paid AI subscription such as GitHub Copilot for personal use.",
+ "chapters": [
+  {
+   "time": "00:03",
+   "title": "Claude Desktop arrives on Mac",
+   "explanation": "Dominique opened the meeting by showing the Claude Desktop app, newly installed on a VA Mac. The key point: at the top it says it is approved for PHI and PII, meaning work that involves Veteran personal or health information can be done there (only the data you actually need, following the rules of behavior). VS Code with GitHub Copilot is NOT approved for that kind of data, so don't use it for that. The VA version of Claude Desktop does not include Claude Code yet, which Dominique feels removes a lot of its power. It does support skills and 'connectors', such as web search and Microsoft 365, which can let it search your email and SharePoint."
+  },
+  {
+   "time": "03:59",
+   "title": "A participant shows off skills",
+   "explanation": "A participant who works on contracts showed a list of skills they built. A skill is like a recipe card you hand to the AI: a saved set of instructions it follows every time you call it. One skill, found in a Claude community space, rewrites any text into VA writing style; you call it by typing /VA. Another fills out a standard contract approval write-up in the required format. They had both Claude and Microsoft Copilot help write the skills by describing what they wanted. To share a skill, you can find the skill's file on your computer (it is a markdown text file) and drag it into a chat, or paste the text into a Word document and send it."
+  },
+  {
+   "time": "08:29",
+   "title": "Everyday ideas for skills",
+   "explanation": "Dominique gave beginner-friendly examples of what skills are good for. If you always want data turned into the same table layout, upload a sample of that layout as a template and make a skill out of it; next time, paste in raw data, call the skill, and it comes out formatted the same way. Because Claude can 'see' images, you could also make a note-transcribing skill: snap a photo of handwritten notes and it always produces your preferred typed format. The big idea is consistency: a skill makes the AI do the same job the same way every time."
+  },
+  {
+   "time": "10:23",
+   "title": "Let the AI write the skill for you",
+   "explanation": "You don't have to write skills by hand. Dominique explained that the commercial Claude app even has a 'skill creator' skill, a skill whose job is making new skills. Just say 'help me write a skill', give it an example document in the format you want, and tell it to ask you clarifying questions instead of guessing. It will ask everything it needs, show you a draft skill, take your feedback, and then save it. To use a skill later, type a forward slash and its name, or click the plus button under the chat box and pick it from the list."
+  },
+  {
+   "time": "12:44",
+   "title": "Projects: giving the AI a library",
+   "explanation": "The participant showed Claude 'projects'. Each project has its own instructions (for example, rules for one specific contract) and is linked to a folder on their hard drive full of related documents saved as markdown files, plus a summary they wrote. Dominique described this as giving the AI a library about one topic. You can then ask questions like 'who is the vendor?' and it searches all the documents for the answer. You can even ask 'which document is missing?' and it will compare what's there to what should be there. Past chats about that project show up under 'Recents'."
+  },
+  {
+   "time": "16:27",
+   "title": "Artifacts: tiny apps inside the chat",
+   "explanation": "An artifact is a little web app that Claude builds right inside your conversation. The participant showed a closeout tracker made from a chat, and a training tracker created just by giving Claude their training certificates and asking what they had completed; it broke results down by training type. Dominique shared personal examples: a countdown timer for switching tasks, and a project checklist that ticks off boxes on its own as steps get finished in the conversation. You don't need to know how to code to get one; you just ask."
+  },
+  {
+   "time": "19:03",
+   "title": "A non-programmer's email generator",
+   "explanation": "Another participant showed an app they built that turns information into ready-to-send emails. It accepts typed info, an uploaded file, or simply a pasted screenshot, which saves a lot of typing. The app itself doesn't use AI; AI was just used to build it. Dominique challenged them to make the 'generate email' button open Outlook with everything already filled in, and they said another app of theirs already drafts emails with attachments. Dominique asked if they had a software background; they didn't. Dominique's point: most people in the group aren't programmers; they describe what they want and the AI builds it."
+  },
+  {
+   "time": "23:28",
+   "title": "Using AI as your teacher",
+   "explanation": "A participant suggested setting up an agent to act as a strict teacher if you actually want to learn to code; it will point out your mistakes and help you improve, which is how they learned some Python. Dominique shared a simple trick: when the AI kept giving terminal commands Dominique didn't understand, Dominique told it to explain what each command means every time it asks you to run one. Over time you pick up the vocabulary just by working. Another participant then admitted feeling lost about where to start, a very normal feeling Dominique promised to help with."
+  },
+  {
+   "time": "25:36",
+   "title": "AI fixes a website redirect with Playwright",
+   "explanation": "Dominique showed a real task from that morning. A page on department.va.gov kept sending visitors to a PDF file instead, and Dominique couldn't find why. Working in VS Code's new 'agents view', Dominique had the AI open a browser using Playwright, a tool that lets the AI click and type on websites like a person. It quickly found a redirect hidden inside a WordPress plugin called Rank Math, then navigated WordPress itself and switched the redirect off. It also uploaded the flyer image, placed it on the right side, copied the flyer's text onto the page so it is editable, and even caught and fixed a typo. Several participants who manage WordPress websites called this a game changer, and Dominique, now on the VA web team, offered to walk them through setting up VS Code with Playwright for their own sites."
+  },
+  {
+   "time": "31:00",
+   "title": "Pulling Google Analytics data through an API",
+   "explanation": "Dominique credited an idea from the previous week: instead of having the AI click around Google Analytics in a browser, connect it to the Google Analytics API. An API is like a service window where one program can ask another program for data directly. A colleague had been handed a spreadsheet of blog posts and asked to look up the numbers for each one by hand. Dominique set up an API connection through Google Cloud Console, gave the AI the spreadsheet, and it pulled all the metrics, saving them as a CSV spreadsheet file and a nicer-looking HTML page to read."
+  },
+  {
+   "time": "34:08",
+   "title": "Live setup on a participant's computer",
+   "explanation": "Dominique tried to set up the same Google Analytics connection on a participant's computer. Steps covered: open VS Code (not the Terminal app, which looks different), close extra VS Code windows, open the chat panel from the View menu, pick a model (Opus 5.5), set permissions to Autopilot, open or create a project folder, and click 'Trust' if VS Code shows a gray restricted-mode bar. Then you tell the AI to open the Google Cloud Console web address in VS Code's built-in browser, sign in, and ask it to connect to the Google Analytics API. Screen-control and window-resizing problems got frustrating and the participant had to drop off."
+  },
+  {
+   "time": "46:41",
+   "title": "Finishing the Analytics demo",
+   "explanation": "Dominique finished the demo solo. Once connected, the AI creates a project in Google Cloud Console, links it to your Google Analytics account, and can answer plain-English questions like 'what is the view count for the Veterans Day post over the past five days?' It returned day-by-day numbers and noted that today's count was partial. Dominique then picked an older VA News article from the site's archive page and asked for its all-time numbers; the AI pulled what existed but noted the data only went back to 2023. Lesson: give it any post link and it can find the stats, within the limits of the data that exists."
+  },
+  {
+   "time": "51:03",
+   "title": "What other tools have APIs?",
+   "explanation": "Dominique encouraged everyone to ask: what other tools we use have APIs? A quick search showed GovDelivery (by Granicus) has APIs that can send emails and text messages, create bulletins, sync subscribers, and run reports. Hootsuite also has a developer section. Dominique's approach when you don't know how to connect: point the AI at the tool's API documentation and let it figure out the setup. A participant who works with GovDelivery said they'd look into it."
+  },
+  {
+   "time": "53:59",
+   "title": "Does VS Code cost money at home?",
+   "explanation": "A participant asked if they could use VS Code the same way on a personal computer. Dominique explained that VS Code itself is free, but to use AI in it you need a subscription. At VA it's connected to GitHub Enterprise Cloud; at home you could buy a personal GitHub Copilot plan, which gives you many AI models under one subscription instead of paying for several. It comes with some free usage to get you started. You can also 'bring your own key' using extensions like Claude Code for VS Code or OpenAI's Codex, which likely require an API key from those companies."
+  }
+ ],
+ "keyTakeaways": [
+  "Only use VA-approved tools for Veteran personal or health data. At the time, Dominique said the VA Claude Desktop app was labeled PHI/PII-approved, and VS Code with GitHub Copilot was not.",
+  "A skill is a saved set of instructions you call with a slash command (like /VA); it makes the AI do the same job the same way every time.",
+  "You can ask the AI to write a skill for you: give it an example of the finished product and tell it to ask you clarifying questions first.",
+  "Projects let the AI read a whole folder of related documents so you can ask questions across all of them at once.",
+  "Artifacts are small apps Claude can build inside a chat, like trackers or timers, with no coding needed from you.",
+  "Ask the AI to explain every terminal command it tells you to run; you learn as you go.",
+  "An AI with browser control (Playwright) can troubleshoot and edit a website for you while you watch.",
+  "Many tools have APIs; connecting your AI to an API (like Google Analytics) lets it pull data directly instead of you copying numbers by hand.",
+  "If you don't know how to connect to an API, point the AI at the tool's official API documentation.",
+  "VS Code is free, but AI inside it needs a subscription; personal GitHub Copilot gives you many models under one plan."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Claude Desktop",
+   "whatItIs": "Anthropic's AI chat app that runs as a program on your computer.",
+   "howItWasUsed": "Shown newly installed on a VA Mac; participants used its skills, projects, and artifacts features for contract and training work."
+  },
+  {
+   "name": "VS Code",
+   "whatItIs": "A free code editor from Microsoft that can host an AI assistant in a side chat panel.",
+   "howItWasUsed": "Dominique used it with GitHub Copilot to fix a website redirect and pull Google Analytics data, and walked a participant through setting it up."
+  },
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "An AI assistant subscription that plugs into VS Code and gives access to many AI models.",
+   "howItWasUsed": "Powers the AI chat in VS Code; discussed as the paid subscription you'd need for personal use at home."
+  },
+  {
+   "name": "Playwright",
+   "whatItIs": "A tool that lets an AI open and control a web browser, clicking and typing like a person.",
+   "howItWasUsed": "The AI used it to explore a WordPress website, find a hidden redirect, turn it off, and build page content."
+  },
+  {
+   "name": "WordPress",
+   "whatItIs": "A popular system for building and managing websites.",
+   "howItWasUsed": "The website being fixed runs on WordPress; the AI navigated its admin screens to make changes."
+  },
+  {
+   "name": "Rank Math",
+   "whatItIs": "A WordPress plugin for search-engine settings that can also create redirects.",
+   "howItWasUsed": "The AI discovered the unwanted redirect was set inside this plugin and deactivated it."
+  },
+  {
+   "name": "Google Analytics",
+   "whatItIs": "Google's service that tracks how many people visit web pages.",
+   "howItWasUsed": "Connected to VS Code through its API so the AI could report views for VA News posts."
+  },
+  {
+   "name": "Google Cloud Console",
+   "whatItIs": "Google's website for setting up cloud projects and API access.",
+   "howItWasUsed": "Used to create the project and API connection to Google Analytics."
+  },
+  {
+   "name": "Microsoft 365 Copilot",
+   "whatItIs": "Microsoft's AI assistant built into Office apps.",
+   "howItWasUsed": "A participant used it, alongside Claude, to help draft skills."
+  },
+  {
+   "name": "GovDelivery (Granicus)",
+   "whatItIs": "A service government agencies use to send email and text updates to subscribers.",
+   "howItWasUsed": "Dominique looked up its public API documentation as an example of another tool the AI could connect to."
+  },
+  {
+   "name": "Hootsuite",
+   "whatItIs": "A social media management tool.",
+   "howItWasUsed": "Mentioned as having a developer section that could be used to build custom features."
+  },
+  {
+   "name": "Claude Code for VS Code / OpenAI Codex extensions",
+   "whatItIs": "Add-ons that put Claude's or OpenAI's coding assistant inside VS Code.",
+   "howItWasUsed": "Mentioned as 'bring your own key' options for personal use instead of a GitHub Copilot plan."
+  }
+ ],
+ "tips": [
+  "To share a skill, open the skill's folder on your computer (for example 'Show in Finder'), then drag the markdown file into a chat or email it. Copying the text into a Word document also works.",
+  "When building a skill, give the AI an example of a finished document and tell it to ask you clarifying questions instead of making assumptions.",
+  "To use a skill, type / and its name, or click the plus button under the chat box and pick it from the list.",
+  "Put all documents for one topic in one folder and connect it to a project so the AI can answer questions across all of them.",
+  "Tell the AI: whenever you give me a terminal command, explain what it means.",
+  "In VS Code, make sure you open VS Code itself, not the Terminal app; they look different.",
+  "If VS Code shows a light gray bar about trust or restricted mode, click 'Manage' and then 'Trust'.",
+  "In the VS Code chat, pick your model from the menu under the chat box, and set 'Default permissions' to Autopilot to avoid clicking Allow over and over.",
+  "Use File > Open Folder and create one folder for your project before starting a chat.",
+  "To resize VS Code panels, hover over the thin line between two panels until you can grab it, then drag.",
+  "If you don't know how to connect to a tool's API, point the AI at that tool's official API documentation and ask it to set things up.",
+  "To find older posts on many WordPress sites, try adding /archives to the site address."
+ ],
+ "examplePrompts": [
+  "Help me write a skill that makes documents in this format every time. Ask me questions to clarify anything rather than making assumptions.",
+  "Use the table converter skill to put this data in this format.",
+  "Since you're going to give me all these commands, tell me what each command means when you ask me to run it.",
+  "Open this URL in your integrated browser: [paste address]",
+  "Connect VS Code to the Google Analytics API. Use the integrated browser to help me make that connection.",
+  "Go find all the metrics related to the blog posts in this spreadsheet.",
+  "For the Veterans Day post, what is the view count for the past five days?",
+  "Tell me the metrics for this post. Go back as far as you can.",
+  "Can you add the image as a right-justified image?"
+ ],
+ "cautions": [
+  "Do not use VS Code with GitHub Copilot for work involving PII or PHI. At the time, Dominique said only tools like the VA Claude Desktop app (labeled PHI/PII-approved) and the earlier Claude and ChatGPT pilot programs were cleared for that.",
+  "Even in an approved tool, use only the minimum Veteran data you need and follow the rules of behavior.",
+  "When sharing your screen during a meeting, remember others can see your email and anything else you open.",
+  "When demoing an app that normally uses personal data, use fake information instead.",
+  "The VA version of Claude Desktop did not include Claude Code at the time, so some coding features shown elsewhere won't be available.",
+  "AI usage has limits (for example a five-hour usage window); heavy use can temporarily lock you out.",
+  "Analytics history is limited: the AI can only report data that was actually collected.",
+  "Personal GitHub Copilot or API-key plans cost money; free starter usage runs out."
+ ],
+ "qa": [
+  {
+   "question": "Can you share that VA writing-style skill?",
+   "answer": "Yes. Find the skill's markdown file on your computer and drag it into a chat, or copy the text into a Word document and send it."
+  },
+  {
+   "question": "How do I set up the AI to teach me, and where do I even start? I have all the tools but feel lost.",
+   "answer": "Dominique said it's normal to feel that way and offered to work on the participant's real task live. A participant suggested setting up an agent as a teacher; Dominique suggested asking the AI to explain every command it gives you."
+  },
+  {
+   "question": "Could you walk WordPress site managers through managing a site with AI?",
+   "answer": "Yes. Dominique offered to set up VS Code with Playwright for WordPress managers in a future session or one-on-one."
+  },
+  {
+   "question": "If I use VS Code on my personal computer, does it cost money?",
+   "answer": "VS Code is free, but the AI needs a subscription. A personal GitHub Copilot plan gives access to many models, with some free starter usage. You can also use extensions like Claude Code or OpenAI Codex with your own API key."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Fixing a mystery redirect and building page content on a WordPress site with VS Code and Playwright",
+   "steps": [
+    "Noticed a department.va.gov page was sending visitors to a PDF instead.",
+    "In VS Code, asked the AI to open a browser with Playwright and figure out what was wrong.",
+    "The AI checked the page and reported there was a redirect.",
+    "It located the redirect inside the Rank Math WordPress plugin, which Dominique hadn't thought to check.",
+    "It navigated the WordPress admin screens and deactivated the redirect.",
+    "Dominique asked it to add the flyer image right-justified; it uploaded the image to the media library and placed it.",
+    "It read the flyer image, copied the text onto the page so it is editable, linked the file, and fixed a typo."
+   ],
+   "outcome": "The page worked correctly and had editable content, done mostly by the AI while Dominique watched and gave feedback."
+  },
+  {
+   "what": "Pulling page-view numbers from Google Analytics through its API",
+   "steps": [
+    "Got a spreadsheet listing blog posts that needed metrics.",
+    "Asked the AI in VS Code to connect to the Google Analytics API; it set up a project in Google Cloud Console and linked it to the Analytics account.",
+    "Gave the AI the spreadsheet and asked it to find all the metrics for those posts.",
+    "Asked for a CSV file plus an HTML page that is easy to read.",
+    "Later asked plain-English questions like the view count for a specific post over the past five days, and all-time numbers for an older post."
+   ],
+   "outcome": "The AI returned day-by-day and yearly view counts without anyone looking them up manually, limited only by how far back the data went."
+  },
+  {
+   "what": "Participant demos: a VA-style writing skill, a contract project with a document library, and a training tracker artifact",
+   "steps": [
+    "Uploaded a skill file and called it with /VA to rewrite text in VA style.",
+    "Created a project per contract with custom instructions and a linked folder of markdown documents.",
+    "Asked questions across the documents, including which document was missing.",
+    "Uploaded training certificates and asked Claude to track what had been completed; it built a workbook-style tracker."
+   ],
+   "outcome": "Showed practical, non-coding uses of Claude Desktop for everyday office work."
+  }
+ ],
+ "publicLinks": [
+  "https://department.va.gov",
+  "https://news.va.gov",
+  "https://console.cloud.google.com"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20261105_130413-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

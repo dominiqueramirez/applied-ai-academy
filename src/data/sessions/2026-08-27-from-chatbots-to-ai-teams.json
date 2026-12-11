@@ -1,0 +1,228 @@
+{
+ "slug": "2026-08-27-from-chatbots-to-ai-teams",
+ "date": "2026-08-27",
+ "title": "From chatbots to AI teams: managing agents instead of just prompting them",
+ "oneLiner": "Dominique walks through a big trend in AI, moving from chatting with one AI to managing teams of AI agents, and what that means for permissions, oversight, and federal records.",
+ "type": "office-hours",
+ "durationMin": 53,
+ "topics": [
+  "agents",
+  "safety"
+ ],
+ "summary": "This session was mostly a guided talk, using a slide-style course that Dominique had the AI build about 40 minutes beforehand. It opened with a quick real example: the AI used a free tool called FFmpeg to pull the best full-resolution still frames from two short videos when someone needed a screenshot and had no source files. Dominique also explained why AI features built into creative tools like Adobe Photoshop are now part of the tool itself, like being able to change fonts in Word. The main topic was a shift in how people use AI. Today, you talk to an AI back and forth and act as the project manager. Newer platforms, such as Grokbot, Buzz, Slack Code, and Paperclip, let you talk to one 'manager' AI that hands pieces of work to specialist AIs (researcher, writer, editor, analyst) and brings back the finished product. Some of these AIs even get their own computer in the cloud, so they can keep working when your laptop is off. Dominique explained the move from giving the AI a task to giving it a job, from waiting for answers to assigning work and walking away, and from prompt engineering to context engineering, which means setting the AI up with the right information, tools, and permissions to succeed. A participant raised new National Archives guidance on when AI prompts and responses count as federal records, which led to a serious discussion about who is responsible for records when AIs prompt other AIs. Dominique stressed keeping a human in the loop, giving agents only the access they need, and ended with a challenge: stop asking 'how can AI help?' and start asking 'what would its job be?'",
+ "chapters": [
+  {
+   "time": "00:03",
+   "title": "Blocked sites, and AI built into creative tools",
+   "explanation": "Dominique noted that many of the AI platforms in the talk could not be opened on the VA network, so some could only be described, not shown. The session was about understanding where AI is heading, not about using unapproved tools at work. Dominique also shared a view on Adobe Firefly, the AI built into Photoshop and other Adobe apps. You can circle part of a picture and ask the AI to change or remove it. Removing a person from a photo used to take careful work with tools like the clone stamp; now you circle them and they disappear. Dominique compared blocking these features to giving someone Microsoft Word but not letting them change fonts: the AI is simply part of the tool now."
+  },
+  {
+   "time": "04:10",
+   "title": "Grabbing perfect still frames from a video",
+   "explanation": "Someone needed a single screenshot from a 12-second event video but had no original files. Dominique asked the AI to pull full-resolution frames from two videos at good moments. The AI used FFmpeg, a free video tool, to check frames, make a contact sheet (a grid of thumbnails), and save the best full-size images. Dominique has also paired FFmpeg with an SRT caption file, which lists who spoke when, to automatically cut out every clip of one speaker from a long recording, adding a one-second buffer so the start of each sentence is not lost."
+  },
+  {
+   "time": "07:05",
+   "title": "The big shift: AIs that manage other AIs",
+   "explanation": "The main topic was a trend Dominique saw across several new products. Instead of one long back-and-forth conversation with an AI, you designate one AI as a go-between, a manager, and it goes back and forth with other specialist AIs to reach your goal. Dominique admitted not working this way yet, mostly because these platforms are not available at work. At VA, Dominique mainly uses Claude inside VS Code because those models were the most solid choices available there."
+  },
+  {
+   "time": "09:30",
+   "title": "Where the slides got their official look",
+   "explanation": "Dominique pointed out that the blue and gold colors, fonts, and small 'eyebrow' labels on the AI-built slides came from the VA Design System at design.va.gov. A participant asked whether it was on GitHub; Dominique said it is on both, but simply pointing your AI at design.va.gov is enough. The AI will find the design rules and build pages with the right fonts and colors."
+  },
+  {
+   "time": "11:05",
+   "title": "You as the project manager versus an AI manager",
+   "explanation": "Today, you ask the AI to research, then to write, then to edit, and you carry the results from step to step, so you are the project manager. In the new model, you tell a manager AI 'I want a blog post.' It sends the research to a researcher AI, hands the findings to a writer AI, passes the draft to an editor AI, maybe has an analyst check it, and then returns the finished product to you. Paperclip was an early example: several copies of Claude, each with its own job description, talking to each other. Some people even gave them employee-style names."
+  },
+  {
+   "time": "13:54",
+   "title": "Chat apps for humans and bots together",
+   "explanation": "Dominique described Buzz, from the company Block, as being like Slack for agents: you connect your AI models and your teammates in shared channels. A demo showed people posting an idea and several bots replying, splitting up the work, and passing it between each other. Slack is moving the same way with Slack Code, where a person says 'this button looks bad, can you fix it?' and an AI agent changes the code while the team keeps talking. Dominique noted the upside, an AI that remembers every conversation and can find last month's document, and the downside, that it feels like Big Brother is always watching."
+  },
+  {
+   "time": "17:30",
+   "title": "Giving the AI a job, not just a task",
+   "explanation": "Chatbot thinking gives a one-time task, like 'research these organizations and create a spreadsheet.' Agent thinking gives an ongoing responsibility, like 'you're responsible for maintaining our stakeholder database: research organizations, update our records, find missing information, and flag anything that needs a human to review.' The AI then works on that whenever it is needed, either when a manager AI assigns it or when a trigger happens, like a new item showing up."
+  },
+  {
+   "time": "22:56",
+   "title": "Are your AI prompts federal records?",
+   "explanation": "A participant asked whether people are saving their AI prompts and responses as federal records when they lead to decisions or work products. Almost nobody had. The participant shared new guidance from the National Archives (NARA) on applying the Federal Records Act to AI materials. It says prompts saved in an agency system and shared with others or used for official purposes are likely records, and gives an example of saving the prompts used to search records for a FOIA request. The participant summed it up as three parts: a prompt, a response, and a decision or work product. Everyone agreed this matters for records requests and legal reviews."
+  },
+  {
+   "time": "26:20",
+   "title": "When the AI gets its own computer, and you walk away",
+   "explanation": "Most AIs live either on a website or on your own computer, like in VS Code. Grokbot's AI has its own computer in the cloud, with files and a browser, so it keeps working when you are gone. OpenClaw is a similar do-it-yourself idea. Dominique explained why this matters: Dominique has a 'second brain' of personal notes and an AI that scans email to update notes, calendar, and tasks, but those scheduled jobs only run if the laptop is on. This leads to a shift from synchronous work (ask, wait, read) to asynchronous work (assign the job and leave). Dominique admitted that is hard, preferring to watch because the AI sometimes goes off the rails, but hopes it improves as the AI learns your preferences."
+  },
+  {
+   "time": "34:35",
+   "title": "Who is responsible when AIs prompt AIs?",
+   "explanation": "Dominique posed a puzzle: if a director asks an AI chief of staff for a report, and that AI writes prompts for several helper AIs who write prompts back, is the director responsible for keeping records of that whole chain? The participant added that legal reviewers or investigators might also want those records, and the agency needs them to defend its decisions. Dominique gave a hypothetical: if AI ever helped with a decision that affected someone, that person would want to see every step behind it."
+  },
+  {
+   "time": "36:30",
+   "title": "From AI operator to AI manager, and context engineering",
+   "explanation": "Dominique explained the manager's checklist: define the outcome you want, assign which agent owns which work, set guardrails, decide where a human must sign off, and check whether the work was actually good. Early on, 'prompt engineering,' knowing exactly how to word a request, was the hot skill. Now it is 'context engineering': making sure the agent has the information, instructions, files, tools, connections, and permissions it needs, and knows when to ask a human. As the slide put it, a great prompt produces a great response, but a great system produces reliable work again and again."
+  },
+  {
+   "time": "40:00",
+   "title": "Permissions: not 'can it?' but 'should it?'",
+   "explanation": "Dominique walked through what an agent might be allowed to do. Reading email may be fine for some people but not for anyone handling sensitive or private information. Sending email is usually a no. Modifying files is fine when you are building apps you can rebuild, but not for important records or Veteran files. Publishing to a website without a human looking is concerning. Accessing internal systems is scary, and spending money is a no for Dominique. Creating other agents is fine. The key line: good agent design is not about maximum freedom, it is about the right amount of freedom."
+  },
+  {
+   "time": "43:10",
+   "title": "Always keep a human in the loop",
+   "explanation": "Dominique described a personal side project where Claude reads a newsletter, writes an article about it, handles search-engine wording, and writes a prompt for a featured image that ChatGPT then creates. Before anything is published, Dominique reviews every post and compares it to the original newsletter, because sometimes the AI makes assumptions and calls them 'best practice.' Dominique also noted that government tends to get new AI tools later, but they do arrive, so it is worth thinking now about how you would use them."
+  },
+  {
+   "time": "46:30",
+   "title": "Build your five-person AI team, and the question to take with you",
+   "explanation": "Dominique used to be proud of a skill that rewrote prompts to make them better; now the question is how to design a system an AI can reliably work in. The exercise: if you had five AI employees that work around the clock and specialize, what would their jobs be? Dominique's team: a research bot that uses a site like Answer the Public to find questions Veterans search for about benefits, plus writing, editing, social media, and analytics bots. For each, ask what it is responsible for, what it needs, who it talks to, and what needs approval. Dominique's goal is for everyone to be the people who have AI agents, not the people replaced by them. The closing challenge: stop asking 'how could AI help me?' and ask 'if I had an AI employee for this, what would its job be?'"
+  }
+ ],
+ "keyTakeaways": [
+  "AI is shifting from one-on-one chats to manager AIs that hand work to specialist AIs and return a finished product.",
+  "Try describing work to an AI as an ongoing job with responsibilities, not just a one-time task.",
+  "Context engineering matters as much as wording: give the AI the information, files, tools, and permissions it needs, and tell it when to ask you.",
+  "Give agents only the access they truly need. Ask 'should it be allowed?' not just 'can it?'",
+  "Keep a human in the loop and review AI work before it is published or used for decisions.",
+  "New National Archives guidance says some AI prompts and responses can be federal records; learn your records responsibilities.",
+  "Point your AI at design.va.gov to make pages and slides that follow VA colors and fonts.",
+  "Free tools like FFmpeg let the AI pull still frames or clips from videos for you.",
+  "Many new AI platforms are blocked or not approved at VA; learn the ideas now so you are ready when approved tools catch up.",
+  "When facing repetitive work, ask 'what would an AI employee's job be here?'"
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Claude in VS Code",
+   "whatItIs": "Anthropic's AI models, used through the chat built into the VS Code editor.",
+   "howItWasUsed": "Dominique's main AI at work; it built the slide-style course used in the session."
+  },
+  {
+   "name": "Claude Code",
+   "whatItIs": "Anthropic's own AI coding tool designed around the AI.",
+   "howItWasUsed": "Dominique uses it for personal projects, not at work."
+  },
+  {
+   "name": "FFmpeg",
+   "whatItIs": "A free program for cutting, converting, and pulling images out of video and audio files.",
+   "howItWasUsed": "The AI used it to grab the best full-resolution still frames from two short videos, and previously to cut clips of one speaker using an SRT caption file."
+  },
+  {
+   "name": "Adobe Firefly",
+   "whatItIs": "Adobe's AI image features built into Photoshop and other Creative Cloud apps.",
+   "howItWasUsed": "Described as a way to circle part of an image and have AI change or remove it."
+  },
+  {
+   "name": "Grokbot",
+   "whatItIs": "A new agent platform from the makers of the Grok AI, where a manager AI delegates to specialist bots and the AI has its own cloud computer.",
+   "howItWasUsed": "Used as the session's main case study; it could not be opened on the VA network."
+  },
+  {
+   "name": "Buzz",
+   "whatItIs": "A workspace from the company Block where people and AI agents chat and work together in shared channels.",
+   "howItWasUsed": "Dominique showed its announcement demo of bots splitting up and passing work between each other."
+  },
+  {
+   "name": "Slack and Slack Code",
+   "whatItIs": "Slack is a team chat app similar to Microsoft Teams; Slack Code adds AI agents that can change code from a team conversation.",
+   "howItWasUsed": "Shown as an example of AI agents joining human team channels and doing work when asked."
+  },
+  {
+   "name": "Paperclip",
+   "whatItIs": "An early tool for running several copies of Claude, each with its own role, like a company with a CEO AI and manager AIs.",
+   "howItWasUsed": "Described as the first example Dominique saw of an AI org chart."
+  },
+  {
+   "name": "OpenClaw",
+   "whatItIs": "A do-it-yourself AI agent you can run on your own server or computer so it can work without you.",
+   "howItWasUsed": "Compared to Grokbot's idea of giving the AI its own computer."
+  },
+  {
+   "name": "ChatGPT",
+   "whatItIs": "An AI chatbot from OpenAI that can also create images.",
+   "howItWasUsed": "Used in Dominique's personal side project to generate featured images from prompts Claude wrote."
+  },
+  {
+   "name": "VA Design System (design.va.gov)",
+   "whatItIs": "VA's public guide to colors, fonts, and page building blocks.",
+   "howItWasUsed": "The AI used it to style the presentation slides."
+  },
+  {
+   "name": "Answer the Public",
+   "whatItIs": "A website that shows the questions people commonly type into search engines.",
+   "howItWasUsed": "Suggested as a source for a research bot to find questions Veterans ask about benefits."
+  }
+ ],
+ "tips": [
+  "To get a screenshot from a video without the source files, ask the AI to pull full-resolution frames at good moments; it can use FFmpeg.",
+  "To clip every moment one person speaks, give the AI an SRT caption file and ask for clips with a one-second buffer at the start.",
+  "Point your AI at design.va.gov when you want VA-styled pages or slides.",
+  "When designing any AI helper, answer: What is its job? What is it responsible for? What information and tools does it need? Who does it talk to? What can it do alone and what needs approval?",
+  "Use the manager checklist: define the outcome, assign responsibilities, set guardrails, decide where a human signs off, and evaluate the results.",
+  "Review AI-written content against the original source before it is published; ask the AI where it got anything that looks made up.",
+  "Practice the five-person AI team exercise: list five AI 'employees' and their jobs for your own work."
+ ],
+ "examplePrompts": [
+  "Can you pull me some full-resolution frames from both of these videos? Find some nice spots at various points throughout the video and pull frames.",
+  "You're responsible for maintaining our stakeholder database. Research organizations, update our records, identify missing information, and flag anything requiring human review.",
+  "Rewrite this prompt to make it better.",
+  "I'm going to need a marketing bot. Can you set that up?"
+ ],
+ "cautions": [
+  "Many new AI platforms are blocked on the VA network and are not approved for work use; only use approved tools.",
+  "New National Archives guidance says AI prompts and responses tied to official decisions or work products may be federal records; check your records-management responsibilities.",
+  "When AIs prompt other AIs, the chain of prompts may also matter for records, legal reviews, and explaining decisions.",
+  "Be very careful letting an AI read or send email, especially if you handle sensitive or private information.",
+  "Do not let an AI change important records or Veteran files the way you might let it change an app you can rebuild.",
+  "Do not let an AI publish content, access internal systems, or spend money without a human approving it.",
+  "AI can make assumptions and present them as 'best practice'; always check its work against the source.",
+  "An AI that monitors team chats has the context of everything said, which raises privacy concerns."
+ ],
+ "qa": [
+  {
+   "question": "Is the VA Design System on GitHub?",
+   "answer": "It is at design.va.gov and also on GitHub, but simply pointing your AI at design.va.gov is enough for it to find the design rules."
+  },
+  {
+   "question": "Are you saving your AI prompts and responses as federal records if they lead to decisions or work products?",
+   "answer": "Almost no one on the call was. Dominique had not heard of the requirement until the participant shared new National Archives guidance, which says prompts saved in an agency system and shared or used for official purposes are likely records. Dominique called it something everyone needs to know."
+  },
+  {
+   "question": "Wouldn't those prompts be stored inside the AI system itself?",
+   "answer": "Dominique said you would hope so, but did not know for sure."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Pulling the best still frames from two short videos",
+   "steps": [
+    "Gave the AI the two video files.",
+    "Asked for full-resolution frames from good moments throughout each video.",
+    "The AI used FFmpeg to analyze frames and make a contact sheet.",
+    "It saved the best-looking frames as full-size images."
+   ],
+   "outcome": "The requester got usable screenshots without needing the original source files."
+  },
+  {
+   "what": "A slide-style course built by the AI",
+   "steps": [
+    "Asked the AI, about 40 minutes before the session, to build a course on the shift to AI agent teams.",
+    "The AI styled it using the VA Design System's colors and fonts.",
+    "Dominique presented from it during the session."
+   ],
+   "outcome": "A polished presentation, though a participant teased its opening headline as redundant."
+  }
+ ],
+ "publicLinks": [
+  "https://design.va.gov",
+  "https://answerthepublic.com",
+  "https://block.xyz"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260827_130135-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

@@ -1,0 +1,196 @@
+{
+  "slug": "browser-automation",
+  "order": 17,
+  "module": "Automation",
+  "level": "Power user",
+  "title": "AI that clicks for you: browser automation",
+  "subtitle": "Let your AI open websites, click, type and fill in forms while you watch and approve.",
+  "minutes": 15,
+  "icon": "MousePointerClick",
+  "summary": "With a free tool called Playwright, an AI agent can use websites the way you do: open pages, click buttons, read numbers and fill in forms. You log in, the AI does the clicking, and you review before anything is submitted. This lesson covers how it works, how to set the AI up for success, and real examples from the community.",
+  "youWillLearn": [
+    "What Playwright is, and the difference between headed and headless browsers",
+    "Two ways to give your AI a browser from VS Code",
+    "How to keep logins, passwords and the Submit button in your hands",
+    "Tips that get a stuck AI moving again",
+    "Real tasks colleagues automated, and when MCP or an API is the better choice"
+  ],
+  "sections": [
+    {
+      "id": "what-it-is",
+      "heading": "What browser automation is",
+      "body": "**Browser automation** means your AI opens a web browser and uses websites like a person: reading pages, clicking buttons, typing into boxes. The tool that makes this possible is **Playwright**, a free plugin that, in Dominique's words, lets the AI \"traverse the human web interface.\" It works with web-based apps, not desktop programs.\n\nPlaywright can run two ways. **Headed** means you see the browser window as the AI works. **Headless** means it works without drawing the screen, which is probably faster. Dominique prefers watching, because the AI can get stuck on silly paths. Once it kept losing its place on an Instagram page until Dominique suggested opening each post in a new tab.\n\nThe animation below shows the pattern this lesson teaches: the AI opens a site, fills in a form, and **pauses for a human to review** before submitting.",
+      "animation": "browser-automation"
+    },
+    {
+      "id": "two-browsers",
+      "heading": "Two ways to give your AI a browser",
+      "body": "From VS Code, there are two main options. Dominique has used both and switches when one stops working: \"Whatever gets the job done.\"",
+      "compare": {
+        "left": {
+          "title": "VS Code's built-in browser",
+          "items": [
+            "Open it with `View > Browser`, or ask: \"Open your integrated browser.\"",
+            "It can use your smart card (PIV) certificate to sign in.",
+            "It sits right next to the chat.",
+            "Paste the page address into the chat so the AI knows where to work.",
+            "The first time, ask: \"Do you have access to Playwright?\""
+          ]
+        },
+        "right": {
+          "title": "A separate Playwright-controlled Chrome",
+          "items": [
+            "The AI launches its own Chrome window and drives it.",
+            "Dominique switched to it when the built-in browser grabbed the wrong certificate.",
+            "It's what Dominique's form-filling skills use.",
+            "Once signed in, it stays ready for later requests.",
+            "Tell it once to assume future requests happen in that tab."
+          ]
+        }
+      },
+      "image": {
+        "src": "/media/images/claude-conductor.jpg",
+        "alt": "Illustration titled 'Claude conducts, Chrome performs' showing an AI conductor directing a Chrome web browser like an orchestra.",
+        "caption": "\"Claude conducts, Chrome performs\": the AI directs, the browser does the clicking."
+      }
+    },
+    {
+      "id": "you-log-in",
+      "heading": "You log in. Always.",
+      "body": "The AI should never type your password. When it hits a sign-in page, it stops and asks you. You sign in, including any two-factor code, and it carries on. Dominique's form-filling recipe spells this out: \"If a sign-in page appears, stop and ask me to sign in. Never type my credentials.\"\n\nIf you're sharing your screen or recording, **pause it while you type a password**, then turn it back on. Dominique makes a habit of it.\n\nInternal VA sites only load when you're on the VA network or VPN. Some sites add extra verification steps that can block automation.",
+      "callout": {
+        "type": "warning",
+        "title": "It's using your login",
+        "body": "Once you're signed in, the AI can do anything you can do on that site, including posting or publishing. Watch what it does."
+      }
+    },
+    {
+      "id": "set-up-for-success",
+      "heading": "Set the AI up for success",
+      "body": "Browser work goes much better with a few habits learned the hard way.",
+      "steps": [
+        {
+          "title": "Tell it the browser is its to use",
+          "body": "An AI may not realize it controls the browser. Say plainly: \"It's your browser. Use it.\" Give the exact web address so it doesn't wander."
+        },
+        {
+          "title": "Spell out what success looks like",
+          "body": "In a link-checking race, a vague request produced confident wrong answers: a deleted account's link \"worked\" because a page still loaded. Be specific: \"Open each link, take a screenshot, and confirm the account really exists.\""
+        },
+        {
+          "title": "Test with a number you already know",
+          "body": "Before collecting a batch of numbers, Dominique had the AI pull a month already on record. It matched exactly, so the rest could be trusted."
+        },
+        {
+          "title": "If it's stuck, describe how a human would do it",
+          "body": "On a scheduling site, the AI couldn't find the right month until it was told how the scroll bar worked. Switching to a stronger model helped too."
+        },
+        {
+          "title": "Hands off while it works",
+          "body": "Don't click or scroll in its browser while it's working. Draft your next message somewhere else instead."
+        }
+      ]
+    },
+    {
+      "id": "bookmarks-and-voice",
+      "heading": "Bookmarks and voice: open sites by name",
+      "body": "Dominique keeps a plain text file called **bookmarks.md** with three columns: site name, trigger words, and link. Saying \"HR website\" or \"software request\" makes the AI open the right page. Dominique built it by pointing the AI at an intranet page full of links: \"Scan this page for useful hyperlinks.\" Add a nickname or two per site, and double-check links, since the AI sometimes grabs the wrong page.\n\nYou can talk instead of type. Click the microphone in the VS Code chat, speak, and click it again; the AI cleans up your words before you send. Dominique noted this could really help people who have trouble using a mouse or keyboard.",
+      "callout": {
+        "type": "tip",
+        "title": "Start your own bookmarks file",
+        "body": "Ask your AI: \"Create a bookmarks.md file with columns for Name, Trigger words, and Link. When I name a site and don't give you a web address, check this file first.\""
+      }
+    },
+    {
+      "id": "browser-vs-mcp",
+      "heading": "Browser control vs. MCP and APIs",
+      "body": "Clicking through screens is the **slow** way for an AI to work. A direct connection through MCP or an API lets it grab data in seconds. After watching the AI click through Google Analytics month by month, Dominique noted an MCP connection would be much faster.\n\nSo check for a direct line first. Look for an export button, too: as Dominique put it, \"AIs love CSV.\" Use browser control when there's no MCP or API, or when the connection can't reach the data you need. See [MCP and connectors](/learn/mcp-connectors)."
+    },
+    {
+      "id": "real-examples",
+      "heading": "Real things colleagues automated",
+      "body": "- **Instagram reel metrics:** a skill gathered a week of reel likes and comments the analytics tool missed, with totals and averages.\n- **Google Analytics monthly numbers:** the AI opened the right report, set each month, and wrote page views into a spreadsheet file.\n- **SharePoint check-ups:** colleagues watched the AI log into SharePoint with their own permissions and scan pages for broken links and typos.\n- **Performance appraisal:** given the system's quick reference guide, the AI typed each write-up into the right spot. Dominique just clicked Save.\n- **Shift schedules:** a colleague signed in with a PIV card, and the AI dragged shifts into place, checking each change with a screenshot.\n- **Software update requests:** about 22 seconds from trigger phrase to a filled-in form, waiting for review.\n- **A staff bio:** the AI read a bio email in Outlook on the web, studied 142 existing bios to learn the format, then built a WordPress draft in under a minute.\n- **One AI driving another:** the VS Code AI opened Microsoft 365 Copilot in its browser to search a mailbox, then opened each matching email in its own tab.\n\nWorth stealing: give the AI a website's user guide, and it can learn the common tasks."
+    },
+    {
+      "id": "safety-rules",
+      "heading": "Safety rules for AI that clicks",
+      "body": "- **A human reviews before anything is submitted.** Build it into your skills: \"fill in the fields, but don't submit.\" In one demo with Autopilot on, the AI submitted a leave request without asking. In another, it started a request on its own and Dominique had to tell it to stop.\n- **Watch it, and stop it** if it starts something you didn't intend.\n- **Start with one test change** in live systems. Changes there are real.\n- **Limit publishing to drafts** wherever you can.\n- **Mind your screen.** The AI may open pages with personal records while you're sharing.\n- **Draw ethical lines.** Dominique's example: never let AI complete your required training.",
+      "callout": {
+        "type": "va",
+        "title": "No PII or PHI in VS Code",
+        "body": "As of late 2026, VS Code with GitHub Copilot was **not approved for PII or PHI**. Don't use it to automate forms or pages containing Veteran personal or health information. Use only approved tools for that data, and check current VA guidance."
+      }
+    }
+  ],
+  "tryIt": [
+    {
+      "title": "Have your AI read a public page",
+      "body": "1. In VS Code, in Agent mode, type: \"Please open your integrated browser and go to https://design.va.gov. List the main sections in its menu.\"\n2. Watch the browser while it works.\n3. Then try a clearly defined check: \"Open the first five links in that menu. For each, confirm the page loads with real content, and give me a table of what you found.\""
+    },
+    {
+      "title": "Start a bookmarks file with public sites",
+      "body": "Make a folder called `Browser Control` and open it in VS Code. Ask the AI to create a bookmarks.md file with columns for Name, Trigger words, and Link, and add three public sites: https://design.va.gov, https://code.visualstudio.com/download, and https://myapps.microsoft.com. Then type \"open the design system\" and see if it finds the right one."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who types the password when the AI reaches a sign-in page?",
+      "a": "You do. The AI should stop and ask. Pause any screen sharing while you type it."
+    },
+    {
+      "q": "What's the difference between headed and headless?",
+      "a": "Headed means you can watch the browser window. Headless runs without showing the screen: faster, but harder to supervise."
+    },
+    {
+      "q": "The AI can't find what it needs on a website. What can you try?",
+      "a": "Give it the exact web address, describe how a human would do it (like \"use the scroll bar\"), or switch to a stronger model."
+    },
+    {
+      "q": "Why have the AI pull a number you already know first?",
+      "a": "It proves the AI is reading the right measurement before you trust a whole batch."
+    }
+  ],
+  "keyTerms": [
+    "browser-automation",
+    "playwright",
+    "agent",
+    "skill",
+    "human-in-the-loop",
+    "mcp",
+    "api",
+    "csv",
+    "vpn",
+    "pii",
+    "phi"
+  ],
+  "relatedSessions": [
+    "2026-05-11-ai-drives-a-browser-for-metrics",
+    "2026-08-06-letting-ai-drive-a-browser",
+    "2026-08-24-ai-collects-google-analytics",
+    "2026-10-27-teaching-ai-a-scheduling-website",
+    "2026-11-20-voice-commands-drive-a-browser",
+    "2026-12-10-ai-does-the-clicking"
+  ],
+  "links": [
+    {
+      "label": "Letting AI drive a browser (session)",
+      "url": "/sessions/2026-08-06-letting-ai-drive-a-browser",
+      "note": "The built-in browser, Playwright, and the man-versus-robot race."
+    },
+    {
+      "label": "Voice commands drive a browser (session)",
+      "url": "/sessions/2026-11-20-voice-commands-drive-a-browser",
+      "note": "Short demo of voice control and the bookmarks.md idea."
+    },
+    {
+      "label": "Skills lesson",
+      "url": "/learn/skills",
+      "note": "Save a browser task as a skill so it runs the same way every time."
+    },
+    {
+      "label": "Next lesson: AI teams",
+      "url": "/learn/ai-teams",
+      "note": "Where all of this is heading."
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+ "slug": "2026-05-07-claude-101",
+ "date": "2026-05-07",
+ "title": "Claude 101: better prompts, fresh chats, projects and artifacts",
+ "oneLiner": "Dominique walks through a homemade Claude training website built with Claude, covering how to prompt well, manage conversations and tokens, use files and screenshots, and build projects and artifacts.",
+ "type": "office-hours",
+ "durationMin": 60,
+ "topics": [
+  "basics",
+  "prompting",
+  "tools"
+ ],
+ "summary": "Dominique turned this office hours into a guided tour of a homemade Claude training website built using Claude itself, following a trend of AI creators teaching from interactive websites instead of slides. Dominique focused on the scaled-down web version of Claude that VA employees could use at the time, comparing it with the full Claude app and with Claude inside VS Code. The session covered what Claude is (a large language model) and what it isn't (not a search engine, not infallible, no feelings), the screen layout, and a small but powerful tip: Shift+Enter adds a new line without sending your message. The heart of the session was prompting: the CRAFT framework (Context, Role, Action, Format, Tone) plus Dominique's favorite addition, constraints, along with step-by-step reasoning, few-shot examples and persona prompts. Dominique explained context again: Claude remembers everything within one chat but nothing across chats, long chats get 'dumber,' and details in the middle can get lost, so summarize and start fresh. Dominique showed uploading files and screenshots, including a favorite trick of screenshotting any confusing web page or app and asking how to get something done. Dominique built a 'Prompt Improver' project live and explained projects as a way to get the same behavior every time, such as checking graphics against a brand guide or rewriting blog posts in AP style. Then Dominique showed artifacts, small apps Claude builds inside a chat, from a playful liquid-text effect to real work tools. The session ended with choosing models, extended thinking, connecting Microsoft 365 email, and how to make your token allowance last. The big message: better prompts and fresh chats get better answers and save usage.",
+ "chapters": [
+  {
+   "time": "00:03",
+   "title": "A training website instead of slides",
+   "explanation": "Dominique gave an introduction as a member of VA's digital media engagement team, which runs VA's main social media channels and the VA News website. Instead of a PowerPoint, Dominique presented a website built with Claude, about Claude, because many AI creators Dominique follows now teach by scrolling through websites they've built. Dominique stressed this wasn't a formal training; Dominique just loves sharing new lessons. The focus was the web version of Claude available to VA employees at the time, which is a scaled-down version compared with Dominique's personal Claude Max plan or Claude running inside VS Code. Dominique shared the training site link in the chat so people could follow along."
+  },
+  {
+   "time": "06:19",
+   "title": "What Claude is, and what it isn't",
+   "explanation": "Claude is a large language model: an AI trained on a huge range of text so it can understand and write human language, analyze documents, write code and reason through problems. It is not a search engine; the work version couldn't look up live information like today's weather. It's not infallible, so you need a 'human in the loop' to check its work, especially on important things. It doesn't have feelings, but Dominique is polite to it anyway, joking 'you never know when they're gonna take over.' There was a reminder for everyone to follow VA guidelines on what data can be shared with AI tools, and noted the work version worked on the VA network, unlike Dominique's personal account."
+  },
+  {
+   "time": "10:35",
+   "title": "Finding your way around, and Shift+Enter",
+   "explanation": "Dominique toured the screen: the sidebar with New Chat, Projects, your past chats and search; the chat area; the message box with attachments; and the model selector. When a participant asked which model to use, Dominique gave a quick answer (detailed later). Then a tip Dominique uses constantly: pressing Enter sends your message immediately, but Shift+Enter moves to a new line so you can write several paragraphs first. Typing 'This is a chat. I want to talk about frogs.' showed it in action. The training site even includes a fake, clickable Claude that responds to sample prompts, which Dominique asked the AI to build for interactivity."
+  },
+  {
+   "time": "15:21",
+   "title": "Tell Claude to ask you questions",
+   "explanation": "Claude's answers can include headings, bullet lists, tables, code and step-by-step instructions, and it may ask you follow-up questions. Dominique's tip: tell Claude to ask you clarifying questions before it starts on anything complex. It confirms the AI really understands your request, and it often uncovers holes in your own thinking or details you forgot. Dominique's example: if you ask for a website and don't say what kind, it might build it in Python when you really wanted React. A clarifying question like 'what platform do you want this built on?' catches that early. After it responds, you can copy, retry or continue."
+  },
+  {
+   "time": "16:54",
+   "title": "The CRAFT framework, plus constraints",
+   "explanation": "A prompt is whatever you type to Claude, and better prompts get better answers. Think of it like giving instructions to a smart new colleague. CRAFT stands for Context (background: who you are, what's going on), Role (who Claude should act as, like a data analyst or web developer), Action (what you want done; Dominique calls it the goal), Format (email, table, bullet list, web page) and Tone. Some of these, like tone, you can set once in your personal settings; Dominique joked that Claude could be told to use the name 'Dom, the Supreme Emperor of All Things AI.' Dominique always adds constraints, things you don't want, like 'no long paragraphs,' 'don't be verbose,' or 'no em dashes,' which Dominique called a giveaway of AI writing."
+  },
+  {
+   "time": "21:18",
+   "title": "Prompting techniques: step by step, examples, personas",
+   "explanation": "Chain of thought means asking Claude to work through a problem step by step, for example: first find the top three costs, then compare to last year, then flag big increases. It's more accurate and lets you catch it heading the wrong way, which also saves tokens. Few-shot means giving one to three examples of the format you want so Claude copies the pattern. Persona means assigning an expert role, like a benefits counselor with 15 years of experience. Dominique uses personas when drafting content that must sound like a specific official, including the right tone and first or third person. Constraints, like a 280-character limit for a post, round it out. Start simple and add more only if needed."
+  },
+  {
+   "time": "25:38",
+   "title": "What Claude remembers, and when to start over",
+   "explanation": "Within one chat, Claude remembers everything said so far; that's its context window, measured in tokens (roughly four characters each, or about a word). Some models handle around 200,000 tokens, like a 500-page book. Across chats, it remembers nothing; each new chat starts fresh. Stay in one chat while working on the same document or multi-step task. Start a new one when you switch topics or when answers start getting illogical. Dominique's move: ask Claude to summarize the chat, copy it, and paste it into a new chat. Some people make a reusable 'handoff' skill for this. Also, details in the middle of long chats can get lost, so paste the exact earlier text instead of saying 'remember what I said.'"
+  },
+  {
+   "time": "31:57",
+   "title": "Working with files",
+   "explanation": "You can attach files with the plus button and paperclip (which Dominique noticed looked like Clippy) or by dragging and dropping. The work version struggled with spreadsheets, but the full Claude handles PDFs, Word, Excel, CSVs, images, code and presentations, and can create spreadsheets and editable PowerPoints. Dominique described having it search a 600-page personal PDF, pull out the 60 relevant pages and make a new PDF with a table of contents. Dominique uploaded a markdown file from a personal Obsidian 'second brain' and asked what it was for. The rule: always say what to do with the file, like 'summarize this in five bullet points.' A favorite: paste a meeting transcript and ask for notes, action items and who agreed to what."
+  },
+  {
+   "time": "37:47",
+   "title": "Screenshots: your how-to superpower",
+   "explanation": "Claude can read images, including the text in them. That means you can screenshot an email and ask Claude about it. Dominique's favorite use: when you're on a web page or form and don't know how to do what you want, take a screenshot, paste it in and ask, 'I want to do this. How do I proceed?' It works for apps too. Dominique is not a video editor, but will screenshot Adobe Premiere Pro and ask how to add a transition between two clips, and it points to exactly which menu to click. 'There's not a whole lot I can't do anymore,' Dominique said, as long as there's a willingness to take a screenshot and ask. Just be mindful of personal or health information in screenshots."
+  },
+  {
+   "time": "39:42",
+   "title": "Projects: the same great behavior every time",
+   "explanation": "Projects are one of Dominique's favorite features. They're useful for two reasons: keeping all chats about one task together, and making Claude do something the same way every time. Dominique built one live, asking Claude to write instructions for a project that rewrites prompts using CRAFT, pasting them into a new 'Prompt Improver' project, then testing it with 'Write me an email about the GI Bill,' and getting a much richer prompt back. Other ideas: upload a brand design guide and have the project check any image you paste against it, listing every issue; or a project that rewrites blog posts in AP style. Watch the visibility setting so you don't share a project with everyone by accident."
+  },
+  {
+   "time": "46:13",
+   "title": "Artifacts: tiny apps built by chatting",
+   "explanation": "An artifact is like a mini website that Claude builds inside the chat. To test the feature, Dominique asked for a page of classic book text where the words ripple like liquid as the mouse moves through them, and it worked without Dominique writing any code. You can view the code it wrote and share a link. Real work examples: a Hootsuite tweet metrics selector that turns a CSV export into a copy-ready report; a tool that removes Microsoft Safe Links from WordPress blog post HTML; and a QR code generator later moved to GitHub. Dominique even asked for 'a box spinning in a circle' live. 'It's like everybody becomes a web developer.'"
+  },
+  {
+   "time": "53:24",
+   "title": "Models, extended thinking and connectors",
+   "explanation": "Haiku is for simple tasks, Sonnet for daily work like drafting emails, summarizing and coding, and Opus for the most complex jobs, though Opus wasn't available in the work version at the time. Extended thinking lets Claude think longer on complex problems, but it uses more tokens. Connectors link Claude to other services. Dominique connected Microsoft 365, then asked, 'Are there any unread emails in my inbox since this morning? If so, what are they?' Claude searched Outlook and summarized them, and then Dominique asked it to draft a reply to one of them."
+  },
+  {
+   "time": "55:49",
+   "title": "How many tokens do we get? Making usage last",
+   "explanation": "A participant asked how many tokens they get. Dominique didn't know an exact number; Settings > Usage only shows a percentage (6% had been used). Some people reported running out. To stretch usage, turn off extended thinking and try Haiku, which may give perfectly good answers. The last point: every time you send a message, Claude rereads the entire conversation from the very beginning, so each new message costs more than the last. That's why you should start a fresh chat once you have your answer, instead of one long conversation sprawling across many topics. Dominique closed by inviting everyone to bring friends and suggest topics."
+  }
+ ],
+ "keyTakeaways": [
+  "Press Shift+Enter to add a new line without sending your message.",
+  "Use CRAFT (Context, Role, Action, Format, Tone), and add constraints that say what you don't want.",
+  "Ask Claude to ask you clarifying questions before it starts on a complex request.",
+  "Ask for step-by-step work so you can catch it going the wrong way early and save tokens.",
+  "Give one to three examples of the format you want, and Claude will follow the pattern.",
+  "Claude remembers everything in one chat but nothing across chats; summarize and start fresh when a topic is done or answers get worse.",
+  "Screenshot any confusing web page, form or app and ask the AI how to do what you want.",
+  "Use projects to get the same behavior every time, like a prompt improver or a style checker, and check who they're shared with.",
+  "Artifacts let you build small working tools just by describing them.",
+  "To make usage last, pick Haiku for simple tasks, turn off extended thinking when you don't need it, and keep chats short."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Claude",
+   "whatItIs": "Anthropic's AI assistant, available on the web, as a desktop app, and inside VS Code.",
+   "howItWasUsed": "The whole session demonstrated its chat, projects, artifacts, file uploads and connectors."
+  },
+  {
+   "name": "VS Code with GitHub Copilot",
+   "whatItIs": "A free coding program with an AI assistant built in that can use Claude models.",
+   "howItWasUsed": "Dominique built the training website there and mentioned it as a way to use the full Claude feature set at work."
+  },
+  {
+   "name": "ChatGPT",
+   "whatItIs": "OpenAI's AI chat assistant.",
+   "howItWasUsed": "Dominique mentioned building a brand-guide image checker as a ChatGPT project."
+  },
+  {
+   "name": "Claude for Excel",
+   "whatItIs": "An add-in that brings Claude into Microsoft Excel.",
+   "howItWasUsed": "Mentioned as part of what the full version of Claude can do with spreadsheets."
+  },
+  {
+   "name": "Obsidian",
+   "whatItIs": "A free note-taking app that stores notes as linked markdown files.",
+   "howItWasUsed": "Dominique uploaded a file from a personal Obsidian 'second brain' to show file analysis."
+  },
+  {
+   "name": "Microsoft 365 connector",
+   "whatItIs": "A link that lets Claude search your Outlook email and other Microsoft 365 data.",
+   "howItWasUsed": "Claude summarized Dominique's unread emails and drafted a reply."
+  },
+  {
+   "name": "Hootsuite",
+   "whatItIs": "A social media management and analytics tool.",
+   "howItWasUsed": "Its CSV export feeds Dominique's tweet metrics selector artifact."
+  },
+  {
+   "name": "WordPress",
+   "whatItIs": "The most popular software for running websites and blogs.",
+   "howItWasUsed": "Dominique's Safe Links remover artifact cleans WordPress blog post HTML."
+  },
+  {
+   "name": "Adobe Premiere Pro",
+   "whatItIs": "Professional video editing software.",
+   "howItWasUsed": "An example of an app where screenshots plus Claude can walk you through unfamiliar steps."
+  }
+ ],
+ "tips": [
+  "Press Shift+Enter to start a new line; press Enter only when you're ready to send.",
+  "End complex prompts with: 'Ask me clarifying questions before you start.'",
+  "Add constraints such as 'don't exceed 280 characters,' 'no jargon,' or 'no em dashes.'",
+  "Paste the exact earlier text you want Claude to use instead of saying 'remember what I said earlier.'",
+  "Paste a meeting transcript, including timestamps and speaker names, and ask for notes, action items, who agreed to what, and agenda items for next time.",
+  "Screenshot a confusing page or app and ask: 'I want to do X. How do I proceed?'",
+  "You can upload several files or images in one message.",
+  "Always say what to do with an uploaded file, like 'Summarize this report in five bullet points.'",
+  "Ask Claude to write the instructions for a new project, then paste them into the project's instructions box.",
+  "Upload a reference document, like a brand guide, to a project so every chat checks against it.",
+  "Set project visibility to private unless you mean to share it.",
+  "Check Settings > Usage to see how much of your allowance you've used.",
+  "To stretch your usage, turn off extended thinking and try Haiku for simple tasks."
+ ],
+ "examplePrompts": [
+  "Write a professional email to my team (about 10 people in the benefits division) summarizing our Q3 planning meeting. Key decisions were [list the decisions]. (the 'strong prompt' example, compared with the weak 'Write an email about the meeting')",
+  "Analyze these budget proposals step by step. First, identify the top three line items by cost. Then compare them to last year's actuals. Finally, flag any items with more than a 20% increase.",
+  "Convert these notes to action items in this format. Note: [Name] will update the statement of work by Friday. Action: [Name] - update SOW - Friday. Now do the same for these notes: [notes]",
+  "You are a VA benefits counselor with 15 years of experience. A Veteran asks you the following: [question]",
+  "Write me a prompt for a project that is intended to rewrite all my prompts in accordance with the CRAFT framework.",
+  "Improve this prompt: Write me an email about the GI Bill.",
+  "Rewrite all blog posts that I give you using AP style.",
+  "Analyze the picture, compare it to the graphic design guide, and tell me whether it follows the standards. Give me a report for each picture showing where it falls short.",
+  "Can you make me an artifact that displays text from a classic book as the entire page and lets my mouse move through the words with a liquid effect? The pointer should look normal, but the words should move as though they were liquid.",
+  "Create an artifact for me that shows a box spinning in a circle.",
+  "Are there any unread emails in my inbox since this morning? If so, what are they?",
+  "Can you help me write a response draft for number 2?",
+  "Find all action items in these meeting notes.",
+  "I'm trying to add a transition between these two clips. How do I do it? (with a screenshot of the video editor)"
+ ],
+ "cautions": [
+  "Claude isn't infallible; verify important output and keep a human in the loop.",
+  "Follow your organization's rules about what data can go into each AI tool, including PII and PHI. When in doubt, leave it out.",
+  "The web version available at work was scaled down at the time: no live web search, weak spreadsheet handling, no skills and no Opus model.",
+  "Check project visibility settings; some people were accidentally sharing projects with the whole organization.",
+  "Runaway responses burn tokens; step-by-step prompting and stopping it early help.",
+  "Extended thinking and stronger models use more of your allowance.",
+  "Long chats get less accurate and cost more; start a new chat for each topic.",
+  "Personal AI accounts may not work on the VA network; use the tools VA provides for work."
+ ],
+ "qa": [
+  {
+   "question": "I'm more familiar with ChatGPT. Which Claude model should I use for what?",
+   "answer": "Haiku is the lightest, for simple tasks. Sonnet is for everyday work. Opus is the premium model for complex work; Dominique uses it when first setting up something important, then switches to Sonnet for repeat runs. Opus wasn't available in the work version at the time."
+  },
+  {
+   "question": "How many tokens do we get?",
+   "answer": "Dominique didn't know an exact number. Settings > Usage shows the percentage you've used. If you're running out, turn off extended thinking, try Haiku, and start fresh chats instead of long ones."
+  },
+  {
+   "question": "Is asking AI to summarize and moving to a new chat really worth it? (a participant said they loved the idea)",
+   "answer": "Yes. Dominique does it a lot and said not to wait until Claude starts giving bad answers; if a chat feels long, summarize and switch."
+  }
+ ],
+ "demos": [
+  {
+   "what": "A Claude training website built with Claude",
+   "steps": [
+    "Opened the site and walked through sections on basics, interface, prompting, context, files, projects, artifacts and models.",
+    "Used the site's fake, clickable Claude to show how sending a prompt works.",
+    "Switched back and forth between the training site and the real Claude."
+   ],
+   "outcome": "An interactive lesson people could follow along with and revisit later."
+  },
+  {
+   "what": "Building a 'Prompt Improver' project live",
+   "steps": [
+    "Asked Claude to write a prompt for a project that rewrites prompts using CRAFT.",
+    "Created a new project and pasted the result into its instructions.",
+    "Tested it with 'Improve this prompt: Write me an email about the GI Bill.'"
+   ],
+   "outcome": "The project returned a detailed, CRAFT-style prompt with a role, background, task and format."
+  },
+  {
+   "what": "Artifacts",
+   "steps": [
+    "Opened a liquid-text artifact and showed the code Claude wrote.",
+    "Showed a Hootsuite tweet metrics selector that turns a CSV export into a copy-ready report.",
+    "Described a Safe Links remover and a QR code generator.",
+    "Asked Claude live for an artifact with a box spinning in a circle."
+   ],
+   "outcome": "Showed that anyone can build small, working web tools just by describing them."
+  },
+  {
+   "what": "Microsoft 365 connector",
+   "steps": [
+    "Turned on the Microsoft 365 connector in settings.",
+    "Asked about unread emails since the morning.",
+    "Asked Claude to draft a reply to one of them."
+   ],
+   "outcome": "Claude searched Outlook, summarized unread messages, and began drafting a response."
+  }
+ ],
+ "publicLinks": [],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260507_130255-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

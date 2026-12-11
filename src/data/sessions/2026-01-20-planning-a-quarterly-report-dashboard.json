@@ -1,0 +1,146 @@
+{
+ "slug": "2026-01-20-planning-a-quarterly-report-dashboard",
+ "date": "2026-01-20",
+ "title": "Planning a quarterly social media report dashboard",
+ "oneLiner": "Dominique helped a colleague plan a quarterly social media report dashboard by sorting out what to show and, most importantly, what data files could actually be exported to feed it.",
+ "type": "build-session",
+ "durationMin": 36,
+ "topics": [
+  "apps",
+  "data"
+ ],
+ "summary": "A colleague who supplies content to a national social media team wanted a quarterly report for leadership. The colleague was inspired by a template a speaker showed at a social media conference and shared screenshots of it. The colleague described the ideal report: top posts across Facebook, X, Instagram and Threads, engagement rate as the main measure, total posts compared to a yearly goal, follower trends, a breakdown by content type (video, photo, link, text), a glossary of analytics terms, audience demographics, and even a chart showing which program offices contributed the most content, as a friendly competition. Dominique restated the idea in plain terms and then asked the question that drives every build: where will the data come from? Most of it would come from Hootsuite, with demographics from each platform's own analytics. They explored Hootsuite's reports together and found that some data, especially Threads, either is not collected or cannot be exported. Dominique explained the key rule: before the AI can build a dashboard, it needs real sample files, ideally CSVs, so it knows how the data is laid out. The second piece of homework was to describe every section of the dashboard in writing, because the AI can only build what you put into words. No app was built in this short session; it was cut off when Dominique was called away. But it shows the most important first step of any data project: gather the files and write down exactly what you want before you open the AI.",
+ "chapters": [
+  {
+   "time": "00:17",
+   "title": "Starting from an example you like",
+   "explanation": "The colleague opened by sharing screenshots of a leadership report template a presenter showed at a social media conference. Starting with an example is a smart move: it gives both people and the AI a picture of the goal. The colleague walked through which parts to keep and which to drop. For example, the colleague wanted top posts, but only for content the team supplies, and did not need sections on media inquiries or community engagement. The colleague wanted a glossary of the analytics terms used day to day, and said engagement rate is the main number the team uses to judge how content performs."
+  },
+  {
+   "time": "02:01",
+   "title": "Sketching the sections of the report",
+   "explanation": "The wish list grew: total social posts with a short note on progress toward a yearly goal, a graph of followers across platforms, a breakdown of content types like videos, photos, carousels, links and text posts to see what is working, video highlights on social media but not YouTube, and audience demographics. The colleague also wanted a chart showing which program offices send the most content, to spark some friendly competition. Dominique summed it up in plain words: content comes in from several teams, so the report could show what share came from each team and nudge others to contribute more. Restating a request like this makes sure everyone agrees on the goal."
+  },
+  {
+   "time": "06:55",
+   "title": "The big question: where does the data come from?",
+   "explanation": "Dominique asked whether everything would come straight out of Hootsuite, the tool the team uses to schedule and measure social posts. Most would, but audience demographics would likely need to come from each platform's own built-in analytics, such as Meta's business tools for Facebook and Instagram. Dominique also asked how often the report would run, and the answer was once a quarter. These questions matter because the app has to be designed around the actual files and how often they will be loaded."
+  },
+  {
+   "time": "07:43",
+   "title": "Exploring what Hootsuite can export",
+   "explanation": "The colleague shared their screen and they clicked through Hootsuite's analytics reports, such as brand awareness, post engagement and return on investment. Some accounts did not appear where expected, so Dominique suggested building a custom report and looking for page-level audience data. They found follower counts and country and city information, but not the detailed demographics the colleague wanted. The colleague then checked Meta's business analytics, where some access was available, and found more there. This kind of digging is normal: before building anything, you have to find out what data actually exists and what you are allowed to see."
+  },
+  {
+   "time": "11:22",
+   "title": "Why the AI needs sample files first",
+   "explanation": "Dominique explained the key rule: 'In order to build this, we need examples of the types of files you're going to want to import.' The AI has to see how the data is formatted, meaning which columns exist and what they are called, so it can build a dashboard around them. Files can come from different places, which is fine, but each one has to be collected. Dominique added that CSV is the preferred file type, so export as CSV whenever possible. The colleague asked whether the finished tool could be reused every quarter, and the answer was 'Of course.'"
+  },
+  {
+   "time": "12:52",
+   "title": "Homework: describe every feature in writing",
+   "explanation": "Before stepping away, Dominique gave the second piece of homework: type out a description of every part of the dashboard. Everything the colleague had described out loud now had to be described to the AI in text so it could build it. Dominique gave examples: 'I want a section that shows demographics, like gender, for Facebook, Instagram and X followers,' and 'I want a chart that shows my top three tweets and my top three Facebook posts.' The colleague suggested sending a draft and meeting again, but Dominique felt it would not be that hard and they could just keep going."
+  },
+  {
+   "time": "21:37",
+   "title": "Gathering lots of files, and hitting data limits",
+   "explanation": "Back from a short break, Dominique found the colleague pulling many reports and joked that this would be the first dashboard built from around twenty files, pushing the boundaries of what is possible. Dominique said they would learn as they go. They ran into a real wall with Threads: its data was not available in Hootsuite's post performance reports, and the Threads app itself had no export button, only rounded numbers and charts you cannot download. Dominique noted that if a platform does not collect or share the data, no tool can report on it."
+  },
+  {
+   "time": "26:28",
+   "title": "Fewer, fuller exports are better",
+   "explanation": "Dominique advised putting as much as possible into one report, because that produces one complete CSV file instead of many small ones. The colleague worked on a custom report in Hootsuite, duplicating it for each platform and setting it to compare the last 90 days to the 90 days before. The colleague found the report builder clunky, for example needing several clicks to delete a single tile. Around this time Dominique received a separate analytics request, and soon after was called away, so they agreed to meet again to finish the build."
+  }
+ ],
+ "keyTakeaways": [
+  "Start with an example report you like. Screenshots of a template give you and the AI a clear target.",
+  "Decide how often the report will be used, such as weekly or quarterly, before building.",
+  "Before building, find out exactly where each number will come from and whether you can actually export it.",
+  "The AI needs real sample files to build a data dashboard, because it must see how the data is laid out.",
+  "Export as CSV whenever possible.",
+  "Write down every section and chart you want in plain sentences. The AI can only build what you describe.",
+  "Combine as much data as you can into one export, so you have fewer, fuller files.",
+  "Some platforms do not collect or share certain data, and no tool can fix that. Plan around those gaps."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Hootsuite",
+   "whatItIs": "A tool for scheduling social media posts and measuring how they perform.",
+   "howItWasUsed": "They explored its analytics and custom reports to find what data could be exported for the dashboard."
+  },
+  {
+   "name": "Meta's business analytics",
+   "whatItIs": "The built-in analytics area Meta provides for Facebook and Instagram pages.",
+   "howItWasUsed": "Checked as a source for follower and demographic data that Hootsuite did not show."
+  },
+  {
+   "name": "Threads",
+   "whatItIs": "Meta's text-based social media app.",
+   "howItWasUsed": "The colleague wanted to include it, but its data was limited and could not be exported."
+  },
+  {
+   "name": "Microsoft Teams chat",
+   "whatItIs": "The chat area of a Teams meeting.",
+   "howItWasUsed": "Dominique asked the colleague to type the dashboard description there so it could be given to the AI."
+  }
+ ],
+ "tips": [
+  "Bring screenshots of a report or template you admire and walk through which parts to keep and drop.",
+  "Ask yourself where every number will come from before asking the AI to build anything.",
+  "Export your data as CSV files whenever the tool offers that option.",
+  "Build one custom report that includes as much as possible, so you end up with one complete CSV instead of many small ones.",
+  "Write a feature-by-feature description of the dashboard, one sentence per section or chart.",
+  "If a platform has no export button, note it as a gap rather than spending hours hunting for data that is not there."
+ ],
+ "examplePrompts": [
+  "I want a section that shows demographics, like gender, for Facebook followers, Instagram followers and X followers.",
+  "I want a chart that shows my top three tweets and my top three Facebook posts."
+ ],
+ "cautions": [
+  "Only use data you have legitimate access to. Some accounts and native analytics require permission from the team that manages them.",
+  "Not every platform makes its data available. Threads, at the time, offered no export and only rounded numbers.",
+  "A dashboard built around one set of files expects the same kind of files every time, so use the same report each period.",
+  "Pulling twenty-plus separate files makes a dashboard harder to build and maintain; consolidate where you can."
+ ],
+ "qa": [
+  {
+   "question": "If you build this once and I give you what you need, will I be able to update it myself every quarter?",
+   "answer": "Yes. The finished tool is handed over so it can be reused with new data each quarter."
+  },
+  {
+   "question": "I do not have direct access to some of the platform accounts. Can you help with that demographic data?",
+   "answer": "Dominique said, 'We'll figure it out,' and they agreed to work it out together later."
+  },
+  {
+   "question": "Should we meet again after I write a draft description?",
+   "answer": "Dominique felt it would not be that hard and suggested continuing right away, though the session ended early and they planned to reconvene."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Exploring Hootsuite and platform analytics to find exportable data",
+   "steps": [
+    "Opened Hootsuite's analytics and looked at built-in reports like brand awareness, post engagement and ROI.",
+    "Noticed some accounts were missing from a report and tried a custom report instead.",
+    "Looked for page-level audience data and found followers plus country and city information.",
+    "Checked Meta's business analytics for more detailed audience data.",
+    "Looked for Threads data and found it was not available for export."
+   ],
+   "outcome": "A clearer picture of which data exists and can be exported, and which cannot, before any building starts."
+  },
+  {
+   "what": "Setting up a custom Hootsuite report",
+   "steps": [
+    "Started a custom report and duplicated it for each platform.",
+    "Set the date range to compare the last 90 days with the previous 90 days.",
+    "Removed tiles that were not needed."
+   ],
+   "outcome": "Work in progress toward a single fuller export per platform; the session ended before the dashboard was built."
+  }
+ ],
+ "publicLinks": [],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FVibeCoding%2FShared%20Documents%2FGeneral%2FRecordings",
+  "inFolder": true
+ }
+}

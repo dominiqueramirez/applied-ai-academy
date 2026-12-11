@@ -1,0 +1,281 @@
+{
+ "slug": "2026-11-19-setup-guide-accessibility-3d",
+ "date": "2026-11-19",
+ "title": "Turning help-session videos into a setup guide, AI and accessibility, and a 3D virtual cemetery",
+ "oneLiner": "Dominique showed a new step-by-step guide for getting GitHub Copilot at VA that AI built from recorded help sessions, participants showed why AI can't be trusted to make files accessible on its own and how one person automated a research-tracking job, and Dominique showed a 3D virtual cemetery built in an afternoon.",
+ "type": "office-hours",
+ "durationMin": 58,
+ "topics": [
+  "setup",
+  "safety",
+  "media"
+ ],
+ "summary": "Dominique opened by showing version 2 of the VA Copilot guide, a web page that walks people through getting GitHub Copilot working in VS Code at VA. What made it special is how it was made: Dominique gave the AI the recordings and transcript files from earlier one-on-one help sessions and asked it to build a guide from them. The AI read the time-stamped transcripts, found the moments where each step happened, and pulled screenshots straight out of the videos. Dominique explained what a VTT transcript file is, how to download one from a Teams recording, and why the AI needed helper programs called FFmpeg and ffprobe to work with video. Next, a participant tested Claude's accessibility skill on a slide deck. Claude said it fixed the problems, but the text was still too small and the colors still failed a contrast check. The lesson: AI can help, but it does not make a document Section 508 compliant by itself, and 508 is the law. Another participant showed a set of tools they built with AI to track published research automatically every morning, replacing a slow manual job that left with a retiring coworker. Dominique then showed Legacy Trail, a walkable 3D virtual cemetery built with Claude Opus 5.5 and Three.js in about two hours, where you can click a grave marker to read about a Veteran. The group also talked about how fast heavy AI use burns through usage limits, why young people should still learn these tools, and the new term 'SI' that VA is using for AI. Dominique closed by planning to look into Power Automate and offering a recorded VS Code basics session. For a beginner, the message is: start small, build one step at a time, and always double-check the AI's work.",
+ "chapters": [
+  {
+   "time": "00:07",
+   "title": "Version 2 of the VA Copilot guide",
+   "explanation": "Dominique shared a brand-new web page called the VA Copilot guide, which explains how to get GitHub Copilot working inside VS Code at VA. An older version existed, but some steps had gone out of date and Dominique was tired of telling people 'I have a guide, but it's kind of old.' This new version has real screenshots of every page you will see, more links, tips along the way, and a checklist at the end. Dominique built it from the lessons learned while helping more than a dozen coworkers get connected, and hopes people can now set themselves up without needing a live call. Dominique is still happy to hop on a call and help anyone who gets stuck."
+  },
+  {
+   "time": "3:13",
+   "title": "Install the approved version, not the newest one",
+   "explanation": "One big lesson in the guide: do not install the newest version of a program, install the most recently approved version. A coworker of Dominique's installed the latest Node.js and it was removed from their computer, because that version had not been approved yet. It was not really the coworker's fault, since most people do not track software versions. So the guide lists the approved versions as of November 2026 and links to VA's Technical Reference Model (TRM) decision pages, so your IT person can check whether something newer has been approved since. It also explains what each program does and where to download it from."
+  },
+  {
+   "time": "4:01",
+   "title": "Requesting the software from IT",
+   "explanation": "The guide also walks through VA's IT request process with screenshots. Dominique pointed out that you do not request these programs in the spot where you would normally ask for software; the correct place is a section for additional approved software. The guide includes a sample justification, though since all of the programs are already approved you can word it however you like. It even warns you about an error message that, for some reason, shows up every single time you submit, so you don't panic when you see it."
+  },
+  {
+   "time": "5:21",
+   "title": "Connecting to the right GitHub account",
+   "explanation": "This is where people most often go wrong. When VS Code asks you to sign in to GitHub, people try their personal GitHub account, or click Google or Apple. The right choice is the link that says 'Continue with GHE.com,' which is VA's company (enterprise) version of GitHub. A small box pops up at the top center of the screen asking for your enterprise name, and the guide gives you the exact text with a copy button. After signing in, look at the bottom-right corner of VS Code: it should say Copilot Enterprise. If it says Free, you signed in with the wrong account."
+  },
+  {
+   "time": "6:23",
+   "title": "First steps after you are connected",
+   "explanation": "The guide includes the same advice Dominique gives everyone after setup: learn where to pick the AI model you want to use, and create a folder (for example 'VS Code Apps,' probably in your OneDrive) where your projects will live. Then ask Copilot to check your computer, something like 'Are these programs set up and running?', so it can confirm that the tools it needs are installed. Dominique admitted to publishing the page right before the call and only checking through step 5, but was excited at how detailed it turned out."
+  },
+  {
+   "time": "7:52",
+   "title": "How AI turned videos into a web page",
+   "explanation": "To build the guide, Dominique gave the AI a link to the old guide plus the recordings of past help sessions and their transcript files, and told it to pull out what was needed for the page. The transcripts were VTT files. A VTT file is like a subtitle file: it lists who said what and at exactly what second. You can get one from a recorded Teams meeting by opening the transcript section and choosing Download, then VTT. Because the AI knows when each thing was said, it can jump to that moment in the video. Dominique said having these transcript files really helps an AI understand what happens in a video."
+  },
+  {
+   "time": "8:56",
+   "title": "FFmpeg, ffprobe, and grabbing screenshots",
+   "explanation": "Dominique reminded everyone that a video is really just a series of still pictures, called frames, played quickly one after another. A free tool called FFmpeg can pull out individual frames, and a companion tool called ffprobe also got installed during the process. So when Dominique was talking about requesting an app in the video, the AI grabbed the frame showing that screen and put it right into the guide. A related tool called HyperFrames also uses FFmpeg. If you try something similar and the AI asks to install these two programs, Dominique said that is normal and required for working with video."
+  },
+  {
+   "time": "11:14",
+   "title": "AI and Section 508 accessibility: not there yet",
+   "explanation": "A participant tested Claude's accessibility skill on a slide deck. Section 508 is the federal law that says digital things, like slides, PDFs, videos, and websites, must be usable by people with disabilities. Claude reported that it fixed the deck, saying it raised all text under 12 points up to 12 points, but the standard the participant follows calls for at least 18-point text. Claude also did not fix colors that were too low in contrast. Using a free color contrast checker app, the participant showed some colors still failed, then fixed the text size, rewording, and colors by hand. Their advice: AI tools help, but they do not make something compliant, and the Section 508 office will review documents if you ask."
+  },
+  {
+   "time": "21:40",
+   "title": "A participant automates research tracking",
+   "explanation": "A participant explained a problem: thousands of research papers based on VA-funded work are published every year, and tracking them was being done by hand, one report at a time, by a coworker who then retired. Using AI, the participant built tools that automatically gather this information from free, public research sources (PubMed, Crossref, and OpenAlex) every morning at 7 a.m., compare it to what has been reported, and show the results on an interactive page. A second tool scores each new paper for how newsworthy it might be, based on topics the team cares about and how well-known the journal is, and shows a short preview made from the first and last sentences of the summary."
+  },
+  {
+   "time": "30:12",
+   "title": "Building your own tools instead of hiring someone",
+   "explanation": "Dominique joked, as usual, 'Where did you get your software engineering degree?' The point: none of the builders are trained programmers, yet they are making custom tools that would cost a lot to hire a contractor for. The participant described it as taking the time to build the hatchet instead of going to the hatchet store. Dominique shared a story: years ago, a team needed to check about 800 Olympian profiles for mentions of military service, and an intern offered to write a 'Python script' to do it. Back then Dominique didn't even know what that was. Now Dominique could do the same job alone in about ten minutes, without knowing how to write Python."
+  },
+  {
+   "time": "36:20",
+   "title": "Legacy Trail: a 3D virtual cemetery",
+   "explanation": "Dominique showed a side project called Legacy Trail. Inspired by talk about how good new Claude models are at 3D, and by years of writing Veteran profiles for VA News, Dominique wondered: what if you could walk through a virtual cemetery? In about an hour and a half to two hours, using Claude Opus 5.5 and a 3D tool called Three.js, Dominique built a small cemetery with a path and background sound. Click a grave marker and a panel shows an AI-written summary of the Veteran's VA News story, with links to their Veterans Legacy Memorial page. You can also salute or leave a flag, flower, or stone. It is published as a free static page on Dominique's GitHub."
+  },
+  {
+   "time": "41:40",
+   "title": "Usage limits, kids, and the word 'SI'",
+   "explanation": "Dominique was surprised by how much some people use AI each month. One participant said they regularly go past their included usage because they run long tasks where the AI keeps working in loops on a goal, which uses a lot of tokens. That participant is also building Roblox games with their kids using Claude. Dominique said some young people are anti-AI, but compared refusing to learn AI to showing up to a job market refusing to use Outlook or spreadsheets. Dominique also explained why the meeting keeps saying 'SI': VA has started using that term instead of 'AI,' though in a medical setting 'SI' already has a different clinical meaning, which can be confusing."
+  },
+  {
+   "time": "51:41",
+   "title": "Exploring Power Automate",
+   "explanation": "Dominique asked if anyone uses Power Automate, Microsoft's tool for building 'when this happens, do that' workflows. Dominique's idea: since the AI can save files to your OneDrive, it could save a file into a specific folder, and a Power Automate flow watching that folder could automatically send the file to someone else. Dominique hasn't built this yet but wants to explore it and asked anyone with good Power Automate ideas to share them."
+  },
+  {
+   "time": "53:32",
+   "title": "Wrap-up: build one step at a time",
+   "explanation": "Dominique offered to run a beginner session on how to use VS Code, recorded inside the Applied AI Teams team so others can watch later, and offered to help anyone get the software connected. Dominique praised how the research tool had grown: first it fetched data, then it sorted, then it published, one small step at a time with lots of back-and-forth prompting. Dominique's closing thought: 'People with ideas who are willing to try these AI tools are going to make more software than people who write software,' because we can build exactly what we need for our own jobs. Dominique asked people to share the team with coworkers and suggest topics or things to show off."
+  }
+ ],
+ "keyTakeaways": [
+  "When requesting software for AI work at VA, ask for the most recently approved version listed in the TRM, not the newest version; unapproved versions can be removed from your computer.",
+  "When connecting VS Code to GitHub at VA, choose 'Continue with GHE.com', not a personal, Google, or Apple account, then check that the bottom-right corner says Copilot Enterprise, not Free.",
+  "Recorded Teams meetings let you download a VTT transcript file; giving that file to an AI along with the video helps it understand what happened and when.",
+  "If an AI asks to install FFmpeg or ffprobe while working with video, that is normal; those tools let it cut video and pull out still frames for screenshots.",
+  "AI can claim it fixed accessibility problems when it did not. Check text size and color contrast yourself, and ask the Section 508 office to review if you are unsure.",
+  "Fast is not the same as finished: a report made in minutes still has to meet the law, including Section 508.",
+  "You can build useful custom tools without being a programmer; the trick is to add one feature at a time, testing as you go.",
+  "Free public data sources with free API keys, like OpenAlex, can be set up to deliver fresh data on a schedule so a tool updates itself every day.",
+  "Long-running AI tasks that loop over and over use up usage limits much faster than normal chats.",
+  "AI can build things you have never done before, such as a 3D world, if you describe what you want and keep refining it."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "GitHub Copilot (in VS Code)",
+   "whatItIs": "An AI assistant that lives inside the VS Code program and can write and run code for you.",
+   "howItWasUsed": "It is the main tool the VA Copilot guide helps people set up, and Dominique used it to build the guide from videos and transcripts."
+  },
+  {
+   "name": "VS Code",
+   "whatItIs": "A free program from Microsoft for creating and editing code and other files.",
+   "howItWasUsed": "The workspace where GitHub Copilot runs; Dominique offered a future beginner session on using it."
+  },
+  {
+   "name": "GitHub and GitHub Pages",
+   "whatItIs": "GitHub is a website for storing code; GitHub Pages lets you publish a simple website from it for free.",
+   "howItWasUsed": "Dominique published both the VA Copilot guide and the Legacy Trail 3D cemetery as free static pages on GitHub."
+  },
+  {
+   "name": "Claude (Opus 5.5)",
+   "whatItIs": "An AI assistant made by the company Anthropic; Opus is its most capable model family.",
+   "howItWasUsed": "Dominique used Claude Opus 5.5 to build Legacy Trail. A participant used Claude's accessibility skill to test a slide deck."
+  },
+  {
+   "name": "Claude accessibility skill",
+   "whatItIs": "A built-in set of instructions in Claude, started by typing /accessibility, meant to review files for accessibility problems.",
+   "howItWasUsed": "A participant ran it on a PowerPoint; it reported fixes but the result still did not meet the font-size and color-contrast rules."
+  },
+  {
+   "name": "FFmpeg and ffprobe",
+   "whatItIs": "Free programs that let a computer cut, convert, and inspect video files.",
+   "howItWasUsed": "The AI installed them so it could pull still frames out of help-session recordings to use as screenshots in the guide."
+  },
+  {
+   "name": "HyperFrames",
+   "whatItIs": "An open-source tool that makes videos out of web pages and animations.",
+   "howItWasUsed": "Mentioned in chat as a tool that also works with video frames; Dominique noted it relies on FFmpeg."
+  },
+  {
+   "name": "Color contrast analyzer",
+   "whatItIs": "A small app that tells you whether text color and background color are different enough to be easy to read.",
+   "howItWasUsed": "A participant used one to prove some slide colors still failed after the AI said they were fixed."
+  },
+  {
+   "name": "Three.js",
+   "whatItIs": "A free code library for showing 3D graphics in a web browser.",
+   "howItWasUsed": "Claude used it to build the walkable 3D cemetery in Legacy Trail."
+  },
+  {
+   "name": "PubMed, Crossref, and OpenAlex",
+   "whatItIs": "Free public databases that list published scientific research.",
+   "howItWasUsed": "A participant's tool pulls from them daily; OpenAlex needed a free API key and delivers data on a schedule."
+  },
+  {
+   "name": "Power Automate",
+   "whatItIs": "A Microsoft 365 tool for building automatic 'if this happens, then do that' workflows.",
+   "howItWasUsed": "Dominique wants to explore having AI save a file to OneDrive that triggers a Power Automate flow to send it on."
+  },
+  {
+   "name": "ChatGPT",
+   "whatItIs": "An AI chat assistant made by OpenAI.",
+   "howItWasUsed": "Discussed in terms of usage limits; Dominique also had a child take OpenAI's own ChatGPT training modules."
+  },
+  {
+   "name": "Microsoft Teams transcripts",
+   "whatItIs": "Automatic written records of what was said in a recorded Teams meeting.",
+   "howItWasUsed": "Dominique downloaded them as VTT files so the AI could match spoken steps to moments in the videos."
+  }
+ ],
+ "tips": [
+  "Use Dominique's updated VA Copilot guide and share it with coworkers who need GitHub Copilot in VS Code; it has screenshots for every step.",
+  "Give your IT person the TRM link for each program so they can check the currently approved version before installing.",
+  "When you submit the IT software request, expect an error message; the guide shows that it appears every time.",
+  "When asked to sign in to GitHub in VS Code, click 'Continue with GHE.com' and paste the enterprise name from the pop-up box at the top center of the screen.",
+  "After signing in, hover over the icon in the bottom-right corner of VS Code; it should say Copilot Enterprise.",
+  "Create a folder such as 'VS Code Apps' (for example in OneDrive) to keep your AI projects in one place.",
+  "Ask Copilot to check that the programs it needs are installed and running before you start building.",
+  "To get a transcript from a recorded Teams meeting, open the recording's transcript section, choose Download, and pick VTT.",
+  "Give the AI both the video and its transcript file when you want it to understand or summarize a recording.",
+  "Check AI-made slides yourself for at least the minimum font size and use a color contrast checker on text and background colors.",
+  "Grow a tool one feature at a time: get it to fetch data first, then sort it, then publish it.",
+  "Post ideas, skills, and things you've built in the Applied AI channel so they can be shown at office hours."
+ ],
+ "examplePrompts": [
+  "Here is a link to my old guide. Analyze these videos and the transcript files that go with them, and extract the information needed to create an updated web page guide.",
+  "Review and update the attached PowerPoint for accessibility. (used with Claude's /accessibility skill)",
+  "Are these programs set up and running on my computer?",
+  "What can you do in Power Automate?"
+ ],
+ "cautions": [
+  "Only install the TRM-approved version of software. A newer, unapproved version (such as a newer Node.js) can be removed from your computer during an IT check.",
+  "Signing in to VS Code with a personal GitHub account instead of VA's enterprise account will give you the Free version instead of Copilot Enterprise.",
+  "AI tools are not yet reliable at making documents Section 508 compliant. They may say they fixed something when they did not, such as raising text to 12 points when the standard calls for 18.",
+  "Section 508 is the law. Being able to create a document quickly does not mean it was done properly; check accessibility before you share.",
+  "If you are unsure whether something is accessible, contact VA's Section 508 office; they review documents and hold regular meetings.",
+  "Long, looping AI tasks can burn through usage limits quickly.",
+  "When publishing data-driven tools, think about whether the underlying data is allowed to be shared; a participant rebuilt their tool from public sources because the paid data they started with could not be shared."
+ ],
+ "qa": [
+  {
+   "question": "Can you change the accessibility skill so it requires 18-point text instead of 12?",
+   "answer": "The participant who tested it thought the AI could be told to use 18-point text, but likely still could not handle color contrast correctly. People in Section 508 meetings have said AI tools are not there yet."
+  },
+  {
+   "question": "Did you find that skill by typing /accessibility in Claude?",
+   "answer": "Yes. It came from the Claude skills Dominique had shown the week before."
+  },
+  {
+   "question": "Where did you get the color contrast app?",
+   "answer": "The participant requested it through IT. Dominique noted there are also many contrast checkers on the web, and it beats the old method of taking screenshots into Photoshop."
+  },
+  {
+   "question": "How does your research tool update itself automatically?",
+   "answer": "It checks its sources every day at 7 a.m. One source, OpenAlex, required a free API key and delivers new data on a schedule set for the same time."
+  },
+  {
+   "question": "Do you have to pay for that API access?",
+   "answer": "No. It is completely free because the research information is open access."
+  },
+  {
+   "question": "Can a 3D virtual tour like Legacy Trail be done for other places, like national monuments?",
+   "answer": "Dominique thinks so, and would love to see 3D models of monuments and cemeteries where people can explore and learn about the Veterans honored there. Someone in chat mentioned the virtual 360 tours from the American Battle Monuments Commission."
+  }
+ ],
+ "demos": [
+  {
+   "what": "VA Copilot guide, version 2, built from recorded help sessions",
+   "steps": [
+    "Collect the recordings of past one-on-one setup sessions and download their VTT transcript files.",
+    "Give the AI a link to the old guide as a starting point.",
+    "Tell the AI to analyze the videos and transcripts and pull out what is needed for a web page.",
+    "Allow the AI to install FFmpeg and ffprobe so it can work with video.",
+    "The AI uses the transcript time codes to find each step and grabs a matching screenshot from the video.",
+    "Publish the finished page as a static site on GitHub."
+   ],
+   "outcome": "A much more detailed guide with real screenshots, approved software versions, request instructions, sign-in tips, and a checklist."
+  },
+  {
+   "what": "Testing Claude's accessibility skill on a slide deck (shown by a participant)",
+   "steps": [
+    "Attach a PowerPoint deck in Claude and choose the accessibility skill.",
+    "Ask it to review and update the deck.",
+    "Read its report of what it changed.",
+    "Check the results with a color contrast analyzer and by looking at font sizes.",
+    "Fix the remaining problems by hand: larger text, some rewording, and new colors."
+   ],
+   "outcome": "Claude claimed fixes, but text was raised only to 12 points and some colors still failed contrast. Manual fixes were needed."
+  },
+  {
+   "what": "Automated research-publication tracker and daily newsworthiness feed (shown by a participant)",
+   "steps": [
+    "Gather publication records automatically from public sources like PubMed, Crossref, and OpenAlex.",
+    "Compare them with what has been reported and show the results on an interactive page that can be filtered.",
+    "Schedule the tool to refresh every morning at 7 a.m.",
+    "Score each new paper by topics the team cares about and by journal, and show a short preview from the summary."
+   ],
+   "outcome": "A self-updating tool that replaces a slow manual monthly process and gives early notice of research likely to make news."
+  },
+  {
+   "what": "Legacy Trail, a walkable 3D virtual cemetery",
+   "steps": [
+    "Start with the idea of making existing Veteran stories more interactive.",
+    "Ask Claude Opus 5.5 to build a 3D cemetery in the browser using Three.js.",
+    "Add clickable markers that open a profile panel with an AI summary of the Veteran's VA News story.",
+    "Link each profile to the Veteran's Veterans Legacy Memorial page and VA News story.",
+    "Add honors such as saluting or leaving a flag, flower, or stone, plus background sound.",
+    "Publish it as a static page on GitHub."
+   ],
+   "outcome": "A working 3D walk-through built in about two hours by someone who had never done 3D work before."
+  }
+ ],
+ "publicLinks": [
+  "https://threejs.org",
+  "https://www.vlm.cem.va.gov",
+  "https://news.va.gov",
+  "https://www.section508.gov",
+  "https://ffmpeg.org",
+  "https://pubmed.ncbi.nlm.nih.gov",
+  "https://www.crossref.org",
+  "https://openalex.org"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20261119_130322-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

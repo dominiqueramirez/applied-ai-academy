@@ -1,0 +1,524 @@
+[
+  {
+    "q": "I'm brand new to AI. Where should I start?",
+    "a": "Start with a boring, repetitive task from your own job. Describe it to the AI in plain English and ask it how to get it done. The group's consistent advice is that practicing on a real task teaches more than any course. Keep each chat focused on one job, and whenever something is confusing, ask the AI to explain it. Dominique's favorite learning trick: tell the AI to explain every command or action it takes, so you pick up the vocabulary as it works.",
+    "category": "Getting started",
+    "sessions": [
+      "2026-06-11-show-and-tell-first-builds",
+      "2026-11-05-skills-projects-and-analytics"
+    ]
+  },
+  {
+    "q": "Do I need to know how to code to build things with AI?",
+    "a": "No. Dominique is not a software engineer, never took an AI class, and built dashboards, websites, and automations entirely by asking the AI and experimenting. One member who majored in art was building working web apps about two months after starting. Some technical background helps you judge whether an idea is realistic and notice when the AI goes off track, but the AI does the actual coding.",
+    "category": "Getting started",
+    "sessions": [
+      "2026-07-23-spreadsheets-into-web-apps",
+      "2026-06-25-hootsuite-mcp-and-ai-images"
+    ]
+  },
+  {
+    "q": "What is Claude?",
+    "a": "Claude is a family of AI models made by the company Anthropic, similar to ChatGPT. The same Claude can show up in many places: a web app, a desktop app, inside Microsoft 365 Copilot, and inside VS Code through GitHub Copilot. The models come in tiers: **Haiku** (lightest and cheapest), **Sonnet** (everyday work), and **Opus** (most capable).",
+    "category": "Getting started",
+    "sessions": [
+      "2026-10-01-show-and-tell-tokens-and-design",
+      "2026-05-07-claude-101"
+    ]
+  },
+  {
+    "q": "What's the difference between GitHub Copilot and Microsoft 365 Copilot?",
+    "a": "They are two different products that happen to share a name. **Microsoft 365 Copilot** is tied to your Office account, so it can search your email, chats, calendar, and files, which makes it great for finding and summarizing work information. **GitHub Copilot** runs inside VS Code and acts as an agent: it can create files, build apps, drive a web browser, and let you pick AI models from several companies, including Claude. When someone just says \"Copilot,\" it's worth asking which one they mean.",
+    "category": "Getting started",
+    "sessions": [
+      "2026-12-03-policy-skills-and-artifacts",
+      "2026-09-10-building-a-second-brain"
+    ]
+  },
+  {
+    "q": "What's the difference between a chatbot and an AI agent?",
+    "a": "A chatbot answers questions in a chat window. An agent can actually do the work: open and create files on your computer, run small helper programs, and click through websites while you watch. In the GitHub Copilot session, Dominique showed Copilot in VS Code collecting a full week of social media metrics and making motion graphics without anyone writing code. Dominique often describes agents as free interns who can take work off your plate.",
+    "category": "Getting started",
+    "sessions": [
+      "2026-05-14-github-copilot-on-your-va-computer",
+      "2026-08-27-from-chatbots-to-ai-teams"
+    ]
+  },
+  {
+    "q": "How do the Applied AI office hours work, and are they recorded?",
+    "a": "As of late 2026, office hours are a weekly, beginner-friendly call on Thursday afternoons (1 PM Eastern). Each session mixes a short topic or demo, open questions from very basic to advanced, and show-and-tell where members share what they've built. Sessions are recorded, and each one is summarized on this site, starting with [the first weekly office hours](/sessions/2026-04-23-ai-basics-and-homemade-tools).",
+    "category": "Getting started",
+    "sessions": [
+      "2026-04-23-ai-basics-and-homemade-tools",
+      "2026-10-02-ai-collects-monthly-analytics"
+    ]
+  },
+  {
+    "q": "Will AI take my job?",
+    "a": "Dominique's view is that AI lets one person do much more. Since many government workers are already stretched thin, a new tool is more likely to help teams reach the goals they already have than to replace people. The group also stressed keeping enough expertise to supervise the AI and check its work.",
+    "category": "Getting started",
+    "sessions": [
+      "2026-09-04-interactive-dashboard-then-pdf"
+    ]
+  },
+  {
+    "q": "Where can I keep learning between sessions?",
+    "a": "The group's answer: the best learning is hands-on. Work with the AI on a real task and ask it to teach you as you go. Dominique keeps up by watching AI-focused YouTube channels and joining AI communities, and online courses can help you ask better questions. Recorded sessions, summarized on this site, and Dominique's free [GitHub Copilot at VA guide](https://dominiqueramirez.github.io/va-copilot-guide-v2/) are good starting points.",
+    "category": "Getting started",
+    "sessions": [
+      "2026-06-11-show-and-tell-first-builds",
+      "2026-04-23-ai-basics-and-homemade-tools"
+    ]
+  },
+  {
+    "q": "How do I get GitHub Copilot on my VA computer?",
+    "a": "As of late 2026, the process has four main parts:\n- Join VA's GitHub Enterprise organization, then wait about an hour for your account to be created.\n- Request GitHub Copilot access.\n- Ask IT to install VS Code and the supporting programs (Git, Node.js, Python, and GitHub CLI).\n- Open VS Code and sign in to Copilot using the **GitHub Enterprise (GHE.com)** option.\n\nDominique's free public guide, [How to get GitHub Copilot in VS Code at VA](https://dominiqueramirez.github.io/va-copilot-guide-v2/), walks through every step with screenshots.",
+    "category": "Getting set up at VA",
+    "sessions": [
+      "2026-11-06-step-by-step-vs-code-and-copilot",
+      "2026-09-11-github-copilot-setup-part-1"
+    ]
+  },
+  {
+    "q": "What software should I ask IT to install?",
+    "a": "Members nicknamed it \"the Dom special\": **VS Code**, **Git**, **Node.js**, **Python**, and, if possible, **GitHub CLI**. All of them are on VA's approved technology list (the TRM). You only need VS Code as your editor; the other editors some guides mention (Visual Studio, JetBrains, Neovim) are just alternatives. Wait until everything is installed before you start building, because the AI relies on these helper programs.",
+    "category": "Getting set up at VA",
+    "sessions": [
+      "2026-10-08-setup-animation-and-a-20-minute-website",
+      "2026-12-03-policy-skills-and-artifacts"
+    ]
+  },
+  {
+    "q": "I can't find VS Code on the IT software request form. Where is it?",
+    "a": "The AI tools are tucked away. Don't stop at the first software-name box; look for the option for **additional approved software**, then add Visual Studio Code, Git, Node.js, Python, and GitHub CLI. If a program already shows up in Software Center, you may be able to install it from there. Otherwise, submit a ticket, which may need supervisor approval before the install team acts on it, so plan ahead.",
+    "category": "Getting set up at VA",
+    "sessions": [
+      "2026-09-04-interactive-dashboard-then-pdf",
+      "2026-11-06-step-by-step-vs-code-and-copilot"
+    ]
+  },
+  {
+    "q": "What justification should I give IT?",
+    "a": "Keep it short and honest about how you'll use the software, for example \"for automating analytics work\" or \"to build AI tools for my team.\" Because the programs are already on VA's approved list, a long explanation usually isn't needed. Several members also had Copilot or Claude help them write a clearer business justification after a first request was denied.",
+    "category": "Getting set up at VA",
+    "sessions": [
+      "2026-10-02-ai-collects-monthly-analytics",
+      "2025-12-17-getting-set-up-for-vibe-coding"
+    ]
+  },
+  {
+    "q": "How long does the setup take?",
+    "a": "The GitHub sign-up page says about 40 minutes for your account to be ready; Dominique suggests waiting a full hour before the next step. The software install usually takes a few days, depending on your IT office, and one participant said the whole process took a day or two, mostly waiting. You don't have to wait to start learning: you can follow along in sessions while your requests are processed.",
+    "category": "Getting set up at VA",
+    "sessions": [
+      "2026-11-06-step-by-step-vs-code-and-copilot",
+      "2026-06-25-hootsuite-mcp-and-ai-images"
+    ]
+  },
+  {
+    "q": "VS Code says \"Copilot Free\" and asks me to upgrade. What went wrong?",
+    "a": "VS Code is signed in to the wrong (personal) GitHub account. Sign out of that account, restart VS Code, and sign in again using the **GitHub Enterprise (GHE.com)** option. Dominique admitted that advising people to create their own GitHub account first had been a mistake. At VA, use the account the enterprise creates for you, and don't sign up for \"Copilot Free.\"",
+    "category": "Getting set up at VA",
+    "sessions": [
+      "2026-10-01-show-and-tell-tokens-and-design",
+      "2026-09-11-github-copilot-setup-part-2"
+    ]
+  },
+  {
+    "q": "I'm approved, but Copilot doesn't seem to be working. What am I missing?",
+    "a": "Connecting GitHub Copilot starts from **inside the VS Code app**, not from the GitHub website. Open the chat panel and the model menu; if no models appear, you aren't connected yet. A common cause is signing in to a general address instead of VA's enterprise one. If you're stuck, Dominique's recorded walkthroughs and VA's internal GitHub Enterprise user community are the best places to get help.",
+    "category": "Getting set up at VA",
+    "sessions": [
+      "2026-11-10-signing-in-to-github-copilot",
+      "2026-05-21-ai-skills-explained"
+    ]
+  },
+  {
+    "q": "What does each piece of the setup actually do?",
+    "a": "Here's the simple mental model Dominique uses:\n- **VS Code** is where you talk to the AI.\n- **GitHub Copilot** is the AI, and it lets you pick models like Claude or GPT.\n- **Python** is a tool the AI uses to write helper scripts, like one that builds a PDF.\n- **Node.js** lets the AI run a small web server on your computer so you can preview pages.\n- **GitHub** is like an online backup for your projects, and **GitHub CLI** lets the AI handle GitHub tasks for you.\n\nYou don't have to connect these to VS Code yourself. Just ask the AI, \"Are Python, Node.js, and Git installed and working?\" and it will check.",
+    "category": "Getting set up at VA",
+    "sessions": [
+      "2026-10-22-first-look-at-claude-desktop",
+      "2026-11-10-signing-in-to-github-copilot"
+    ]
+  },
+  {
+    "q": "Do I have to pay for any of this?",
+    "a": "Not for work use. VS Code is free, and VA provides GitHub Copilot through its enterprise account, which includes a monthly allowance of AI usage. Microsoft 365 Copilot comes with your work account. On a personal computer, VS Code is still free, but the AI needs a subscription, such as a personal GitHub Copilot plan.",
+    "category": "Getting set up at VA",
+    "sessions": [
+      "2026-12-10-ai-does-the-clicking",
+      "2026-11-05-skills-projects-and-analytics"
+    ]
+  },
+  {
+    "q": "How do I write a good prompt?",
+    "a": "Use the **CRAFT** checklist: **C**ontext, **R**ole, **A**ction, **F**ormat, and **T**one, then add constraints that say what you don't want. Compare \"Write an email about the meeting\" with \"Write a professional email to my team of about 10 people summarizing our planning meeting; the key decisions were...\" The second gets far better results. Giving one to three examples of the format you want also helps the AI follow your pattern.",
+    "category": "Using AI day to day",
+    "sessions": [
+      "2026-05-07-claude-101"
+    ]
+  },
+  {
+    "q": "Should I keep a library of my prompts?",
+    "a": "Dominique mostly writes prompts fresh, because every project is different, and finds a prompt-improver tool more useful than a fixed library. Still, sharing prompts that worked is valuable, and there's an easy way to capture them: at the end of a chat, ask \"Please give me a list of the prompts that I gave you.\"",
+    "category": "Using AI day to day",
+    "sessions": [
+      "2026-03-06-fiscal-year-facebook-dashboard",
+      "2026-06-04-what-your-audience-wants"
+    ]
+  },
+  {
+    "q": "Why do people keep saying to start a new chat?",
+    "a": "Long chats make the AI lose focus (Dominique says it \"gets really dumb\"), and they use up your allowance faster. Start a new chat for each new task. When a chat gets long, ask the AI to summarize what you've done so far or write a handoff file, then paste that into a fresh chat. Don't wait until the answers start getting bad.",
+    "category": "Using AI day to day",
+    "sessions": [
+      "2026-05-07-claude-101",
+      "2026-05-11-ai-drives-a-browser-for-metrics"
+    ]
+  },
+  {
+    "q": "Why can't the AI remember my earlier chats?",
+    "a": "AI has limited working memory, and VA's versions generally can't see your other chats unless you use a feature like a project. Use the app's chat search or history panel instead of asking the AI to remember. For ongoing work, keep the memory in files: handoff notes, instruction files, or a \"second brain\" of notes the AI reads at the start of each session.",
+    "category": "Using AI day to day",
+    "sessions": [
+      "2026-07-02-what-mcp-is",
+      "2026-06-25-hootsuite-mcp-and-ai-images"
+    ]
+  },
+  {
+    "q": "Can the AI understand screenshots?",
+    "a": "Yes. You can paste or attach images, and the AI understands what's in them. This is one of the easiest ways to give feedback on something you're building: take a screenshot, circle the problem, and say what's wrong. Members also shared screenshots of brand color palettes and existing reports so the AI could match them.",
+    "category": "Using AI day to day",
+    "sessions": [
+      "2025-12-15-spreadsheet-to-dashboard",
+      "2025-12-18-polishing-a-dashboard-with-screenshots"
+    ]
+  },
+  {
+    "q": "How can I double-check that the AI's numbers are right?",
+    "a": "A few ways the group checks AI work:\n- Remember that a dashboard only charts what's in your data file, so check the file and spot-check a month or two.\n- Have the AI re-pull a period you already know and compare the results.\n- Ask a second AI to fact-check the first one's answer.\n- Tell the AI to write \"impact not documented\" instead of inventing numbers.\n\nAlways review the result before you share it.",
+    "category": "Using AI day to day",
+    "sessions": [
+      "2026-09-04-interactive-dashboard-then-pdf",
+      "2026-08-24-ai-collects-google-analytics"
+    ]
+  },
+  {
+    "q": "What's the difference between Ask, Plan, and Agent mode, and what is Autopilot?",
+    "a": "In VS Code, **Ask** mode is for a conversation and suggestions; nothing changes. **Plan** mode is for talking through the problem and letting the AI ask you questions before it builds. **Agent** mode actually does the work: creating and editing files, running commands, and so on. Separately, the permission setting controls how often it checks in: **Default** asks before each step, while **Autopilot** goes ahead without asking. You can switch anytime; if you're new, clicking Allow each time helps you see what the AI is doing.",
+    "category": "Using AI day to day",
+    "sessions": [
+      "2025-12-18-polishing-a-dashboard-with-screenshots",
+      "2026-10-22-first-look-at-claude-desktop"
+    ]
+  },
+  {
+    "q": "Can AI help me prepare for my performance appraisal?",
+    "a": "Yes. Microsoft 365 Copilot can search your email, chats, calendar, and files for a time period and list the major initiatives you worked on; Dominique found it surfaced work that had been forgotten. Ask it for evidence for each item, and to say when impact isn't documented instead of inventing numbers. The AI takes some liberty deciding what counts, so review every item before using it.",
+    "category": "Using AI day to day",
+    "sessions": [
+      "2026-09-17-mining-your-year-with-m365-copilot",
+      "2026-09-10-building-a-second-brain"
+    ]
+  },
+  {
+    "q": "Can AI make images?",
+    "a": "It depends on the tool. As of late 2026, Claude doesn't create images, so members used tools like ChatGPT, Gemini, Perplexity, or Microsoft 365 Copilot. GitHub Copilot can't draw pictures, but it can write a small program that edits images, such as one that crops and arranges dozens of photos into a collage. Check your office's communications policy before publishing AI-generated images.",
+    "category": "Using AI day to day",
+    "sessions": [
+      "2026-06-25-hootsuite-mcp-and-ai-images",
+      "2026-09-17-mining-your-year-with-m365-copilot"
+    ]
+  },
+  {
+    "q": "What is a \"second brain\"?",
+    "a": "A second brain is an organized set of plain-text (Markdown) notes about your work that an AI can read and answer questions from. Dominique's version uses Microsoft 365 Copilot to gather information from email and files, then GitHub Copilot in VS Code organizes it into linked notes. You don't need special note-taking software; the real value is organizing your information so the AI can find its way through it.",
+    "category": "Using AI day to day",
+    "sessions": [
+      "2026-09-10-building-a-second-brain",
+      "2026-10-08-setup-animation-and-a-20-minute-website"
+    ]
+  },
+  {
+    "q": "What kinds of things can I build with AI?",
+    "a": "Start with tools that remove repetitive work:\n- **Converters** that turn one file format into another, like caption files.\n- **Report generators** that turn a data export into a ready-to-send report.\n- **Dashboards** built from spreadsheet (CSV) exports.\n- Custom versions of everyday tools, like a QR code generator.\n\nIf there's a wasteful task you do all the time, you can probably build something to do it.",
+    "category": "Building things",
+    "sessions": [
+      "2025-12-17-getting-set-up-for-vibe-coding",
+      "2026-04-23-ai-basics-and-homemade-tools"
+    ]
+  },
+  {
+    "q": "What should I prepare before building an app?",
+    "a": "Bring three things if you can: a description of what you want (ideally a PRD, or product requirements document), the actual data files the app will use (like the real CSV export), and screenshots of designs you like. Dominique's method is to ramble out the idea to an AI chat and ask it to turn those thoughts into a PRD, then hand the PRD to VS Code and say \"make this.\" You can also just start from scratch and see where it goes.",
+    "category": "Building things",
+    "sessions": [
+      "2026-01-16-one-click-leadership-report-app",
+      "2026-12-03-policy-skills-and-artifacts"
+    ]
+  },
+  {
+    "q": "Does an AI-built dashboard have AI inside it?",
+    "a": "No. It's **built with AI, not powered by AI**. The finished dashboard is ordinary web code that charts your data; it can't summarize posts or analyze trends on its own. If you want AI analysis, do that separately in a chat tool, or plan it as a future feature.",
+    "category": "Building things",
+    "sessions": [
+      "2025-12-15-spreadsheet-to-dashboard",
+      "2026-03-06-fiscal-year-facebook-dashboard"
+    ]
+  },
+  {
+    "q": "Can I drop any spreadsheet into an AI-built dashboard?",
+    "a": "Usually not. Most of these tools are built to expect the exact columns from one specific export, so changing or renaming columns can break them. Export the same report the same way each time; any date range is fine. If you want to add a new data source, give the AI a sample file and ask it to update the tool.",
+    "category": "Building things",
+    "sessions": [
+      "2026-03-06-fiscal-year-facebook-dashboard",
+      "2026-01-16-one-click-leadership-report-app"
+    ]
+  },
+  {
+    "q": "Can my app remember data from week to week?",
+    "a": "Not without a database and a server, which most simple tools don't have. Instead, you load your data file each time and the tool updates from it. A **CSV** file (short for comma-separated values, a spreadsheet saved as plain text) can act as the data store. To compare periods, include both periods in the file you load.",
+    "category": "Building things",
+    "sessions": [
+      "2026-01-16-one-click-leadership-report-app",
+      "2026-07-23-spreadsheets-into-web-apps"
+    ]
+  },
+  {
+    "q": "How do I share something I built with coworkers?",
+    "a": "A few easy options:\n- **Zip it and send it.** A tool made only of HTML, CSS, and JavaScript can be zipped and emailed; people open `index.html` on their own computer.\n- **Publish it free on GitHub Pages** so anyone can open it from a link. Just sign in to GitHub and ask the AI to set it up for you.\n- **Run it on `localhost`**, meaning only on your own computer, when the data shouldn't leave it.\n\nOpening the files directly inside a chat or file-sharing app usually doesn't work, because the styling files don't load.",
+    "category": "Building things",
+    "sessions": [
+      "2025-12-15-spreadsheet-to-dashboard",
+      "2026-11-12-building-and-sharing-skills"
+    ]
+  },
+  {
+    "q": "How do I make my work match VA branding?",
+    "a": "Point the AI at the VA Design System at [design.va.gov](https://design.va.gov) and tell it to use the official colors, fonts, icons, and components. Dominique does this for anything official, and some members include it in every project. Still check the result yourself, especially color contrast.",
+    "category": "Building things",
+    "sessions": [
+      "2026-08-27-from-chatbots-to-ai-teams",
+      "2026-10-29-show-and-tell-utm-codes-first-skill"
+    ]
+  },
+  {
+    "q": "What is GitHub, and isn't it public?",
+    "a": "GitHub is an online home for project files that keeps every version, like a backup with history. Projects (called repositories) can be **public or private**; private ones are visible only to people you invite. You don't need to learn any commands: ask the AI to clone, commit, and push for you. Plain documents don't need to go on GitHub at all.",
+    "category": "Building things",
+    "sessions": [
+      "2026-07-16-browsers-connectors-and-github",
+      "2026-09-11-github-copilot-setup-part-2"
+    ]
+  },
+  {
+    "q": "Do I need special permission to build my own tools?",
+    "a": "Dominique's view is that you generally don't for tools that present your own or your team's data the way you want it, like a dashboard that reads a CSV export. Dominique sticks to web apps that run locally or as static pages and avoids anything that has to be installed, so IT doesn't need to get involved. Anything involving sensitive data, outside connections, or other systems needs the proper approvals; when in doubt, ask your supervisor.",
+    "category": "Building things",
+    "sessions": []
+  },
+  {
+    "q": "Can AI make videos and animations on a work computer?",
+    "a": "Yes. As of late 2026, Dominique uses Claude Opus inside VS Code to create animations written in web code, and a free tool called HyperFrames to turn them into video files. The AI can also find moments in a long video, cut clips, write caption files, and draft social media captions, using a free helper program called FFmpeg. AI voices and avatars weren't available on VA computers at the time.",
+    "category": "Building things",
+    "sessions": [
+      "2026-08-13-video-clips-and-videos-with-ai",
+      "2026-12-10-ai-does-the-clicking"
+    ]
+  },
+  {
+    "q": "What is a skill?",
+    "a": "A skill is a saved set of instructions for a task: the steps the AI should follow the same way every time. In VS Code it's a `SKILL.md` file in your project folder (usually under `.github/skills/<skill-name>`), and you run it by typing a slash and its name, like `/meeting-analyzer`. One member described it as giving the AI a job description: \"You are a..., you will do X, Y, and Z.\" Claude made skills popular, but VS Code with GitHub Copilot, ChatGPT, and Gemini all have similar features. See [AI skills explained](/sessions/2026-05-21-ai-skills-explained).",
+    "category": "Skills, agents & automation",
+    "sessions": [
+      "2026-05-21-ai-skills-explained",
+      "2026-10-27-teaching-ai-a-scheduling-website"
+    ]
+  },
+  {
+    "q": "How do I create a skill?",
+    "a": "The easiest way is to do the task once with the AI, going back and forth until the result is right. Then say something like \"Save all the steps we just went through as a skill, including any problems we hit and how we got around them.\" You can also ask the AI to interview you: \"I want to create a skill that... Please ask me clarifying questions about how to set it up.\" The AI can't learn by watching you, so walking it through the task in the chat is how you teach it.",
+    "category": "Skills, agents & automation",
+    "sessions": [
+      "2026-11-12-building-and-sharing-skills",
+      "2026-10-02-ai-collects-monthly-analytics"
+    ]
+  },
+  {
+    "q": "If I fix a skill's output, does the skill learn automatically?",
+    "a": "No. Skills don't update themselves. The trick is to have the AI make the corrections in the chat (for example, \"Headings are bold and all caps\"), and once the output is right, tell it: \"Review all the corrections I had to make and update my skill so I don't have to make them in the future.\" Repeat this over time; skills get better through iteration.",
+    "category": "Skills, agents & automation",
+    "sessions": [
+      "2026-12-03-policy-skills-and-artifacts"
+    ]
+  },
+  {
+    "q": "How do I share or install someone else's skill?",
+    "a": "A skill is just a file, so you can send the `SKILL.md` file or paste its text into a document. To install one in VS Code, give the file to your AI and tell it to install the skill. In the Claude desktop app, use **Customize > Upload skill**. As of late 2026 there was no central VA skills library, so people shared skill files in the office-hours chat. Review any skill made by someone else before you use it.",
+    "category": "Skills, agents & automation",
+    "sessions": [
+      "2026-11-12-building-and-sharing-skills",
+      "2026-11-05-skills-projects-and-analytics"
+    ]
+  },
+  {
+    "q": "What is MCP?",
+    "a": "MCP (Model Context Protocol) is a standard way to connect an AI to another tool so it can pull data or take actions behind the scenes. For example, members connected VS Code to Hootsuite's MCP server so they could simply ask, \"What were my impressions and engagement over the last 30 days?\" Google offers an MCP server for Google Analytics, too. If a program has an MCP server, you can usually ask VS Code to help you connect to it. (At VA, \"MCP\" can also mean Medical Center Policy, so check the context.)",
+    "category": "Skills, agents & automation",
+    "sessions": [
+      "2026-07-02-what-mcp-is",
+      "2026-06-25-hootsuite-mcp-and-ai-images"
+    ]
+  },
+  {
+    "q": "How can the AI click through websites for me?",
+    "a": "This is called browser control. In VS Code, open the built-in browser (**View > Browser**), or have the AI use a free tool called [Playwright](https://playwright.dev) to drive a Chrome window. You sign in yourself, including your PIV login, and then the AI works in that logged-in session while you watch. No special connector or MCP is needed, because the AI uses the same web pages you do.",
+    "category": "Skills, agents & automation",
+    "sessions": [
+      "2026-08-06-letting-ai-drive-a-browser",
+      "2026-10-22-first-look-at-claude-desktop"
+    ]
+  },
+  {
+    "q": "Can AI fill out forms like leave requests or software requests?",
+    "a": "Yes. Dominique built skills that fill out web forms, such as leave requests and IT software requests, from a short trigger phrase like \"software update VS Code.\" The key rule: the AI fills in the fields but **does not submit**. It reads back every value and waits for you to review and approve, and you can write that rule right into the skill.",
+    "category": "Skills, agents & automation",
+    "sessions": [
+      "2026-12-10-ai-does-the-clicking",
+      "2026-10-15-research-assistant-and-vs-code-tour"
+    ]
+  },
+  {
+    "q": "Can AI work on our website?",
+    "a": "Often, yes. Popular platforms like WordPress are so well documented that the AI knows them well, and it can work through browser control or the platform's official interface for programs (an API). Dominique used VS Code with Playwright to track down a hidden redirect on a WordPress site and to put draft posts in place. Limit what the AI can do (for example, drafts only) and review everything before it's published.",
+    "category": "Skills, agents & automation",
+    "sessions": [
+      "2026-11-05-skills-projects-and-analytics",
+      "2026-09-24-classification-ai-and-form-filling"
+    ]
+  },
+  {
+    "q": "Can I use patient or personal information (PHI or PII) in VS Code?",
+    "a": "**No.** As of late 2026, GitHub Copilot in VS Code is not approved for personally identifiable information (PII) or protected health information (PHI), and that data should never go into it. You can still use it for tools that don't involve sensitive data, like a QR code generator or a caption converter. Always check a tool's current approval, and talk with your privacy officer, before using sensitive data anywhere.",
+    "category": "Safety & rules",
+    "sessions": [
+      "2026-09-24-classification-ai-and-form-filling",
+      "2026-10-22-first-look-at-claude-desktop"
+    ]
+  },
+  {
+    "q": "Which AI tools can handle sensitive data?",
+    "a": "Only tools specifically approved for it, and approved tools usually display a notice saying so. As of late 2026, Dominique noted that VA's Claude desktop app is labeled as approved for PII and PHI, while VS Code with GitHub Copilot is not. Approvals can change, so confirm the current status with your office first. With any tool that isn't approved, assume anything you upload could become public.",
+    "category": "Safety & rules",
+    "sessions": [
+      "2026-11-05-skills-projects-and-analytics",
+      "2026-05-14-github-copilot-on-your-va-computer"
+    ]
+  },
+  {
+    "q": "Should I let the AI log in with my official accounts?",
+    "a": "Be very careful. Never type passwords into a chat; with browser control, you sign in yourself and the AI works in the session you opened. When testing social media automation, Dominique used a separate test account and would never let the AI log in with an official VA account. Start with tasks where a mistake is easy to undo, and keep watching while it works.",
+    "category": "Safety & rules",
+    "sessions": [
+      "2026-05-14-github-copilot-on-your-va-computer",
+      "2026-12-10-ai-does-the-clicking"
+    ]
+  },
+  {
+    "q": "What should I do with passwords, API keys, and access tokens?",
+    "a": "Keep them out of the chat and off your screen when you're sharing it. When a member connected to the Google Analytics API, Claude insisted the key go into a protected file instead of the conversation. If a key is ever exposed, even briefly during a screen share, have it regenerated right away, as Dominique did during one session.",
+    "category": "Safety & rules",
+    "sessions": [
+      "2026-10-29-show-and-tell-utm-codes-first-skill",
+      "2026-07-16-browsers-connectors-and-github"
+    ]
+  },
+  {
+    "q": "Are my AI prompts and responses federal records?",
+    "a": "They might be. A member shared National Archives guidance saying that prompts and outputs saved in an agency system and used for official purposes are likely federal records. Dominique called it something everyone needs to know. Read the guidance at [archives.gov](https://www.archives.gov) and follow your office's records-management rules.",
+    "category": "Safety & rules",
+    "sessions": [
+      "2026-08-27-from-chatbots-to-ai-teams"
+    ]
+  },
+  {
+    "q": "Can I use AI tools that VA hasn't approved?",
+    "a": "Not for VA work or VA data. Dominique sometimes tests new tools on a personal device to see what's coming, but work data stays in approved tools. If an unapproved tool would really help your job, bring the idea to your leadership instead of using it on your own. Software also needs to be on VA's approved technology list (the TRM) and installed through IT.",
+    "category": "Safety & rules",
+    "sessions": [
+      "2026-09-24-classification-ai-and-form-filling",
+      "2026-12-10-ai-does-the-clicking"
+    ]
+  },
+  {
+    "q": "Will AI make my documents Section 508 accessible?",
+    "a": "Not by itself. When a member tested an AI accessibility skill on a slide deck, the AI claimed it had fixed everything, but the text was still too small and some colors failed a contrast check. AI can help, but Section 508 is the law, so check the results with proper tools and fix what's left by hand.",
+    "category": "Safety & rules",
+    "sessions": [
+      "2026-11-19-setup-guide-accessibility-3d"
+    ]
+  },
+  {
+    "q": "Is it okay to let the AI run on its own and trust the result?",
+    "a": "Keep your eyes on it. Watch what it does, review everything before it's shared or submitted, and keep enough know-how to spot when it goes off track. Dominique's form automations fill in fields but stop before submitting, and AI summaries are treated as drafts to verify. As one joke in the group went: could you have AI take your required training? Probably. Should you? No.",
+    "category": "Safety & rules",
+    "sessions": [
+      "2026-10-15-research-assistant-and-vs-code-tour",
+      "2026-10-22-first-look-at-claude-desktop"
+    ]
+  },
+  {
+    "q": "What is a token?",
+    "a": "A token is a small chunk of text, roughly the size of a word. AI tools count usage in tokens: everything you send and everything the AI writes uses some, and bigger, more capable models use more. One member compared it to an old pay phone: every action drops in a few coins, but it's based on data, not time.",
+    "category": "Cost, tokens & limits",
+    "sessions": [
+      "2026-10-01-show-and-tell-tokens-and-design",
+      "2026-07-23-spreadsheets-into-web-apps"
+    ]
+  },
+  {
+    "q": "How much AI usage do I get?",
+    "a": "It depends on the tool. GitHub Copilot at VA comes with a monthly allowance of premium requests that resets each month, and VS Code shows how much you've used. Expensive models like Opus use more of it, but building a whole app often used only a small slice of the allowance, and as of late 2026 Dominique rarely ran out. Other tools, like the Claude desktop app, use rolling time windows and weekly caps instead.",
+    "category": "Cost, tokens & limits",
+    "sessions": [
+      "2026-01-16-one-click-leadership-report-app",
+      "2026-12-10-ai-does-the-clicking"
+    ]
+  },
+  {
+    "q": "Why does one long chat use up my allowance so fast?",
+    "a": "Every time you ask a new question, the AI re-reads the entire conversation before answering. As the chat grows, each question costs more than the last. Use `/clear` to start fresh, `/compact` to shrink a long chat into a summary, and keep a handoff file so a new chat can pick up where you left off.",
+    "category": "Cost, tokens & limits",
+    "sessions": [
+      "2026-08-20-spreadsheet-to-pdf-report",
+      "2026-05-07-claude-101"
+    ]
+  },
+  {
+    "q": "Which model should I use to save tokens?",
+    "a": "Use the most powerful model, like **Opus**, the first time you build something important, then switch to a lighter model like **Sonnet** for changes and everyday tasks. Dominique advises against building apps with the cheapest model, **Haiku**: in one test it ignored requests to use the VA design system and to publish as a web page, so the app had to be rebuilt. Bigger models also think longer, which is why they can feel slow on simple tasks; the time itself doesn't count against you.",
+    "category": "Cost, tokens & limits",
+    "sessions": [
+      "2026-08-20-spreadsheet-to-pdf-report",
+      "2026-11-10-signing-in-to-github-copilot"
+    ]
+  },
+  {
+    "q": "How can I make my AI credits last longer?",
+    "a": "Tips from the group:\n- Start new chats often (`/clear`) instead of keeping one endless conversation.\n- Use cheaper models for easy tasks.\n- Do your planning in a web chatbot and save Copilot for the building.\n- Ask the AI to set up a folder structure that works for AI, so it reads only what it needs.\n- For repeated jobs, have the AI build a reusable script or app; scripts it writes and runs don't use tokens.",
+    "category": "Cost, tokens & limits",
+    "sessions": [
+      "2026-10-29-show-and-tell-utm-codes-first-skill",
+      "2026-07-23-spreadsheets-into-web-apps"
+    ]
+  },
+  {
+    "q": "What happens if I hit my usage limit?",
+    "a": "With GitHub Copilot, the allowance resets monthly. With tools that have rolling limits, like the Claude desktop app, you may be cut off until the window resets. Plan ahead: before you run out, ask for a summary of the chat that you can paste into a new chat or another tool. If you have more than one approved AI tool, switch to the other one while you wait.",
+    "category": "Cost, tokens & limits",
+    "sessions": [
+      "2026-05-14-github-copilot-on-your-va-computer"
+    ]
+  }
+]

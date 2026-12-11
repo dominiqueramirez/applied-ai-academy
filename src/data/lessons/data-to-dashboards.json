@@ -1,0 +1,210 @@
+{
+  "slug": "data-to-dashboards",
+  "order": 11,
+  "module": "Building",
+  "level": "Next steps",
+  "title": "From spreadsheet to insight: data, dashboards, and reports",
+  "subtitle": "Get the right data out, let AI find the story, and turn it into something leadership can read.",
+  "minutes": 14,
+  "icon": "BarChart3",
+  "summary": "Most work data already lives in spreadsheets and exports. Learn to pull the right data, ask AI what it means, build a dashboard you update by dragging in a new file, and turn it into a polished PDF, while keeping data private and the math honest.",
+  "youWillLearn": [
+    "Why CSV beats PDF, and how to export only the data you need",
+    "A prompt chain that finds which topics your audience cares about",
+    "How to build a private dashboard that updates when you drag in a new CSV",
+    "How to get an on-brand PDF, track links with UTM codes, and check the math"
+  ],
+  "sections": [
+    {
+      "id": "right-file",
+      "heading": "Start with the right file: CSV beats PDF",
+      "animation": "csv-to-dashboard",
+      "body": "Every data project starts by getting numbers *out* of a tool, and the format matters:\n\n- **CSV** is a plain-text spreadsheet: rows of data with commas between columns. Any app or AI reads it easily.\n- **PDF** is mostly page layout. Great for reading, terrible as a data source.\n- **Excel** can hold many tabs. Saving as CSV keeps only the tab you're on, so each tab needs its own CSV. (An AI agent can read several files at once, so no need to merge them.)\n\nWhen a colleague was stuck printing PDF reports, Dominique's first move was to export CSVs instead. The animation shows the journey: spreadsheet, to CSV, to dashboard.",
+      "callout": {
+        "type": "analogy",
+        "title": "Groceries vs. a photo of dinner",
+        "body": "A CSV is a bag of groceries: you can cook anything with it. A PDF is a photo of a finished meal. Nice to look at, but you can't cook with it."
+      }
+    },
+    {
+      "id": "export-right-data",
+      "heading": "Export the right data, and only what you need",
+      "body": "Before you open the AI, ask: *where will every number come from, and can I actually export it?* Some platforms don't share certain data at all. Note those gaps instead of hunting for hours.\n\nThen trim. Build a custom report in your analytics tool with only the data you need, and delete extra charts. Fewer, fuller exports beat twenty little files.\n\nFor social media, ask for **post-level data**: one row per post. In Meta's business tools that's `Insights > Content > Export data`, then pick post-level data and a date range. Use the same date range on every platform so comparisons are fair.",
+      "callout": {
+        "type": "tip",
+        "title": "Ask before you export",
+        "body": "Not sure which report to pull from a complicated tool? Ask the AI first: *\"How can I export my Google Analytics data so I can figure out my best-performing content?\"*"
+      }
+    },
+    {
+      "id": "what-resonates",
+      "heading": "Ask AI what your audience wants",
+      "body": "In one session, Dominique uploaded a year of a Facebook page's post data to VA's web-based Claude and asked which topics people respond to. The trick is a **prompt chain**: start simple, then dig deeper one follow-up at a time.\n\nThe AI found themes that earned far more engagement than average, evergreen posts worth reusing, and one heavily posted topic that got less engagement per post.",
+      "steps": [
+        {
+          "title": "Start simple",
+          "body": "*\"Help me figure out what the top pieces of content were, according to this CSV file.\"*"
+        },
+        {
+          "title": "Leave out paid posts",
+          "body": "*\"Don't include advertising-assisted posts.\"* Boosted posts get paid reach, which skews results."
+        },
+        {
+          "title": "Add detail",
+          "body": "*\"I want more info about each post, and links to the posts.\"*"
+        },
+        {
+          "title": "Find the themes",
+          "body": "*\"Find me topics my audience clearly wants to hear more about. What broad themes get outsized views and engagement?\"*"
+        },
+        {
+          "title": "Slice it",
+          "body": "*\"Break each theme down by photos versus videos and surface the best post in each.\"*"
+        },
+        {
+          "title": "Save the chain",
+          "body": "*\"Please give me a list of the prompts that I gave you.\"* Now you can reuse or share the workflow."
+        }
+      ],
+      "callout": {
+        "type": "tip",
+        "title": "Get a second opinion",
+        "body": "Paste one AI's answer into a different AI and ask it to fact-check. Then have the first AI fix what's wrong."
+      }
+    },
+    {
+      "id": "dashboards",
+      "heading": "Dashboards that update when you drag in a new file",
+      "image": {
+        "src": "/media/projects/dme-metrics-dashboard.jpg",
+        "alt": "Engagement dashboard page with a 'Choose CSV File' button and a list of the CSV columns it expects.",
+        "caption": "Dominique's dashboard lists the exact CSV columns it expects."
+      },
+      "body": "Keep your data in a CSV and build a **dashboard** that *reads* it. Next month, drag in the new CSV and the charts update. No code to touch.\n\nDominique used a prompt like this live with a colleague's spreadsheet, and the build took about 20 minutes:\n\n> I have attached a spreadsheet file. I would like to turn this into a dashboard. Make it a React app that I can run on localhost, but that I can also push to my GitHub as a static page, and that I can update by dragging and dropping a CSV file. Please ask me questions for clarification.\n\nNot sure which charts you want? Ask: *\"Give me every report you can think of that might be useful.\"* The AI suggested ideas like seasonality, best and worst months, and goal tracking. If one giant month squashes the rest, ask for a *logarithmic scale*.",
+      "callout": {
+        "type": "warning",
+        "title": "Same report, same columns",
+        "body": "An AI-built dashboard can't adapt on its own. Don't rename or rearrange columns in your export, and pull the same report every time, or it breaks."
+      }
+    },
+    {
+      "id": "privacy-by-design",
+      "heading": "Privacy by design: nothing gets uploaded",
+      "image": {
+        "src": "/media/projects/fy-facebook-metrics.jpg",
+        "alt": "Dashboard page with a drag-and-drop box and a footer reading 'All data processed locally in your browser.'",
+        "caption": "The FY Facebook Metrics dashboard does all its work in your browser."
+      },
+      "body": "One design choice worth asking for every time: *\"Process all data in the browser. Nothing should be sent to outside servers.\"*\n\nThen even if your dashboard sits on a public web page, your file never leaves your computer; the math happens right in your browser. For sensitive work, keep the whole tool on your own computer instead of online.",
+      "callout": {
+        "type": "va",
+        "title": "Approved tools only",
+        "body": "As of late 2026, VS Code with GitHub Copilot is **not approved for PII or PHI**. Internal work data belongs only in tools VA has approved for it, and AI chats used for work can be federal records. Check current VA guidance."
+      }
+    },
+    {
+      "id": "pdf-reports",
+      "heading": "From data to a polished, on-brand PDF",
+      "body": "Leadership often wants a PDF. In one live demo, a four-tab webinar spreadsheet became a four-page report with charts and an executive summary. The colleague said it matched their handmade report, only prettier and faster.\n\n1. Make a new folder, add the spreadsheet, and drag the file into the chat.\n2. Ask the AI to review the data first. It flagged a few data problems.\n3. Ask for *\"a professional report highlighting the data, using the VA Design System\"* and paste [design.va.gov](https://design.va.gov).\n4. Ask for the exact file type: *\"Make sure the report is a PDF, not a web page.\"*\n5. Request edits in plain words, like adding the VA seal to the header.\n\nAlready have a dashboard? Ask the AI to use its layout and metrics to create a PDF. For a weekly report, have it treat the first one as a **template** and save each new report in a folder named for that week.",
+      "callout": {
+        "type": "dominique",
+        "title": "Point it at design.va.gov",
+        "body": "Dominique's habit for anything that should look like VA: give the AI design.va.gov and say \"make it look like this.\" You get official colors, fonts, and components. Still check VA's branding rules before using seals or logos."
+      }
+    },
+    {
+      "id": "utm-and-history",
+      "heading": "Track your links and keep your history",
+      "body": "**UTM codes** are small tags on the end of a link, like `?utm_source=flyer&utm_medium=qr_code`. They tell Google Analytics which flyer, newsletter, or post sent each visitor. In a free campaign URL builder, enter your page address, source, medium, and campaign name, then copy the new link. Put a tagged link in a QR code to count flyer scans.\n\n**Save your history**, too. Some tools quietly delete old data; one built-in analytics page kept only 90 days. A colleague had the AI save a copy every week, building the history the tool never kept.",
+      "callout": {
+        "type": "warning",
+        "title": "Keep keys out of the chat",
+        "body": "Connecting AI to an analytics service may need an API key, a password for programs. Never paste it into a chat; store it in a protected `.env` file. If one gets exposed, make a new one right away."
+      }
+    },
+    {
+      "id": "check-the-math",
+      "heading": "Check the math before you share",
+      "body": "An AI-built dashboard doesn't invent numbers. It charts what's in your CSV. So check the CSV itself and spot-check a month or two against the charts. Watch for:\n\n- **Time zones** that shift a post to the wrong day\n- **Outliers**: one unusual post can make an average misleading\n- **Labels**: the federal fiscal year starts October 1 and is named for the year it ends\n- **Broken spreadsheet cells**, which show up in the dashboard too\n- **AI-written summaries**, which can include made-up claims\n\nA quick cross-check from one session: give a *different* AI a screenshot of the original chart and ask for the totals. And always read the executive summary before you send anything."
+    }
+  ],
+  "tryIt": [
+    {
+      "title": "Find the story in public data",
+      "body": "Export post-level data from a public social media page you manage, or use any public dataset. Upload it to an approved chat AI and run the prompt chain above, one step at a time. Finish with *\"Please give me a list of the prompts that I gave you\"* and save the list."
+    },
+    {
+      "title": "Make a tracked link",
+      "body": "Search for a free \"campaign URL builder.\" Enter a public page address, source `flyer`, medium `qr_code`, and a campaign name. Copy the result and look at the tags on the end. That's a UTM code."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Why export CSV instead of PDF?",
+      "a": "A CSV is pure data any app can read. A PDF is mostly layout, so getting numbers out is hard."
+    },
+    {
+      "q": "Why shouldn't you rename columns in your export?",
+      "a": "The dashboard expects the exact same layout every time. Changing names or order can break it."
+    },
+    {
+      "q": "What does \"process the data in the browser\" protect?",
+      "a": "Your file stays on your computer. Even on a public page, nothing is uploaded to a server."
+    },
+    {
+      "q": "What is a UTM code for?",
+      "a": "It tags a link so Google Analytics shows which campaign, flyer, or post sent each visitor."
+    },
+    {
+      "q": "How can you check an AI-built dashboard's numbers?",
+      "a": "Look at the source CSV and spot-check a month or two against the charts."
+    }
+  ],
+  "keyTerms": [
+    "csv",
+    "pdf",
+    "dashboard",
+    "design-system",
+    "utm",
+    "google-analytics",
+    "prompt",
+    "localhost",
+    "api-key",
+    "env-file"
+  ],
+  "relatedSessions": [
+    "2026-06-04-what-your-audience-wants",
+    "2026-03-06-fiscal-year-facebook-dashboard",
+    "2026-08-20-spreadsheet-to-pdf-report",
+    "2026-09-04-interactive-dashboard-then-pdf",
+    "2026-10-29-show-and-tell-utm-codes-first-skill",
+    "2026-01-20-planning-a-quarterly-report-dashboard"
+  ],
+  "links": [
+    {
+      "label": "VA Design System",
+      "url": "https://design.va.gov",
+      "note": "VA's public colors, fonts, and components."
+    },
+    {
+      "label": "FY Facebook Metrics dashboard",
+      "url": "https://dominiqueramirez.github.io/fy-facebook-metrics/",
+      "note": "Drag in zip exports; data stays in your browser."
+    },
+    {
+      "label": "Wisconsin Facebook comparison dashboard",
+      "url": "https://dominiqueramirez.github.io/wisconsin-fb-dashboard/",
+      "note": "Built quickly during one office hours."
+    },
+    {
+      "label": "Checking AI's work",
+      "url": "/learn/checking-ai-work",
+      "note": "More ways to verify what AI gives you."
+    },
+    {
+      "label": "Next: Git, GitHub, and publishing",
+      "url": "/learn/git-and-github",
+      "note": "Put your dashboard online."
+    }
+  ]
+}

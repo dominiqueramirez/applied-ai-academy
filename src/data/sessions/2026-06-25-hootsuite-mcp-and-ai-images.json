@@ -1,0 +1,283 @@
+{
+ "slug": "2026-06-25-hootsuite-mcp-and-ai-images",
+ "date": "2026-06-25",
+ "title": "Connecting AI to Hootsuite with MCP, plus making images with Perplexity",
+ "oneLiner": "Dominique explained MCP, showed how an AI in VS Code can pull social media numbers straight from Hootsuite, made a mascot image in Perplexity, and previewed Claude Design.",
+ "type": "office-hours",
+ "durationMin": 57,
+ "topics": [
+  "mcp",
+  "media"
+ ],
+ "summary": "Hootsuite, the social media management tool many VA communicators use, had just added AI features, including 'connectors' built on MCP (Model Context Protocol). Dominique explained MCP as 'an API for your AI': a standard way for an online service to tell an AI what it can do there and give it permission to do it. The VA versions of Claude and ChatGPT that run in a web browser have most connectors turned off, so Dominique used GitHub Copilot inside VS Code instead. Getting connected wasn't smooth. The sign-in got stuck in a loop because of a problem on Hootsuite's side. Dominique doesn't understand the technical cause, but the AI worked out a temporary workaround, and Dominique reported the bug to Hootsuite. Dominique then walked through what Hootsuite's AI connections can do: pull analytics, draft and schedule posts, search content libraries, and manage the inbox. Dominique explained the big idea: web pages are designed for human eyes, but an AI doesn't need to click through screens and wait for pages to load. You just ask. In a live test, a participant asked for the performance of posts with a certain content tag. The AI found the tag, pulled the numbers, and ranked the posts. When the group checked against the real post, most numbers matched but one didn't, a good reminder to verify. The second half answered beginner questions: how Dominique learned all this (self-taught, by experimenting), why Perplexity offers several AI models, how to make images when VA's ChatGPT and Claude can't, and why the AI doesn't remember past chats. Dominique ended with Claude Design, turning a news article into an animated Instagram story.",
+ "chapters": [
+  {
+   "time": "00:03",
+   "title": "Hootsuite's new AI features, and what MCP is",
+   "explanation": "Dominique opened by explaining that these calls are about using AI for real work, not just hype. Hootsuite had rolled out AI 'agents' that can create posts, analyze performance and make images, plus 'connectors' that use MCP. Dominique explained MCP without technical detail. It's like an API for your AI: a way for an online service to open up its tools to an AI, tell the AI what it can do, and give it permission to do it. In short, MCP lets your AI connect to an online service and do things there for you."
+  },
+  {
+   "time": "02:41",
+   "title": "Why VA's web AI tools can't connect (yet)",
+   "explanation": "Normally, in Claude's settings you could add a connector like Hootsuite in a few clicks. But the VA Claude pilot is locked down: it only offers Microsoft 365, and web search isn't approved. For each connector, you can set each action to 'always allow' or 'needs approval,' meaning the AI must ask you first. VA's ChatGPT Enterprise has an apps section too, but the useful ones didn't seem to be turned on, and Hootsuite wasn't there. On personal accounts, you'd just click 'connect' and sign in. So Dominique switched to GitHub Copilot Enterprise inside VS Code."
+  },
+  {
+   "time": "06:08",
+   "title": "Getting VS Code and GitHub Copilot installed",
+   "explanation": "Dominique had already made a course on installing VS Code. A participant said it took about a day or two, mostly waiting for the extra programs to be installed. Dominique admitted it isn't as easy as downloading one app. You need VS Code, GitHub and the GitHub command-line tool (GitHub CLI), Node.js and Python. Dominique offered to walk a volunteer through the whole setup on a recorded call so everyone else could watch how it's done."
+  },
+  {
+   "time": "08:09",
+   "title": "When the connection gets stuck in a loop",
+   "explanation": "The AI is smart enough that once you tell it an MCP server exists, it can find it and try to set it up. But each time Dominique clicked 'Allow' on Hootsuite's sign-in page, VS Code immediately asked to sign in again, over and over. The AI explained that the sign-in seemed to work but was then lost a split second later, so it kept asking again. The root cause was a setup error on Hootsuite's side. Dominique admitted not knowing what the technical words meant. The AI built a temporary workaround to keep the connection alive, and Dominique opened a support ticket with Hootsuite and wrote down the steps for teammates."
+  },
+  {
+   "time": "10:09",
+   "title": "Hootsuite's three MCP servers",
+   "explanation": "Hootsuite offers three separate MCP servers, each covering different jobs. Perch handles content publishing and analytics, and it's the one most people will want. Nest handles the inbox: incoming comments and messages, assigning them to people, and adding internal notes. Parliament is for employee advocacy, meaning employees sharing the organization's posts, which Dominique didn't expect most people to need. Most actions first ask you to pick a workspace, such as the organization's or a private one. Dominique noted that Hootsuite lets you connect personal social accounts, but Dominique would never do that."
+  },
+  {
+   "time": "12:32",
+   "title": "What you could do with Perch",
+   "explanation": "Through Perch, the AI can list your analytics sources, search the available metrics, and pull numbers over a date range, including totals, breakdowns, top posts and recommended posting times. It can also draft posts, publish, and upload media. Dominique imagined dropping images, videos and caption files into a folder on your computer and telling the AI to schedule them all, without opening Hootsuite. It can also browse content libraries and work with the planner. Example questions: 'What were my impressions and engagement over the last 30 days?', 'What are the best times to post next week?', and 'Draft a LinkedIn post about X and save it as a draft.' Nothing publishes without your approval."
+  },
+  {
+   "time": "16:20",
+   "title": "Why AI doesn't need web pages (GUI vs. CLI)",
+   "explanation": "Dominique shared an idea from an online video: websites were designed for humans. We have to load a page, scan for the right button, click, wait, type and click 'send.' All that takes time. An AI doesn't need any of it. It already knows what it can do and just does it. Someone handling customer replies could save a lot of time, if they trust the AI to send messages. A colleague compared it to using a command line. Dominique explained that a GUI (graphical user interface) is the clickable screen we're used to, and a CLI (command-line interface) is typing instructions as text."
+  },
+  {
+   "time": "21:11",
+   "title": "Are we replacing Hootsuite?",
+   "explanation": "A participant asked if they'd stop using Hootsuite and use Claude instead. Dominique said 'maybe.' You still use Hootsuite. You just skip its website for some jobs. Only about 19 actions are available to the AI, so if those are the things you always do, you may rarely need the website. Hootsuite still delivers the posts to your social channels. Dominique stressed that this wasn't a VA order. Hootsuite enabled it, and anyone who prefers clicking through the website can keep doing that. A colleague pointed out that coders could do the same with Python or PowerShell scripts. Dominique agreed, and said the AI writes those scripts for you."
+  },
+  {
+   "time": "24:37",
+   "title": "Live demo: post performance by content tag",
+   "explanation": "Dominique asked the group for an analytics question. A participant asked how posts with a certain content tag performed. The AI worked it out step by step: it figured out that the tag was a filter, found the matching tag IDs, tried a query, hit an error, retried another way, and finally listed the tagged posts ranked by engagement, with likes, comments, shares, saves and reach. The group then opened the actual post. Likes and comments matched, but the share count didn't, possibly because Facebook and Instagram data get mixed together. Dominique also suggested having the AI remember how it found the data so it's faster next time."
+  },
+  {
+   "time": "29:52",
+   "title": "How did Dominique learn all this?",
+   "explanation": "Participants asked about an 'AI for beginners' session, and whether Dominique was self-taught. Yes: Dominique never took an AI class, majored in management information systems, and has done only a little coding. Dominique said 'the AI itself is the AI for dummies.' Dominique doesn't know how to do what the AI did either, and has simply gotten comfortable not knowing while it still works. For which tool to use, Dominique called GitHub Copilot in VS Code one of the best approved options, alongside the VA Claude and ChatGPT pilots. Dominique suggested the team build its own prompt library and share success stories at the start of each call."
+  },
+  {
+   "time": "34:57",
+   "title": "Extra security at VA, and blocked AI features",
+   "explanation": "A participant noted that VA adds security layers that limit what AI tools can do compared with the outside world, and Dominique agreed it's been a struggle. Another asked about using Gemini inside Adobe Photoshop to create images of their facility's cartoon mascot. Dominique explained that Photoshop's 'generative fill' (circle part of a picture and let AI fill it in, like removing a person standing in front of a building) relies on AI servers outside VA, so it's blocked on the VA network. Colleagues said work was underway to address that."
+  },
+  {
+   "time": "39:08",
+   "title": "Making images in Perplexity, and why it offers many models",
+   "explanation": "Dominique reminded everyone that Perplexity can make images even on the VA network. In settings, then preferences, then the AI section, choose an image model: ChatGPT Image 2 or Google's Nano Banana 2. Dominique pasted in the mascot picture and asked for an image of the mascot taking a patient's heart rate. The result looked like the mascot, down to its earring. Asked why Perplexity 'connects' several AIs, Dominique explained that companies like Anthropic and OpenAI offer only their own models. Perplexity offers its own model (Sonar) plus models from OpenAI, Google and NVIDIA, so if one model's answer isn't good, you can switch to another."
+  },
+  {
+   "time": "45:52",
+   "title": "Memory, and a cheat sheet of VA's AI tools",
+   "explanation": "A participant asked Claude and ChatGPT to summarize all past chats for a survey, but the VA versions said they can't see other chats unless you use a project. Dominique noted that VS Code keeps a memory file where it writes down things about your work over time, and suggested testing Perplexity's memory. Another participant asked for a cheat sheet comparing what each VA AI tool can do. Dominique had covered that a few weeks earlier in a recorded session, and offered to refresh it monthly because the tools change so fast. Dominique mentioned that week's buzz about using Claude inside Slack, like talking to a coworker."
+  },
+  {
+   "time": "52:44",
+   "title": "Claude Design: an article becomes an Instagram story",
+   "explanation": "Dominique briefly left the VA network to show Claude Design on a personal Claude account, because it isn't available in the VA pilot. Dominique had given it a VA News article and asked for a vertical Instagram story animation that breaks the article into small parts, uses icons and graphics, and leaves room at the bottom for a link sticker so people click through to read it. Dominique then asked for 'tweaks,' sliders added afterward to adjust the fire's glow, its position on screen and the floating embers. The animation is built as a web page (HTML) but can be exported as an MP4 video. Dominique suggested turning research articles into videos the same way to drive readers to the full story."
+  }
+ ],
+ "keyTakeaways": [
+  "MCP is a standard way for an AI to connect to an online service, learn what it can do there, and do it for you with your permission.",
+  "VA's browser versions of Claude and ChatGPT have most connectors turned off. GitHub Copilot in VS Code is the approved way Dominique connects to services like Hootsuite.",
+  "Once connected, you can ask the AI for analytics, drafts or schedules in plain English instead of clicking through a website.",
+  "Always double-check numbers the AI pulls against the original source. In the demo, one figure didn't match.",
+  "You don't need to understand the technical details. Tell the AI what you want to connect to, and let it walk you through.",
+  "When something breaks on a vendor's side, report it to the vendor. Don't just live with an unofficial workaround.",
+  "Perplexity can make images on the VA network. Pick GPT Image 2 or Nano Banana 2 in its settings.",
+  "Tools that offer several AI models let you switch when one model's answer isn't good enough.",
+  "Save powerful (more expensive) models for hard jobs. Everyday tasks often don't need them."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Hootsuite",
+   "whatItIs": "A website for scheduling social media posts, reading comments and checking analytics across many accounts.",
+   "howItWasUsed": "Dominique connected an AI to it through MCP to pull post performance data."
+  },
+  {
+   "name": "Hootsuite MCP servers (Perch, Nest, Parliament)",
+   "whatItIs": "Hootsuite's three AI connection points: publishing and analytics, inbox, and employee advocacy.",
+   "howItWasUsed": "Dominique connected to Perch for analytics."
+  },
+  {
+   "name": "VS Code",
+   "whatItIs": "A free app from Microsoft where you can work with files and chat with an AI helper.",
+   "howItWasUsed": "It hosted the AI that connected to Hootsuite."
+  },
+  {
+   "name": "GitHub Copilot Enterprise",
+   "whatItIs": "VA's approved AI assistant inside VS Code, which lets you choose models like Claude.",
+   "howItWasUsed": "Used with Claude Opus to set up the Hootsuite connection and run the analytics query."
+  },
+  {
+   "name": "GitHub CLI",
+   "whatItIs": "A tool that lets you, or your AI, control GitHub by typing commands.",
+   "howItWasUsed": "Listed as part of the VS Code setup."
+  },
+  {
+   "name": "Node.js and Python",
+   "whatItIs": "Free software that lets your computer run apps and scripts the AI writes.",
+   "howItWasUsed": "Required for the setup. The AI ran Python for the connection workaround."
+  },
+  {
+   "name": "Claude (VA pilot)",
+   "whatItIs": "Anthropic's AI assistant, offered to some VA staff through a pilot.",
+   "howItWasUsed": "Dominique showed that its connectors are limited to Microsoft 365."
+  },
+  {
+   "name": "ChatGPT Enterprise (VA)",
+   "whatItIs": "OpenAI's AI assistant in an enterprise version used at VA.",
+   "howItWasUsed": "Dominique showed its apps section, where Hootsuite wasn't available."
+  },
+  {
+   "name": "Perplexity",
+   "whatItIs": "An AI search and chat tool that lets you pick models from several companies.",
+   "howItWasUsed": "Used to make an image of a facility's cartoon mascot with ChatGPT Image 2."
+  },
+  {
+   "name": "Adobe Photoshop generative fill",
+   "whatItIs": "A Photoshop feature where you select part of an image and AI fills or replaces it.",
+   "howItWasUsed": "Discussed as a useful feature that's blocked on the VA network."
+  },
+  {
+   "name": "Claude Design",
+   "whatItIs": "Anthropic's AI tool for making prototypes, slides and animations.",
+   "howItWasUsed": "Dominique showed an article turned into an animated Instagram story with adjustable 'tweaks.'"
+  },
+  {
+   "name": "Slack",
+   "whatItIs": "A team chat app.",
+   "howItWasUsed": "Mentioned in that week's buzz about adding Claude to Slack like a coworker."
+  }
+ ],
+ "tips": [
+  "To connect an AI to a service, open VS Code with GitHub Copilot and simply tell it, 'Let's connect to the Hootsuite MCP.' It will find the server and walk you through it.",
+  "Start with Hootsuite's Perch server if you mainly want analytics or publishing. Add Nest only if you handle inbox replies.",
+  "Pick the right workspace (organization or private) when the AI asks.",
+  "Try analytics questions like 'What were my impressions and engagement over the last 30 days?' or 'What are the best times to post next week?'",
+  "Ask for drafts and keep publishing in your hands. Nothing publishes without your approval.",
+  "Once the AI figures out how to get a certain report, ask it to remember the method so it's faster next time.",
+  "Check a few AI-pulled numbers against the actual post before sharing them.",
+  "In Perplexity, go to settings, then preferences, then the AI section, choose an image model, then paste a reference image and describe what you want.",
+  "If one AI model's answer isn't good, try the same question with a different model.",
+  "Use a cheaper model like Sonnet for routine tasks, and save Opus for complex jobs.",
+  "In Claude Design, ask for 'tweaks' (sliders) so you can fine-tune colors, glow or positions yourself, then export to MP4.",
+  "Turn long text content, like articles or research, into short videos that link back to the full piece."
+ ],
+ "examplePrompts": [
+  "Can we please try to connect to the Hootsuite MCP again?",
+  "Show my connected social profiles in the VA workspace.",
+  "What were my impressions and engagement over the last 30 days?",
+  "What are the best times to post next week?",
+  "Draft a LinkedIn post about [topic] and save it as a draft.",
+  "What's the post performance on posts tagged [content tag]?",
+  "Make me an image of this [pasted mascot image] taking a person's heart rate measurement.",
+  "Convert this article to an Instagram story animation. Leave some room at the bottom, according to Instagram best practices, for me to add a link sticker to the VA News article. This should be a vertical video animation, and you should use any necessary icons, graphics, imagery and text to convey the main concepts in the article. Read the article and break it into small parts that can be incorporated into the video animation. The goal is to get people to read the article by clicking through to VA News.",
+  "Give me a tweak that lets me adjust the glow of the fire."
+ ],
+ "cautions": [
+  "VA's browser versions of Claude and ChatGPT only allow a few connectors, and web search isn't approved. Use approved tools and settings.",
+  "Set connector permissions carefully. 'Needs approval' makes the AI ask before acting, while 'always allow' doesn't.",
+  "Don't connect personal social media accounts to your work Hootsuite.",
+  "Only give the AI permission to publish or send messages if that's part of your job and you trust it. Dominique only uses analytics.",
+  "If sign-in fails because of a vendor bug, report it to the vendor and use official fixes when they're available. Don't improvise ways around security.",
+  "AI-pulled numbers can be off. In the demo, the share count didn't match the actual post.",
+  "Powerful models like Opus use up your monthly AI allowance faster. Choose cheaper models when you can.",
+  "Some AI features built into other software, like Photoshop's generative fill, are blocked on the VA network.",
+  "VA's ChatGPT and Claude pilots can't make images. Perplexity is the VA-provided option.",
+  "The VA versions of Claude and ChatGPT don't remember earlier chats unless you use a project.",
+  "Claude Design isn't available in the VA pilot. Dominique showed it on a personal account off the VA network."
+ ],
+ "qa": [
+  {
+   "question": "How long did it take to get VS Code and everything installed?",
+   "answer": "A participant said about a day or two, mostly waiting for IT to install the extra programs."
+  },
+  {
+   "question": "How does having all this help us?",
+   "answer": "It takes the slow parts out of your way. Instead of clicking through calendars and pages, you ask the AI to find, schedule or report on content, and it does it."
+  },
+  {
+   "question": "So are we eliminating Hootsuite and using Claude now?",
+   "answer": "Maybe. You still use Hootsuite to deliver posts. You just skip its website for the tasks the AI can do."
+  },
+  {
+   "question": "Is this something VA is changing to?",
+   "answer": "No. Hootsuite enabled this, not VA. You can keep using the website if you prefer."
+  },
+  {
+   "question": "Couldn't someone good with code do this with Python or PowerShell and APIs?",
+   "answer": "Yes. The difference is the AI writes and runs those scripts for you, as it did for the connection workaround."
+  },
+  {
+   "question": "Did you teach yourself all things AI?",
+   "answer": "Yes. Dominique never took an AI class, majored in management information systems with only a little coding, and learned by experimenting and asking the AI."
+  },
+  {
+   "question": "Which AI tool should we use, and what prompts help build real efficiencies?",
+   "answer": "GitHub Copilot in VS Code is one of the best approved options, along with the VA Claude and ChatGPT pilots. Dominique suggested the team build a shared prompt library and share success stories."
+  },
+  {
+   "question": "Have you used Gemini in Photoshop to create images of our cartoon mascot?",
+   "answer": "Not inside Photoshop, because those AI features are blocked on the VA network. But Perplexity can make the image, and Dominique made one live."
+  },
+  {
+   "question": "What is Perplexity?",
+   "answer": "An AI chat tool similar to ChatGPT and Claude that also lets you pick from several companies' models."
+  },
+  {
+   "question": "What's the advantage of connecting ChatGPT into Perplexity?",
+   "answer": "Nothing is being connected. Perplexity simply offers models from several companies, so you can switch if one doesn't give good answers, and it can make images."
+  },
+  {
+   "question": "Can Claude summarize all my past chats to show how I use it?",
+   "answer": "Not in the VA versions, which can't see other chats unless you use a project. VS Code keeps a memory file over time, and Perplexity's memory is worth testing."
+  },
+  {
+   "question": "Is there a cheat sheet of what each VA AI tool can do?",
+   "answer": "Dominique covered that in a recorded session a few weeks earlier and offered to refresh it monthly, since the tools change quickly."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Pulling post performance from Hootsuite through MCP",
+   "steps": [
+    "Connect VS Code (GitHub Copilot) to Hootsuite's Perch MCP server.",
+    "Ask in plain English for the performance of posts with a certain content tag.",
+    "Watch the AI find the tag IDs, try a query, recover from an error and retry.",
+    "Get a ranked list of tagged posts with likes, comments, shares, saves and reach.",
+    "Open the real post to check the numbers."
+   ],
+   "outcome": "The AI found and ranked the posts. Most numbers matched the real post, but the share count didn't, which shows why checking matters."
+  },
+  {
+   "what": "Mascot image in Perplexity",
+   "steps": [
+    "Open Perplexity settings, then preferences, then AI, and choose ChatGPT Image 2.",
+    "Paste the mascot reference image.",
+    "Ask for the mascot taking a patient's heart rate."
+   ],
+   "outcome": "A convincing image that matched the mascot, down to its earring."
+  },
+  {
+   "what": "Article to Instagram story animation in Claude Design",
+   "steps": [
+    "Give Claude Design a news article link and a detailed prompt for a vertical story animation.",
+    "Let it read the article and build the animation.",
+    "Ask for tweaks (sliders) to adjust the glow, position and embers.",
+    "Export it as an MP4 to upload as a story."
+   ],
+   "outcome": "An animated story built from the article, designed to drive people to read the full piece."
+  }
+ ],
+ "publicLinks": [],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260625_130344-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

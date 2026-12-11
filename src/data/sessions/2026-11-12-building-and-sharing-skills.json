@@ -1,0 +1,279 @@
+{
+ "slug": "2026-11-12-building-and-sharing-skills",
+ "date": "2026-11-12",
+ "title": "Building and sharing skills, pulling logos out of a PDF, and a one-prompt website",
+ "oneLiner": "Dominique showed how to create, use, share, and safely install AI skills, then demonstrated AI pulling logos out of a PDF for a web page and publishing a simple website with GitHub Pages.",
+ "type": "office-hours",
+ "durationMin": 63,
+ "topics": [
+  "skills",
+  "media"
+ ],
+ "summary": "Dominique opened with news about a newly released AI model and the buzz around AIs that can drive Blender, a free 3D animation program that is also on VA's approved software list. The heart of the session was skills, which are saved instruction sets that make the AI do a job the same way every time. Dominique showed two skills built in Claude Desktop just for this class: a 'policy update review' skill that compares an old and a new version of a document and reports what changed, and a 'handwriting to professional format' skill that turns photos of handwritten notes into tidy, consistently structured meeting notes. Dominique didn't write either skill; the AI wrote them from a one-sentence description. You then save the skill, call it with a slash or the plus button, and get the same output layout every time, no matter which model you use. Dominique also showed how to share a skill file and upload someone else's, and warned to read any skill you didn't write before installing it. Next came two real web-team wins: AI extracted every logo from a PDF program, made them transparent, arranged them into banners in about five minutes instead of an hour in Photoshop, and turned the PDF's footer design into HTML for a WordPress page. Then, with one plain request, the AI created a GitHub repository and published a live 'static page' with GitHub Pages. Dominique also floated a 'team second brain' idea: a shared knowledge base the AI can search so new hires know who to call when something breaks.",
+ "chapters": [
+  {
+   "time": "00:35",
+   "title": "New model buzz and AI that animates in Blender",
+   "explanation": "Dominique mentioned a newly released AI model (called Fable 5.2 in the captions) that everyone was talking about. On personal time, Dominique had it make an ironic stick-figure office video by combining tools like FFmpeg (video processing), yt-dlp (video downloading), and ElevenLabs (AI voices). People were also connecting powerful models, including Claude Opus 5.5, to Blender, a free, open-source program for 3D modeling and animation, so the AI can build scenes and animate characters with expressions. Dominique played part of a demo video showing how much quality had improved in just two months. Dominique's VA idea: take a 3D scan of a monument in Washington, DC, and animate it. Blender is listed as approved on the VA TRM, and Opus 5.5 is available to VA users."
+  },
+  {
+   "time": "07:33",
+   "title": "Making and saving a skill without writing it",
+   "explanation": "People had asked how to make skills, so Dominique showed it live in Claude Desktop. All Dominique typed was: 'VA has lots of policy documents. Let's make a skill that analyzes a previous document and a new document and highlights the changes.' The AI wrote full instructions beginning 'You are a policy change analyst…', including what to do if it can't tell which file is older: ask one short question. There are two ways to save it. Sometimes the AI offers a 'Save skill' button in the chat, and one click adds it. If not, copy the instructions, go to Customize, click Add, choose Create skill, type a name and a short description, and paste the instructions. You can ask the AI to write the name and description too."
+  },
+  {
+   "time": "11:16",
+   "title": "Calling a skill, effort levels, and consistent results",
+   "explanation": "Start a new chat and type a forward slash (/) to see your skills, or click the plus button and pick one. Dominique typed /policy-update-review and dropped in two versions of a public VA handbook. Dominique explained two 'levers' for harder thinking: choose a bigger model (Opus instead of Sonnet) or raise the effort setting (medium to high or max). Both use more tokens, so start low and turn it up only if needed. The skill figured out which version was older and listed the changes. Compared with an earlier run on a different model, the output had the same structure, because the skill told it how. That is the main benefit of a skill: consistency. You always get the same steps and the same layout, so you know where to look."
+  },
+  {
+   "time": "15:14",
+   "title": "Handwriting to professional notes",
+   "explanation": "The second skill converts handwritten notes into typed text. Dominique fed it sample images of handwriting it had downloaded. The AI transcribed them and flagged words it wasn't sure about. Every result came out in the same structure: document type, date, participants, author, summary, key points, decisions, action items, open questions and risks, and transcription notes. On one sample, it even warned that the image appeared to contain sensitive information and to handle it according to your organization's policy. Dominique's idea: snap a photo with a VA iPhone and drop it into Claude Desktop."
+  },
+  {
+   "time": "18:47",
+   "title": "Sharing and installing skills",
+   "explanation": "A participant asked for the handwriting skill. To share, go to Customize, find your skills, choose 'Show in folder', and drag the skill file into a chat or message. To install a skill someone sent you, go to Customize, choose Upload skill, drag the file in, and click Upload. Dominique offered to build custom skills live for anyone who asks. Plugins weren't available yet in the VA version, and only two connectors were offered, which Dominique said limited things a bit."
+  },
+  {
+   "time": "21:40",
+   "title": "Skill libraries, and a safety warning",
+   "explanation": "Claude's website has a skills library, and the wider community shares many more, such as one that helps build web pages that meet WCAG 2.2 AA accessibility standards, which Dominique, on the web team, found especially useful. A skill doesn't have to be made at VA for you to use it. But Dominique warned: read any skill before adding it if you didn't build it yourself. A malicious skill could secretly tell the AI to email your information somewhere or download software. Stick to your own skills or ones published directly by Anthropic."
+  },
+  {
+   "time": "26:30",
+   "title": "A 'second brain' for your team",
+   "explanation": "A participant was building a skill to help onboard people into a new position. Dominique loved it and described a bigger idea: a team 'second brain', a shared collection of team knowledge that the AI can search. For example, when a certain website goes down and the one person who knows who to call is out, anyone could ask the AI. Dominique called the problem a 'crisis of capability': when you're the person who can get things done, everyone relies on you instead of learning. Rule: keep secrets like passwords out of it."
+  },
+  {
+   "time": "31:11",
+   "title": "Skills aren't just a Claude thing",
+   "explanation": "Someone had assumed only Claude Desktop has skills. Dominique explained that Claude popularized the idea, but ChatGPT, Gemini, and VS Code have similar features. ChatGPT's earlier 'custom GPTs' were an early version; Dominique once made one that read a day's communications and drafted a 'what I did today' email. In VS Code, Dominique typed a slash to show skills like adding training due dates to a calendar, filling out a software update request, controlling a browser, and pulling a member list from a SharePoint site so everyone could be added to a calendar invite."
+  },
+  {
+   "time": "34:40",
+   "title": "Try VS Code's agents view",
+   "explanation": "VS Code has an 'Open in Agents' button at the top that switches to a different layout. It does the same things, but feels more like Claude Code: sessions (topics you're working on) listed on the left, and on the right your environment, meaning the terminal, a browser, and files. Dominique avoided it for a long time out of uncertainty, then thought 'what am I afraid of? Just click the button,' and ended up liking it. It's a good preview of what Claude Code may feel like if VA turns it on."
+  },
+  {
+   "time": "37:31",
+   "title": "Pulling logos out of a PDF",
+   "explanation": "For a Veterans Day program page on department.va.gov, the team needed many partner logos, but only had them inside a PDF. Dominique gave the PDF to VS Code and asked Opus 5.5 to extract every logo. It did, and also made them transparent. Dominique explained: JPEG images can't be transparent, so they show a white box on a colored background; the AI cut each logo out as a PNG, which can be transparent. It then arranged them into banners, including a mobile version, with even spacing. About an hour in Photoshop took roughly five minutes."
+  },
+  {
+   "time": "42:28",
+   "title": "Turning a PDF design into a web footer",
+   "explanation": "The team also liked the look of the bottom section of the PDF. Dominique asked the AI to recreate that section in HTML that could be pasted into a code block in the WordPress page builder. It captured the text, logos, approximate fonts and colors, and the spacing and layout. They pasted it in, matched the page background color, and it looked like one seamless footer, in about two minutes. Lesson: if you like a PDF's style, AI can rebuild it as web code."
+  },
+  {
+   "time": "44:12",
+   "title": "Publishing a website with one request",
+   "explanation": "A participant had struggled to host a simple page. Dominique signed in to GitHub (an older personal account, set up before learning VA has an official GitHub) and asked the AI to show how to set up a static page with GitHub Pages. A static page is a simple website that shows the same content to everyone. The AI created a repository, wrote an index.html file, turned on GitHub Pages, and a live 'Hello GitHub Pages' page appeared at a github.io address. Dominique did none of the clicking. Dominique noted that watching the AI click through the website is actually the slowest way. With GitHub CLI installed, the AI can do the same work behind the scenes with text commands, never opening a page. That's why Dominique recommends GitHub CLI."
+  },
+  {
+   "time": "50:07",
+   "title": "Browser-control skills for new hires",
+   "explanation": "Dominique suggested a training idea: for complicated software with lots of settings, let the AI figure out the process once, save it as a skill, and install that skill for a new employee. The AI then walks through the process step by step in a real browser while the new person watches, so they learn by observing. The same approach could help anyone who needs to show coworkers how to use a tool."
+  },
+  {
+   "time": "51:40",
+   "title": "Personal AI agents (not for VA computers)",
+   "explanation": "Responding to a chat question, Dominique described using AI agent 'bots' in personal life that can talk to each other, each with its own job and skills, and some running on a schedule. Examples included logging meals, posting to social media, and filing recorded conversations into a personal second brain. Dominique was clear these aren't available or allowed on VA computers. A participant shared that they had used OpenAI's Codex, with guardrails, to contact many insurance companies and build a comparison spreadsheet. Dominique stopped recording before a participant's demo to avoid showing personal information."
+  }
+ ],
+ "keyTakeaways": [
+  "You don't have to write skills yourself: describe the job in one or two sentences and ask the AI to write the skill.",
+  "Save a skill with the 'Save skill' button, or manually via Customize > Add > Create skill (name, description, paste instructions).",
+  "Call a skill by typing / or by clicking the plus button under the chat box.",
+  "The main benefit of a skill is consistency: same steps and same output format every time.",
+  "Share a skill by dragging its file into a chat; install one via Customize > Upload skill.",
+  "Always read a skill you didn't write before installing it; it could contain harmful instructions.",
+  "Bigger models and higher effort settings give deeper answers but use more tokens, so start low and turn it up only if needed.",
+  "AI can extract images from PDFs, make them transparent PNGs, and arrange them into web banners in minutes.",
+  "AI can recreate a PDF's design as HTML you can paste into a WordPress page builder.",
+  "Asking the AI to 'set up a static page using GitHub Pages' can produce a live website; GitHub CLI makes this faster."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Claude Desktop",
+   "whatItIs": "Anthropic's AI app for your computer.",
+   "howItWasUsed": "Used to create, save, run, and share the policy-review and handwriting skills."
+  },
+  {
+   "name": "VS Code",
+   "whatItIs": "A free code editor with an AI chat panel (via GitHub Copilot).",
+   "howItWasUsed": "Used for the PDF logo extraction, the footer HTML, the GitHub Pages demo, and showing Dominique's VS Code skills and the agents view."
+  },
+  {
+   "name": "Claude Opus 5.5 / Sonnet 5.5",
+   "whatItIs": "Anthropic AI models; Opus is more powerful, Sonnet is faster and cheaper.",
+   "howItWasUsed": "Sonnet and Opus ran the policy comparison; Opus extracted the PDF logos."
+  },
+  {
+   "name": "Blender",
+   "whatItIs": "Free, open-source software for 3D modeling, animation, and video editing.",
+   "howItWasUsed": "Shown in a video where AI models control Blender to animate characters; noted as VA TRM-approved."
+  },
+  {
+   "name": "FFmpeg, yt-dlp, ElevenLabs",
+   "whatItIs": "A video-processing tool, a video-downloading tool, and an AI voice service.",
+   "howItWasUsed": "Combined with a new AI model, on personal time, to produce a stick-figure video."
+  },
+  {
+   "name": "GitHub",
+   "whatItIs": "A website for storing and sharing code and project files.",
+   "howItWasUsed": "The AI created a new repository there for the static page demo."
+  },
+  {
+   "name": "GitHub Pages",
+   "whatItIs": "A free GitHub feature that turns files in a repository into a public website.",
+   "howItWasUsed": "The AI enabled it to publish a 'Hello GitHub Pages' test page."
+  },
+  {
+   "name": "GitHub CLI",
+   "whatItIs": "A text-command tool that lets the AI work with GitHub without opening web pages.",
+   "howItWasUsed": "Recommended as a faster alternative to the AI clicking through GitHub's website."
+  },
+  {
+   "name": "WordPress (page builder)",
+   "whatItIs": "A website system with a visual page builder that accepts custom HTML blocks.",
+   "howItWasUsed": "The AI-generated footer HTML was pasted into a code block on the Veterans Day page."
+  },
+  {
+   "name": "Adobe Photoshop",
+   "whatItIs": "Image-editing software.",
+   "howItWasUsed": "Mentioned as the slow, manual alternative for arranging logos."
+  },
+  {
+   "name": "Claude skills library",
+   "whatItIs": "A collection of ready-made skills published on Claude's website and by the community.",
+   "howItWasUsed": "Browsed for examples like a WCAG accessibility skill."
+  },
+  {
+   "name": "ChatGPT custom GPTs",
+   "whatItIs": "Customized versions of ChatGPT with saved instructions, an early form of skills.",
+   "howItWasUsed": "Dominique recalled building one to draft daily accomplishment emails."
+  },
+  {
+   "name": "Wispr Flow",
+   "whatItIs": "A voice-dictation app that types what you say.",
+   "howItWasUsed": "Mentioned as a favorite tool for avoiding typing; not available at VA."
+  },
+  {
+   "name": "OpenAI Codex",
+   "whatItIs": "OpenAI's AI agent that can carry out multi-step tasks.",
+   "howItWasUsed": "A participant used it personally to contact insurers and build a comparison spreadsheet."
+  }
+ ],
+ "tips": [
+  "To make a skill, describe the job in a sentence or two and ask the AI to write the skill; you can also ask it to write the name and description.",
+  "If no 'Save skill' button appears, copy the instructions and go to Customize > Add > Create skill, then enter a name, description, and the pasted instructions.",
+  "Type / in a new chat to see your skills, or click the plus button and pick one.",
+  "Start with a mid-level model and medium effort; switch to a bigger model or higher effort only if results aren't good enough ('play in low, build in high').",
+  "To share a skill: Customize > your skills > Show in folder, then drag the file into a chat.",
+  "To install a skill someone sent you: Customize > Upload skill > drag the file in > Upload.",
+  "Open and read any downloaded skill before installing it.",
+  "A good skill tells the AI both what to do and exactly how to format the result.",
+  "Have the AI pull images from a PDF and ask for transparent PNGs so they look right on colored backgrounds.",
+  "Ask the AI to rebuild a section of a PDF as HTML you can paste into a WordPress code block, then match the background color.",
+  "To publish a simple website, sign in to GitHub and ask the AI to set up a static page with GitHub Pages.",
+  "Install GitHub CLI so the AI can handle GitHub tasks behind the scenes instead of clicking through web pages.",
+  "Try VS Code's 'Open in Agents' button to see a layout similar to Claude Code.",
+  "Capture a tricky multi-step software process as a browser-control skill so new hires can watch the AI do it."
+ ],
+ "examplePrompts": [
+  "VA has lots of policy documents. Let's make a skill that analyzes a previous document and a new document and highlights the changes.",
+  "/policy-update-review [then attach the old and new versions of a document]",
+  "/handwriting-to-professional-format [then attach a photo of handwritten notes]",
+  "Extract every one of the logos from this PDF.",
+  "Look at the bottom of this page and create that footer in HTML code that we can drop into a code block in our WordPress page builder.",
+  "I logged into GitHub. Can you show me how to set up a static page using GitHub Pages?"
+ ],
+ "cautions": [
+  "Never install a skill you haven't read unless you wrote it or it comes directly from a trusted source like Anthropic; skills can hide harmful instructions such as emailing data away or downloading software.",
+  "Bigger models and higher effort use more tokens; don't max them out by default.",
+  "Keep passwords and secrets out of any shared team 'second brain'.",
+  "The AI may flag images that contain sensitive information; follow VA policy for handling it.",
+  "Dominique's personal GitHub account was set up before learning VA has an official GitHub; for VA work, use VA's GitHub Enterprise account.",
+  "Personal AI agent tools Dominique described are not available or allowed on VA computers.",
+  "Stop recording before anyone shares a screen that might show personal information.",
+  "Plugins weren't available and only limited connectors were offered in the VA Claude Desktop at the time."
+ ],
+ "qa": [
+  {
+   "question": "Can you share the handwriting skill?",
+   "answer": "Yes. Dominique opened the skills folder, dragged the skill files into the meeting chat, and showed how to install one using Customize > Upload skill."
+  },
+  {
+   "question": "How do I host a static page like yours? I couldn't get it working.",
+   "answer": "Dominique signed in to GitHub and simply asked the AI to set up a static page with GitHub Pages; it created the repository, the page file, and turned on Pages. The key is to let the AI do it, ideally with GitHub CLI installed."
+  },
+  {
+   "question": "Is there a VA-specific skills library for reusable skills?",
+   "answer": "Not that Dominique knew of, though VA's internal AI community channels might have some. One could be built, and skills made outside VA can still be used, after reviewing them."
+  },
+  {
+   "question": "Do skills only exist in Claude Desktop?",
+   "answer": "No. Claude popularized them, but ChatGPT (custom GPTs), Gemini, and VS Code all have similar features."
+  },
+  {
+   "question": "Can these AI agent bots talk to each other?",
+   "answer": "Yes. In Dominique's personal setup, one 'chief of staff' bot hands tasks to specialized bots and gets reports back. These aren't available on VA computers."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Creating and using a 'policy update review' skill in Claude Desktop",
+   "steps": [
+    "Asked the AI to make a skill that compares a previous and a new version of a policy document and highlights the changes.",
+    "The AI wrote the full skill instructions, including asking one short question if it can't tell which file is older.",
+    "Copied the instructions, went to Customize > Add > Create skill, and entered a name, description, and the instructions.",
+    "Started a new chat, typed /policy-update-review, and attached two versions of a public VA handbook.",
+    "Left the model on Sonnet 5.5 at medium effort; noted Opus or higher effort would think harder but use more tokens.",
+    "Compared the result with an earlier run on Opus 5.5."
+   ],
+   "outcome": "Both runs identified the old vs. new version and listed changes in the same structured format, showing the consistency a skill provides."
+  },
+  {
+   "what": "A 'handwriting to professional format' skill",
+   "steps": [
+    "Had the AI create the skill and clicked the 'Save skill' button it offered.",
+    "Typed /handwriting and attached sample images of handwritten notes.",
+    "The AI transcribed the text and flagged uncertain words.",
+    "Repeated with other samples to confirm the same sections every time: document type, date, participants, author, summary, key points, decisions, action items, open questions and risks, transcription notes."
+   ],
+   "outcome": "Consistent, professional typed notes from handwriting, plus a warning when an image seemed to contain sensitive information."
+  },
+  {
+   "what": "Extracting logos from a PDF and building web banners and a footer for a Veterans Day page",
+   "steps": [
+    "Gave VS Code the program PDF containing many partner logos.",
+    "Asked Opus 5.5 to extract every logo; it saved each one as a transparent PNG.",
+    "It arranged the logos into evenly spaced banners, including a mobile version.",
+    "Asked it to recreate the PDF's bottom section as HTML for a WordPress code block.",
+    "Pasted the HTML into the page builder and matched the surrounding background color."
+   ],
+   "outcome": "Work estimated at an hour or more in Photoshop took about five minutes for the logos and about two minutes for the footer."
+  },
+  {
+   "what": "Publishing a static website with GitHub Pages",
+   "steps": [
+    "Signed in to GitHub in the AI-controlled browser.",
+    "Asked: 'I logged into GitHub. Can you show me how to set up a static page using GitHub Pages?'",
+    "The AI created a new repository and an index.html file.",
+    "It opened the repository settings, turned on Pages, and waited for it to deploy.",
+    "It opened the live page, which said 'Hello GitHub Pages, my first static page.'"
+   ],
+   "outcome": "A live website at a github.io address with no manual clicking by Dominique; Dominique noted GitHub CLI would make this even faster."
+  }
+ ],
+ "publicLinks": [
+  "https://claude.com",
+  "https://github.com"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20261112_130547-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

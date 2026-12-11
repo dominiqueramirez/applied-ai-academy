@@ -1,0 +1,280 @@
+{
+ "slug": "2026-10-01-show-and-tell-tokens-and-design",
+ "date": "2026-10-01",
+ "title": "Show and tell: a comment-sorting app, what Claude really is, tokens explained, and AI graphic design",
+ "oneLiner": "Team members show what they built with AI, Dominique explains what Claude and tokens are and fixes a common 'Copilot Free' sign-in mistake, then shows AI copying a graphic style and cutting people out of photos, and previews where 'agentic AI' is heading.",
+ "type": "office-hours",
+ "durationMin": 57,
+ "topics": [
+  "basics",
+  "apps",
+  "media"
+ ],
+ "summary": "This office hours was a show and tell. A team member who had never built a website showed a VS Code 'skill' that reads a shared inbox of social media comments through an MCP connection, filters out noise like spam and arguments, and pulls out comments needing attention in priority order. With Dominique's help, it became a working web app with a dark mode in one day. Another participant described using Claude to write Excel macros that cut a weekly audit from three or four hours to 45 minutes, and how switching to the more capable Opus model solved a bug that even IT could not.\n\nA participant asked, 'What is Claude?' Dominique explained that Claude is a family of AI models, like ChatGPT, and that the same Claude can show up in many places: a web app, VS Code, Microsoft 365 Copilot, or a desktop app. Dominique also explained tokens with help from a participant's pay-phone analogy: each AI action costs a little, like dropping coins in a phone.\n\nA colleague's VS Code showed 'Copilot Free', which meant it was signed in to the wrong GitHub account. Dominique walked through signing out, restarting, and choosing GHE.com, and admitted that advising people to create their own GitHub account first had been a mistake. Dominique also pointed out the new, cheaper Sonnet 5.5 model.\n\nIn graphic design, Dominique showed the AI copying an Instagram carousel's style just from links, and cutting people out of photos so they could overlap a torn-paper effect, work that used to take careful hand tracing in Photoshop. The session ended with a tour of 'agentic AI' products: AI agents with their own cloud computers that act on your behalf, plus a reminder that if a product is free, you may be the product.",
+ "chapters": [
+  {
+   "time": "00:06",
+   "title": "Finding past recordings, and show and tell",
+   "explanation": "Dominique started by showing where past sessions live: in the Teams channel, open the Shared files area and then the Recordings folder. Every office hours is there, plus recordings of one-on-one sessions where Dominique helps someone build an app, sometimes started right in the channel so others can drop in. Dominique reshared the 'second brain' prompt from a recent session. This week's theme was show and tell: anyone who built something with AI was invited to share it. Dominique had asked one team member ahead of time to show off a project, jokingly calling that person 'the plant'."
+  },
+  {
+   "time": "01:30",
+   "title": "A team member's comment-sorting skill",
+   "explanation": "A team member built a 'skill' in VS Code to review a shared inbox of social media comments, where far more comments arrive than people can read. The skill pulls out comments in priority order: crisis first, then requests for help, then benefits, then health questions. Dominique explained it connects to the social media tool through MCP, the Model Context Protocol. You do not need to know how MCP works: you tell the AI where to find it and it walks you through signing in. Dominique noted the AI filters out political arguments, spam, and insults, leaving the comments that actually need a response."
+  },
+  {
+   "time": "08:15",
+   "title": "From skill to web app in one day",
+   "explanation": "The team member first had the skill produce a spreadsheet of links, then realized it was easier to have the AI open each comment in VS Code's built-in browser. A web app was built the day before, running on localhost with its own database, a link to open each comment in the original tool, and tracking of how each was handled for a year-end report. Version 2 added dark mode simply by asking. It is saved in a private GitHub repo, so others need an invitation, then can clone it. The team member's only previous AI use was asking what to cook with what was in the fridge."
+  },
+  {
+   "time": "12:44",
+   "title": "Prettier emails and faster spreadsheet audits",
+   "explanation": "Another participant shared using AI to make staff emails neat, uniform, and easy to read. Bigger win: the participant used Claude to write VBA macros, small programs that run inside Excel, cutting a weekly audit from three or four hours to about 45 minutes. When a macro failed, Claude concluded something was wrong with Excel and even wrote what to put in an IT ticket. IT was stumped. Finally the participant pasted the simple test into Claude Opus, the more capable model, and it figured out the real problem. The lesson: if a cheaper model is stuck, try a stronger one."
+  },
+  {
+   "time": "16:37",
+   "title": "Macros inside Excel, or an app around your data?",
+   "explanation": "The participant wanted to automate a monthly audit the same way: download a list, then have formulas calculate time spans, sort entries by service, and total everything up, without risking accidentally deleting formulas while copying and pasting. Dominique suggested another option: instead of having AI write macros that run inside Excel, download the data and have the AI build an app around it. The participant noted the work involves sensitive information, which is why it stays in Excel on an approved system rather than an online app. Dominique offered to help, but asked people to install their own tools first."
+  },
+  {
+   "time": "20:12",
+   "title": "Getting set up: the software list and IT",
+   "explanation": "Dominique reshared the setup page in the chat: do step one and step two, ask IT to install the listed software, and create your GitHub account through the official process, then Dominique can help you build. Dominique explained this matters because tokens are now more limited, so helping others on Dominique's own allowance is not sustainable. A participant worried a strict IT office might say no. Dominique pointed out that everything on the list is on VA's approved technology list (TRM), and that a reasonable justification is simply that you need it for your job."
+  },
+  {
+   "time": "21:31",
+   "title": "What is Claude, really?",
+   "explanation": "A participant asked what Claude is. Dominique explained that Claude and ChatGPT are the best-known 'frontier' AI models, both large language models (GPT stands for generative pre-trained transformer). Others include Grok and Meta's Muse. Claude is a brand of AI, and the confusing part is that the same Claude appears in many places, which Dominique called 'harnesses': a web chat app, VS Code, Microsoft 365 Copilot, and a desktop app. Dominique uses the desktop app personally and hopes VA approves a desktop AI app one day. Dominique loves Claude but said ChatGPT is great too."
+  },
+  {
+   "time": "25:26",
+   "title": "Fixing 'Copilot Free': the wrong GitHub account",
+   "explanation": "A colleague could no longer pick AI models in VS Code and saw a prompt to upgrade. Dominique had the colleague look at the bottom-right corner near the bell, where it said 'Copilot Free'. That meant VS Code was signed in to the wrong GitHub account, a personal one, which another team member had also done and burned through nearly all their free credits. Fix: click the Accounts picture above the gear icon in the bottom-left, sign out of the personal account, fully close and reopen VS Code, and choose Continue with GHE.com. Dominique admitted encouraging people to create their own GitHub account first was a mistake."
+  },
+  {
+   "time": "30:16",
+   "title": "Should I click Update?",
+   "explanation": "The colleague asked about a notice saying VS Code could be updated. Dominique said you can try, but on a work computer you probably do not have administrator rights, so it may fail. A better move is to contact IT and point out that you would like the most secure, up-to-date version. The colleague realized that clicking update was exactly when the sign-in had changed to the wrong account. Dominique also pointed out the small blue enterprise account icon above the gear in the bottom-left: when you see that one, you are signed in correctly."
+  },
+  {
+   "time": "31:20",
+   "title": "A new cheaper model, and using leftover tokens",
+   "explanation": "In the model picker under Other models, Dominique showed that Claude Sonnet 5.5 had just arrived and suggested pinning it. It is reportedly very powerful, not quite Opus 5.5, but uses about half the tokens of Opus 5.5, which itself uses about half the tokens of the top Fable 5.1 model. Try Sonnet first to see if it can handle your project before spending more. Dominique also shared a habit sometimes called 'token maxing': if the month is ending and you still have lots of tokens left, that is the time to try building something ambitious."
+  },
+  {
+   "time": "32:48",
+   "title": "What is a token?",
+   "explanation": "A participant asked what a token is. Dominique explained that a token is a chunk of data, roughly the size of a word or part of a word, and it is how AI companies count how much you use. Every action uses some: even typing 'hello' and getting 'hi, how are you?' back costs tokens. Bigger models and longer jobs use more. In VS Code, GitHub calls your allowance 'credits', a single way to count usage across many different models. A participant offered an analogy Dominique liked: tokens are like coins you drop into a pay phone to keep the call going."
+  },
+  {
+   "time": "36:28",
+   "title": "AI copies an Instagram carousel's style",
+   "explanation": "Dominique was asked to make an Instagram carousel, a set of images people swipe through, in the style of one posted by another organization. Instead of using Canva or Photoshop, Dominique gave the AI two links: the example post and the VA News story it was for. The AI matched the font (a participant identified it as Georgia), colors, arrow, and dark gradient behind white text. It pulled photos from the story, drew a basketball court graphic on its own, and found the right logos. It built each slide as a web page (HTML) and saved them as JPG images."
+  },
+  {
+   "time": "41:36",
+   "title": "AI can cut people out of photos",
+   "explanation": "For another graphic, Dominique gave the AI a torn-paper stock image and a photo from a blog post. The first try covered a woman's head with the paper, so Dominique asked the AI to fix it. It removed the background around the people, even between arms and around hair, so the woman's head sat in front of the paper. In a second test it cut a man on a couch out of a photo, placed the cutout on a portrait (3:4) Instagram template, and saved a WebP, a small web-friendly image file. Checking the cutout against a solid color showed only tiny touch-ups were needed."
+  },
+  {
+   "time": "47:16",
+   "title": "Agentic AI: AI that acts on its own",
+   "explanation": "Dominique introduced 'agentic AI': assistants that act on your behalf instead of just chatting. OpenAI had just launched Dots, which Dominique described as like having a chief of staff. Each agent has its own cloud computer, browser, and files, so it is always on and can react to triggers, like answering a frequently asked question when a new email arrives. Dominique compared it to OpenClaw, Grokbot, and Meta's Muse, and described a personal Grokbot setup with a chief-of-staff bot directing research, web, and social media bots. OpenAI's Spaces is a shared team workspace with AI. Caution: 'If you're not paying for a product, then you are the product.'"
+  }
+ ],
+ "keyTakeaways": [
+  "Past sessions are saved in the Teams channel under Shared files, in the Recordings folder.",
+  "Beginners can build real tools: a team member with no website experience turned an AI skill into a working web app in one day.",
+  "You do not need to understand MCP to use it; tell the AI where the connection is and it will walk you through signing in.",
+  "If a cheaper model is stuck on a problem, try a more capable one like Opus before giving up.",
+  "Instead of having AI write macros inside Excel, consider having it build a small app around your downloaded data, but keep sensitive data only in approved tools.",
+  "Claude is a family of AI models that shows up in many places (web app, VS Code, Microsoft 365 Copilot); it is the same AI in different 'harnesses'.",
+  "If VS Code says 'Copilot Free', you are signed in to the wrong GitHub account; sign out, restart, and choose GHE.com.",
+  "Try a cheaper model like Sonnet 5.5 first to save tokens, and use leftover tokens at month's end for ambitious projects.",
+  "A token is a chunk of text about the size of a word; every AI action uses some, and bigger models use more.",
+  "AI can now copy a design style from a link and cut people out of photos; review results and touch them up as needed."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code with GitHub Copilot",
+   "whatItIs": "A free Microsoft program with built-in AI that can build apps, run skills, and control a browser.",
+   "howItWasUsed": "Used for the comment-sorting skill and web app, the graphics demos, and fixing a colleague's sign-in."
+  },
+  {
+   "name": "MCP (Model Context Protocol)",
+   "whatItIs": "A standard way to connect an AI to another app or service.",
+   "howItWasUsed": "The team member's skill reads social media comments from the management tool through an MCP connection."
+  },
+  {
+   "name": "Hootsuite",
+   "whatItIs": "A tool for managing social media accounts and their comments.",
+   "howItWasUsed": "The source of the comments the team member's skill reviews."
+  },
+  {
+   "name": "GitHub (private repository)",
+   "whatItIs": "A website for storing project files and their history; private repos are invite-only.",
+   "howItWasUsed": "The team member saved the web app there so others could be invited to copy it."
+  },
+  {
+   "name": "Excel and VBA macros",
+   "whatItIs": "Microsoft's spreadsheet program, and small programs that automate tasks inside it.",
+   "howItWasUsed": "A participant had Claude write macros that sped up a recurring audit."
+  },
+  {
+   "name": "Claude (Opus, Sonnet)",
+   "whatItIs": "A family of AI models from the company Anthropic.",
+   "howItWasUsed": "Used by a participant to write and debug macros; Dominique explained where Claude can be used and pointed out Sonnet 5.5."
+  },
+  {
+   "name": "Microsoft 365 Copilot",
+   "whatItIs": "Microsoft's work AI assistant.",
+   "howItWasUsed": "Shown as one of the places where Claude models are available."
+  },
+  {
+   "name": "Claude Code extension",
+   "whatItIs": "Anthropic's coding agent, which can be added to VS Code.",
+   "howItWasUsed": "It had been installed on the colleague's VS Code and prompted a different sign-in; Dominique recommended removing it and sticking with GitHub Copilot."
+  },
+  {
+   "name": "ChatGPT, Grok, Meta Muse",
+   "whatItIs": "Other well-known AI assistants from OpenAI, xAI, and Meta.",
+   "howItWasUsed": "Mentioned when explaining what Claude is and in the agentic AI discussion."
+  },
+  {
+   "name": "Dots and Spaces (OpenAI)",
+   "whatItIs": "Newly announced OpenAI products: AI agents that act for you, and a shared AI workspace for teams.",
+   "howItWasUsed": "Shown as examples of where agentic AI is heading."
+  },
+  {
+   "name": "OpenClaw, Hermes agent, Grokbot",
+   "whatItIs": "Other AI agent systems that can run on their own and coordinate tasks.",
+   "howItWasUsed": "Compared to Dots; Dominique described a personal Grokbot setup."
+  },
+  {
+   "name": "Photoshop and Canva",
+   "whatItIs": "Popular image editing and design tools.",
+   "howItWasUsed": "Mentioned as the usual way to make graphics; the AI did the work instead, with Photoshop for touch-ups."
+  },
+  {
+   "name": "WebP, HTML, JPG",
+   "whatItIs": "A small web image format, the language of web pages, and a common photo format.",
+   "howItWasUsed": "The AI built graphics in HTML, exported JPGs, and converted a photo to WebP."
+  }
+ ],
+ "tips": [
+  "Find past office hours in the Teams channel: Shared files, then the Recordings folder.",
+  "Rather than producing a spreadsheet of links, have the AI open each item in VS Code's built-in browser for you.",
+  "Want a change to your app, like dark mode? Just ask the AI for it.",
+  "If Claude suggests filing an IT ticket, ask it what to write in the ticket.",
+  "If a model cannot solve a problem, paste the same simple test into a more capable model.",
+  "Check the bottom-right of VS Code: if it says 'Copilot Free', sign out of your personal GitHub account using the Accounts icon above the gear, restart VS Code, and choose Continue with GHE.com.",
+  "The small blue enterprise account icon above the gear in the bottom-left means you are signed in correctly.",
+  "Ask IT to apply software updates rather than clicking Update without admin rights.",
+  "Pin Sonnet 5.5 in the model picker and try it before using pricier models.",
+  "To copy a design style, give the AI a link to the example and a link to your content.",
+  "Check an AI cutout by placing it over a solid colored background to spot rough edges."
+ ],
+ "examplePrompts": [
+  "Can you make me a dark mode?",
+  "What should I put in the IT ticket?",
+  "I need to make a carousel in the style of this Instagram post: [link]. Make it for this blog post: [link].",
+  "I want to make a social media graphic out of the featured image on this page: [link]. I need to cut out the man on the couch. Can you cut the person out for me and put them on a portrait-oriented (3:4) Instagram template?",
+  "You cut off the person's head behind the torn paper; please put the head in front of the paper."
+ ],
+ "cautions": [
+  "Keep sensitive information, such as health or personal records, only in tools approved for it; a participant kept that work in Excel rather than an online app for this reason.",
+  "Do not create your own GitHub account before VA's enterprise setup; being signed in to a personal account can quietly burn through free credits.",
+  "Remove or ignore extra AI extensions that ask you to sign in differently; use the GitHub Copilot enterprise sign-in.",
+  "On a work computer you likely cannot install updates yourself; ask IT.",
+  "Helping someone build on your own AI allowance uses your tokens; each person should get their own tools installed.",
+  "AI cutouts and style copies are not perfect; review and touch them up before publishing.",
+  "The comment-sorting tool helps people find comments faster, but people still review and respond.",
+  "Free consumer AI apps may be paid for with your data: 'If you're not paying for a product, then you are the product.'",
+  "Desktop AI apps and agent tools discussed were not approved for VA computers at the time."
+ ],
+ "qa": [
+  {
+   "question": "Where do I find previous recordings?",
+   "answer": "In the Teams channel, open the Shared files area and go to the Recordings folder."
+  },
+  {
+   "question": "Should I keep writing Excel macros for my monthly audit, or build something like the app that was just shown?",
+   "answer": "Dominique said it may be possible to download the data and have AI build an app around it instead of macros in Excel, and offered to help once the needed software is installed. The participant noted that sensitive data must stay in approved tools."
+  },
+  {
+   "question": "My IT office is strict. Will they install this software?",
+   "answer": "Everything on the list is on VA's approved technology list (TRM). A simple justification is that you need it for your job."
+  },
+  {
+   "question": "What is Claude?",
+   "answer": "One of the leading AI model families, similar to ChatGPT. The same Claude can be used in different places, like a web app, VS Code, Microsoft 365 Copilot, or a desktop app."
+  },
+  {
+   "question": "Why can I no longer see the model list, and why is it asking me to upgrade?",
+   "answer": "VS Code was signed in to the wrong (personal) GitHub account, shown by 'Copilot Free'. Sign out of it, restart VS Code, and continue with GHE.com."
+  },
+  {
+   "question": "Do I have to redo everything I did on the other account?",
+   "answer": "Not necessarily."
+  },
+  {
+   "question": "Should I click the update notice or ignore it?",
+   "answer": "You can try, but you probably lack admin rights; ask IT to update it for you."
+  },
+  {
+   "question": "What is a token?",
+   "answer": "A chunk of data roughly the size of a word. AI tools count usage in tokens; every action uses some, and bigger models use more."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Comment-sorting skill and web app (built by a team member with Dominique's coaching)",
+   "steps": [
+    "Connected the AI to the social media tool through MCP.",
+    "Wrote a skill that pulls comments in priority order: crisis, help, benefits, health.",
+    "Had the AI open flagged comments in VS Code's built-in browser.",
+    "Built a localhost web app with a database and response tracking.",
+    "Added dark mode by asking, then saved it to a private GitHub repo."
+   ],
+   "outcome": "A working triage app built in about a day by someone new to building websites."
+  },
+  {
+   "what": "Fixing a colleague's 'Copilot Free' sign-in",
+   "steps": [
+    "Spotted 'Copilot Free' near the bell icon in VS Code.",
+    "Opened the Accounts icon above the gear and signed out of the personal GitHub account.",
+    "Closed and reopened VS Code.",
+    "Chose Continue with GHE.com when prompted.",
+    "Opened the model picker to confirm all models were back."
+   ],
+   "outcome": "The colleague's enterprise AI models were available again."
+  },
+  {
+   "what": "Instagram carousel in another post's style",
+   "steps": [
+    "Gave the AI a link to the example carousel and a link to the VA News story.",
+    "The AI studied the example in its browser and matched font, colors, arrow, and gradient.",
+    "It pulled photos from the story, found logos, built slides in HTML, and exported JPGs."
+   ],
+   "outcome": "A matching carousel; the team later removed some text-only slides because the caption covered that information."
+  },
+  {
+   "what": "Cutting people out of photos",
+   "steps": [
+    "Gave the AI a torn-paper stock image and a photo from a blog post.",
+    "Asked it to put the person's head in front of the torn paper.",
+    "In another test, asked it to cut a man out of a photo and place the cutout on a 3:4 Instagram template.",
+    "Checked the cutout over a solid color."
+   ],
+   "outcome": "Clean cutouts that needed only minor touch-ups, work that once required careful hand tracing."
+  }
+ ],
+ "publicLinks": [
+  "https://github.com"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20261001_130413-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

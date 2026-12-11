@@ -1,0 +1,221 @@
+{
+ "slug": "2025-12-15-spreadsheet-to-dashboard",
+ "date": "2025-12-15",
+ "title": "Turning a weekly spreadsheet into a dashboard in minutes",
+ "oneLiner": "Dominique and a colleague use GitHub Copilot in VS Code to turn a hand-built weekly social media report into a working dashboard that runs right on the computer, with no web server and no coding by hand.",
+ "type": "build-session",
+ "durationMin": 32,
+ "topics": [
+  "apps",
+  "data"
+ ],
+ "summary": "A colleague puts together a weekly social media report by copying numbers out of a spreadsheet and typing each one into a design program. The colleague asked Dominique to help build a dashboard instead. Dominique starts with a key idea: a tool built WITH AI is not the same as a tool that has AI INSIDE it. The dashboard will not have ChatGPT or Gemini built in. AI just writes the code, and then the finished tool runs on its own. That is the heart of \"vibe coding\": where you used to wish an app existed, now you can just make it.\n\nFirst they get the data ready. The dates are split into clear \"Start Date\" and \"End Date\" columns, and the spreadsheet is saved as a CSV file, the simple format these small apps like to read. Dominique makes a new project folder, opens it in VS Code, picks the Claude Opus 4.5 model in GitHub Copilot, and types a plain-English request: build a dashboard using only HTML, CSS, and JavaScript, make it work just by opening index.html, read the numbers from the CSV instead of typing them into the code, use VA brand colors, and allow printing to PDF. They paste in screenshots of the old report and of the brand color palette.\n\nWithin minutes the AI builds a working dashboard. Then they fix things one at a time: arrows that didn't line up, dates that showed one day early, and a missing second spreadsheet tab, which needs its own CSV. The finished folder zips down to about 7 KB, and the colleague opens it on their own computer straight from the chat. For a beginner, this shows the whole loop: clean data, clear request, screenshots, check the results, fix one thing at a time.",
+ "chapters": [
+  {
+   "time": "00:04",
+   "title": "Built with AI is not the same as AI inside",
+   "explanation": "The colleague hoped the dashboard could do trend analysis the way an AI chatbot does. Dominique explained that the tools they build are made BY an AI, but they don't have an AI living inside them. Think of a robot that builds a bookshelf: once the bookshelf is done, the robot leaves, and the bookshelf is just a bookshelf. The finished dashboard is plain code that reads your data and draws charts. It won't chat with you or come up with new ideas on its own. Trend analysis might still be possible with regular math, but it could also be a separate tool or a future add-on."
+  },
+  {
+   "time": "01:08",
+   "title": "What \"vibe coding\" really means",
+   "explanation": "Dominique summed up vibe coding like this: in the past you might think, \"I really wish I had an app that did this one thing,\" and that was the end of it. Now you can think, \"I wish I had an app that does this,\" and immediately follow it with, \"There can be. I just need to make it real quick.\" You describe what you want in normal words, and the AI writes the code. You don't need to be a programmer. Dominique noted having studied some coding in school but said none of it was needed for this."
+  },
+  {
+   "time": "02:04",
+   "title": "Getting the data ready: real dates and a CSV file",
+   "explanation": "Before building anything, the data needs to be tidy. The spreadsheet had date ranges typed as text, so they changed them into two clear columns, \"Start Date\" and \"End Date\". Dominique then explained that these small apps work best with a CSV (comma-separated values) file. A CSV is a plain text version of a spreadsheet where each value is separated by a comma. The idea is simple: \"I give them data, and then they work.\" The colleague kept the usual spreadsheet and used \"Save a copy\" to make a CSV version."
+  },
+  {
+   "time": "04:19",
+   "title": "One folder per project, opened in VS Code",
+   "explanation": "Dominique keeps a main folder called \"VS Code apps\" with one subfolder for each app. A new subfolder was made for this dashboard, and then opened in VS Code with File > Open Folder. That folder becomes the \"workspace,\" the place where the AI saves all the files it creates. Dominique also showed an older project with a settings file thousands of lines long, none of it written by hand. Dominique admitted to usually clicking \"always allow\" when the AI asks permission to do things, and said that's probably too lenient."
+  },
+  {
+   "time": "07:03",
+   "title": "Choosing which AI model to use",
+   "explanation": "At the bottom of the Copilot chat box in VS Code there is a menu where you pick which AI \"brain\" (model) does the work. Dominique had been getting great results with Claude Opus 4.5 and called it the best one available at the time. Gemini 3 Pro was also in the list, but it hadn't worked when Dominique tried it. Dominique noticed a big jump in quality lately. Earlier, changing one small thing could break the whole app. Now almost every change worked on the first try."
+  },
+  {
+   "time": "08:53",
+   "title": "Let the AI walk you through setup, then describe the app",
+   "explanation": "Instead of hunting through menus, Dominique simply asked the AI how to set up a new workspace. When it asked what the app should do, Dominique said, in effect, \"Not yet, just tell me how to set it up.\" It gave step-by-step instructions. Then came the main request, typed in plain English: build a dashboard that runs on my computer, no web server, HTML, CSS, and JavaScript only. Use my CSV file for the data, but don't hard-code the numbers. Just read them from the file each time so new data can be loaded later."
+  },
+  {
+   "time": "14:30",
+   "title": "Feeding the AI screenshots: the old report and brand colors",
+   "explanation": "Dominique pasted a screenshot of the colleague's old report straight into the chat with Ctrl+V. The colleague was surprised the AI could understand a picture. Dominique said screenshots make it \"so much easier.\" The colleague asked for VA colors, found a screenshot of the brand color palette, and that was pasted in too. Dominique also asked for a well-formatted print-to-PDF option for emailing the report to a boss, and repeated the key rule: it must work just by opening index.html on a local computer."
+  },
+  {
+   "time": "18:31",
+   "title": "The first version appears",
+   "explanation": "The AI read everything and posted its plan: a dashboard that loads the CSV using a built-in browser feature, uses the brand colors from the screenshot, follows the old layout, and can print. It took a little while to \"think,\" and Dominique noted it sometimes gets hung up. Then the files started appearing all at once. They opened index.html, picked the CSV file, and the full dashboard showed up. The colleague's reaction: \"Oh my gosh, this is so amazing.\" The print-to-PDF version was \"a little iffy,\" so that went on the list of things to improve."
+  },
+  {
+   "time": "22:02",
+   "title": "Fixing problems one at a time",
+   "explanation": "Dominique's rule: fix one thing at a time. First, the arrows didn't line up, so Dominique took a screenshot of the problem and asked for a fix. The AI explained it had used a text arrow character, which fonts draw unevenly, and replaced it with a shape drawn in code. Next, checking the numbers showed only the first spreadsheet tab had come through, because a CSV saves just one tab. Last, the report dates were one day early. Dominique told the AI what the dates SHOULD be and asked it to find out why. It traced the problem to how JavaScript handles time zones and fixed it."
+  },
+  {
+   "time": "27:10",
+   "title": "Zipping it up and sharing a tool that lives only on your computer",
+   "explanation": "Because the dashboard is just HTML, CSS, and JavaScript files, Dominique zipped the folder. It was only 7 kilobytes. Dominique dropped it in the chat, and the colleague opened it on their own computer, even straight from inside the zip file, and loaded the CSV. The colleague noticed the hover tooltips made it even better than the printed version. The plan: keep the CSV files on your own computer, open them in the dashboard each week, and screenshot the result into the report. That removes hours of retyping and the typos that come with it."
+  }
+ ],
+ "keyTakeaways": [
+  "A tool you build with AI doesn't contain AI. Once it's built, it's regular code that runs on its own.",
+  "Clean your data first: clear column names (like \"Start Date\" and \"End Date\") and real date formats make everything easier.",
+  "Save spreadsheet data as a CSV file for these small apps. A CSV holds only one tab, so each tab needs its own CSV.",
+  "Give each app its own folder and open that folder in VS Code (File > Open Folder) before you start.",
+  "Say your limits up front, for example: \"no web server, HTML/CSS/JS only, it must work just by opening index.html.\"",
+  "Ask the AI to read data from a file instead of hard-coding the numbers, so you can reuse the tool every week with new data.",
+  "Paste screenshots (Ctrl+V) to show the look you want, the brand colors, or exactly where something is broken.",
+  "Fix one problem per message, and always check the numbers against your original spreadsheet.",
+  "A plain HTML/CSS/JS tool can be zipped and emailed. The other person just opens index.html. No install, no internet hosting."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free program from Microsoft for creating and editing code files.",
+   "howItWasUsed": "Dominique opened a new project folder in VS Code and used its built-in AI chat to build the whole dashboard."
+  },
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "An AI assistant that lives inside VS Code and can write and change code when you ask in plain English.",
+   "howItWasUsed": "Dominique used it in Agent mode to create the dashboard files, fix the arrows, and fix the date bug."
+  },
+  {
+   "name": "Claude Opus 4.5",
+   "whatItIs": "An AI model made by Anthropic, one of the \"brains\" you can choose inside GitHub Copilot.",
+   "howItWasUsed": "It was the model Dominique picked, calling it the best performer at the time."
+  },
+  {
+   "name": "Gemini 3 Pro",
+   "whatItIs": "An AI model made by Google, also selectable in GitHub Copilot.",
+   "howItWasUsed": "Mentioned as having a good reputation, but it hadn't worked when Dominique tried it."
+  },
+  {
+   "name": "Microsoft Excel",
+   "whatItIs": "Microsoft's spreadsheet program.",
+   "howItWasUsed": "The colleague keeps the report data in Excel and used \"Save a copy\" to export a CSV for the dashboard."
+  },
+  {
+   "name": "Adobe InDesign",
+   "whatItIs": "A page-layout program used to design printed reports and flyers.",
+   "howItWasUsed": "The old way: the colleague typed every number from the spreadsheet into an InDesign layout by hand."
+  },
+  {
+   "name": "Microsoft Teams chat",
+   "whatItIs": "Microsoft's chat and meeting app.",
+   "howItWasUsed": "Used to pass the CSV file, the brand color screenshot, and the finished zipped dashboard back and forth."
+  },
+  {
+   "name": "GitHub",
+   "whatItIs": "A website for storing code and publishing simple web pages.",
+   "howItWasUsed": "Dominique mentioned that the AI usually pushes projects to GitHub, but this one was deliberately kept only on the computer."
+  }
+ ],
+ "tips": [
+  "Make one folder for all your AI-built apps, and inside it a separate subfolder for each new app.",
+  "If you don't know how to do something in VS Code, ask the AI chat to walk you through it step by step.",
+  "Paste screenshots straight into the Copilot chat with Ctrl+V. They help the AI understand layout, colors, and bugs.",
+  "Tell the AI the correct answer when something is wrong (\"this should be December 3 to December 9\") and ask it to find out why.",
+  "Keep your master data in your normal spreadsheet. Each week, save a CSV copy and load it into the dashboard.",
+  "Screenshot the finished dashboard and paste it into your report instead of retyping every number.",
+  "Don't tell the AI things it doesn't need. Dominique deleted a request about zipping because a plain HTML app is zippable anyway.",
+  "If a downloaded file seems to vanish, check your browser's download list or clear it and download again."
+ ],
+ "examplePrompts": [
+  "Hey, I want to build an entirely new app. Tell me what to do.",
+  "I don't want to explain the app to you right now. I just want you to tell me how to set up a new workspace.",
+  "I want to create a dashboard that will run on my computer. I don't have a web server. This has to be HTML, CSS, and JS only. I am going to give you a CSV file that you can use for data. I don't want you to hard-code the data into the dashboard. I just want you to use the data to populate the data points in the dashboard.",
+  "I am attaching a screenshot of my previous dashboard.",
+  "Reminder: this needs to work on my local computer without a web server. I just want to be able to open the index.html file and have a functioning dashboard.",
+  "I want to make sure that you use VA colors for the color scheme. I also attached a screenshot showing the brand colors for the report.",
+  "I would like the ability to print this dashboard to a well-formatted PDF for emailing to my boss.",
+  "I've noticed that the arrows on this dashboard don't line up perfectly. The line that connects to the triangle is a bit off center. Can you fix that? I put a screenshot of the arrow situation.",
+  "I noticed that the report date appears to be one day off. This is actually supposed to be December 3rd to December 9th. Please figure out why it's messed up and fix it."
+ ],
+ "cautions": [
+  "Dominique admitted to usually clicking \"always allow\" when the AI agent asks permission, and said that's probably too much access. Beginners should read what the agent wants to do before approving.",
+  "AI-built tools can look right but still be wrong. Here the dates were off by one day and part of the data was missing, so always check results against the source.",
+  "Saving a spreadsheet as CSV only saves the tab you're on. Other tabs (like cumulative totals) must be saved as separate CSV files.",
+  "Don't expect an AI-built tool to have AI abilities. Things like trend analysis must be built in as regular calculations or done in a separate tool.",
+  "The first version isn't perfect. The print-to-PDF layout was rough and needed more work.",
+  "The AI can be slow or seem stuck sometimes, especially when you give it a lot at once."
+ ],
+ "qa": [
+  {
+   "question": "Could the dashboard do trend analysis, like the AI chatbot I've been using?",
+   "answer": "Maybe, but the dashboard won't have AI built in. It's built with AI, not powered by AI. Trend analysis could be a future addition or a separate tool."
+  },
+  {
+   "question": "Do I need to change how the dates are set up in my spreadsheet?",
+   "answer": "Yes. Split the date range into a \"Start Date\" column and an \"End Date\" column, ideally formatted as real dates, then save the file as a CSV."
+  },
+  {
+   "question": "Can we tell it to use VA colors?",
+   "answer": "Yes. Find the brand colors (the colleague used a screenshot of the color palette), paste that into the chat, and ask the AI to use them for the color scheme."
+  },
+  {
+   "question": "Wait, it can read a screenshot too?",
+   "answer": "Yes. You can paste images straight into the chat and the AI understands what's in them. Dominique said it makes things much easier."
+  },
+  {
+   "question": "Where do I update things so the cumulative numbers show up correctly?",
+   "answer": "The cumulative data was on a second spreadsheet tab, so it needs its own CSV. The next step is to split the data into two CSV files and let the dashboard load each one, ideally by drag and drop."
+  },
+  {
+   "question": "Can other people run it on their computers?",
+   "answer": "Yes. Since it's only HTML, CSS, and JavaScript, you can zip the folder (about 7 KB) and email it. They open index.html and load their CSV. It even ran straight from inside the zip file."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Building a local, offline dashboard from a CSV file",
+   "steps": [
+    "Clean up the spreadsheet: split dates into Start Date and End Date columns.",
+    "Save the spreadsheet as a CSV file.",
+    "Create a new project folder and open it in VS Code with File > Open Folder.",
+    "In the Copilot chat, choose Agent mode and the Claude Opus 4.5 model.",
+    "Attach the CSV file and describe the dashboard: no web server, HTML/CSS/JS only, read data from the CSV, don't hard-code it.",
+    "Paste a screenshot of the old report and a screenshot of the brand color palette.",
+    "Ask for a well-formatted print-to-PDF option.",
+    "Wait for the AI to create the files, then open index.html and pick the CSV."
+   ],
+   "outcome": "A working, interactive dashboard with brand colors and hover tooltips appeared within a few minutes, on the first try."
+  },
+  {
+   "what": "Fixing misaligned arrows with a screenshot",
+   "steps": [
+    "Take a screenshot of the misaligned arrows.",
+    "Paste it into the chat and describe the problem.",
+    "Let the AI make the change, then refresh the page and reload the CSV."
+   ],
+   "outcome": "The AI explained it had used a text arrow character that fonts draw unevenly, and replaced it with a shape drawn in code so the arrow is centered."
+  },
+  {
+   "what": "Fixing dates that showed one day early",
+   "steps": [
+    "Notice the report date range is one day off.",
+    "Tell the AI the correct dates and ask it to figure out why.",
+    "Read the AI's explanation (a JavaScript time zone issue) and let it apply the fix."
+   ],
+   "outcome": "The AI found and fixed the date problem."
+  },
+  {
+   "what": "Sharing the dashboard as a zip file",
+   "steps": [
+    "Right-click the project folder and compress it to a zip file.",
+    "Drop the zip file into the chat.",
+    "The colleague downloads it, opens index.html, and selects the CSV."
+   ],
+   "outcome": "The 7 KB dashboard ran on the colleague's own computer with no installation and no internet hosting."
+  }
+ ],
+ "publicLinks": [],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FVibeCoding%2FShared%20Documents%2FGeneral%2FRecordings",
+  "inFolder": true
+ }
+}

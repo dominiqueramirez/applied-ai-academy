@@ -1,0 +1,159 @@
+{
+  "slug": "m365-copilot-second-brain",
+  "order": 9,
+  "module": "Tools & setup",
+  "level": "Next steps",
+  "title": "Microsoft 365 Copilot and your AI \"second brain\"",
+  "subtitle": "Let AI remember what you did all year, and keep it organized.",
+  "minutes": 12,
+  "icon": "Brain",
+  "summary": "Microsoft 365 Copilot can already see your work email, chats, meetings, and files. This lesson shows how to use it to rebuild a month of accomplishments with sources, how a \"second brain\" of linked notes keeps that knowledge searchable, and how two AIs can check each other or even work together, with you reviewing everything.",
+  "youWillLearn": [
+    "What Microsoft 365 Copilot can see, and where to find it",
+    "How to gather a month of accomplishments, with sources, for a performance review",
+    "What a \"second brain\" is and how its folders are set up",
+    "How two AIs can check each other, and how one AI can drive another",
+    "What to check before you let AI mine your email"
+  ],
+  "sections": [
+    {
+      "id": "what-it-sees",
+      "heading": "The AI that already knows your work",
+      "body": "**{{m365-copilot|Microsoft 365 Copilot}}** is the AI built into Outlook, Teams, Word, and the other Office apps. Unlike most chatbots, it can search *your* work information: email, Teams chats, meetings and calendar, and files in OneDrive and SharePoint. It's tied to your Office account, so nothing extra has to be connected.\n\nOn a VA computer, press the Windows key and type `Copilot`. There's also a web version at [m365.cloud.microsoft/chat](https://m365.cloud.microsoft/chat). As of late 2026, the web version was where extra model choices like Claude appeared, and some staff had to request a license to get the full AI features.\n\n(Don't confuse it with GitHub Copilot in VS Code. [Here's who's who.](/learn/which-ai-tool))",
+      "callout": {
+        "type": "dominique",
+        "title": "Dominique's tip: record your meetings",
+        "body": "Recorded meetings come with {{transcript|transcripts}}, and transcripts give the AI something to search later. That's very handy when you're hunting for accomplishments at review time."
+      }
+    },
+    {
+      "id": "your-year",
+      "heading": "Rebuild your year, one month at a time",
+      "body": "Every review season, Dominique hits the same wall: you know you did a lot, but you can't remember it all. Yet almost everything you do at work is already recorded somewhere, and Microsoft 365 Copilot can dig it up. Dominique called this a great first use case for everyone. A few rules make it work:\n\n- **One month at a time.** A whole year overwhelms the AI. A colleague who tried a full year said it \"went off the deep end.\"\n- **Define what counts.** An item is yours if you owned it, led part of it, produced a deliverable, or clearly moved it forward. Not just attended or got copied.\n- **Demand evidence.** Ask for a link or pointer (email subject, file name, message date) for every item, so you can click back to the original.\n- **Forbid guessing.** Tell it not to invent numbers or outcomes, and to write \"impact not documented\" instead.\n- **Ask for Markdown.** {{markdown|Markdown}} is plain text with simple formatting that you can save, search, and feed to an AI later."
+    },
+    {
+      "id": "evidence-prompt",
+      "heading": "A beginner-safe monthly evidence prompt",
+      "body": "Dominique shared a long, strict prompt in the meeting chat. Here's a shorter, paraphrased version you can paste into Microsoft 365 Copilot. Change the month and dates each time.\n\n> You are helping me build a performance-review evidence file. Search my Microsoft 365 data for [MONTH YEAR], from [START DATE] through [END DATE]. Search all of these, not just one: Outlook email I sent or was a key contributor on, Teams chats and meeting chats, my calendar, meeting transcripts, and OneDrive or SharePoint files I created or edited. Find my major initiatives and my successes. Count something as mine only if I owned it, led part of it, produced a deliverable, or clearly moved it forward. For each item, give: what it was in one sentence, my role, the result or impact, the dates, and evidence (a link, or the email subject, file name, or message date). Do not invent numbers or outcomes; if impact isn't documented, write \"impact not documented.\" Tell me which sources you searched and where you found nothing. Leave out sensitive personal information. Format it as Markdown with these headings: Major initiatives, Successes, Summary (3 to 5 bullets), and Gaps to verify.\n\nIf you get only a thin summary, ask for a deeper dive on one topic. If it skips part of what you asked for, don't start over. Use a follow-up like Dominique's:\n\n> You left out [the missing part]. Do not search again. Using only the evidence you already found in this conversation, give me just the missing part, and keep every citation and evidence link.\n\nThen **review everything.** The AI takes some liberty deciding what counts as an accomplishment. Keep what's true and important, and delete the rest.",
+      "callout": {
+        "type": "tip",
+        "title": "Go deeper: Researcher, Analyst, and Think Deeper",
+        "body": "Microsoft 365 Copilot has **Researcher** and **Analyst** agents that many people hadn't found yet. Search *All Apps* for them and bookmark them; Researcher does deeper digging. If you see a mode set to *Auto*, try **Think Deeper** when accuracy matters more than speed. In the web version, you can open several tabs and run different searches at once."
+      }
+    },
+    {
+      "id": "second-brain",
+      "heading": "What's a \"second brain\"?",
+      "animation": "second-brain",
+      "body": "Saving monthly summaries is a great start. Dominique took it further with a **{{second-brain|second brain}}**: a folder of small, linked notes on your own computer that an AI builds and searches for you.\n\nThe idea comes from a well-known AI researcher's \"LLM Wiki\" pattern. The key move is keeping two kinds of material separate:\n\n- **Raw sources:** the original evidence, like your monthly Copilot summaries or meeting transcripts. The AI reads them but never changes them.\n- **AI-maintained notes:** short Markdown pages the AI writes from those sources, one per person, project, process, decision, meeting, or accomplishment. Each note links to related notes and lists its source and dates.\n\nYou don't have to design the structure. Give the AI setup instructions and it creates the index and categories. Then you just ask questions. Dominique asked one, `Can you tell me about any weekly reports I need to do?`, and the AI hopped through linked notes to find the recurring reports, who normally runs them, and what happens if no one covers them."
+    },
+    {
+      "id": "build-and-view",
+      "heading": "Building and viewing your second brain",
+      "body": "A second brain needs an AI that can create and read files on your computer, like GitHub Copilot in VS Code or a desktop AI app. A web-only chatbot won't work. Dominique's folder layout:\n\n- **Second Brain:** the main folder.\n- **Intake:** where new raw files land.\n- **Ingested** (inside Intake): where files move after the AI processes them.\n- **Vault:** the finished, linked notes.\n\nTo browse the notes, Dominique uses **{{obsidian|Obsidian}}**, a free note app that shows notes as a connected map, like a mind map. It's optional, since the notes are plain text files. Obsidian is on VA's approved list, but you still need to request it through IT.\n\nKeep your second brain on your own computer and backed up. Don't post it online, and if you ever put it on GitHub, use a private repository."
+    },
+    {
+      "id": "two-ais",
+      "heading": "Two AIs checking each other (plus you)",
+      "body": "A team member shared a smart routine: run the same request through two different AIs, such as Claude and Microsoft 365 Copilot. Have each review the other's answer until they agree. Then do a final human review. Each AI catches things the other misses.\n\nA handy prompt for the cross-check: `Verify whether this other AI's answer is accurate, and if it is, improve it.`\n\nKnow the blind spots too. In the group's experience, neither AI could read encrypted emails, attachments inside emails, or screenshots inside emails, and they only went back so far in chat history. The fix: drag the attachment or screenshot straight into the chat."
+    },
+    {
+      "id": "one-ai-drives-another",
+      "heading": "One AI driving another",
+      "image": {
+        "src": "/media/images/claude-conductor.jpg",
+        "alt": "Illustration of a conductor with the Claude logo for a head, leading an orchestra while pointing a baton at a giant Chrome browser window. A caption reads: Claude conducts. Chrome performs.",
+        "caption": "One AI can direct other tools, like a conductor leading an orchestra."
+      },
+      "body": "Each AI has different strengths. Microsoft 365 Copilot can *see* your mailbox. GitHub Copilot in VS Code can *act* in a web browser: click, type, and open pages. Together, you get search plus action.\n\nA colleague had tens of thousands of emails to sort by topic. Dominique first had them simply ask Microsoft 365 Copilot: `Are you able to put emails in a folder?` It said no; it could find and summarize, but not move mail. So they:\n\n1. Made a new project folder and opened it in VS Code.\n2. Opened Microsoft 365 Copilot in VS Code's built-in browser (`View > Browser`).\n3. Asked Copilot for links to one week of emails on a topic.\n4. Told the AI in VS Code to open each email in its own tab, ready to file.\n\nDominique also showed a simpler path: let the AI work straight through Outlook on the web using **categories** (colored labels) instead of folders. Create your categories plus a *catch-all*, let the AI label emails, then ask it to suggest new categories from the catch-all."
+    },
+    {
+      "id": "safety",
+      "heading": "Check before you mine",
+      "body": "Mining your own work history is powerful, so be thoughtful:\n\n- **Check for sensitive information first.** If your email or chats include {{pii|PII}} or {{phi|PHI}}, find out whether this is allowed before you try it, and never move that data into VS Code. The colleague in the inbox story confirmed their email had none before starting.\n- **Start small.** Test one week before letting an AI act on thousands of items.\n- **Review what the AI claims.** It can mislabel accomplishments or miss things.\n- **Remember records rules.** AI chats used for work can be {{federal-record|federal records}}. Follow your agency's policies.\n- **Respect comfort levels.** People feel differently about AI reading their information, and that's OK.",
+      "callout": {
+        "type": "warning",
+        "title": "You're the human in the loop",
+        "body": "The AI drafts; you decide. Never paste an AI-built accomplishment list into a performance review without checking each item against its source."
+      }
+    }
+  ],
+  "tryIt": [
+    {
+      "title": "Rebuild last month",
+      "body": "Open Microsoft 365 Copilot, paste the monthly evidence prompt from this lesson, and fill in last month's dates. When the answer comes back, click three evidence links. Did they open the right emails or files? Note anything it got wrong."
+    },
+    {
+      "title": "Ask what it can and can't do",
+      "body": "In Microsoft 365 Copilot, ask `What model are you?` and then `Are you able to put emails in a folder?` Asking an AI what it can do before planning a project saves a lot of time."
+    },
+    {
+      "title": "Start a mini second brain",
+      "body": "Create a `Second Brain` folder containing `Intake` (with `Ingested` inside it) and `Vault`. Save last month's Markdown summary into Intake as a `.md` file. If you have VS Code with Copilot, open the Second Brain folder and ask: `Turn the file in Intake into linked notes in Vault, one note per project, and list the source for each.` Leave out any Veteran personal or health information."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What can Microsoft 365 Copilot search that most chatbots can't?",
+      "a": "Your own work information: email, Teams chats, meetings and calendar, and OneDrive and SharePoint files."
+    },
+    {
+      "q": "Why ask for one month at a time?",
+      "a": "Big one-shot requests overwhelm the AI and give worse results. A month (or a week) at a time keeps it focused and thorough."
+    },
+    {
+      "q": "In a second brain, what's the difference between raw sources and notes?",
+      "a": "Raw sources are the original evidence, which the AI never changes. Notes are short, linked Markdown pages the AI writes from them, each citing where it came from."
+    },
+    {
+      "q": "Microsoft 365 Copilot can't move emails. How did Dominique get around that?",
+      "a": "GitHub Copilot in VS Code drove a browser: it used Copilot's search results, then opened, filed, or labeled emails in Outlook on the web."
+    },
+    {
+      "q": "What should you check before mining your email with AI?",
+      "a": "Whether it contains sensitive information like PII or PHI, and whether this use is allowed. Then start small and review everything the AI produces."
+    }
+  ],
+  "keyTerms": [
+    "m365-copilot",
+    "second-brain",
+    "markdown",
+    "obsidian",
+    "transcript",
+    "browser-automation",
+    "human-in-the-loop",
+    "federal-record",
+    "pii",
+    "phi",
+    "github-copilot"
+  ],
+  "relatedSessions": [
+    "2026-09-10-building-a-second-brain",
+    "2026-09-17-mining-your-year-with-m365-copilot",
+    "2026-09-24-classification-ai-and-form-filling",
+    "2026-10-15-research-assistant-and-vs-code-tour",
+    "2026-10-27-one-ai-driving-another"
+  ],
+  "links": [
+    {
+      "label": "Microsoft 365 Copilot Chat (web)",
+      "url": "https://m365.cloud.microsoft/chat",
+      "note": "Sign in with your work account."
+    },
+    {
+      "label": "Obsidian",
+      "url": "https://obsidian.md",
+      "note": "Optional note viewer. At VA, request it through IT."
+    },
+    {
+      "label": "Prompt library",
+      "url": "/prompts",
+      "note": "More prompts from the community."
+    },
+    {
+      "label": "Which AI is which?",
+      "url": "/learn/which-ai-tool",
+      "note": "Sort out the two Copilots and other tools."
+    }
+  ]
+}

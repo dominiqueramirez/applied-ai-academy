@@ -1,0 +1,300 @@
+{
+ "slug": "2026-05-14-github-copilot-on-your-va-computer",
+ "date": "2026-05-14",
+ "title": "Getting an AI assistant on your VA computer: GitHub Copilot in VS Code",
+ "oneLiner": "Dominique walks through why and how to get GitHub Copilot running inside VS Code on a VA computer, then shows the AI organizing files, collecting web data on its own, and building a video.",
+ "type": "office-hours",
+ "durationMin": 52,
+ "topics": [
+  "setup",
+  "tools"
+ ],
+ "summary": "This session walked through getting an AI assistant installed on a VA computer using GitHub Copilot inside VS Code, and why that matters. Many VA staff can use a web-based government version of Claude, but it is limited: it cannot search the web, it connects to very few other tools, and you have to upload any file you want it to work on. With GitHub Copilot installed, the AI can work directly with the files on your computer. Dominique's first test was pointing it at a messy Downloads folder and asking it to clean up; it created a sensible set of folders and sorted every file.\n\nDominique then gave a tour of VS Code (the program), the Copilot chat panel (where you talk to the AI), and the model menu (where you pick Claude Sonnet, Claude Opus, GPT models, and others). Using a training website Dominique built with this same setup, the group went through the steps: make a GitHub account with your VA email, join VA's GitHub organization, request Copilot access (usually approved in minutes), install VS Code, and sign in using the enterprise option. Dominique also explained why four approved programs (VS Code, Git, Node.js, and Python) are needed.\n\nThe biggest message: you do not need to be a coder. Dominique writes social media content for a living, not code. To show what is possible, Dominique ran a saved workflow that used Playwright to open a browser by itself, collect a week of Instagram numbers from a public account, and write a report. The session ended with a short video built from a web page using Hyperframes, plus practical habits: start each project in its own folder, use test accounts instead of official logins, and only use the pricier model when needed.",
+ "chapters": [
+  {
+   "time": "00:07",
+   "title": "Welcome: why these sessions exist",
+   "explanation": "Dominique opened by explaining that nobody assigned these sessions. Dominique works on VA's digital media team, loves AI, and wanted a place where people could learn about it and talk about it together. A few people could not see the meeting chat. Dominique explained that chat inside a Teams team only works for members of that team, so the fix was to add them; after being added, you may need to leave and rejoin the meeting for chat to show up. Dominique then posted a link to a training website made for this session, so people could follow along live or go through the steps on their own later."
+  },
+  {
+   "time": "01:53",
+   "title": "Why put AI on your own computer?",
+   "explanation": "Many VA staff can use a web-based government version of Claude. Dominique pointed out its limits: it cannot search the web, it only connects to Microsoft 365, and because it lives on a website, you must upload any file you want it to work on. GitHub Copilot is different. It is installed on your computer, so the AI can work with files right where they are. Dominique's first experiment was pointing it at a messy Downloads folder and saying, in effect, 'clean up that mess.' It looked at every file and built folders for logos and seals, brand guidelines, templates, social media content, reports and metrics, and more. As Dominique put it, this is not just a chatbot; it is something that actually does work for you on your computer."
+  },
+  {
+   "time": "05:58",
+   "title": "What about sensitive information?",
+   "explanation": "A participant whose work involves private personal information and attorney-client confidentiality asked how a tool like this affects those rules. Dominique was honest: 'I don't know the answer.' The web-based government Claude clearly says it can be used with sensitive data, but the installed GitHub Copilot does not show any similar notice. Dominique's own work is all meant for the public, so the issue does not come up, but anyone who handles sensitive information should check with their own office before using it. Another participant added a good rule of thumb: assume that anything you upload to an AI tool could potentially become public."
+  },
+  {
+   "time": "07:33",
+   "title": "A quick tour of VS Code",
+   "explanation": "Dominique showed the screen and named each part. The whole program is VS Code (short for Visual Studio Code). The chat panel on the side is GitHub Copilot; that is where you type to the AI. The big middle area is where the work shows up. Here it was the main page file (index.html) of the training website, which Copilot built and published to Dominique's GitHub account as a GitHub Pages site, which is why its web address ends in github.io. At the bottom is the terminal, a place where you can type commands to the computer. Dominique's take: 'I have no idea what it does, and I don't have to.' The AI uses it for you."
+  },
+  {
+   "time": "09:42",
+   "title": "Choosing an AI model and watching your allowance",
+   "explanation": "Copilot lets you choose which AI 'brain,' called a model, you are talking to. Dominique showed the menu: Claude Sonnet, Claude Opus, Claude Haiku, and several GPT models, including a Codex model built for coding. Hovering over the Copilot icon shows how much of your monthly allowance you have used. The key point: Opus is the most capable, but each request costs about three times as much of your allowance as Sonnet. Dominique's habit is to use Opus for the first build of something complicated, then switch to Sonnet for tweaks. In Dominique's words: 'If you don't need it, don't use Opus.' The very newest Opus was not available yet in Copilot; the menu said to contact your admin."
+  },
+  {
+   "time": "11:48",
+   "title": "Steps 1 and 2: join VA's GitHub and request Copilot",
+   "explanation": "Dominique built the training website because setup involves visiting a lot of different pages, and it is easy to get lost. First, create a free account on github.com using your VA email address. Next, join VA's organization inside GitHub's enterprise version, called GitHub Enterprise Cloud, which VA had recently moved to. Then fill out the request form for GitHub Copilot access, confirming that you have read the instructions. Dominique expected a long wait, but access came through within minutes. Remember that Copilot is the AI part; it is what gives you the model menu with Sonnet, Opus, and the GPT models."
+  },
+  {
+   "time": "14:15",
+   "title": "You do not have to be a coder",
+   "explanation": "A participant asked whether non-coders can use GitHub. Dominique's answer was a clear yes: 'I am not a coder.' Dominique built the training website without writing a line of code, just by asking the AI to build it. Dominique described GitHub in plain terms: it is a place where code from your computer gets sent so there is one up-to-date copy, called a repository, or repo. When you make changes, the changes get sent there too. 'That's the extent of my knowledge,' Dominique said, and that was enough. Dominique writes social media content for a living, not software, and wanted non-coders to know they are not left out."
+  },
+  {
+   "time": "15:50",
+   "title": "What Dominique uses Claude for, and installing VS Code",
+   "explanation": "Asked what Claude is used for, Dominique said: almost everything. Claude does not create images, so for that Dominique switches to ChatGPT or Gemini. The Claude desktop app is not allowed at VA, which is why VS Code plus Copilot is the route. To use Copilot you need an IDE (integrated development environment), which is a workspace program for building things; Dominique recommends VS Code. The important trick: when VS Code asks you to sign in, do not click the big 'Continue with GitHub' button. That only connects your personal GitHub without VA's Copilot access. Instead, choose the smaller option at the bottom for the enterprise sign-in. Dominique made this exact mistake at first."
+  },
+  {
+   "time": "18:33",
+   "title": "The four approved programs and why you need each",
+   "explanation": "Every program on the list is approved in VA's Technical Reference Model (TRM), the official list of approved software. When you submit an IT ticket, you can link each program's approval page, or even send Dominique's guide. VS Code is required because Copilot lives inside it. Git is the change-tracking tool behind GitHub, but you never have to put anything on GitHub; you can simply chat with the AI. Node.js runs many VS Code extensions (add-ons), such as Playwright for controlling a browser and Marp for making slides from simple text files. Python unlocks even more, including the browser tool and a video tool Dominique uses. Once these are installed, you can keep adding new abilities over time."
+  },
+  {
+   "time": "24:14",
+   "title": "What is MCP? And mining your own work history",
+   "explanation": "MCP stands for Model Context Protocol. Dominique called it 'the word of the day' in AI. It is one way for AI tools to talk to other tools, for example connecting your calendar, Notion, or Trello to Claude so the AI can see what it is allowed to do in that system and then do it for you. Dominique also revealed how the training website's content was gathered: Microsoft 365 Copilot Chat was asked to search Dominique's own emails, Teams messages, and SharePoint files from the setup process and pull out the steps and links. A participant shared a shortcut: just say 'enterprise data' instead of listing emails, chats, and files one by one."
+  },
+  {
+   "time": "27:08",
+   "title": "Communities to join and the 'Free plan' warning sign",
+   "explanation": "The guide links to VA Teams communities about GitHub Copilot, VA's enterprise GitHub, and AI in general. Dominique said finding these was half the battle, because you often do not know a tool exists until someone exposes you to it. Some links the AI collected turned out to be wrong, which is a good reminder to check links an AI gathers for you. One troubleshooting tip was spot on: if Copilot says you are on the Free plan, you signed in the wrong way. Sign out and sign back in using the enterprise option. If you are stuck, ask in the community channels, where experienced people help newcomers."
+  },
+  {
+   "time": "31:52",
+   "title": "Do you need admin rights? Watching AI drive a browser",
+   "explanation": "A participant asked whether installing Python and VS Code requires administrator rights. Dominique has found VA IT fairly open to requests for approved software and pointed back to the approved list. Then Dominique demonstrated Playwright, a tool that lets the AI control a web browser. Dominique typed a slash command for a saved workflow called instagram-metrics, answered the AI's questions (which account, and one week of posts), and took hands off the keyboard. The AI opened its own separate browser, found the follower count, scrolled back through a week of posts, opened each one in new tabs, and collected the views, likes, comments, and shares."
+  },
+  {
+   "time": "36:46",
+   "title": "Allowance limits, test accounts, and the finished report",
+   "explanation": "A participant asked what happens at 100% of the monthly allowance. Dominique had never hit it; it resets each month, and while going over might be permitted, Dominique worried it could cost money and uses it sparingly. Another participant said you may be made to wait, so ask the AI to summarize your chat and continue somewhere else. Asked how the AI logged in to Instagram, Dominique explained using a separate test account, never an official one. Dominique suggested other uses, like checking a list of pages saved in a spreadsheet file for that day's posts, or entering posts into a social media scheduling tool. The finished report totaled everything, listed top posts, and saved the results to files."
+  },
+  {
+   "time": "44:33",
+   "title": "New folders, local servers, and a video made from a web page",
+   "explanation": "Dominique's habit for each new project: create a new folder named for its purpose, then use File > Open Folder in VS Code. That starts a fresh, uncluttered conversation. Next, Dominique asked the AI to load a motion graphic 'in a localhost,' meaning run a small web server on your own computer to show the page. Dominique admitted not knowing how to start a server, 'but the AI does.' The video was built with Hyperframes, which turns web pages (HTML) into MP4 videos. Every piece was editable: text size, position, timing, or just ask the AI to make it longer. Dominique closed by explaining the team's new name, Applied AI: showing things you can actually use at work, not AI just because it is cool."
+  }
+ ],
+ "keyTakeaways": [
+  "An AI installed on your computer (GitHub Copilot inside VS Code) can work directly with your files; web-based AI tools need you to upload files first.",
+  "The setup path is: create a GitHub account with your VA email, join VA's enterprise GitHub organization, request Copilot access (often approved within minutes), install VS Code, then sign in with the enterprise option.",
+  "If Copilot says you are on the Free plan, you signed in the wrong way; sign out and sign back in using the enterprise sign-in option.",
+  "The software you need (VS Code, Git, Node.js, Python) is on VA's approved software list (TRM); link those approvals in your IT ticket.",
+  "You do not need to know how to code or what the terminal does; describe what you want in plain English and the AI does the technical parts.",
+  "Use Claude Sonnet for most work and save Claude Opus, which costs about three times as much of your monthly allowance, for complicated first builds.",
+  "If you handle sensitive information, check with your office before using a locally installed AI tool, and assume anything you upload could become public.",
+  "Browser automation with Playwright can take over repetitive web data collection, but give it a test account, never your official credentials.",
+  "Start every new project in its own folder and open that folder in VS Code to begin with a clean slate.",
+  "Microsoft 365 Copilot Chat can search your own emails, chats, and files (your 'enterprise data') to help you reconstruct steps you took."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "An AI assistant from GitHub that gives you access to several AI models, including Claude and GPT models.",
+   "howItWasUsed": "It ran inside VS Code as a chat panel and did all the work shown: organizing files, building a website, collecting Instagram numbers, and making a video."
+  },
+  {
+   "name": "VS Code (Visual Studio Code)",
+   "whatItIs": "A free program from Microsoft for creating and editing files and projects.",
+   "howItWasUsed": "It was the main program where Copilot lives; Dominique recommends it as the one required piece of software."
+  },
+  {
+   "name": "Claude (Sonnet, Opus, Haiku)",
+   "whatItIs": "A family of AI models made by Anthropic; Opus is the most capable, Sonnet is a strong everyday model, and Haiku is the fastest.",
+   "howItWasUsed": "Dominique uses Claude models through Copilot for almost everything, starting complex builds with Opus and refining with Sonnet."
+  },
+  {
+   "name": "Web-based government version of Claude (VA pilot)",
+   "whatItIs": "A browser-based version of Claude that some VA staff can use.",
+   "howItWasUsed": "Used as a comparison: it is helpful but cannot search the web, has few connections, and requires uploading files."
+  },
+  {
+   "name": "GitHub",
+   "whatItIs": "A website that stores copies of projects and tracks their changes.",
+   "howItWasUsed": "Needed for the Copilot account; Dominique's training website was published there."
+  },
+  {
+   "name": "GitHub Pages",
+   "whatItIs": "A free GitHub feature that turns a project into a public website with an address ending in github.io.",
+   "howItWasUsed": "It hosts the setup training website Dominique built."
+  },
+  {
+   "name": "Git",
+   "whatItIs": "A tool that tracks changes to files over time and sends them to GitHub.",
+   "howItWasUsed": "Listed as one of the four approved programs; Dominique stressed you do not have to learn it to use the AI."
+  },
+  {
+   "name": "Node.js",
+   "whatItIs": "A program that lets your computer run JavaScript-based tools outside a web browser.",
+   "howItWasUsed": "Needed so many VS Code extensions can run."
+  },
+  {
+   "name": "Python",
+   "whatItIs": "A popular programming language that many AI and automation tools are built with.",
+   "howItWasUsed": "Needed for the browser automation and video tools Dominique demonstrated."
+  },
+  {
+   "name": "Playwright",
+   "whatItIs": "A tool that lets a program, or an AI, control a web browser: clicking, scrolling, and reading pages.",
+   "howItWasUsed": "The AI used it to open Instagram in its own browser and collect a week of post numbers without Dominique touching anything."
+  },
+  {
+   "name": "Hyperframes",
+   "whatItIs": "A tool that builds videos out of web pages (HTML) and exports them as MP4 files.",
+   "howItWasUsed": "Dominique showed an animated press-release-style graphic the AI made with it, with editable text and timing."
+  },
+  {
+   "name": "Marp",
+   "whatItIs": "A VS Code extension that turns simple text files into slide presentations.",
+   "howItWasUsed": "Mentioned as an example of extra abilities you can add once your AI setup is installed."
+  },
+  {
+   "name": "Claude Code",
+   "whatItIs": "Anthropic's coding assistant, available as a VS Code extension.",
+   "howItWasUsed": "Mentioned as an available extension that you do not strictly need, since Copilot already gives you Claude models."
+  },
+  {
+   "name": "Microsoft 365 Copilot Chat",
+   "whatItIs": "Microsoft's AI assistant that can search your work emails, Teams messages, and files.",
+   "howItWasUsed": "Dominique used it to dig up the steps and links from past emails and chats that became the training website."
+  },
+  {
+   "name": "ChatGPT and Gemini",
+   "whatItIs": "AI assistants from OpenAI and Google that can also create images.",
+   "howItWasUsed": "Dominique switches to them when an image is needed, since Claude does not create images."
+  },
+  {
+   "name": "PowerShell",
+   "whatItIs": "A Windows command tool for automating tasks.",
+   "howItWasUsed": "Mentioned as another extension you might want later."
+  },
+  {
+   "name": "Hootsuite",
+   "whatItIs": "A social media scheduling and management service.",
+   "howItWasUsed": "Suggested as a place an AI could enter a batch of posts into a content library for you."
+  }
+ ],
+ "tips": [
+  "Use Claude Sonnet for everyday tasks; switch to Claude Opus only for complex first builds, then go back to Sonnet for changes.",
+  "Hover over the Copilot icon in VS Code to see how much of your monthly allowance you have used.",
+  "When signing in to Copilot in VS Code, skip the big 'Continue with GitHub' button and choose the smaller enterprise sign-in option at the bottom.",
+  "If you see 'Free plan,' sign out and sign back in with the enterprise option.",
+  "Create your GitHub account with your VA email address.",
+  "In your IT ticket, link each program's entry on VA's approved software list (TRM) to speed things up.",
+  "For every new project, make a new folder named for its purpose and open it with File > Open Folder in VS Code.",
+  "If you want to see something the AI built, ask it to open it 'on localhost' and it will start a preview server for you.",
+  "Join VA's internal Teams communities on Copilot and AI to find out what tools exist and to get setup help.",
+  "In Microsoft 365 Copilot Chat, you can say 'enterprise data' instead of listing emails, chats, and files.",
+  "To check many web pages at once, give the AI a list of links in a spreadsheet (CSV) file.",
+  "If you run low on your allowance, ask the AI for a summary of the conversation so you can continue elsewhere.",
+  "If you need an image, use an image-capable tool like ChatGPT or Gemini, since Claude does not create images."
+ ],
+ "examplePrompts": [
+  "Clean up my Downloads folder and organize everything into a sensible folder structure.",
+  "Please build me a website.",
+  "Open Instagram, go to this link, check all the metrics on every post from the past week, and put them in a document for me.",
+  "/instagram-metrics",
+  "Can you load my motion graphic in a localhost?",
+  "It's not long enough. Make it longer and add transitions.",
+  "(In Microsoft 365 Copilot Chat) Search my enterprise data for everything I did to get access to GitHub Copilot and list the steps and links."
+ ],
+ "cautions": [
+  "Dominique did not know whether a locally installed GitHub Copilot is cleared for private personal or health information or attorney-client material. The web-based government Claude says it is, but Copilot shows no such notice, so check with your office first.",
+  "Assume anything you upload to an AI tool could potentially become public.",
+  "Never give an AI tool the login for an official account; Dominique used a separate test account for the Instagram demo.",
+  "Think carefully before trusting an AI with any credentials. Public web pages are low risk; official VA logins are not.",
+  "Claude Opus uses about three times as much of your monthly allowance as Claude Sonnet.",
+  "Going past 100% of your allowance may be allowed, but it might cost money; use the AI sparingly.",
+  "The Claude desktop app cannot be installed on VA computers; use the approved route (VS Code with GitHub Copilot).",
+  "Some links the AI gathered for the guide were wrong; always check links and facts an AI collects.",
+  "Some websites are blocked for some VA users depending on their role, so what works for one person may not work for another."
+ ],
+ "qa": [
+  {
+   "question": "Why can't I see the meeting chat?",
+   "answer": "Chat in a Teams team only works for team members. Once you are added to the team, you may need to leave and rejoin the meeting to see it."
+  },
+  {
+   "question": "How would this kind of tool affect private information and attorney-client confidentiality?",
+   "answer": "Dominique did not know. The web-based government Claude says sensitive data is allowed, but the installed Copilot shows no such notice, so check with your office. A participant added: assume anything you upload could become public."
+  },
+  {
+   "question": "Can non-coders use GitHub and Copilot?",
+   "answer": "Yes. Dominique is not a coder and built the training website just by asking the AI. GitHub is simply where the latest copy of a project is kept."
+  },
+  {
+   "question": "What do you use Claude for?",
+   "answer": "Almost everything. For images, Dominique switches to ChatGPT or Gemini, since Claude does not create images."
+  },
+  {
+   "question": "Wouldn't I need administrator rights to install Python and VS Code?",
+   "answer": "Dominique has found VA IT fairly open to approved software. Submit an IT ticket and point to each program's entry on VA's approved software list."
+  },
+  {
+   "question": "What happens when you hit 100% of your allowance?",
+   "answer": "Dominique had never reached it; it resets monthly. Going over may be allowed but could cost money. A participant said you may have to wait, so ask for a chat summary and continue elsewhere; Dominique would switch to the web-based Claude."
+  },
+  {
+   "question": "How did you give the AI access to Instagram?",
+   "answer": "Through a separate test account. Dominique would never let the AI log in with an official VA account."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Organizing a messy Downloads folder with AI",
+   "steps": [
+    "Install GitHub Copilot in VS Code on your computer.",
+    "Point the AI at your Downloads folder.",
+    "Ask it to clean up the mess.",
+    "The AI reads each file and creates topic folders, then moves files into them."
+   ],
+   "outcome": "A tidy folder structure with groups like logos and seals, brand guidelines, templates, social media content, and reports and metrics."
+  },
+  {
+   "what": "Tour of VS Code and switching AI models",
+   "steps": [
+    "Open VS Code and find the Copilot chat panel on the side.",
+    "Note the main editing area in the middle and the terminal at the bottom.",
+    "Hover over the Copilot icon to see your monthly usage.",
+    "Open the model menu and choose Sonnet, Opus, or another model."
+   ],
+   "outcome": "Viewers saw where you type to the AI, where its work appears, and how to pick a model."
+  },
+  {
+   "what": "AI collecting a week of Instagram numbers on its own (Playwright)",
+   "steps": [
+    "Type the slash command for a saved workflow, /instagram-metrics.",
+    "Answer the AI's questions: which public account and how far back (one week).",
+    "Take your hands off; the AI opens its own browser, logged in with a test account.",
+    "It finds the follower count, scrolls back to the start date, and opens each post in a new tab.",
+    "It totals views, likes, comments, and shares, picks the top posts, and saves a report file and a spreadsheet row."
+   ],
+   "outcome": "A ready-to-email summary report produced without Dominique doing the clicking."
+  },
+  {
+   "what": "A motion-graphic video built from a web page (Hyperframes)",
+   "steps": [
+    "Open the project folder in VS Code.",
+    "Ask the AI to load the motion graphic on localhost.",
+    "The AI starts a small preview server on the computer.",
+    "Pause the video and edit any text, size, or position directly, or ask the AI for changes like 'make it longer.'",
+    "Export the result as an MP4 video."
+   ],
+   "outcome": "A clean, branded animated graphic made by someone who says they know nothing about video."
+  }
+ ],
+ "publicLinks": [
+  "https://github.com"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260514_125824-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

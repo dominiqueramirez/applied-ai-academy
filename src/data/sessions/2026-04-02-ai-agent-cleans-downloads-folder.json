@@ -1,0 +1,176 @@
+{
+ "slug": "2026-04-02-ai-agent-cleans-downloads-folder",
+ "date": "2026-04-02",
+ "title": "Letting an AI agent organize a messy Downloads folder",
+ "oneLiner": "Dominique records a walkthrough of using GitHub Copilot in VS Code to plan and carry out a cleanup of hundreds of messy downloaded files, learning along the way how much freedom to give an AI agent.",
+ "type": "demo-video",
+ "durationMin": 47,
+ "topics": [
+  "agents"
+ ],
+ "summary": "In this solo screen recording, Dominique tests whether an AI agent can clean up a Downloads folder Dominique calls 'an absolute mess': hundreds of files, lots of duplicates, and logos that keep getting downloaded again because the existing copies can't be found. The idea came from earlier that day, when someone asked Dominique for a VA logo and the AI found every logo ever downloaded in seconds. Working in VS Code with GitHub Copilot, Dominique uses voice dictation to describe the problem and, importantly, asks the AI to ask clarifying questions before doing anything. Along the way Dominique explains the permission levels: Default Approvals (the AI asks before each action), Bypass Approvals, and Autopilot (the AI approves everything itself and keeps going on its own). A lesson comes live: in Autopilot, the AI answered its own clarifying questions, so Dominique switched back and made it ask again. Dominique chose the Sonnet model instead of the pricier Opus to save on monthly 'premium requests.' Dominique's answers shaped the plan: folders by project or topic with file-type subfolders, a dedicated brand-assets folder, duplicates moved to a 'review and delete' folder, zip files to an archives folder, installers and personal files kept separate, and a catch-all folder. The plan used moves only, never deletes, so everything could be undone. When the agent claimed to be working but nothing changed, Dominique checked the folder, stopped it, and asked directly whether it was moving files. Then it took off: about 720 loose items became roughly a dozen tidy folders. Finally, Dominique had it write a text file describing the folder structure for future cleanups. The whole job used about 1% of the monthly allowance.",
+ "chapters": [
+  {
+   "time": "00:11",
+   "title": "A Downloads folder that's 'an absolute mess'",
+   "explanation": "Dominique opens by showing the Downloads folder and admitting to never organizing anything: a file gets downloaded, left there, and later can't be found. Dominique knows the things exist, just not where they are. That leads to downloading the same file again and again, so the folder fills with duplicates. There are lots of brand assets like VA logos and seals that Dominique needs often. The goal for this recording is simple: see whether an AI can do the organizing Dominique never gets around to. Dominique is honest about not knowing how well it will work."
+  },
+  {
+   "time": "02:13",
+   "title": "Opening a chat and talking instead of typing",
+   "explanation": "In VS Code, Dominique opens a new GitHub Copilot chat. To avoid typing a long explanation, Dominique uses Windows' built-in voice typing (Windows key + H) after a couple of wrong guesses at the shortcut. Dominique mentions a wish for Wispr Flow, an AI dictation app described as working really well. The first question to the AI is a simple check: 'Do you have access to my Downloads folder?' Asking this first confirms the agent can actually see the files before you plan anything."
+  },
+  {
+   "time": "04:05",
+   "title": "Approval levels: how much freedom to give the AI",
+   "explanation": "Dominique reads the built-in explanation of permission levels out loud. Default Approvals means the AI asks before each action. Bypass Approvals skips the permission prompts, including for potentially destructive actions like editing files or running commands. Autopilot goes further: it auto-approves every tool, keeps working until it decides the task is done, retries automatically on errors, and even answers its own clarifying questions so it never stalls. A warning dialog appears the first time you turn these on. Dominique also switched from the Opus model to Sonnet, saying Opus is expensive and the allowance was worth saving."
+  },
+  {
+   "time": "06:59",
+   "title": "Plan first, and make the AI ask questions",
+   "explanation": "Before letting the AI touch anything, Dominique switched to plan mode, so it would only make a plan. Then Dominique dictated a description of personal file habits: files get downloaded and never organized, the few existing folders are inconsistent, there are probably many duplicates, and there are lots of logos and seals. The key line: Dominique asked the AI to ask clarifying questions about how things should be organized, so it would be done 'just the right way.' Dominique also told it about using voice dictation, so it should forgive grammar mistakes and infer what was meant."
+  },
+  {
+   "time": "09:25",
+   "title": "Oops: Autopilot answered for Dominique",
+   "explanation": "Dominique discovered a downside of Autopilot in real time. Because Autopilot is designed to never stall waiting for input, it answered its own clarifying questions instead of waiting for Dominique's answers. Dominique called that 'a little scary,' switched back to Default Approvals, and told it: 'Can you please ask me the questions again, because Autopilot took over and started answering my questions. Those weren't my answers.' The lesson: if you want your own input to shape the plan, turn Autopilot off during the question-and-answer stage."
+  },
+  {
+   "time": "10:11",
+   "title": "Deciding how the folder should be organized",
+   "explanation": "The AI offered multiple-choice questions based on what it saw in the files. Dominique chose to organize by project or topic, with file-type subfolders (images, videos, documents) inside each one, because organizing only by file type wouldn't make things easier to find. Brand assets like logos and seals got their own easy-to-find folder. Files with near-duplicate names (like ones ending in 1, 2, 3) went to a 'review and delete' folder to decide on later. Zip files went to an archives folder, one-time installer programs to an installers folder, and personal files to a separate personal folder."
+  },
+  {
+   "time": "14:14",
+   "title": "Plan only, then let it run",
+   "explanation": "Asked how to carry out the work, Dominique chose 'give me a detailed plan first; I'll approve.' The approach: let it plan now, then switch to agent mode and Autopilot when ready so it can run without asking permission over and over. Dominique admitted the constant permission prompts are annoying, but said they exist for a good reason: otherwise the AI 'could just go rogue and start deleting all your stuff.' While it worked, Dominique showed the premium requests meter at 15% for the month and noticed a setting that allows more requests after the included amount runs out."
+  },
+  {
+   "time": "19:21",
+   "title": "Reading the plan",
+   "explanation": "The plan laid out phases: create the folder structure, move brand assets, move topic-specific content, move social media reports, metrics, personal documents, installers and archives, then flag duplicates. It promised to use a PowerShell script that moves files instead of deleting them, so everything would be reversible, across roughly 600 files. Dominique mentioned that an AI had once deleted all of Dominique's files, about a year or a year and a half earlier, so 'nothing will be deleted' mattered. The AI then raised extra questions: should there be a catch-all folder for oddballs, should podcast clips get their own subfolder, and where should a national anniversary campaign's logos go?"
+  },
+  {
+   "time": "26:33",
+   "title": "Is it actually doing anything?",
+   "explanation": "After the plan was approved and Autopilot was turned on, the AI kept saying it was 'evaluating' and 'writing the script,' but Dominique saw nothing change in the folder. Dominique asked, 'Are you stuck?' and later, 'Can you give me the path to the folder where you are actually doing the work? I don't see anything happening.' Eventually Dominique stopped it, switched back to Default Approvals, and asked directly, 'Are you actually moving any files?' It turned out it had been doing nothing. The lesson: 'Sometimes you have to get a hold of the AI and see what it's doing,' because it can get caught in a loop or wander off task."
+  },
+  {
+   "time": "35:37",
+   "title": "Watching the folder shrink",
+   "explanation": "Once Dominique approved the actual commands and put it back on Autopilot, things moved fast. The item count in the Downloads folder dropped from about 720 to 673, then 644, then into the hundreds and down to dozens as folders filled up with documents, dashboards, metrics and logos. The AI then reported what it found: a huge old social media data export with thousands of files that might be worth handling separately, 119 likely duplicates in the review folder, and a batch of files that didn't clearly fit a category. Folders that already existed had been left alone."
+  },
+  {
+   "time": "37:53",
+   "title": "Finishing the job and leaving instructions for next time",
+   "explanation": "Dominique noticed the older, pre-existing folders weren't well organized either, so Dominique asked the AI to go through them and fit everything into the new structure. It was also asked to create a text file explaining the folder structure, noting it might be useful for the AI itself if it ever has to reorganize things again. Dominique reflected on why this matters: in the past, colleagues had sent files that later couldn't be found. And Dominique described the use case that inspired this test: asking the AI to find a VA logo and having it instantly find every one ever downloaded."
+  },
+  {
+   "time": "43:48",
+   "title": "The result, and what it cost",
+   "explanation": "The finished reference file explained where new files should go and said that if nothing fits, drop it in the miscellaneous folder and sort it later. The Downloads folder went from around 900 scattered files to about 12 neat top-level folders. Dominique briefly stopped screen sharing while the file opened, joking about hoping nothing personal had been shown. Next on the list: a second Downloads folder synced to OneDrive, then the Documents folder. The whole job moved the premium request meter from 15% to 16%, about 1% of the monthly allowance, which Dominique called 'not too bad.'"
+  }
+ ],
+ "keyTakeaways": [
+  "An AI agent in VS Code can see and reorganize files on your computer, so it can take on chores like cleaning up a cluttered folder.",
+  "Ask the AI to ask you clarifying questions before it plans; your answers make the result fit how you actually work.",
+  "Use plan mode first so the AI writes a plan without touching anything, then switch to agent mode to carry it out.",
+  "Know the approval levels: Default asks before every action; Autopilot approves everything and even answers its own questions.",
+  "Insist that the AI move files instead of deleting them, so every change can be undone.",
+  "Send likely duplicates to a 'review and delete' folder so you make the final decision.",
+  "Watch what the agent actually does; if it says it's working but nothing changes, stop it and ask directly.",
+  "Choose a less expensive model, like Sonnet, for routine jobs to stretch your monthly allowance.",
+  "Ask the AI to write a short reference file describing your folder structure, so you or the AI can keep things tidy later."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free program for working with code and files, where AI assistants can run.",
+   "howItWasUsed": "Dominique used it as the home for the AI chat that planned and carried out the cleanup."
+  },
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "An AI assistant built into VS Code that can chat, plan and take actions using different AI models.",
+   "howItWasUsed": "Dominique used its plan mode to design the cleanup and its agent mode, with Default Approvals and Autopilot, to move the files."
+  },
+  {
+   "name": "Claude Sonnet and Claude Opus",
+   "whatItIs": "AI models made by Anthropic; Opus is more powerful and costs more to use, Sonnet is cheaper and good for everyday tasks.",
+   "howItWasUsed": "Dominique picked Sonnet inside GitHub Copilot to avoid using up monthly premium requests on Opus."
+  },
+  {
+   "name": "PowerShell",
+   "whatItIs": "A built-in Windows tool for running commands and scripts that automate tasks.",
+   "howItWasUsed": "The AI planned and ran PowerShell commands to create folders and move files."
+  },
+  {
+   "name": "Windows voice typing",
+   "whatItIs": "Windows' built-in dictation, opened with the Windows key + H.",
+   "howItWasUsed": "Dominique spoke the instructions instead of typing them."
+  },
+  {
+   "name": "Wispr Flow",
+   "whatItIs": "An AI-powered voice dictation app.",
+   "howItWasUsed": "Mentioned only; Dominique said it would be nice to have because it transcribes very well."
+  },
+  {
+   "name": "OneDrive",
+   "whatItIs": "Microsoft's cloud storage that backs up and syncs your files.",
+   "howItWasUsed": "Dominique noted a second Downloads folder synced to OneDrive that is next in line for organizing."
+  }
+ ],
+ "tips": [
+  "On a Windows PC, press Windows key + H to dictate instead of typing.",
+  "Tell the AI you're using voice dictation so it forgives grammar mistakes and figures out what you meant.",
+  "Start by asking the AI whether it can actually see the folder you want it to work on.",
+  "Start in plan mode, review the plan, then switch to agent mode when you're ready for it to act.",
+  "When asked how to carry out the work, choose 'give me a detailed plan first; I'll approve' before anything runs.",
+  "If Autopilot starts answering questions for you, switch to Default Approvals and ask it to repeat the questions.",
+  "Keep your file folder open next to the chat so you can see whether files are really moving.",
+  "If progress looks frozen, ask 'Are you stuck?' or 'Are you actually moving any files?'",
+  "At the end, ask for a text file that explains the folder structure so future cleanups follow the same rules.",
+  "Check your premium requests meter to see how much of your monthly allowance a task used."
+ ],
+ "examplePrompts": [
+  "Do you have access to my Downloads folder?",
+  "I really want to clean up my Downloads folder. I typically download files and leave them there without organizing them, and the folders I have aren't consistent. I probably have many duplicates of the same files because I had to download them again when I couldn't find them. I have tons of assets like VA logos and seals that I need frequently. I'd like you to ask me some clarifying questions about how I want it organized so we can get it organized just the right way. I'm using voice dictation, so the grammar might not be great; try to infer what I'm saying.",
+  "Can you please ask me the questions again? Autopilot took over and started answering my questions. Those weren't my answers.",
+  "Are you stuck?",
+  "Can you give me the path to the folder where you are actually doing the work? I don't see anything happening.",
+  "Are you actually moving any files? I see nothing happening.",
+  "The folders that already existed weren't that well organized. Can you browse their files and move everything into the new organization structure? Also, can you create a text file that explains the folder structure, showing the different levels of organization? This might be useful for you too, since you might have to reference it in the future to organize my downloads again.",
+  "I need a VA logo. Can you find me one? (the request that inspired this experiment)"
+ ],
+ "cautions": [
+  "Bypass Approvals and Autopilot let the AI run potentially destructive actions, like editing or deleting files and running commands, without asking. The warning dialog is there for a reason.",
+  "Autopilot automatically answers clarifying questions, so the answers it uses may not be yours.",
+  "An AI can say it's working while actually doing nothing or looping; check the real results.",
+  "Insist on moving files, not deleting them. Dominique had a past experience where an AI deleted all of the files.",
+  "Powerful models like Opus use up premium requests much faster; keep an eye on the meter.",
+  "Be careful when screen sharing while an AI opens or lists your files, because personal documents could appear.",
+  "Keep personal files separate from work files."
+ ],
+ "qa": [],
+ "demos": [
+  {
+   "what": "Using GitHub Copilot in VS Code to organize a cluttered Downloads folder",
+   "steps": [
+    "Opened a new GitHub Copilot chat in VS Code and confirmed it could see the Downloads folder.",
+    "Switched to the Sonnet model and to plan mode.",
+    "Dictated a description of the mess and asked the AI to ask clarifying questions first.",
+    "Turned Autopilot off when it began answering its own questions, and answered them manually.",
+    "Chose topic folders with file-type subfolders, plus brand assets, archives, installers, personal, 'review and delete,' and catch-all folders.",
+    "Reviewed a phased plan that moves files instead of deleting them.",
+    "Switched to agent mode and Autopilot; stopped the agent when nothing was happening and asked directly whether it was moving files.",
+    "Watched the files move into the new folders.",
+    "Asked it to reorganize older folders and write a folder-structure reference file."
+   ],
+   "outcome": "About 720 loose items became roughly a dozen organized top-level folders, with 119 possible duplicates set aside for review and a reference file for future cleanups. It used about 1% of the monthly premium requests."
+  }
+ ],
+ "publicLinks": [],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Using%20AI%20to%20clean%20up%20my%20Downloads%20folder-20260402_160737-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

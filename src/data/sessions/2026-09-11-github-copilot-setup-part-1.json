@@ -1,0 +1,166 @@
+{
+ "slug": "2026-09-11-github-copilot-setup-part-1",
+ "date": "2026-09-11",
+ "title": "Setting up your GitHub account so GitHub Copilot works at VA (Part 1)",
+ "oneLiner": "Dominique walks a colleague, step by step, through creating a GitHub account, requesting VA's GitHub Enterprise access, and learning which sign-in button to use in VS Code, until they hit a required waiting period.",
+ "type": "build-session",
+ "durationMin": 21,
+ "topics": [
+  "setup",
+  "github"
+ ],
+ "summary": "This short one-on-one build session picks up right after a colleague finally got the needed software installed on a work computer through an IT ticket. The goal was to connect that software to the AI: specifically GitHub Copilot, the AI assistant that lives inside VS Code. Dominique shared a step-by-step setup web page (one Dominique built) and the colleague followed along while sharing a screen.\n\nFirst they went to github.com and created a GitHub account using the colleague's work email. Dominique pointed out small but real gotchas: popular usernames are already taken, you should check that your password is not visible while screen sharing, and you should NOT sign up for the 'Copilot Free' offer because VA provides a paid enterprise version. Next they followed the setup page: go to Microsoft's My Apps portal, add the GitHub Enterprise app, and type the justification exactly as the instructions say, because a missing or wordy justification is rejected automatically without a human ever reading it.\n\nThen came the part that trips everyone up: after the request, you must wait roughly 40 minutes for your enterprise account to be created behind the scenes. Trying the next step early just produced errors. While waiting, the colleague joined the official GitHub Copilot help channels in Teams, since Dominique is a volunteer helper, not an administrator.\n\nThe most useful lesson came at the end. In VS Code, the sign-in screen offers big buttons for 'Continue with GitHub', Google, and Apple, but the one you actually need is the small 'Continue with GHE.com' link, which connects you to VA's GitHub Enterprise and its AI access. The session ended paused, waiting for the account to be ready (finished in Part 2).",
+ "chapters": [
+  {
+   "time": "00:03",
+   "title": "What this session is for",
+   "explanation": "Dominique explains that the goal is to get a colleague's AI software connected so the AI features actually work. The colleague already had the programs installed after filing an IT request, which Dominique jokingly says took a lot of nudging. Dominique dropped a link in the meeting chat to a setup web page Dominique made that lists every step in order. A key idea for beginners: installing a program is only half the job. AI tools like GitHub Copilot also need an account that proves you are allowed to use the paid, work-approved version, and that account has to be linked up correctly."
+  },
+  {
+   "time": "02:00",
+   "title": "Creating a GitHub account",
+   "explanation": "They opened a new browser tab and went to github.com to sign up using a work email address. GitHub is a website where people store and share project files, and it is also the company behind GitHub Copilot. Dominique warned that while you share your screen, everyone sees everything, so do not open passwords, private keys, or your inbox in that window. A handy check: type some gibberish in the password box to confirm the characters are hidden before typing the real thing. Usernames are first come, first served, so a common name may already be taken; pick something you will remember and write it down."
+  },
+  {
+   "time": "04:43",
+   "title": "Skip the 'Copilot Free' offer",
+   "explanation": "Right after sign-up, GitHub offered a free version of Copilot. Dominique said to skip it. The free plan is meant for individuals and has small limits. VA staff who go through the official process get an enterprise (paid, organization-managed) version with access to stronger AI models. Signing up for the free one just adds confusion later, because your computer may end up connected to the wrong plan. Dominique did confirm that you still need to finish creating the basic account at this point, even though you skip the free Copilot offer."
+  },
+  {
+   "time": "07:22",
+   "title": "Requesting VA's GitHub Enterprise access",
+   "explanation": "Back on the setup page, step one was to 'join VA GitHub.' That means going to Microsoft's My Apps portal (myapps.microsoft.com), signing in with your VA account while on the network, choosing Add apps, then Request new apps, and adding the GitHub Enterprise app listed in the instructions. Dominique suggested opening the instructions and the portal side by side so you can copy each step. The form asks why you need access. The instructions say exactly what to write, and a missing or overly long justification is rejected automatically and never reviewed by a person, so copy it exactly."
+  },
+  {
+   "time": "09:55",
+   "title": "The 40-minute wait",
+   "explanation": "After submitting, the instructions say the request is approved automatically, but you then need to wait about 40 minutes while Microsoft's identity system (called Entra ID) creates your enterprise account. They tried the next step anyway and got an 'unsuccessful' message. Dominique explained that this simply means it is too early: the behind-the-scenes account does not exist yet. Once it is ready, you go straight to VA's GitHub Enterprise web address (it ends in ghe.com) and log in through VA's single sign-on. Checking your email, including the junk folder, for a confirmation can help, but it may not arrive."
+  },
+  {
+   "time": "12:25",
+   "title": "Joining the official help channels",
+   "explanation": "While waiting, the colleague joined the GitHub Copilot community teams in Microsoft Teams that the setup page lists. Dominique explained why: if something goes wrong with your account, the people who run GitHub Copilot for VA are the ones who can fix it. Dominique is happy to help but described it as 'not technically my job' and said there are no admin powers on Dominique's side to repair anyone's account. For a beginner, the lesson is to know where official support lives before you need it, so you are not stuck relying on one helpful coworker."
+  },
+  {
+   "time": "17:53",
+   "title": "Troubleshooting: you are just early",
+   "explanation": "They scrolled through the troubleshooting notes on the setup page, which basically said the same thing: the account is not ready yet, so wait. Dominique wondered aloud whether creating a personal GitHub account first might cause trouble, since Dominique had already had one before going through these steps and it worked out. The plan was to let the account finish setting up, watch for a notification, then redo the steps. (In Part 2 they learned the enterprise process made a brand-new account anyway, so creating your own GitHub account ahead of time was not needed.)"
+  },
+  {
+   "time": "19:02",
+   "title": "The sign-in button that matters in VS Code",
+   "explanation": "Dominique had the colleague open VS Code and click 'Use AI features' near the bell icon in the bottom-right corner, then stop before choosing anything. The screen shows large buttons for Continue with GitHub, Continue with Google, and Continue with Apple, plus a small link underneath that says Continue with GHE.com. GHE stands for GitHub Enterprise. Dominique stressed that the small GHE.com link is the right one, because it connects you to VA's enterprise account and its AI access. Picking a big button instead is an easy mistake that makes things much harder to fix, which is why Dominique said to hold off until the account was ready."
+  }
+ ],
+ "keyTakeaways": [
+  "Getting AI working at VA is two jobs: first get the software installed through IT, then connect the right account so the AI features turn on.",
+  "Follow your organization's setup guide in order and keep it open side by side with the page you are working in.",
+  "Do not sign up for GitHub's 'Copilot Free' offer; VA staff get an enterprise version through the official process.",
+  "When the request form asks for a justification, type exactly what the instructions say; wrong or long answers are rejected automatically.",
+  "After requesting enterprise access, expect to wait about 40 minutes; errors before then usually just mean you are too early.",
+  "In VS Code, choose the small 'Continue with GHE.com' link, not the big GitHub, Google, or Apple buttons.",
+  "Join the official GitHub Copilot help channels so you know who can actually fix account problems.",
+  "While screen sharing, keep email, passwords, and keys on a different screen or closed."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "GitHub",
+   "whatItIs": "A website for storing, tracking, and sharing project files, and the company that makes GitHub Copilot.",
+   "howItWasUsed": "The colleague created an account at github.com with a work email as part of the setup steps."
+  },
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "An AI assistant that helps you write, fix, and build things inside VS Code.",
+   "howItWasUsed": "It was the goal of the session: getting the enterprise version connected so the colleague could use it."
+  },
+  {
+   "name": "GitHub Enterprise (GHE.com)",
+   "whatItIs": "The organization-managed version of GitHub that VA uses, reached through a web address ending in ghe.com.",
+   "howItWasUsed": "They requested access to it and learned to sign in to it with the 'Continue with GHE.com' option."
+  },
+  {
+   "name": "VS Code",
+   "whatItIs": "A free program from Microsoft for working with code and files that has an AI chat built in.",
+   "howItWasUsed": "The colleague opened it at the end to see the AI sign-in screen and learn which button to pick."
+  },
+  {
+   "name": "Microsoft My Apps",
+   "whatItIs": "Microsoft's web portal where you can request and open work apps tied to your organization account.",
+   "howItWasUsed": "Used to request the GitHub Enterprise app as step one of the setup page."
+  },
+  {
+   "name": "Microsoft Entra ID",
+   "whatItIs": "Microsoft's system that manages work accounts and who is allowed into which apps.",
+   "howItWasUsed": "It creates the enterprise GitHub account behind the scenes, which is why there is a waiting period."
+  },
+  {
+   "name": "Microsoft Teams",
+   "whatItIs": "Microsoft's chat and meeting app.",
+   "howItWasUsed": "The session ran in Teams, and the colleague joined the GitHub Copilot help communities there."
+  }
+ ],
+ "tips": [
+  "Open the setup instructions and the website you are working in as side-by-side tabs or windows.",
+  "Before typing a password while screen sharing, type a few random letters to confirm the box hides what you type.",
+  "Write down your new username somewhere safe so you do not forget it.",
+  "Keep your email open on a second monitor so it is not shown during screen sharing.",
+  "If a confirmation email does not arrive, check your junk folder.",
+  "If a 'Continue' step fails right after requesting access, wait the stated time and try again rather than changing settings.",
+  "In VS Code, start AI sign-in from 'Use AI features' near the bell icon in the bottom-right, then pick Continue with GHE.com."
+ ],
+ "examplePrompts": [],
+ "cautions": [
+  "Everything on your screen is visible to everyone when you share; Dominique joked about accidentally showing API keys and passwords before.",
+  "Do not sign up for the free Copilot plan; it can attach the wrong plan to your setup.",
+  "A missing or overly long justification on the access request is rejected automatically and not reviewed by a person.",
+  "Do not connect VS Code using the GitHub, Google, or Apple buttons; use the GHE.com option so you get VA's enterprise access.",
+  "Dominique is a volunteer helper without admin rights; real account problems should go to the official GitHub Copilot support channels.",
+  "Lesson learned later (Part 2): creating a personal GitHub account before the enterprise setup was unnecessary and led to a second, confusing account."
+ ],
+ "qa": [
+  {
+   "question": "Do I click the 'join VA GitHub' link first?",
+   "answer": "Not yet. Dominique had the colleague open github.com in a new tab and create an account first, saying the setup page probably should have listed that as step one. Then they went back to the page's 'join VA GitHub' step. (Part 2 showed that creating your own account first was not actually needed.)"
+  },
+  {
+   "question": "Should I create the account even though I am skipping the free Copilot offer?",
+   "answer": "Yes. Finish creating the basic account; just do not sign up for 'Copilot Free'."
+  },
+  {
+   "question": "Should I try the next step now or wait the 40 minutes?",
+   "answer": "They tried it and it failed, which confirmed they were too early. The answer was to wait for the account to be set up."
+  },
+  {
+   "question": "Can I close the Teams page after asking to join the help teams?",
+   "answer": "Yes. You request to join and they add you."
+  },
+  {
+   "question": "Do we need to finish this before setting up VS Code?",
+   "answer": "Yes. The enterprise account has to be ready first, and then you sign in to VS Code using the 'Continue with GHE.com' option."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Walking through the first half of GitHub Copilot setup for VA",
+   "steps": [
+    "Opened the setup page Dominique built and shared its link in the meeting chat.",
+    "Went to github.com and created an account using a work email, choosing an available username.",
+    "Skipped the 'Copilot Free' sign-up offer.",
+    "Confirmed the email address and logged in.",
+    "Went to Microsoft My Apps, chose Add apps, then Request new apps, and added the GitHub Enterprise app with the exact justification from the instructions.",
+    "Joined the official GitHub Copilot help teams in Microsoft Teams.",
+    "Tried the next step and got an error because the account was not ready yet.",
+    "Opened VS Code to preview the sign-in screen and identify the 'Continue with GHE.com' link."
+   ],
+   "outcome": "The request was submitted, but they had to pause and wait for the enterprise account to be created. They planned to finish in a second session."
+  }
+ ],
+ "publicLinks": [
+  "https://github.com",
+  "https://myapps.microsoft.com"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Connecting%20Your%20AI%20Software-20260911_101750-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

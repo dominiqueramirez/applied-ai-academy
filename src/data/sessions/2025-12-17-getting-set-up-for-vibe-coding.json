@@ -1,0 +1,262 @@
+{
+ "slug": "2025-12-17-getting-set-up-for-vibe-coding",
+ "date": "2025-12-17",
+ "title": "Getting set up for vibe coding, plus a tour of time-saving tools",
+ "oneLiner": "In a relaxed one-on-one, Dominique explains what a newcomer needs to install and request to start building with AI, then shows a tour of real AI-built tools that save the team hours of copy-and-paste work.",
+ "type": "office-hours",
+ "durationMin": 47,
+ "topics": [
+  "basics",
+  "setup",
+  "apps"
+ ],
+ "summary": "A colleague who already uses tools like Microsoft Forms, Power Automate, and ChatGPT wanted to know how to start building apps with AI. Dominique made a point that runs through the whole talk. Many people fear AI as a threat to their job because they haven't spent time learning it. Learning it can make you a much bigger asset. And AI is the only software Dominique knows of that will tell you how to use itself.\n\nDominique laid out the setup: ask IT to install VS Code (the code editor) and Node.js (which lets you preview web pages on your own computer). Then request access to GitHub Copilot, the AI assistant inside VS Code, through VA's internal process. You need a GitHub account and to be added to VA's GitHub organization. Dominique uses the Claude Opus 4.5 model and said the latest Gemini and ChatGPT models are also good.\n\nThen came a tour of real tools. The easiest wins, Dominique said, are tools that convert something from one format to another. Examples: a weekly social media report generator that turns a Hootsuite CSV export into the exact email format leadership wanted, replacing a manager's 20 to 30 minutes of copy-and-paste. A metrics dashboard built after an official tool went away. A dashboard kept entirely off the internet because its data was sensitive. Also a QR code maker, a caption file converter, a tool that strips Outlook \"Safe Links\" out of web articles, and an AI-powered Instagram tracker that reads numbers from screenshots.\n\nThe session ends with a plan. While waiting for access, the colleague will build a custom report in Hootsuite, export it as a CSV, and then build a dashboard together with Dominique. Dominique's offer to everyone: bring a boring, repetitive task, and let's automate it.",
+ "chapters": [
+  {
+   "time": "03:35",
+   "title": "Why many people hold back from AI",
+   "explanation": "Dominique observed that most people don't yet realize how valuable AI tools can be in their work. Some fear AI as a threat to their job because they haven't had time to learn it. But spending that time can turn you into a much bigger asset at work. The colleague added a practical point: getting good results is mostly about how you word your request. You send it, read the result, and if it's not close to what you pictured, you adjust and try again. You build the skill while doing the work."
+  },
+  {
+   "time": "06:42",
+   "title": "The software that teaches you how to use it",
+   "explanation": "Dominique recalled teaching a group about AI over a year earlier. Tools like ChatGPT seem complicated, and under the hood they are, but not for the person using them. AI is the only software Dominique had seen that will tell you how to use itself. If you don't know how to do something, just tell it what you're trying to accomplish, and it will explain how to do it. You don't need a manual. You can just ask the tool."
+  },
+  {
+   "time": "07:29",
+   "title": "What to install: VS Code and Node.js",
+   "explanation": "Dominique listed two programs to get started. VS Code is the program where you build apps. Node.js is a helper that lets you run and preview web pages on your own computer before publishing them anywhere. At VA, you ask IT to install them. Dominique believed both are on VA's approved software list (the TRM), since IT had installed them. The colleague asked what justification to give, and Dominique suggested simply saying you're trying to build AI apps."
+  },
+  {
+   "time": "08:48",
+   "title": "Getting the AI part: GitHub Copilot access",
+   "explanation": "VS Code comes with a small free sample of AI, but full access to GitHub Copilot, the AI assistant built into VS Code, requires a VA approval process. Dominique showed being a member of VA's teams on GitHub. The steps, in plain terms: create a GitHub account, ask in VA's internal AI community how to get Copilot access, follow the guide, get added to VA's GitHub organization teams, and then accept and join them. Once that's done, you can pick from many AI models inside VS Code."
+  },
+  {
+   "time": "11:15",
+   "title": "Which AI model to pick",
+   "explanation": "Inside Copilot you choose which AI model does the work. Dominique had been using Claude Opus 4.5, which had recently come out and which many people consider the best for coding. Dominique added that the newest models from Gemini and ChatGPT had also been rated fairly well, so it's really up to you. Dominique had been building a lot with Claude and was very happy with the results."
+  },
+  {
+   "time": "12:21",
+   "title": "The easiest first projects: convert one thing into another",
+   "explanation": "When the colleague asked what someone in communications work could build, Dominique shared the main lesson learned so far: one of the easiest ways to use AI coding tools is to make little converters. These are tools that take information in one form and turn it into another. A data export becomes a formatted report. One subtitle format becomes another. Messy web code becomes clean code. These jobs are repetitive for people but simple to describe to an AI, which makes them perfect starter projects."
+  },
+  {
+   "time": "13:32",
+   "title": "Demo: a weekly report that used to take half an hour",
+   "explanation": "Every Monday, a senior manager had to send a social media summary in an exact email format: new followers, total followers, mentions, impressions, and the top three posts with their numbers and links. Gathering it meant copy, paste, copy, paste. Dominique's \"aha moment\" was finding that Hootsuite reports can be exported as CSV files, which are easy data. Dominique set up a Hootsuite report with exactly the needed numbers, then had AI build a tool where you drag in the export and click Generate Report. Later Dominique asked if it could accept the zip file directly instead of unzipping first. The AI said yes and just did it."
+  },
+  {
+   "time": "17:45",
+   "title": "Demo: building your own metrics dashboard",
+   "explanation": "When the team lost the tool it used to track monthly engagement, Dominique built a replacement dashboard. An attempt six months to a year earlier had failed. The AI couldn't grasp that a yearly goal must be divided by 12 to get monthly targets. With Claude Opus 4.5 it worked. Dominique wrote no code. Then Dominique asked the AI to \"give me a bunch of charts that you think are useful,\" and it added charts like seasonality, which shows which months are usually up or down. One month looked suspiciously high, which reminded Dominique to double-check the data behind it."
+  },
+  {
+   "time": "24:41",
+   "title": "Demo: a dashboard that never touches the internet",
+   "explanation": "Most of Dominique's tools are public web pages on GitHub. But one colleague's report dealt with sensitive topics, and that colleague wasn't comfortable with it being online. So they built a dashboard that just sits on the computer as files. You open it like a web page, but it doesn't live anywhere else. The colleague keeps the data in a CSV file, loads it each week, and everything is interactive. The whole thing is about 7 KB, small enough to email. Before, every number was typed into a design program by hand. Now it's just load, screenshot, and paste, every week of the year."
+  },
+  {
+   "time": "27:43",
+   "title": "The team App Store: build it instead of buying it",
+   "explanation": "Dominique made an App Store page for the team's tools. One makes custom QR codes in your own colors, up to 2000 by 2000 pixels. There are free QR sites online, but do you trust them all not to hand you a virus or send people to a fake website? Another converts SBV caption files into SRT, the format YouTube and other sites need for closed captions, which matters for accessibility. Those tools exist online too, often with ads or a price. Dominique's reasoning: if you can build it yourself in under half an hour, don't spend money on it."
+  },
+  {
+   "time": "29:55",
+   "title": "Demo: cleaning Outlook \"Safe Links\" out of web articles",
+   "explanation": "Outlook protects links in emails by wrapping them in long \"Safe Links\" addresses. If you hover over a link, you'll see a long safelinks.protection.outlook.com address with the real link buried inside. When people sent in articles for a website, those messy links ended up in the published posts. They still worked eventually, but they cluttered the page. Dominique built a tool where you paste in the article's HTML code, and it finds the Safe Links, strips them out, and gives back clean HTML to put back into WordPress. The colleague had been fixing links by hand in Word."
+  },
+  {
+   "time": "33:02",
+   "title": "Claude artifacts and an AI-powered Instagram tracker",
+   "explanation": "Before getting VS Code, Dominique built tools in Claude as \"artifacts,\" small apps that run inside Claude. One must stay there because it uses AI: an Instagram Reels tracker. Normally someone would scroll the Reels grid and add up view counts with a calculator. Now you screenshot a section, paste it, and click Analyze. The AI reads the numbers. Dominique deliberately overlapped two screenshots, and the tool spotted the duplicate row and left it out. It shows totals, averages, and a grid to double-check against. Dominique mused about reading the page's HTML instead, but said, \"If it ain't broke, don't fix it.\""
+  },
+  {
+   "time": "41:33",
+   "title": "Next steps: plan a first project",
+   "explanation": "Dominique offered to build an app together with the colleague. Homework: request VS Code, Node.js, and GitHub Copilot access. In the meantime, go into Hootsuite, choose Create a Report (a custom report or a multi-network overview), add every data point needed for each platform, and export it as a CSV. Then they'll bring it into VS Code and ask for an interactive, modern dashboard, maybe in VA brand colors, and polish it back and forth with the AI. No need to wait for access to start. Dominique's final point: \"I generally don't write any code. I just tell the AI what I want and it does it.\""
+  }
+ ],
+ "keyTakeaways": [
+  "The fastest way past fear of AI is to spend a little time using it. Ask it how to use itself.",
+  "To start building at VA: request VS Code and Node.js through IT, and request GitHub Copilot access through VA's official process.",
+  "Great first projects are converters: tools that turn one format (like a data export) into another (like a formatted report).",
+  "Look for CSV export buttons in the tools you already use (like Hootsuite reports). That data is easy to build tools around.",
+  "You can ask the AI to suggest useful charts for your data instead of designing every chart yourself.",
+  "If data is sensitive, build a tool that runs only on your computer instead of publishing it online.",
+  "Before using a random free website for things like QR codes, consider building your own small tool you can trust.",
+  "Some tools need AI to run (like reading numbers from screenshots). Those may need to stay inside an AI platform such as Claude.",
+  "Measure the win: a weekly task automated once saves time 52 times a year."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free Microsoft program for writing and editing code.",
+   "howItWasUsed": "Dominique showed it as the main place to build apps and recommended requesting it through IT."
+  },
+  {
+   "name": "Node.js",
+   "whatItIs": "A free program that lets your computer run JavaScript outside a browser, often used to preview web apps locally.",
+   "howItWasUsed": "Dominique recommended installing it so you can run and view pages on your own computer before publishing."
+  },
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "The AI assistant built into VS Code that writes and edits code from plain-English requests.",
+   "howItWasUsed": "Dominique explained how VA employees request access and showed it as the tool behind all the apps."
+  },
+  {
+   "name": "GitHub",
+   "whatItIs": "A website for storing code and hosting simple public web pages.",
+   "howItWasUsed": "Most of Dominique's tools run as static pages on Dominique's GitHub. Joining VA's GitHub organization is part of getting Copilot."
+  },
+  {
+   "name": "Claude Opus 4.5",
+   "whatItIs": "An AI model from Anthropic, available inside GitHub Copilot.",
+   "howItWasUsed": "Dominique's go-to model for coding. It succeeded at a dashboard that earlier models got wrong."
+  },
+  {
+   "name": "Claude (artifacts)",
+   "whatItIs": "Anthropic's chatbot. Its artifacts feature builds and runs small apps inside the chat.",
+   "howItWasUsed": "Where Dominique built early tools, including the AI-powered Instagram Reels tracker that still runs there."
+  },
+  {
+   "name": "Gemini and ChatGPT",
+   "whatItIs": "AI chat tools and models from Google and OpenAI.",
+   "howItWasUsed": "Mentioned as having newer models that are also rated well for coding. The colleague already used ChatGPT for writing."
+  },
+  {
+   "name": "Hootsuite",
+   "whatItIs": "A social media management tool for scheduling posts and viewing analytics.",
+   "howItWasUsed": "Its custom reports can be exported as CSV files, which fed Dominique's report generator and were suggested for the colleague's first dashboard."
+  },
+  {
+   "name": "Microsoft Outlook Safe Links",
+   "whatItIs": "An Outlook security feature that wraps links in emails with a checking address.",
+   "howItWasUsed": "Dominique built a tool to strip these wrapped links out of articles before publishing in WordPress."
+  },
+  {
+   "name": "WordPress",
+   "whatItIs": "A popular website publishing system.",
+   "howItWasUsed": "The website where messy Safe Links had been showing up in published articles."
+  },
+  {
+   "name": "Microsoft Forms, Power Automate, and Power Apps",
+   "whatItIs": "Microsoft tools for making forms and automating simple workflows.",
+   "howItWasUsed": "The colleague described already using them to modernize office processes."
+  },
+  {
+   "name": "Adobe InDesign",
+   "whatItIs": "A page-layout program for designing reports and flyers.",
+   "howItWasUsed": "Where another colleague used to type report numbers by hand before the local dashboard."
+  }
+ ],
+ "tips": [
+  "When asking IT for VS Code and Node.js, a simple justification works: you're building AI apps.",
+  "Ask the AI to explain anything you don't understand, including how to use the AI itself.",
+  "If a report you send regularly comes from a tool with a CSV export, that report is a great candidate for automation.",
+  "In Hootsuite, use Create a Report (custom or multi-network overview), add every data point you need, then export it as a CSV.",
+  "If your tool makes you unzip files first, ask the AI to accept the zip file directly.",
+  "Once your data is loaded, ask the AI: \"Give me a bunch of charts you think are useful.\"",
+  "Keep sensitive data in a local-only tool (files on your computer) instead of a public web page.",
+  "When reading data from screenshots, overlap is OK if your tool checks for duplicate rows, and always keep a way to double-check totals.",
+  "You can start designing a tool with a helper even before your own software access is approved."
+ ],
+ "examplePrompts": [
+  "Hey, how do I get access to GitHub Copilot? (asked in VA's internal AI community channel)",
+  "Can you process the zip file? (so the report tool accepts a Hootsuite export without unzipping it first)",
+  "I've already asked for these, but why don't you just give me a bunch of charts that you think are useful?",
+  "Hey, I want to make a custom dashboard with this. Can you help me make an interactive dashboard with a modern design, maybe in VA brand colors?"
+ ],
+ "cautions": [
+  "Request software (VS Code, Node.js) through IT, and make sure it's approved for VA use (on the TRM).",
+  "GitHub Copilot at VA requires an approval process and membership in VA's GitHub organization. Don't work around it.",
+  "Tools published as GitHub static pages are on the public internet. If your data is sensitive, keep the tool and the data on your own computer.",
+  "Be wary of random free websites (for example, QR code generators). They could deliver malware or send people to a fake site that collects their data.",
+  "AI-powered tools like the screenshot reader only work inside the AI platform. Moving them to a plain web page breaks the AI part.",
+  "Earlier AI models struggled with simple business logic (dividing a yearly goal by 12). Even with better models, double-check calculations.",
+  "Watch for odd spikes in your data. One unusual month can skew averages and comparisons."
+ ],
+ "qa": [
+  {
+   "question": "What do I need to install to get started?",
+   "answer": "VS Code (where you build) and Node.js (so you can preview pages on your own computer). At VA, put in a request for IT to install them."
+  },
+  {
+   "question": "What justification do I give IT?",
+   "answer": "Dominique didn't think you need much, and suggested simply saying you're trying to build AI apps."
+  },
+  {
+   "question": "How do I get the AI that's built into VS Code?",
+   "answer": "Request GitHub Copilot access through VA's internal AI community. You need a GitHub account, then you get added to VA's GitHub organization teams and accept the invitation."
+  },
+  {
+   "question": "What could someone in communications or social media work build?",
+   "answer": "Start with converters, like tools that turn a data export into a ready-to-send report, or dashboards built from CSV exports of your social media analytics."
+  },
+  {
+   "question": "You didn't tell it what charts to make? It just thought of them?",
+   "answer": "Dominique gave it the data and asked for charts it thought would be useful. It suggested things like a seasonality chart and top and bottom months."
+  },
+  {
+   "question": "Out of those screenshots, can it really figure out the right numbers?",
+   "answer": "Yes. It reads the view counts in each screenshot, and when two screenshots overlapped it flagged the duplicate row and left it out of the totals."
+  },
+  {
+   "question": "Do I need to get Node.js approved before we can do anything?",
+   "answer": "No. You can request access and, in the meantime, start building with Dominique so you're ready once your own tools are set up."
+  },
+  {
+   "question": "Can I get the recording?",
+   "answer": "Yes. Recordings and transcripts are posted in the team's channel."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Weekly social media metrics email report generator",
+   "steps": [
+    "Set up a Hootsuite Analytics report containing exactly the numbers leadership wants.",
+    "Export the report as CSV files (they download as a zip).",
+    "Drag and drop the zip file onto the tool.",
+    "Click Generate Report.",
+    "Copy the result, which matches the exact email format already in use."
+   ],
+   "outcome": "A task that took a senior manager around 20 to 30 minutes of copy-and-paste now takes seconds."
+  },
+  {
+   "what": "Social media engagement dashboard replacing a discontinued tool",
+   "steps": [
+    "Gather past monthly engagement data.",
+    "Describe the goals logic (yearly goal split into monthly targets) to the AI.",
+    "Let the AI build monthly and cumulative views compared with goals.",
+    "Ask the AI to add any charts it thinks are useful."
+   ],
+   "outcome": "A working dashboard with fiscal-year filters, goal tracking, and extra charts like seasonality, with no code written by hand."
+  },
+  {
+   "what": "Instagram Reels metrics tracker (AI-powered Claude artifact)",
+   "steps": [
+    "Open the Reels grid on Instagram.",
+    "Screenshot a section of Reels.",
+    "Paste into the tracker and click Analyze.",
+    "Confirm and add the results, then scroll and repeat.",
+    "Review totals, averages, and the visual grid to verify."
+   ],
+   "outcome": "The tool reads view counts from images, catches duplicate rows from overlapping screenshots, and totals everything."
+  },
+  {
+   "what": "Outlook Safe Links remover",
+   "steps": [
+    "Copy the article's HTML code.",
+    "Paste it into the tool.",
+    "Copy the cleaned HTML back into WordPress."
+   ],
+   "outcome": "Long Safe Links addresses are stripped, leaving clean, direct links."
+  }
+ ],
+ "publicLinks": [],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Chattin%27%20about%20Vibe%20Code-20251217_163903-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

@@ -1,0 +1,203 @@
+{
+  "slug": "git-and-github",
+  "order": 12,
+  "module": "Building",
+  "level": "Next steps",
+  "title": "Git, GitHub, and publishing your work",
+  "subtitle": "Save points for your projects, an online home for them, and a free way to turn them into websites.",
+  "minutes": 13,
+  "icon": "GitBranch",
+  "summary": "Git keeps save points for your projects, GitHub gives them a home online, and GitHub Pages turns them into free websites. The best part: you can ask the AI to do the Git work for you. This lesson explains the words, the publishing steps, and what should never go public.",
+  "youWillLearn": [
+    "What Git, GitHub, repos, commits, pushes, clones, and branches are, in plain words",
+    "How the GitHub CLI lets the AI handle Git for you",
+    "How to publish a free website with GitHub Pages",
+    "What's safe to make public, and why VA work uses VA's GitHub Enterprise account"
+  ],
+  "sections": [
+    {
+      "id": "why-care",
+      "heading": "Why should a non-coder care?",
+      "body": "Once you build a few tools with AI, three questions show up fast. How do I undo a change that broke everything? Where's my backup? How do I share this with a link? Git and GitHub answer all three.\n\nGood news: you don't need to learn the commands. Dominique openly admits to not being a GitHub expert. Once GitHub Copilot is set up, you ask the AI to do the Git work and explain it as it goes. You'll need a GitHub account anyway: at VA, it's how you get GitHub Copilot in VS Code.",
+      "callout": {
+        "type": "dominique",
+        "title": "If the AI can do it, ask it to",
+        "body": "When the AI listed GitHub steps for Dominique to do by hand, Dominique replied: *\"I don't want to go do these steps myself. I want you to do them.\"* And it did them."
+      }
+    },
+    {
+      "id": "save-points",
+      "heading": "Git: save points for your project",
+      "animation": "git-save-points",
+      "body": "**Git** is free software on your computer that keeps a version history of a project folder. Each saved version is called a **commit**, with a short note like \"made the ball red.\" If a later change breaks something, you can roll back to an earlier save point.\n\nThe animation shows it: commits line up on a timeline. Something goes wrong (\"oops\"), you jump back to a good one, then you **push** your save points up to GitHub's cloud for safekeeping.",
+      "callout": {
+        "type": "analogy",
+        "title": "Save points and a cloud backup",
+        "body": "Git is like the save points in a video game, kept on your computer. GitHub is a cloud backup of all those save points, so you can get them back from any computer."
+      }
+    },
+    {
+      "id": "github-words",
+      "heading": "GitHub, in plain words",
+      "body": "**GitHub** is a website where Git projects live online. It isn't just for developers; project managers use it too. The words you'll hear:\n\n- **Repository (repo):** the online folder for one project.\n- **Commit:** a save point with a short note.\n- **Push:** upload your latest commits to GitHub.\n- **Pull:** download the newest version. Do this before working on a second computer so you don't overwrite newer work.\n- **Clone:** copy a whole repo onto your computer for the first time.\n- **Branch:** a side copy for trying changes without touching the main version, which is usually called `main`."
+    },
+    {
+      "id": "let-ai-do-it",
+      "heading": "Let the AI do the Git work",
+      "body": "The **GitHub CLI** is a small helper program that lets the AI create repos, commit, push, and clone for you. Dominique always adds it to the IT software request: \"it makes things easier. Trust me.\" GitHub Desktop is a point-and-click app the AI can't control, so ask for the CLI. (VS Code already has Git built in.)\n\nIn one session, Dominique updated an old bouncing-ball app without typing a single command:\n\n1. Asked the AI to clone the bouncing ball repo.\n2. *\"I want the ball to be red. Please fix it.\"*\n3. *\"Can you please commit that change and push it to GitHub?\"*\n\nMoments later, the live web page showed a red ball. Another handy request: *\"Please pull this GitHub repo, install it, and run it.\"* Before installing someone else's tool, check that it's well known: lots of stars, recent updates, a trusted maker.",
+      "callout": {
+        "type": "tip",
+        "title": "If the AI can't reach GitHub",
+        "body": "Create an empty repo on GitHub.com yourself (don't add a README), take a screenshot, and paste it into the chat. The AI reads the address and takes it from there."
+      }
+    },
+    {
+      "id": "github-pages",
+      "heading": "GitHub Pages: a free website from a repo",
+      "body": "**GitHub Pages** turns a repo into a free website anyone can open with a link. It works for **static** sites: pages that are just files, with no server or database behind them. Many AI-built tools fit, and a CSV file can stand in for a database. One catch: Pages can't run Python apps, so tell the AI up front you want a static page.\n\nThe easy way: sign in to GitHub and ask. Dominique typed *\"I logged into GitHub. Can you show me how to set up a static page using GitHub Pages?\"* The AI made the repo and the page, turned on Pages, and opened the live site. Prefer to click it yourself?",
+      "steps": [
+        {
+          "title": "Open your repo",
+          "body": "On GitHub.com, open the repository that holds your app."
+        },
+        {
+          "title": "Go to Settings > Pages",
+          "body": "Click `Settings`, then `Pages` in the left menu."
+        },
+        {
+          "title": "Pick the branch",
+          "body": "Choose `Deploy from a branch`, then `main` and `/ (root)`, and click `Save`."
+        },
+        {
+          "title": "Wait a few minutes",
+          "body": "It takes a few minutes to go live. Ask the AI for the exact link."
+        }
+      ]
+    },
+    {
+      "id": "public-vs-private",
+      "heading": "Public vs. private: think before you publish",
+      "body": "Repos can be **public** or **private**. Public means the whole world can see your code *and* your website. Private means only people you invite.\n\nDominique only publishes information that's already public. One colleague stored a GitHub access key inside an app so it could save data. Clever, but anyone who can see the code could use that key. Keep secrets out of code, always.",
+      "compare": {
+        "left": {
+          "title": "Fine on a public page",
+          "items": [
+            "File converters and calculators",
+            "Tools that process files in your browser",
+            "Guides built from public information"
+          ]
+        },
+        "right": {
+          "title": "Keep off public GitHub",
+          "items": [
+            "PII, PHI, or any Veteran data",
+            "Internal or unreleased information",
+            "Passwords, API keys, and access tokens",
+            "A colleague's tool, unless they agree"
+          ]
+        }
+      },
+      "callout": {
+        "type": "warning",
+        "title": "When in doubt, keep it private",
+        "body": "A personal knowledge base, like an AI \"second brain,\" belongs in a private repo if it goes on GitHub at all. And as of late 2026, VS Code with GitHub Copilot is not approved for PII or PHI."
+      }
+    },
+    {
+      "id": "after-you-publish",
+      "heading": "After you publish: caching and an App Store page",
+      "image": {
+        "src": "/media/projects/DME-App-Store.jpg",
+        "alt": "The DME App Store web page, with a search bar and cards for tools like a weekly metrics report generator, a QR code generator, and a transcript cleaner.",
+        "caption": "Dominique's DME App Store: one page that links to every tool."
+      },
+      "body": "Changed your app but the page looks the same? It's probably **caching**: your browser is showing an old saved copy to load faster. Do a full refresh (`Ctrl+Shift+R` on Windows, `Cmd+Shift+R` on Mac), and give GitHub Pages a few minutes after each update.\n\nOnce you have several tools, make one page that links to them all. Dominique built the [DME App Store](https://dominiqueramirez.github.io/DME-App-Store/) for exactly that, with version badges and filters, and updates it by asking the AI. A colleague who took the idea built a personal app store after about two months of building. One link is easier to share than ten."
+    },
+    {
+      "id": "va-vs-personal",
+      "heading": "VA's GitHub Enterprise vs. a personal GitHub",
+      "body": "There are two kinds of GitHub accounts, and mixing them up is a common setup snag:\n\n- **VA's GitHub Enterprise** is your work account. VA creates it through single sign-on when you request it in Microsoft's [My Apps](https://myapps.microsoft.com). It's what gives you GitHub Copilot. When VS Code asks you to sign in, choose `Continue with GHE.com` and enter VA's GitHub Enterprise address (it's in the setup guide).\n- **A personal GitHub** is a free account you make yourself. Don't create one for VA work. Dominique used to suggest it and later called that a mistake: it caused duplicate accounts, and signing in with it gives you *Copilot Free* instead of *Copilot Enterprise*.\n\nDominique's own public guides live on a personal GitHub Pages site, which Dominique admits should really live on VA's GitHub: \"don't be like me.\" For work tools, use the account and place your office approves.",
+      "callout": {
+        "type": "va",
+        "title": "Steps change",
+        "body": "These are the steps as of late 2026. Follow [Getting set up](/setup) and check current VA guidance before you start."
+      }
+    }
+  ],
+  "tryIt": [
+    {
+      "title": "Explore a public repo",
+      "body": "Open the [DME App Store code](https://github.com/dominiqueramirez/DME-App-Store) on GitHub. Look at the list of files, then click the commits link to see the history. Read a few commit notes; each one is a save point. Then open the [live site](https://dominiqueramirez.github.io/DME-App-Store/) that GitHub Pages builds from those files."
+    },
+    {
+      "title": "Publish a hello page",
+      "body": "With VS Code, GitHub Copilot, and the GitHub CLI set up, make an empty folder called `hello-page` and open it. Ask: *\"Make a one-page website that says hello and shows today's date. Then put it on my GitHub and serve it as a static page.\"* Read each step before approving. Open the link, ask for a color change, say *\"commit and push,\"* then do a full refresh. Keep it non-sensitive."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What's the difference between a commit and a push?",
+      "a": "A commit is a save point on your computer. A push uploads your commits to GitHub."
+    },
+    {
+      "q": "What does GitHub Pages do?",
+      "a": "It turns a repo into a free website with a link, for static sites that are just files."
+    },
+    {
+      "q": "You updated your site but still see the old version. Why?",
+      "a": "Probably caching, or Pages hasn't finished. Wait a few minutes and do a full refresh."
+    },
+    {
+      "q": "Should you make a personal GitHub account to get Copilot at VA?",
+      "a": "No. VA's official process creates your GitHub Enterprise account. A personal one gives you Copilot Free."
+    },
+    {
+      "q": "Name two things that never belong in a public repo.",
+      "a": "Any PII, PHI, or Veteran data, and secrets like passwords or API keys."
+    }
+  ],
+  "keyTerms": [
+    "git",
+    "github",
+    "repo",
+    "commit",
+    "push",
+    "clone",
+    "branch",
+    "version-control",
+    "github-pages",
+    "static-site",
+    "cli",
+    "sso"
+  ],
+  "relatedSessions": [
+    "2025-12-16-moving-an-app-from-claude-to-vs-code",
+    "2026-07-16-browsers-connectors-and-github",
+    "2026-09-11-github-copilot-setup-part-2",
+    "2026-11-06-step-by-step-vs-code-and-copilot",
+    "2026-11-12-building-and-sharing-skills",
+    "2026-01-16-one-click-leadership-report-app"
+  ],
+  "links": [
+    {
+      "label": "DME App Store",
+      "url": "https://dominiqueramirez.github.io/DME-App-Store/",
+      "note": "Dominique's one-page directory of AI-built tools."
+    },
+    {
+      "label": "GitHub Pages",
+      "url": "https://pages.github.com",
+      "note": "GitHub's own introduction to free static websites."
+    },
+    {
+      "label": "How to get GitHub Copilot in VS Code at VA",
+      "url": "https://dominiqueramirez.github.io/va-copilot-guide-v2/",
+      "note": "Dominique's step-by-step setup guide."
+    },
+    {
+      "label": "Getting set up",
+      "url": "/setup",
+      "note": "This site's setup walkthrough."
+    }
+  ]
+}

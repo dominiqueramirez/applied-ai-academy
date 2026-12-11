@@ -1,0 +1,295 @@
+{
+ "slug": "2026-07-16-browsers-connectors-and-github",
+ "date": "2026-07-16",
+ "title": "AI that can use a web browser, connectors, and GitHub explained",
+ "oneLiner": "Dominique explains new AI apps that come with their own web browser, tries to plug AI tools into other services (with mixed results), and then shows what GitHub is by moving a tiny app from one computer to another and changing it with plain-English requests.",
+ "type": "office-hours",
+ "durationMin": 58,
+ "topics": [
+  "browser",
+  "mcp",
+  "github"
+ ],
+ "summary": "Dominique opened with AI news. OpenAI released GPT 5.6 models in three sizes, said to be cheaper than Claude's models. OpenAI also released a ChatGPT desktop app that puts the chat assistant and the Codex coding assistant in one place, with its own built-in web browser. Dominique's big point: when an AI can drive a web browser, it can do work on websites for you even when there is no official connection, like drafting social media posts in separate tabs or running a web tool 200 times in a row. Next came connectors, add-ons that let an AI use another service. Dominique showed where they live in Claude's settings and explained that the work version is limited (no web search and very few connectors). In Perplexity, Dominique connected GitHub and asked it to list the projects stored there, which worked, but a Canva connector didn't give usable results at work. A participant asked about connecting AI to Hootsuite; Dominique explained the Hootsuite MCP route and a workaround for X (Twitter) data, which that connection can't provide. The second half was GitHub 101. GitHub is an online home for project code, and you need a GitHub account to use GitHub Copilot in VS Code. On a brand-new computer, Dominique asked the AI to set everything up, accidentally showed a secret key on screen (and replaced it), downloaded the very first app Dominique ever built, asked the AI to make its ball red, and had it save and upload the change. The session closed with a personal trip guide the AI built from emails and two free GitHub tools, MarkItDown and HyperFrames. The lesson for beginners: you don't need to know the commands; you can ask the AI to do it and explain.",
+ "chapters": [
+  {
+   "time": "00:07",
+   "title": "Welcome and AI news: the new GPT 5.6 models",
+   "explanation": "Dominique starts the recording and shares news from the previous week, while Dominique was out: OpenAI launched GPT 5.6 in three sizes, named Sol, Terra, and Luna. Think of it like small, medium, and large drinks: the biggest model is the smartest and most expensive, and the smallest is cheaper but less powerful. Dominique mostly uses Claude, so hadn't tested them much, but explained that people publish 'benchmarks' (standard tests) so you can let others do the comparing. The early word was that these models are not quite as strong as the very top Claude models but are much cheaper, which makes them good 'bang for the buck.'"
+  },
+  {
+   "time": "02:36",
+   "title": "AI desktop apps with their own web browser",
+   "explanation": "OpenAI released a ChatGPT desktop app that combines the regular chat assistant with Codex, its coding assistant, a bit like the Claude desktop app. The exciting part is that these apps have a web browser built in, so the AI can open websites and work in them. Dominique described a video where someone had ChatGPT write a batch of social media posts and then open a separate browser tab for each one, already logged in, with the post typed out as a draft. The human just reads each one and clicks Post if they like it. Dominique noted this kind of desktop software isn't approved for use at VA yet."
+  },
+  {
+   "time": "05:57",
+   "title": "What could you do if AI could click around websites for you?",
+   "explanation": "Dominique gave examples to get people thinking. Dominique once built a puzzle-maker website where you set options and click a button. With browser control, an AI could open that site, set the options, click generate, download the puzzle, and repeat that 200 times, so you could assemble a whole puzzle book. Without an official connection (called an API or MCP), the browser becomes the AI's way in. Dominique joked that people might ask an AI to do their online ethics training for them, which wouldn't be very ethical. The challenge: list the things you do online and ask whether an AI with a browser could do them faster."
+  },
+  {
+   "time": "08:12",
+   "title": "Connectors: plugging your AI into other services",
+   "explanation": "A connector is like an adapter that lets your AI reach into another app. In Claude you find them under Settings, then Connectors. Dominique showed that the work version had a Microsoft 365 connector, which can search your email, chats, calendar, and SharePoint. Hootsuite had announced a connector so AI tools like Claude can work with it, which is what a participant wanted. But in the work version, the list of extra connectors to add was basically empty, and even web search is turned off. Dominique explained the work version is limited, so many connections you'd see in a personal account simply aren't available."
+  },
+  {
+   "time": "12:03",
+   "title": "Trying connectors in Perplexity: GitHub works, Canva doesn't",
+   "explanation": "Dominique showed what a full connectors page looks like in Perplexity. Dominique added the GitHub connector: clicked add, signed into GitHub, finished a two-step login code, and then asked 'Can you list my GitHub repos?' It answered that there were 24 public projects and that JavaScript was the most-used language. Dominique also tried the Canva connector, asking for an Instagram post about healthy eating; the idea is the AI drafts it inside Canva and you add the finishing touches. This time it didn't produce anything usable, possibly because of the work network. For OneDrive and SharePoint connectors, you can submit a request for permission, but Dominique never heard back: it 'goes into the abyss.'"
+  },
+  {
+   "time": "21:07",
+   "title": "Q&A: Can I connect AI to Hootsuite?",
+   "explanation": "A participant got excited about connecting Hootsuite and then found no Hootsuite connector in Perplexity. Dominique admitted to following the same 'path of excitement and let down.' The real route is Hootsuite's own MCP server, which can be connected to the AI inside VS Code. The participant's team often needs things fast, like the top five most-engaging posts across several accounts. Dominique warned that Hootsuite's connection does not include X (Twitter) data at all; it acts as if your X account doesn't exist. Workaround: let the AI pull everything it can through the MCP, export the X data yourself as a CSV file, drop it in, and have the AI combine it all into one report. They planned a separate recorded session on setting this up."
+  },
+  {
+   "time": "25:34",
+   "title": "GitHub basics: accounts, Copilot, and what a repo is",
+   "explanation": "Dominique said, 'I'm not a super genius coder,' but has been using GitHub a lot. To use the AI in VS Code, you need a GitHub account linked to the organization's GitHub enterprise account, which unlocks GitHub Copilot and its menu of AI models. Dominique mentioned you can set an 'effort' level for some models, and suggested trying a cheaper model like Sonnet 5 before the most powerful one to save tokens. Then: a 'repo' is short for repository, which is simply the folder where all of a project's code lives. Dominique showed examples like a caption file converter and a tool that pulls text out of one column of a spreadsheet file, with files for the page, the design, and the code, published as a live page."
+  },
+  {
+   "time": "31:56",
+   "title": "Setting up a brand-new computer by asking the AI",
+   "explanation": "Dominique shared the VA Copilot guide web page Dominique made, which walks people through getting GitHub Copilot access. Then came Dominique's go-to approach for anything unfamiliar: tell the AI, basically, 'I don't know what I'm doing, can you help me?' On a fresh computer, Dominique asked it to connect to GitHub. The AI checked what was installed and found Git (the tool that tracks code changes) but no identity, no login keys, and no GitHub CLI. Dominique explained CLI means command line interface, a way to control things by typing commands in a terminal, the plain text window where commands run. The AI then asked simple questions: name, email, GitHub username, and where to store projects."
+  },
+  {
+   "time": "36:32",
+   "title": "Oops: never show a secret key on screen",
+   "explanation": "While following the AI's steps to add a login key to GitHub, Dominique accidentally showed the secret key on the recorded screen, twice. The advice: don't do what Dominique just did. If a key or password is exposed, have the AI delete it and generate a new one, which is what Dominique did. Then the work network blocked the usual way of connecting, so the AI tried other standard methods until one worked. Dominique also explained Autopilot: instead of the AI stopping to ask permission for every step, it gives itself permission. That saves clicks but can be risky, because it might do something you didn't want."
+  },
+  {
+   "time": "40:37",
+   "title": "Borrowing free tools from GitHub: MarkItDown",
+   "explanation": "GitHub is also where people share free tools you can add to your AI. Dominique pointed to MarkItDown, made by Microsoft, which converts files like PDFs, PowerPoint, Word, Excel, images, audio, web pages, and even YouTube links into Markdown. You can point your AI at the GitHub page and say 'please pull this, install it, and run it.' Markdown is a very simple text format where a few symbols mark headings and lists. Dominique said AIs seem to love Markdown, like it's 'the language of AI,' so converting documents to Markdown can help the AI read them."
+  },
+  {
+   "time": "44:39",
+   "title": "Clone, change, commit, push: the bouncing ball turns red",
+   "explanation": "Dominique downloaded ('cloned') the very first app made with AI, a bouncing ball in a box, opened the folder in VS Code, and asked the AI to show it as a web page. Then came the request 'I want the ball to be red, please fix it,' and it was red. Next: 'commit that change and push it to GitHub.' Commit means making the change official in the project's history; push means uploading it to GitHub. The live page updated. GitHub now holds the newest version, so another computer must first pull (download) the latest before making its own changes. Dominique added that instead of pasting code into Teams or email, put it on GitHub and let people clone it."
+  },
+  {
+   "time": "47:43",
+   "title": "A personal example: a trip guide the AI kept updated",
+   "explanation": "Dominique shared a personal project. Dominique's son went to a mascot camp, and the emails piled up: forms, waivers, parking passes, a packing list, hotels, and schedules. Dominique had Claude Code read the related emails and keep adding everything to one web page guide stored on GitHub. By the trip, it had a daily itinerary, checklists, meals, a map, and tap-to-get-directions links that opened in a phone's maps app, which was a lifesaver during a last-minute errand. The work idea: if you're collecting information about a project from emails and chats, an AI could keep it organized in a GitHub repo, possibly a private one."
+  },
+  {
+   "time": "52:56",
+   "title": "HyperFrames: turning web pages into videos",
+   "explanation": "Dominique showed HyperFrames, a free tool from the AI company HeyGen that makes videos out of HTML, the code behind web pages. Dominique installed it from its GitHub page into VS Code, pointed the AI at a public VA News blog post, and asked it to read it, summarize it, and make a video, and it did. Dominique described it as a skill that teaches the AI how to do something it would otherwise only muddle through. Dominique also showed how to judge a tool on GitHub: thousands of updates, a recent update, and tens of thousands of 'stars' (likes). The caution: know where you're getting a tool before you install it."
+  },
+  {
+   "time": "55:06",
+   "title": "Wrap-up: getting set up is still too hard",
+   "explanation": "With a minute left, Dominique checked in with a participant still trying to get set up. Their IT helper had installed most requested software, but one GitHub program kept stalling at 0 percent, and the helper needed to remote into their computer for hours. Dominique said it shouldn't be this hard to get set up with AI, and that this is exactly why Dominique started these sessions: if it's hard for a self-described nerd, it's even harder for people who just want to get work done. Dominique asked everyone to invite coworkers and bring questions or things they'd built."
+  }
+ ],
+ "keyTakeaways": [
+  "An AI that can control a web browser can do tasks on websites even when there is no official connection (API or MCP). List your repetitive online tasks and ask whether an AI could do them.",
+  "Connectors let your AI use another service. In Claude they are under Settings > Connectors. Work versions of AI tools often have many connectors (and even web search) turned off.",
+  "If a connection can't reach some data (like X data through Hootsuite's MCP), export that data yourself as a CSV file and hand it to the AI to combine with everything else.",
+  "You need a GitHub account linked to your organization's enterprise account to use GitHub Copilot in VS Code.",
+  "A repo (repository) is just the online folder where a project's code lives.",
+  "The basic GitHub loop is: pull (get the latest), change, commit (make it official), push (upload it back).",
+  "You don't need to memorize Git commands. Tell the AI what you want and let it walk you through, answering its questions.",
+  "Never show passwords or secret keys on a shared or recorded screen. If one is exposed, delete it and make a new one right away.",
+  "To save tokens, try a cheaper model like Sonnet 5 before reaching for the most powerful one.",
+  "Before installing a free tool from GitHub, check that it's well known: lots of stars, recent updates, and a trusted maker."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "ChatGPT (desktop work app with Codex)",
+   "whatItIs": "OpenAI's AI assistant; the new desktop app combines chat and the Codex coding assistant, with a built-in web browser.",
+   "howItWasUsed": "Dominique described trying it personally and why a built-in browser matters; it was blocked on the work network and isn't approved at VA yet."
+  },
+  {
+   "name": "GPT 5.6 (Sol, Terra, Luna)",
+   "whatItIs": "OpenAI's new family of AI models in large, medium, and small sizes.",
+   "howItWasUsed": "Mentioned as news; said to be cheaper than Claude models for similar work. Terra was picked in Perplexity for the Canva test."
+  },
+  {
+   "name": "Claude",
+   "whatItIs": "Anthropic's AI assistant, which Dominique uses for most work.",
+   "howItWasUsed": "Dominique showed where connectors are in its settings and the Microsoft 365 connector in the work version."
+  },
+  {
+   "name": "Claude Code",
+   "whatItIs": "A version of Claude built for coding and working with files and projects.",
+   "howItWasUsed": "Dominique used it outside of work to read trip emails and keep a personal guide web page updated on GitHub."
+  },
+  {
+   "name": "Perplexity",
+   "whatItIs": "An AI search and chat assistant.",
+   "howItWasUsed": "Dominique connected GitHub to it and asked it to list the repos stored there; Dominique also tried its Canva connector."
+  },
+  {
+   "name": "Canva",
+   "whatItIs": "An online design tool for making graphics and social posts.",
+   "howItWasUsed": "Dominique tried having Perplexity create an Instagram post in Canva through a connector; it didn't give usable results on the network."
+  },
+  {
+   "name": "Hootsuite (and its MCP server)",
+   "whatItIs": "A social media management tool; its MCP server lets an AI read and work with your Hootsuite data.",
+   "howItWasUsed": "Discussed as the way to pull social media data into AI, with the warning that X data isn't included."
+  },
+  {
+   "name": "GitHub",
+   "whatItIs": "A website where people store, share, and publish code projects.",
+   "howItWasUsed": "Dominique showed a list of repos, cloned one to a new computer, changed it, and pushed it back."
+  },
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "GitHub's AI assistant that works inside VS Code and offers several AI models.",
+   "howItWasUsed": "It's what gives Dominique access to Claude models like Opus 4.8 and Sonnet 5 in VS Code; it did the setup and edits."
+  },
+  {
+   "name": "VS Code",
+   "whatItIs": "A free program for working with code and files, with an AI chat panel built in.",
+   "howItWasUsed": "Where Dominique asked the AI to set up GitHub, opened the cloned app, and made changes."
+  },
+  {
+   "name": "Git",
+   "whatItIs": "A tool that keeps track of every change made to a project's files.",
+   "howItWasUsed": "The AI configured Git on the new computer so changes could be committed and pushed."
+  },
+  {
+   "name": "GitHub CLI",
+   "whatItIs": "A command-line tool that lets your computer (and your AI) work with GitHub directly by typing commands.",
+   "howItWasUsed": "Dominique explained it's convenient because the AI can update GitHub on its own, but it couldn't be installed on the work Mac."
+  },
+  {
+   "name": "GitHub Pages",
+   "whatItIs": "A free GitHub feature that turns a repo into a live web page.",
+   "howItWasUsed": "Dominique's apps are published this way; the bouncing ball page redeployed after the change."
+  },
+  {
+   "name": "MarkItDown",
+   "whatItIs": "A free Microsoft tool on GitHub that converts PDFs, Office files, and more into Markdown text.",
+   "howItWasUsed": "Shown as an example of a GitHub tool you can ask your AI to install and run."
+  },
+  {
+   "name": "HyperFrames",
+   "whatItIs": "A free tool from HeyGen that creates videos from HTML web page code.",
+   "howItWasUsed": "Dominique had used it to turn a public VA News blog post into a video."
+  },
+  {
+   "name": "GitHub Desktop",
+   "whatItIs": "A point-and-click app for using GitHub without typing commands.",
+   "howItWasUsed": "A participant was still waiting for IT to get it installed."
+  }
+ ],
+ "tips": [
+  "When you hit something you don't know how to do, tell the AI plainly: 'I don't know what I'm doing, can you please help me?' It usually gets you to the next step.",
+  "To set up GitHub on a new computer, ask the AI to do it. It will ask for your name, email, GitHub username, and where to keep projects; a simple folder like 'projects' in your home folder works.",
+  "Autopilot stops the constant 'can I have permission?' prompts, but only use it if you're comfortable with the AI giving itself permission.",
+  "To share an app with a coworker, put it on GitHub and let them clone it instead of pasting code into Teams or email.",
+  "Before changing a project on a second computer, pull the latest version from GitHub first so you don't overwrite newer work.",
+  "Ask the AI for a clickable link to a project folder if you don't know where it was saved.",
+  "If a tool connection can't get some data, export that data as a CSV and drop it into the chat so the AI can combine it with the rest.",
+  "To add a free tool from GitHub, point your AI at the repo page and say 'please pull this, install it, and run it.'",
+  "Use AI to keep a running document up to date: have it read new emails on a topic and add anything new to one organized guide.",
+  "Try Sonnet 5 (or another cheaper model) for everyday tasks to save tokens, and save the most powerful model for hard problems."
+ ],
+ "examplePrompts": [
+  "Can you list my GitHub repos?",
+  "Make me an Instagram post about healthy eating. (using the Canva connector in Perplexity)",
+  "I would like to start pulling my apps from my GitHub, but this is a new computer. I'm not sure if I have connected to GitHub yet. Can you do it for me?",
+  "Please regenerate the key.",
+  "Can you give me a folder link for the bouncing ball repo on my computer?",
+  "Please open this as a web page.",
+  "I want the ball to be red. Please fix it.",
+  "Can you please commit that change and push it to GitHub?",
+  "Please pull this GitHub repo, install it, and run it.",
+  "Go to this blog post, read it, summarize it, and then make a video out of it using HyperFrames."
+ ],
+ "cautions": [
+  "Work versions of AI tools may have features turned off, such as web search and most connectors. Don't try to get around those limits.",
+  "AI desktop apps with built-in browsers (like the new ChatGPT work app) were not approved for VA use at the time of this session and were blocked on the network.",
+  "Never show passwords, secret keys, or a password manager on a shared or recorded screen. If it happens, delete the key and generate a new one immediately.",
+  "Autopilot lets the AI approve its own actions, which means it could do something you didn't want. Keep an eye on it.",
+  "Only install tools from GitHub that are well known and actively maintained; know where a tool comes from before installing it.",
+  "Hootsuite's MCP connection does not include X (Twitter) data, so plan to export X data separately.",
+  "The work network sometimes blocks connections, so a connector or setup step that works elsewhere may fail at work.",
+  "Requests to approve extra connectors (like OneDrive or SharePoint) may never get a response.",
+  "Organizations may ask you to slow down on token use; the most powerful models burn through your allowance fastest.",
+  "Dominique joked about having an AI do required online training for you, and noted it wouldn't be very ethical."
+ ],
+ "qa": [
+  {
+   "question": "I searched the connectors list for Hootsuite and found nothing. Can we connect Hootsuite to these AI tools?",
+   "answer": "Not through Perplexity; Hootsuite doesn't offer a connector there. But you can connect your AI to Hootsuite through Hootsuite's MCP server inside VS Code. Dominique followed the same 'path of excitement and let down' before finding that route."
+  },
+  {
+   "question": "Our team often needs data fast, like the top five posts with the most engagement across several accounts. Can the AI pull that?",
+   "answer": "Yes, through the Hootsuite MCP connection the AI can pull that kind of data, except for X (Twitter), which Hootsuite's connection doesn't provide. Workaround: export the X data as a CSV, drop it in, and have the AI combine it with the rest for your date range. A dedicated recorded session was planned to show the setup."
+  },
+  {
+   "question": "Do I need to know how to code to use GitHub?",
+   "answer": "No. Dominique showed not knowing the commands personally; once you have GitHub Copilot set up, you ask the AI to clone, change, commit, and push for you."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Connecting GitHub to Perplexity with a connector",
+   "steps": [
+    "Open Perplexity settings and go to Connectors.",
+    "Choose GitHub and click to add it.",
+    "Sign in to GitHub in the pop-up window and complete the two-step login code.",
+    "Back in a chat, ask 'Can you list my GitHub repos?'"
+   ],
+   "outcome": "Perplexity listed Dominique's 24 public repos and noted that JavaScript, HTML, and Python were the most-used languages."
+  },
+  {
+   "what": "Making a social post in Canva through a connector",
+   "steps": [
+    "Pick the Canva connector in Perplexity.",
+    "Ask it to make an Instagram post about healthy eating.",
+    "Choose a model and let it run."
+   ],
+   "outcome": "It didn't produce usable results this time, possibly because of the work network; when it works, it builds a draft in Canva for you to finish."
+  },
+  {
+   "what": "Setting up GitHub on a brand-new computer by asking the AI",
+   "steps": [
+    "Open a new chat in VS Code and ask the AI to connect to GitHub.",
+    "The AI checks what's installed and what's missing.",
+    "Answer its questions: name, email, GitHub username, and where to store projects.",
+    "Add the login key it generates to GitHub settings (without showing it on screen).",
+    "When the network blocks one connection method, let the AI try another.",
+    "Switch to Autopilot so it can keep working without asking at every step."
+   ],
+   "outcome": "GitHub was connected using a different standard method after the first one was blocked, and the first repo was cloned."
+  },
+  {
+   "what": "Clone, change, commit, push with the bouncing ball app",
+   "steps": [
+    "Ask the AI to clone the bouncing ball repo.",
+    "Open the folder in VS Code and confirm you trust the authors.",
+    "Ask the AI to open it as a web page.",
+    "Ask 'I want the ball to be red. Please fix it.'",
+    "Ask the AI to commit the change and push it to GitHub.",
+    "Check the GitHub page as it redeploys."
+   ],
+   "outcome": "The live web page showed a red ball. GitHub now held the newest version, ready to be pulled to any other computer."
+  },
+  {
+   "what": "A personal trip guide the AI built from emails",
+   "steps": [
+    "Point Claude Code at emails about the trip.",
+    "Have it pull out every task, form, address, schedule, and packing item.",
+    "Keep adding new details to one guide web page stored on GitHub as new emails arrive."
+   ],
+   "outcome": "A complete daily guide with checklists, a map, and tap-for-directions links that worked on a phone."
+  }
+ ],
+ "publicLinks": [
+  "https://www.perplexity.ai",
+  "https://github.com",
+  "https://github.com/microsoft/markitdown",
+  "https://github.com/heygen-com/hyperframes",
+  "https://news.va.gov"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260716_130415-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

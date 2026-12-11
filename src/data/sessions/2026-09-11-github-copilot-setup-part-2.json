@@ -1,0 +1,241 @@
+{
+ "slug": "2026-09-11-github-copilot-setup-part-2",
+ "date": "2026-09-11",
+ "title": "Finishing GitHub Copilot setup, making a projects folder, and picking the right AI model (Part 2)",
+ "oneLiner": "Dominique helps a colleague finish connecting GitHub Copilot in VS Code, explains what GitHub, repos, and the GitHub CLI are, sets up a home folder for projects, and shows how to choose between powerful and cheap AI models.",
+ "type": "build-session",
+ "durationMin": 40,
+ "topics": [
+  "setup",
+  "github",
+  "tools"
+ ],
+ "summary": "This is the second half of a one-on-one setup session. Once the colleague's VA GitHub Enterprise access finally went through, they discovered something important: the enterprise process had created a brand-new GitHub account for the colleague, separate from the personal one made in Part 1. Dominique's lesson learned: do not create your own GitHub account ahead of time; let the official process make it.\n\nNext they signed in to GitHub Copilot inside VS Code by choosing the GHE.com option and typing VA's enterprise address (with https) into the small box that pops up at the top of the window, then clicking Continue, Authorize, and Open. Hovering near the bell icon confirmed it worked.\n\nThe colleague's IT technician had installed GitHub Desktop instead of the GitHub CLI that Dominique recommended. Dominique pasted a screenshot into Copilot and asked whether it could use GitHub Desktop; the AI explained it could not, and that VS Code already has Git built in. Dominique then explained what GitHub and a repository are, why the GitHub CLI lets the AI create and publish projects for you, and how a website can be served for free as a static page.\n\nThey talked through where to keep work: OneDrive is fine for documents, but apps are better backed up on GitHub, because OneDrive and Git can clash and OneDrive limits file name lengths. They made a 'VS Code Apps' folder, pinned it, made a 'hello' project folder, and opened it in VS Code.\n\nDominique also toured the model picker: Auto stretches your credits, big models (GPT 5.6 Sol, Claude Opus 5) are for first builds, Sonnet 5 is a solid middle choice, and Haiku is for tiny tweaks. Dominique ended with a starter idea: ask the AI to build a React app with Vite and Tailwind on localhost.",
+ "chapters": [
+  {
+   "time": "00:03",
+   "title": "Picking up where Part 1 left off",
+   "explanation": "The colleague never received a confirmation email, so after waiting, the colleague simply redid the setup steps. This time, clicking the green Continue button worked and led to a page where the colleague could request GitHub Copilot access, which was submitted. Dominique called the colleague 'allegedly' connected, since the real test would be whether the AI turned on inside VS Code. The beginner lesson: when an automated setup says to wait, waiting and then retrying the same steps is often all it takes; no email does not always mean it failed."
+  },
+  {
+   "time": "02:04",
+   "title": "Surprise: a second GitHub account",
+   "explanation": "Dominique took a look at the colleague's GitHub profile through the menu in the top-right corner and noticed the username was different from the one created in Part 1. It used the same work email, but VA's enterprise process had generated a new username with an extra suffix. In other words, the enterprise system creates your work GitHub identity for you. Dominique's lesson learned, repeated several times: do not set up a personal GitHub account first. Use the account the enterprise process makes, and do not use the earlier self-made one."
+  },
+  {
+   "time": "05:07",
+   "title": "Signing in to Copilot inside VS Code",
+   "explanation": "In VS Code, Dominique had the colleague click the sign-in prompt at the bottom and choose the GHE.com option. A small box then appears at the very top of the window asking for your GHE instance. Dominique noted this box is easy to miss because it does not jump out at you. You type your organization's enterprise address there, starting with https (with the s), and press Enter. Then click the green Continue button, click Authorize, and allow the browser to Open VS Code again. Hovering over the icon next to the bell in the bottom-right corner then showed GitHub Copilot was connected."
+  },
+  {
+   "time": "08:28",
+   "title": "GitHub Desktop versus the GitHub CLI",
+   "explanation": "The colleague's IT ticket resulted in GitHub Desktop being installed, a separate point-and-click program, not the GitHub CLI Dominique had suggested. They signed GitHub Desktop into the enterprise account anyway. Then Dominique took a screenshot with the Snipping Tool, pasted it into the Copilot chat in VS Code, and asked whether the AI could use that app. The AI answered that it cannot click buttons in GitHub Desktop, that VS Code already has Git built in, and that the GitHub CLI would let it do GitHub tasks for you. The colleague cannot install the CLI personally; IT has to."
+  },
+  {
+   "time": "14:14",
+   "title": "What GitHub and a repo actually are",
+   "explanation": "Dominique explained GitHub for someone who has never used it. A repository, or repo, is like a folder in Google Drive that holds all the files for one project. The clever part is that it keeps track of every change. In VS Code you will see green and red numbers showing how many lines were added or removed. When you 'commit' and 'push', GitHub saves just those changes, which lets it rebuild any version. Other people can 'clone' your repo, meaning make their own copy, or 'fork' it to make their own variation, and with permission send changes back."
+  },
+  {
+   "time": "16:18",
+   "title": "Why the GitHub CLI makes life easier",
+   "explanation": "CLI stands for command line interface, which means the AI can type GitHub commands in a terminal for you. Dominique builds trainings as full websites instead of PowerPoint decks and posts them on GitHub. Without the CLI, you would have to go to GitHub yourself, create a repo, copy its address back to the AI, and then turn on static-page hosting in the repo's settings. With the CLI, the AI creates the repo, pushes your files, clones projects, and switches on hosting for you. It is not required, but Dominique called it much, much easier."
+  },
+  {
+   "time": "19:46",
+   "title": "Where to keep your work: OneDrive or your computer",
+   "explanation": "The colleague asked about putting the work folder in OneDrive. Dominique said you can, but with trade-offs. GitHub and OneDrive both act as backup systems, so while the AI is rapidly writing and updating app files, OneDrive is trying to sync them too, and they can clash. OneDrive also sometimes complains that file names or paths are too long. For apps, GitHub is your 'source of truth', so OneDrive missing a file is not a big deal. For Word documents and slides, which you would not put on GitHub, OneDrive backup makes sense. You can keep separate folders for each kind of work."
+  },
+  {
+   "time": "24:18",
+   "title": "Making a home folder for all your projects",
+   "explanation": "They created one main folder for all VS Code work; Dominique's is called 'VS Code Apps', but any memorable name works. On Windows, right-click the folder and choose Pin to Start and Pin to Quick Access so it is easy to find again. On a Mac, Dominique colors the folder red so it can be filtered by color tag. Inside it they made a subfolder called 'hello', then in VS Code chose File, then Open Folder, and selected it. Dominique's rule: every new project gets its own new, empty folder inside the main one."
+  },
+  {
+   "time": "31:00",
+   "title": "Trusting the folder and the Auto model setting",
+   "explanation": "When they clicked the model picker, VS Code said models were unavailable in restricted mode. Restricted mode is a safety setting for folders VS Code has not been told to trust. Clicking Trust Folder fixed it. The model picker was set to Auto, which tries to use the least expensive model that can do your task. Dominique explained that Copilot calls your allowance 'credits', which are really a way of counting tokens, the units AI usage is measured in. Leaving it on Auto makes your credits last longer."
+  },
+  {
+   "time": "32:27",
+   "title": "Big models for building, small models for tweaks",
+   "explanation": "Hovering over each model shows how many credits it costs. Dominique noticed GPT 5.6 Sol had just appeared and explained that even 'weaker' new models now beat anything available a year earlier. For a first build of a website or app, Dominique used to pick Claude Opus 5 and might now try GPT 5.6 Sol because it costs a bit less. For small touch-ups, like changing a button color to light green or an exact hex code, adding a drop shadow, or rounding corners, switch to Haiku, the cheapest. Sonnet 5 is a capable middle option. You can pin favorite models to the top of the list."
+  },
+  {
+   "time": "36:54",
+   "title": "Your first app: React, Vite, Tailwind, localhost",
+   "explanation": "Dominique encouraged the colleague to build something that same day without knowing how. The trick is to give the AI a few technology words: React (a popular way to build web pages), Vite (a tool that runs it), Tailwind CSS (for styling), and localhost (running it on your own computer). Dominique typed these in the meeting chat and suggested asking, 'Can you build me a React app and put it up on a localhost using Vite?' then describing what you want. The AI creates all the files and opens it in a browser. Add 'GitHub static page' if you want to publish it later."
+  }
+ ],
+ "keyTakeaways": [
+  "Do not create a personal GitHub account before VA's enterprise setup; the official process creates your work GitHub account for you.",
+  "To sign in to Copilot in VS Code, choose GHE.com and type the enterprise address, starting with https, into the small box at the top of the window.",
+  "Hover over the icon next to the bell in VS Code's bottom-right corner to confirm GitHub Copilot is connected.",
+  "Ask IT for the GitHub CLI rather than GitHub Desktop; the CLI lets the AI create repos and publish sites for you.",
+  "Create one main projects folder, pin it, and make a new empty subfolder for every project; open that subfolder with File, Open Folder.",
+  "Back up apps on GitHub and documents on OneDrive; OneDrive and Git can clash, and OneDrive limits long file names.",
+  "If VS Code says 'restricted mode', click Trust Folder for a folder you made so the AI features work.",
+  "Leave the model on Auto to stretch credits, or pick a powerful model for first builds and a cheap one like Haiku for small tweaks.",
+  "You can describe an app in plain words and have the AI build it; naming technologies like React, Vite, and Tailwind helps."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free Microsoft program for working with code and files that has an AI chat built in.",
+   "howItWasUsed": "They signed in to GitHub Copilot inside it, opened a project folder, and explored the model picker."
+  },
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "An AI assistant inside VS Code that can answer questions, edit files, and build apps.",
+   "howItWasUsed": "After sign-in, Dominique used its chat to ask whether it could work with GitHub Desktop and explored which AI models it offers."
+  },
+  {
+   "name": "GitHub Enterprise",
+   "whatItIs": "The organization-managed version of GitHub that VA uses.",
+   "howItWasUsed": "The colleague's work GitHub account was created through it, and VS Code and GitHub Desktop were signed in to it."
+  },
+  {
+   "name": "GitHub Desktop",
+   "whatItIs": "A point-and-click program for managing GitHub projects.",
+   "howItWasUsed": "It was installed by mistake; they signed in, but Dominique said it was not really needed."
+  },
+  {
+   "name": "GitHub CLI",
+   "whatItIs": "A text-command tool that lets you, or an AI, do GitHub tasks from a terminal.",
+   "howItWasUsed": "Dominique recommended asking IT to install it so the AI can create repos and publish sites automatically."
+  },
+  {
+   "name": "Git",
+   "whatItIs": "The behind-the-scenes system that tracks changes to files; GitHub is built on it.",
+   "howItWasUsed": "The AI pointed out that VS Code has Git built in."
+  },
+  {
+   "name": "OneDrive",
+   "whatItIs": "Microsoft's cloud storage that backs up your files.",
+   "howItWasUsed": "Discussed as a place for the work folder, with trade-offs for app projects."
+  },
+  {
+   "name": "Snipping Tool",
+   "whatItIs": "The Windows screenshot tool.",
+   "howItWasUsed": "Used to capture a window and paste the image into the Copilot chat."
+  },
+  {
+   "name": "Claude models (Opus 5, Sonnet 5, Haiku)",
+   "whatItIs": "AI models from the company Anthropic, from most capable (Opus) to cheapest (Haiku).",
+   "howItWasUsed": "Shown in VS Code's model picker; Dominique pinned Opus 5 and explained when to use each."
+  },
+  {
+   "name": "GPT 5.6 Sol",
+   "whatItIs": "An OpenAI model available in the VS Code model picker at the time.",
+   "howItWasUsed": "Dominique suggested it as a powerful, slightly cheaper option for first builds."
+  },
+  {
+   "name": "React, Vite, Tailwind CSS, Node.js",
+   "whatItIs": "Popular free tools for building and running modern websites.",
+   "howItWasUsed": "Dominique suggested naming them in a prompt so the AI builds a web app that runs on localhost."
+  },
+  {
+   "name": "GitHub Pages (static page hosting)",
+   "whatItIs": "A GitHub feature that can publish a simple website straight from a repo.",
+   "howItWasUsed": "Mentioned as how Dominique hosts training websites and as a next step for the colleague's app."
+  }
+ ],
+ "tips": [
+  "If you are not sure what a program on your screen can do, take a screenshot, paste it into the AI chat, and ask.",
+  "When VS Code asks for your GHE instance, type the full enterprise address beginning with https:// into the box at the top of the window.",
+  "Pin your main projects folder to Start and Quick Access on Windows, or give it a color tag on a Mac, so you can always find it.",
+  "Start every new project by creating a new empty folder and opening it in VS Code with File, then Open Folder.",
+  "Pin the models you use most in the model picker so they stay at the top.",
+  "Use a powerful model for the first big build and switch to a cheaper model for small style tweaks; give exact details like a hex color code.",
+  "Name technologies in your prompt (React, Vite, Tailwind CSS, localhost, GitHub static page) even if you do not know what they mean; the AI does.",
+  "Screen sharing can lag, so give the other person a moment before assuming they did not click something."
+ ],
+ "examplePrompts": [
+  "[pasted screenshot of GitHub Desktop] I haven't created any GitHub repositories yet, but will you be able to access them through this app?",
+  "Can you build me a React app and put it up on a localhost using Vite? I want it to do the following: [describe your idea].",
+  "My buddy told me to use these technologies to build an app and host it on a localhost: React, Vite, Tailwind CSS.",
+  "I want to put this on my GitHub and serve it as a static page.",
+  "Change that button color to light green [or an exact hex code], give it a drop shadow, and curve the corners a little more."
+ ],
+ "cautions": [
+  "Creating your own GitHub account before the enterprise setup leads to two accounts and confusion; use only the enterprise-created account.",
+  "You cannot install tools like the GitHub CLI yourself on a work computer; request them through IT and be specific about the exact name.",
+  "Keeping app projects inside OneDrive can cause sync clashes and 'file name too long' errors; it is workable but occasionally annoying.",
+  "If you ever put a personal knowledge base (like a 'second brain') on GitHub, use a private repository, not a public one.",
+  "More powerful models use up your credits much faster; save them for big jobs.",
+  "Only trust folders you created yourself when VS Code asks."
+ ],
+ "qa": [
+  {
+   "question": "Is the GitHub account we created in Part 1 still valid now that the enterprise made a new one?",
+   "answer": "Dominique did not think it was needed and said not to use it again; the enterprise-created account is the one to use."
+  },
+  {
+   "question": "Can I install the GitHub CLI myself through the terminal?",
+   "answer": "No. It is not installed yet and IT has to install it. The colleague planned to contact the IT technician who handled the original ticket."
+  },
+  {
+   "question": "Can I put my VS Code work folder in OneDrive instead of on my computer?",
+   "answer": "Yes, but OneDrive and GitHub both try to back up files and can clash, and OneDrive limits long file names. For apps, GitHub is the real backup; for documents, OneDrive makes sense."
+  },
+  {
+   "question": "Isn't GitHub a public place?",
+   "answer": "Repos can be public or private. Private ones can only be seen by people you give access to. But plain documents do not need to go on GitHub at all."
+  },
+  {
+   "question": "Is this using Copilot or Claude?",
+   "answer": "Dominique first had the colleague set up a folder, then showed that GitHub Copilot in VS Code lets you choose among AI models from different companies, including Claude models (Opus, Sonnet, Haiku) and OpenAI's GPT models."
+  },
+  {
+   "question": "Is GPT 5.6 Sol good?",
+   "answer": "Yes. It was not the very best model available, but Dominique said even the 'weaker' new models are better than anything people could imagine a year earlier."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Connecting VS Code to VA's GitHub Copilot Enterprise",
+   "steps": [
+    "Confirmed the enterprise GitHub account existed by checking the profile menu.",
+    "In VS Code, clicked the sign-in prompt at the bottom and chose GHE.com.",
+    "Typed the enterprise address, starting with https, into the box at the top of the window and pressed Enter.",
+    "Clicked Continue, then Authorize, then allowed the browser to open VS Code again.",
+    "Hovered next to the bell icon to confirm GitHub Copilot was active."
+   ],
+   "outcome": "GitHub Copilot was connected and ready to use."
+  },
+  {
+   "what": "Asking Copilot about a program on screen",
+   "steps": [
+    "Took a screenshot of GitHub Desktop with the Snipping Tool.",
+    "Pasted it into the Copilot chat box and asked whether the AI could use that app."
+   ],
+   "outcome": "The AI explained it cannot control GitHub Desktop, that VS Code has Git built in, and that the GitHub CLI would let it handle GitHub tasks."
+  },
+  {
+   "what": "Setting up a home for projects",
+   "steps": [
+    "Created a main folder called 'VS Code Apps'.",
+    "Pinned it to Start and to Quick Access.",
+    "Created a 'hello' subfolder inside it.",
+    "In VS Code, used File, then Open Folder, to open 'hello'.",
+    "Clicked Trust Folder when VS Code showed restricted mode."
+   ],
+   "outcome": "The colleague had a first empty project folder ready for AI work."
+  },
+  {
+   "what": "Tour of the AI model picker",
+   "steps": [
+    "Opened the model menu, which was set to Auto.",
+    "Clicked Other models and hovered to compare credit costs.",
+    "Pinned the powerful models (GPT 5.6 Sol, Claude Opus 5)."
+   ],
+   "outcome": "The colleague learned when to use powerful, middle, and cheap models."
+  }
+ ],
+ "publicLinks": [],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Connecting%20AI%20Software%20Part%202-20260911_135742-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

@@ -1,0 +1,267 @@
+{
+ "slug": "2026-09-24-classification-ai-and-form-filling",
+ "date": "2026-09-24",
+ "title": "Sorting data with a classification AI, a photo-collage program, and letting AI fill out web forms",
+ "oneLiner": "Dominique introduces a classification AI that sorts big piles of data, shows how an AI wrote a small program to build a photo collage, shares prompts for mining your own work history, and lets an AI fill out a real web form in VS Code's built-in browser.",
+ "type": "office-hours",
+ "durationMin": 58,
+ "topics": [
+  "tools",
+  "browser",
+  "m365"
+ ],
+ "summary": "Dominique opened with a different kind of AI: a classification tool that does not chat but sorts data into categories and gives a confidence score for each label. In a personal test, Dominique fed it a large export of public social media comments and asked it to flag ones needing a reply or urgent human attention. It processed thousands of comments in minutes for well under a dollar. Dominique stressed it is not approved at VA, it only works on data you hand it, and its flags are a to-do list for people, not decisions.\n\nNext came a real request: a farewell photo collage for a departing coworker. Microsoft 365 Copilot's version 'regenerated' everyone's faces, to big laughs. Dominique's fix was to ask the AI in VS Code to write a small Python program that crops and arranges about two dozen photos to match an example, then quickly remake it for a 16 by 20 frame.\n\nDominique reshared the 'second brain' and the month-by-month prompts for pulling your accomplishments out of Microsoft 365 Copilot.\n\nThe headline demo used VS Code's built-in browser. After Dominique signed in to a work website, the AI used Playwright to navigate it, took screenshots to check its work, asked clarifying questions, looked up Dominique's regular schedule, and entered a leave request. Because Autopilot was on, it also submitted the request without asking, a lesson in when to keep control. Dominique drew an ethical line (never let AI complete your required training) and suggested good uses like entering WordPress blog drafts, either through the browser or the WordPress REST API, which Dominique uses in a tool that imports stories as drafts. The session closed with a reminder not to put PHI or PII into VS Code.",
+ "chapters": [
+  {
+   "time": "00:06",
+   "title": "A different kind of AI: classification",
+   "explanation": "Most people know chat AIs that answer with paragraphs of text. Dominique introduced a tool (the captions spell it 'Jev') whose job is to take data and make decisions about it. It can sort items into categories, or give a percentage for how strongly a label fits. For example, instead of just saying a comment is 'positive', it might say it is 80 percent likely to be positive, because there is always some chance it is not. What you pay for is mostly the data you feed in, not what comes out, which makes it very cheap. The service gave new users a few dollars of free credits."
+  },
+  {
+   "time": "02:00",
+   "title": "Testing it on a pile of public comments",
+   "explanation": "To try it, Dominique exported a large batch of public comments from VA social media pages and asked the tool to flag comments that might need a reply and comments that might need urgent attention from a person. It went through thousands of comments in a few minutes, cost well under a dollar, and returned two ready-to-work lists, each linked back to the original post. It caught the items the team had already escalated and surfaced others that had not been flagged. Dominique's caveats: it is a priority list for human review, not an automatic system, and its settings were not yet tuned."
+  },
+  {
+   "time": "08:05",
+   "title": "Not approved yet, and it only works on what you give it",
+   "explanation": "A participant asked if the tool is a pilot and how to get it. Dominique was direct: anyone can sign up personally, but it is not approved at VA. Dominique showed it to illustrate what is possible and suggested that if a tool like this would help your job, you bring the idea to your leadership; Dominique offered to help explain it. Another participant asked whether it scraped all the social media channels. No: it does not go out and collect anything. You have to give it the data, for example a CSV spreadsheet file exported from your social media management tool."
+  },
+  {
+   "time": "10:19",
+   "title": "Hooking a new tool up to your AI agent",
+   "explanation": "Dominique showed how easy it can be to connect an AI agent to a new service, even if it seems daunting. The tool's website offers a short setup prompt; you copy it and paste it into your agent, and that installs a 'skill', a set of instructions that teaches your AI how to use the service. Then you create an API key, which is like a password that lets your AI use your account. Dominique's advice: rather than pasting the key into the chat, save it in a .env file and tell the AI where that file is. After that, just describe what you want done."
+  },
+  {
+   "time": "12:30",
+   "title": "A farewell collage, and Copilot's creative faces",
+   "explanation": "Two participants needed a photo collage for a coworker who was leaving. Their first try with Microsoft 365 Copilot was shown to the group, and it was hilarious: instead of arranging the real photos, it regenerated the people, giving them new noses, odd teeth, an unexpected beard, and one mystery object that looked like a burrito. Dominique's first idea was to use Perplexity to make a frame of transparent Polaroid-style picture slots and drag photos behind them. That worked but required lots of dragging, positioning, and rotating, and the requester wanted something more hands-off."
+  },
+  {
+   "time": "16:00",
+   "title": "Plan B: let the AI write a collage program",
+   "explanation": "Dominique asked the AI in VS Code to build the collage itself, pointing it at an example photo and about two dozen pictures. Dominique reminded everyone that AIs have vision, so the prompt told it to use its vision to choose where to crop, but to avoid cropping when it could. The AI wrote a small Python program (a file ending in .py) to crop and arrange the photos. When the frame size changed to 16 by 20 inches, Dominique just asked for another version, and it rearranged everything at 4000 by 3200 pixels. The small original photos limited quality. Dominique joked about opening a collage store."
+  },
+  {
+   "time": "19:16",
+   "title": "The second brain and month-by-month mining prompts",
+   "explanation": "Dominique showed the second brain again: notes sorted into accomplishments, decisions, meetings, projects, processes, systems, timelines, and more, all mined from Dominique's own work messages and emails. Dominique had just learned Microsoft 365 Copilot has a Researcher agent that can do deeper digging. Dominique shared two prompts in the chat: one that sets up a second brain in VS Code, and one that asks Microsoft 365 Copilot for a single month of your activity. Dominique ran it month by month to avoid hitting the AI's limits on how much it can gather and package at once, and might go week by week next."
+  },
+  {
+   "time": "25:36",
+   "title": "Getting Copilot's AI features, and model hiccups",
+   "explanation": "Dominique pointed people to the web version of Microsoft 365 Copilot and noted that some staff do not have the full AI features yet; one team member had to submit a request to get them, and it took a while. Dominique then tested the models live. Asking 'What is my last missed email?' failed with Sonnet but worked with Opus that day, so if one model is not responding, try another. The answer included a link that opened the actual email in Outlook on the web. Dominique also added a newcomer to the Teams team, since non-members cannot see the meeting chat."
+  },
+  {
+   "time": "30:51",
+   "title": "Starting a new VS Code project the right way",
+   "explanation": "Dominique demonstrated a good habit for starting fresh. In VS Code you can use File, then New Window, but it is better to first create a folder for the project, then use File, then Open Folder. That keeps the files and the AI conversation for that job together in one place. Dominique made a folder inside the main 'VS Code Apps' folder, then asked the AI to rename it to the correct name for the website being used. The AI handled the rename. Small housekeeping like this makes it much easier to find and continue work later."
+  },
+  {
+   "time": "32:58",
+   "title": "VS Code's built-in browser: AI that uses websites for you",
+   "explanation": "VS Code has a built-in web browser the AI can control. Dominique has used it to work in Hootsuite, YouTube Analytics, and Google Analytics. Example: if someone asks for views, clicks, and time on page for a blog post you published, log in to Google Analytics in the built-in browser, paste the article link in the chat, and ask the AI to find those numbers. Dominique's key point: 'If you don't know how to use a platform, it's OK, because the AI probably knows how.' You sign in yourself, and on the VA network it can reach internal sites too."
+  },
+  {
+   "time": "34:54",
+   "title": "Experiment: the AI fills out a leave request",
+   "explanation": "Dominique asked the AI to open VA's time-and-attendance website, signed in personally, and pasted in leave plans. The AI got stuck on Auto, so Dominique switched to a stronger Opus model and turned on Autopilot. Using Playwright, it clicked through pages, took screenshots to check its work, and asked which half of a day Dominique wanted off and whether to add remarks. It even opened Dominique's regular work schedule to calculate hours and include the meal break. Then it submitted the request without asking. Dominique's lesson: 'Now you know the dangers of Autopilot.' It will act without checking with you."
+  },
+  {
+   "time": "45:21",
+   "title": "Drawing ethical lines, and good uses for form-filling",
+   "explanation": "Participants joked about having the AI do their required online training. Dominique said there is an ethical line there and, for the record, definitely do not use it on required training. Better uses: tasks where part of your job is typing data into a website form. Watch it while it works, especially at first. The first attempt can be slow while the AI figures the site out, so afterward ask it to 'create a skill' describing how it did the task, and it will be faster next time. Dominique added that file uploads and downloads can still trip these tools up."
+  },
+  {
+   "time": "46:06",
+   "title": "WordPress: through the browser or the REST API",
+   "explanation": "Dominique explained that a third or more of the web runs on WordPress, so AI knows it well. Through the browser, an AI could take a blog post written in markdown and fill in the title, body, web address, SEO details, tags, and categories, then save it as a draft. A participant brand new to WordPress said this was exactly what they needed. Dominique also described the WordPress REST API, a built-in back door for apps: you generate a key in your WordPress user profile and the AI can create pages and posts directly, without clicking through the site. Dominique's own tool uses it."
+  },
+  {
+   "time": "53:01",
+   "title": "Wrap-up: model versions, private data, and small tools",
+   "explanation": "A participant asked Dominique to repost the monthly mining prompt, and others pointed out it was already in the chat. Another asked which Claude version is in Microsoft 365 Copilot; Dominique had asked the AI directly and it said Opus 4.8. A participant who handles lots of personal and health information noted they could not use VS Code for most of their work, and Dominique agreed that you should not. But Dominique pointed out VS Code is still great for small helper tools, like a QR code generator or a caption file converter, things you might otherwise pay for."
+  }
+ ],
+ "keyTakeaways": [
+  "Not every AI is a chatbot. Classification tools sort large amounts of data into labels and give confidence scores, quickly and cheaply.",
+  "AI flags should create a priority list for people to review, not replace human judgment.",
+  "If a tool is not approved at VA, treat demos as a look at what is possible and raise the idea with your leadership rather than using it for work.",
+  "Many tools connect to your AI agent with a setup prompt plus an API key; keep keys in a .env file instead of pasting them into chat.",
+  "When a manual approach is too fiddly, ask the AI to write a small program to do the job for you.",
+  "Pull your accomplishments from Microsoft 365 Copilot one month at a time to avoid hitting limits.",
+  "Start each project by creating a folder and opening it in VS Code, so files and the conversation stay together.",
+  "VS Code's built-in browser lets the AI use websites you are signed in to, even ones you do not know how to use yourself.",
+  "Autopilot mode will take actions, including submitting forms, without asking you. Watch it, or leave it off when you want to approve each step.",
+  "Never put PHI or PII into VS Code; use it for non-sensitive helper tools instead."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Classification AI service (captions spell it 'Jev'; spelling uncertain)",
+   "whatItIs": "An AI service that sorts data into categories and scores how well labels fit, instead of chatting.",
+   "howItWasUsed": "Dominique tested it personally on an exported batch of public comments; it is not approved at VA."
+  },
+  {
+   "name": "Claude Code",
+   "whatItIs": "Anthropic's AI coding agent.",
+   "howItWasUsed": "Mentioned because the classification tool's setup instructions include a special command for it."
+  },
+  {
+   "name": "VS Code with GitHub Copilot",
+   "whatItIs": "A free Microsoft program with built-in AI that can work with files, write programs, and control a browser.",
+   "howItWasUsed": "Used to write the collage program, rename folders, and fill out a web form in the built-in browser."
+  },
+  {
+   "name": "Microsoft 365 Copilot (and its Researcher agent)",
+   "whatItIs": "Microsoft's work AI that can search your emails, chats, meetings, and files.",
+   "howItWasUsed": "Used to mine monthly work history and answer questions about recent emails; a participant's collage attempt with it went comically wrong."
+  },
+  {
+   "name": "Perplexity",
+   "whatItIs": "An AI search and chat service that can make images, including ones with transparent backgrounds.",
+   "howItWasUsed": "Dominique made a Polaroid-style transparent photo frame with it for the collage."
+  },
+  {
+   "name": "Python",
+   "whatItIs": "A popular programming language; its program files end in .py.",
+   "howItWasUsed": "The AI wrote a Python program that crops and arranges photos into a collage."
+  },
+  {
+   "name": "Obsidian",
+   "whatItIs": "A note app that shows plain text notes as a linked web.",
+   "howItWasUsed": "Displays Dominique's second brain."
+  },
+  {
+   "name": "Playwright",
+   "whatItIs": "A free tool that lets a program control a web browser by clicking, typing, and reading pages.",
+   "howItWasUsed": "The AI used it behind the scenes to fill out the leave request in VS Code's built-in browser."
+  },
+  {
+   "name": "Google Analytics",
+   "whatItIs": "Google's website traffic reporting tool.",
+   "howItWasUsed": "Given as an example of a site the AI can navigate to pull blog post metrics."
+  },
+  {
+   "name": "Hootsuite",
+   "whatItIs": "A tool for managing and exporting social media posts and comments.",
+   "howItWasUsed": "Mentioned as a source of exported comment data and a site Dominique has had the AI navigate."
+  },
+  {
+   "name": "WordPress and the WordPress REST API",
+   "whatItIs": "A very common website platform, and its built-in way for other apps to add or change content.",
+   "howItWasUsed": "Discussed for having AI create blog drafts, and used in Dominique's story-importing tool."
+  }
+ ],
+ "tips": [
+  "Classification tools need you to supply the data; export it first, for example as a CSV.",
+  "To connect a new tool to your AI, paste the tool's setup prompt into your agent, then provide an API key saved in a .env file.",
+  "Remind the AI that it can see images: tell it to use its vision to decide where to crop.",
+  "When requirements change (like a new frame size), just ask the AI for another version.",
+  "Gather work history from Microsoft 365 Copilot one month (or one week) at a time.",
+  "If one model in Copilot will not answer, switch to another model and try again.",
+  "Create the project folder first, then open it with File, Open Folder, before starting the chat.",
+  "Ask the AI to open a tab in its integrated browser, then sign in yourself so it can work as you.",
+  "If the AI gets stuck on Auto, switch to a stronger model.",
+  "After the AI figures out a website once, ask it to 'create a skill' so it remembers how next time.",
+  "Watch the AI while it works in a website, especially the first few times.",
+  "If you cannot see a meeting's chat, ask to be added to the Teams team."
+ ],
+ "examplePrompts": [
+  "Look at this photo. I'm going to try to make one of these programmatically. I have given you access to about 24 photos. Please help me crop and arrange the photos so they fit into a photo collage similar to the one in the attached photo. You can use your vision to pick the right places to crop photos if necessary, but if you can avoid cropping, please do so.",
+  "Can you make another version that is 16 by 20?",
+  "Can you change the name of this folder to [new name]?",
+  "Open a browser tab in your integrated browser and go to this link: [link].",
+  "I want the number of web views, the number of clicks, and time on page for this blog article: [link].",
+  "Please enter this leave for me: [dates and details].",
+  "Create a skill to cover how that was accomplished.",
+  "Put this blog post on my website as a draft.",
+  "Open your integrated browser to [your website]. I would like a new page with this image in the body, this table, and this data.",
+  "What is my last missed email?",
+  "What model are you?"
+ ],
+ "cautions": [
+  "AI classification results are a priority list for human review, not final decisions; settings need tuning and spot-checking.",
+  "The classification tool shown is not approved for VA use; do not put work data into unapproved tools.",
+  "Keep API keys secret; store them in a .env file rather than pasting them into chats.",
+  "Autopilot submitted a form without asking. Leave it off, or watch closely, when actions are hard to undo.",
+  "When the AI works in a site you are signed in to, it may show personal information on screen; be careful while screen sharing.",
+  "Do not use AI to complete required training for you.",
+  "Browser automation can struggle with uploading and downloading files.",
+  "Never put PHI or PII into VS Code.",
+  "AI image tools may invent or distort faces in real photos; do not rely on them to faithfully edit pictures of real people.",
+  "Which models work in Microsoft 365 Copilot can vary from day to day."
+ ],
+ "qa": [
+  {
+   "question": "Is this classification tool a pilot, and how can I get it?",
+   "answer": "You can sign up personally, but it is not approved at VA. Dominique suggested bringing the idea to your leadership if it would help your job, and offered to help explain it."
+  },
+  {
+   "question": "Did it scrape all of the social media channels?",
+   "answer": "No. It does not collect data. You give it data, such as a CSV file exported from a social media tool."
+  },
+  {
+   "question": "So you fed it a CSV file rather than telling it to check the channels?",
+   "answer": "Correct."
+  },
+  {
+   "question": "Who sees the remarks on a leave request?",
+   "answer": "Participants said the person who approves it and the timekeeper see them, and you can see them in your own request."
+  },
+  {
+   "question": "I'm brand new to WordPress and want our site to look better. Can AI help?",
+   "answer": "Yes. The AI can work in WordPress through the built-in browser, or through the WordPress REST API, and since WordPress is so well documented the AI knows it well. Dominique offered to help set it up."
+  },
+  {
+   "question": "Did you post the monthly Microsoft 365 mining prompt?",
+   "answer": "It was already in the chat below the GitHub link, and Dominique posted it again. You do not need VS Code to use it."
+  },
+  {
+   "question": "Which version of Claude is in Microsoft 365 Copilot?",
+   "answer": "Opus 4.8. Dominique asked the AI directly and it answered."
+  },
+  {
+   "question": "I work with a lot of PII and PHI. Can I use VS Code for that?",
+   "answer": "No, you should not. But you can still use it for small tools that do not involve sensitive data, like a QR code generator or caption converter."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Classification AI test (shown as results, not live)",
+   "steps": [
+    "Exported a batch of public social media comments as a file.",
+    "Connected the classification tool to an AI agent with its setup prompt and an API key.",
+    "Asked it to flag comments that needed a reply and ones that might need urgent human attention."
+   ],
+   "outcome": "Two prioritized lists linked to the original posts, produced in minutes for well under a dollar, meant for human review."
+  },
+  {
+   "what": "AI-built photo collage",
+   "steps": [
+    "Gave the AI an example collage and access to about two dozen photos.",
+    "Asked it to crop and arrange them to match, using its vision and avoiding crops where possible.",
+    "The AI wrote a Python program to make the collage.",
+    "Asked for a new 16 by 20 landscape version when the frame changed."
+   ],
+   "outcome": "A finished collage sized for the new frame, without hand-placing any photos."
+  },
+  {
+   "what": "AI entering a leave request in a work website",
+   "steps": [
+    "Created and opened a project folder in VS Code.",
+    "Asked the AI to open the time-and-attendance site in the integrated browser, then signed in personally.",
+    "Pasted the leave plans and asked the AI to enter them.",
+    "Switched to a stronger model and turned on Autopilot when it got stuck.",
+    "The AI navigated with Playwright, checked screenshots, asked clarifying questions, and looked up the regular schedule."
+   ],
+   "outcome": "The leave request was entered correctly and submitted, without a final confirmation, showing the risk of Autopilot."
+  }
+ ],
+ "publicLinks": [
+  "https://m365.cloud.microsoft"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260924_130449-Meeting%20Recording%201.mp4",
+  "inFolder": false
+ }
+}

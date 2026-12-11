@@ -1,0 +1,208 @@
+{
+ "slug": "2025-12-18-polishing-a-dashboard-with-screenshots",
+ "date": "2025-12-18",
+ "title": "Polishing a dashboard: swapping icons using screenshots and Ask vs. Agent mode",
+ "oneLiner": "Dominique and a colleague fine-tune the look of an AI-built dashboard, removing broken arrows and swapping icons, by asking for options in Ask mode, making changes in Agent mode, and circling things on screenshots.",
+ "type": "build-session",
+ "durationMin": 30,
+ "topics": [
+  "apps",
+  "agents"
+ ],
+ "summary": "This is a follow-up to an earlier session where Dominique and a colleague built a weekly report dashboard with AI. Now the goal is polish, so the colleague can load the data, take a screenshot, and drop it into the report. That saves the colleague at least an hour or two each week.\n\nDominique first shows how to switch projects in VS Code: open the project's folder, and the AI chat even remembers the earlier conversation. They remove some arrows that never displayed correctly, working one change at a time so they don't overload the AI. Then they go icon by icon. A key lesson here is the difference between Copilot's two modes. In Agent mode, the AI makes changes right away. In Ask mode, it just answers. So instead of letting the AI pick an icon, Dominique switches to Ask mode and asks for a list of options. When the AI offered icon code, Dominique pasted it into a free online HTML preview editor to see the choices. The colleague picked one, and Dominique switched back to Agent mode to apply it.\n\nAnother handy trick: take a screenshot, circle the parts you mean in red, and paste it into the chat. The AI understood which two sections to change without being told their names. Along the way Dominique mentions talking to AI by voice using dictation tools, and notices a usage meter for \"premium requests.\" They also plan a phase two: a simple form where the colleague can paste text and get the written part of the report, so a teammate without design software can help. After the colleague leaves, Dominique improves a weak icon by pasting in an example picture of the look wanted.",
+ "chapters": [
+  {
+   "time": "00:03",
+   "title": "Switching between projects in VS Code",
+   "explanation": "Dominique keeps one big folder containing a subfolder for each app. To work on a different app, go to File > Open Folder and select that app's folder. VS Code opens a workspace for it with all its files. A nice surprise: the AI chat still had the conversation from the last session, so it already knew the history of this dashboard. That means you can pick up right where you left off."
+  },
+  {
+   "time": "00:40",
+   "title": "Can I edit it myself? And what's it worth?",
+   "explanation": "The colleague asked about getting the \"back end\" to tweak it on their own. Dominique explained that the app is just a folder. It gets zipped and sent to the colleague after each round of changes so the latest version is always on hand. To edit it directly, the colleague would install VS Code (which Dominique noted is on VA's approved software list) and request GitHub Copilot access through VA's process. Dominique also shared a simple condition for building apps for anyone: tell me how much time it will save you. The answer: at least an hour or two each week."
+  },
+  {
+   "time": "02:43",
+   "title": "One change at a time: removing the arrows",
+   "explanation": "The dashboard had small arrows that never displayed quite right, and the colleague didn't need them. Before piling on more requests, Dominique said, \"Let's try not to overload it. We'll do a little bit at a time.\" The request was simple: remove the arrow icons because they don't appear to be rendering correctly. After the AI finished, they refreshed the page, loaded the sample data, and the arrows were gone. Small, single requests are easier for the AI to get right and easier for you to check."
+  },
+  {
+   "time": "03:37",
+   "title": "Talking to the AI with your voice",
+   "explanation": "While waiting, Dominique mentioned a voice dictation tool called Wispr Flow. Some people vibe code by just talking to the AI instead of typing. Tools like this are good at turning rambling speech into clean sentences. Dominique also said ChatGPT's voice mode is very good at understanding what you say, though there wasn't a ChatGPT voice plug-in in this setup. For people who think out loud, speaking a request can be faster than typing it."
+  },
+  {
+   "time": "04:46",
+   "title": "Ask mode vs. Agent mode: get options before deciding",
+   "explanation": "The colleague wanted a new icon for social media posts. In Agent mode, the AI simply picked a speech bubble, but it was the same icon already used elsewhere on the dashboard. So Dominique switched to Ask mode and asked for a list of icons that could work. That way, Dominique explained, they could look at choices themselves instead of letting the AI decide. The colleague summed it up: in Ask mode you have a conversation, and in Agent mode it actually does the work. The colleague picked an \"incoming envelope\" icon."
+  },
+  {
+   "time": "10:05",
+   "title": "Pointing with screenshots: circle it in red",
+   "explanation": "The colleague wanted two related sections to share the same icon. Instead of describing exactly where those sections are, Dominique took a screenshot, drew red circles around the parts in question, pasted it into the chat, and described the change. Dominique explained that if it works, you can tell the AI really understood the image, because it was never told what the second section was called. It worked. Circling things on a screenshot is like pointing at the screen for the AI."
+  },
+  {
+   "time": "11:44",
+   "title": "Planning phase two: a form for the written part",
+   "explanation": "The colleague showed the bottom half of the report, which is written text that changes every week. Dominique suggested keeping that out of this round and building a second tool later: a simple form where the colleague pastes text into boxes and it produces that whole section, formatted. That helps because a new teammate who'll serve as backup doesn't have the design software the colleague normally uses. Splitting a big wish into phases keeps each build manageable."
+  },
+  {
+   "time": "14:38",
+   "title": "Emoji vs. drawn (SVG) icons, and previewing code online",
+   "explanation": "Dominique noticed some icons were emoji, which look different on different computers, while others were SVG, icons drawn with code that always look the same. The colleague suggested asking specifically for SVG icons. In Ask mode, the AI returned SVG code for a few \"reply\" icons, but code isn't a picture. So Dominique pasted the code into a free online HTML editor (W3Schools' \"Try it\" editor), clicked Run, and they could see the options. They picked option 3, and Dominique switched back to Agent mode to apply it. Dominique also noticed the premium request meter at 29 percent."
+  },
+  {
+   "time": "21:15",
+   "title": "Matching styles across the dashboard",
+   "explanation": "For the resolved cases section, the colleague asked for a checklist icon with a green check mark. Dominique circled the sections on a screenshot and asked for that icon. The AI drew a clipboard with check marks, which the colleague said was better than what they'd pictured. Then Dominique asked the AI to replace the last three icons with similar ones in the same SVG style so everything matched. Dominique also accidentally clicked something called Prettier (a code-tidying tool), a reminder that it's OK not to know every button."
+  },
+  {
+   "time": "24:55",
+   "title": "Next: check the math, and fix a weak icon with an example",
+   "explanation": "The colleague's last priority was making sure the numbers matched the spreadsheet, since they had found a date problem earlier. The colleague had to leave for another meeting, so that check was saved for later. One new icon looked like a candle instead of an alert. After the colleague left, Dominique asked for a red siren without signal waves, still wasn't happy, then pasted in a picture of a siren emoji Dominique liked and said \"make it look more like this.\" That worked much better. Next steps: check the math, then build the text form."
+  }
+ ],
+ "keyTakeaways": [
+  "To switch projects in VS Code, just open that project's folder. The Copilot chat can remember past conversations about it.",
+  "Make one change per request. It's easier for the AI to get right and easier for you to check.",
+  "Use Ask mode to get a list of options, then switch to Agent mode to apply the one you choose. Don't let the AI make every design decision.",
+  "Circle things in red on a screenshot and paste it in. It's the easiest way to show the AI exactly what you mean.",
+  "If the AI gives you code for an icon or snippet, paste it into a free online HTML editor to preview it.",
+  "Ask for SVG icons when you want icons that look the same on every computer.",
+  "When a result isn't right, paste an example picture of what you want and say \"make it look more like this.\"",
+  "Split big wishes into phases (first the dashboard, later a text form) so each step stays simple.",
+  "Keep an eye on your premium request usage meter in Copilot."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free Microsoft program for creating and editing code.",
+   "howItWasUsed": "Dominique reopened the dashboard's folder in VS Code to keep working on it."
+  },
+  {
+   "name": "GitHub Copilot (Ask and Agent modes)",
+   "whatItIs": "The AI assistant inside VS Code. Ask mode answers questions, and Agent mode makes changes to files.",
+   "howItWasUsed": "Ask mode was used to list icon options, and Agent mode was used to remove the arrows and swap the icons."
+  },
+  {
+   "name": "Wispr Flow",
+   "whatItIs": "A voice dictation app that turns your speech into clean written text.",
+   "howItWasUsed": "Mentioned as a way some people vibe code by talking to the AI instead of typing."
+  },
+  {
+   "name": "ChatGPT voice mode",
+   "whatItIs": "A feature of ChatGPT that lets you talk to it out loud.",
+   "howItWasUsed": "Mentioned as being very good at understanding speech."
+  },
+  {
+   "name": "W3Schools Try It editor",
+   "whatItIs": "A free online page where you can paste HTML code and instantly see what it looks like.",
+   "howItWasUsed": "Dominique pasted the AI's SVG icon code there to preview the options before choosing."
+  },
+  {
+   "name": "Prettier",
+   "whatItIs": "A tool that automatically tidies the formatting of code.",
+   "howItWasUsed": "Dominique accidentally clicked it and wasn't sure what it was. It didn't cause a problem."
+  },
+  {
+   "name": "Adobe InDesign",
+   "whatItIs": "A page-layout program for designing reports.",
+   "howItWasUsed": "The program the colleague normally uses for the written part of the report. A new teammate doesn't have it, which motivated the planned text form."
+  }
+ ],
+ "tips": [
+  "Use File > Open Folder to jump between your different AI-built apps.",
+  "Zip up and resend the app folder after each round of changes so everyone has the newest version.",
+  "Before building something, ask: how much time will this save me? It helps you choose what's worth building.",
+  "Use Ask mode for \"give me options\" questions and Agent mode for \"do it\" requests. The mode switch is in the chat box.",
+  "Circle the exact parts you mean on a screenshot (red works well) and paste it into the chat with your request.",
+  "Paste AI-generated HTML or SVG code into the W3Schools Try It editor and click Run to see it before you use it.",
+  "If you already have icon images you like, add them to the project (for example, an assets folder) and ask the AI to use them.",
+  "Ask the AI to match the style of new icons to the ones already on the page.",
+  "If the AI's version of something looks off, paste an image of what you want and say \"make it look more like this.\"",
+  "After each change, refresh the page and reload sample data to check the result."
+ ],
+ "examplePrompts": [
+  "Can you remove the arrow icons from the dashboard? They don't appear to be rendering correctly.",
+  "Can you replace this icon with an icon that represents a social media post?",
+  "(Ask mode) Can you give me a list of icons that might work as replacements for that speech bubble?",
+  "I prefer the incoming envelope. Please use that.",
+  "This new SVG icon should be the same icon that is used below for total inbound messages reviewed. Please replace the icon below with the new one we selected. See image attached.",
+  "This icon for direct responses isn't going to work. Can you show me some SVG icons that might represent replies on social media?",
+  "I would like to use SVG option 3 for both of the sections in this screenshot circled in red.",
+  "For the sections circled in red in the attached image, please replace the icon with a green SVG icon showing a checklist with a green check mark.",
+  "Please see the sections in this screenshot. I want to replace the icons in each section with similar icons, but using the same SVG style we've used for the replacements elsewhere. Please find SVG replacements that match each section.",
+  "Can you just try a red siren, without the signal waves?",
+  "Can you make it look more like this siren? (with an example image pasted in)"
+ ],
+ "cautions": [
+  "Don't overload the AI with many changes at once. Go one step at a time.",
+  "If you leave the AI in Agent mode, it will make its own choices (like reusing an icon that was already on the page). Use Ask mode when you want to decide.",
+  "Emoji icons can look different on other computers. Ask for SVG icons if consistency matters.",
+  "Copilot's premium requests are limited. Watch the usage meter so you don't run out mid-project.",
+  "Looks aren't everything. Still check that the numbers match your source spreadsheet, especially after an earlier date problem.",
+  "Meetings may be recorded and transcribed. Save personal side conversations for after the recording ends."
+ ],
+ "qa": [
+  {
+   "question": "Can I get access to the back end so I can tweak it myself?",
+   "answer": "Yes. The app is just a folder, and Dominique zips and sends the latest version after each round. To edit it with AI yourself, install VS Code (approved for VA use) and request GitHub Copilot access."
+  },
+  {
+   "question": "So in Ask mode you can have a conversation, but in Agent mode it actually does it?",
+   "answer": "Yes. In Agent mode it starts making changes. Ask mode is for getting suggestions and options first."
+  },
+  {
+   "question": "Can we ask it to look for SVG icons specifically?",
+   "answer": "Yes. Dominique asked for SVG options in Ask mode, previewed the code in an online editor, and then applied the chosen one in Agent mode."
+  },
+  {
+   "question": "Could it make icons similar to the ones I already use?",
+   "answer": "Yes. Even better, if you have the actual icon images, you can drag them into the project and have the AI use them directly."
+  },
+  {
+   "question": "Can it also handle the free-text part of my report?",
+   "answer": "Not in this round. Dominique suggested a separate phase-two tool: a form where you paste text into fields and it outputs that whole section, formatted."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Choosing and swapping icons with Ask mode and Agent mode",
+   "steps": [
+    "Open the project folder in VS Code.",
+    "In Agent mode, ask the AI to remove the misbehaving arrows, then refresh and check.",
+    "Switch to Ask mode and ask for a list of icon options.",
+    "If the AI returns SVG code, paste it into the W3Schools Try It editor and click Run to preview.",
+    "Pick an option, switch back to Agent mode, and tell the AI which one to use.",
+    "Refresh the dashboard and load the sample data to confirm."
+   ],
+   "outcome": "The arrows were removed, and the dashboard got consistent SVG icons, including an envelope, a reply icon, and a checklist with a green check."
+  },
+  {
+   "what": "Pointing at things with annotated screenshots",
+   "steps": [
+    "Take a screenshot of the dashboard.",
+    "Draw red circles around the sections to change.",
+    "Paste the screenshot into the chat with a short description.",
+    "Let the AI make the change and refresh to verify."
+   ],
+   "outcome": "The AI correctly updated both circled sections, even one it was never told the name of."
+  },
+  {
+   "what": "Improving an icon by showing an example",
+   "steps": [
+    "Ask for a red siren icon without signal waves.",
+    "When it still doesn't look right, paste a picture of the siren style you want.",
+    "Ask the AI to make it look more like the example."
+   ],
+   "outcome": "The new siren icon looked much better and was good enough to use."
+  }
+ ],
+ "publicLinks": [
+  "https://www.w3schools.com"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FVibeCoding%2FShared%20Documents%2FGeneral%2FRecordings",
+  "inFolder": true
+ }
+}

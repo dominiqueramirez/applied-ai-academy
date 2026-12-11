@@ -1,0 +1,351 @@
+{
+ "slug": "2026-10-29-show-and-tell-utm-codes-first-skill",
+ "date": "2026-10-29",
+ "title": "Show-and-tell: colleagues' AI-built tools, tracking links with UTM codes, and making your first Claude skill",
+ "oneLiner": "Participants showed off tools they built with AI (a benefits comparison page, a resume-to-job matcher, analytics dashboards, and a project 'second brain'), Dominique explained UTM tracking codes and the VA design system, and then built and tested a writing-style skill in Claude desktop.",
+ "type": "office-hours",
+ "durationMin": 63,
+ "topics": [
+  "apps",
+  "skills",
+  "data",
+  "safety"
+ ],
+ "summary": "Dominique's laptop had just been forced through an update, so this office hours ran on a backup Windows computer that would not cooperate. Instead of the planned demo, it became a show-and-tell. One participant showed a one-page comparison of dental plan options for open season, built in VS Code with Python and tested along the way. They had also created their own named AI 'agents' with skills, and a web app that compares your pasted resume to federal job postings without keeping your data. A web manager with no programming background showed analytics dashboards Claude helped them build: Google Analytics through its API (Claude walked them through every step and scolded them for pasting a secret key), SharePoint usage data saved weekly because SharePoint deletes it after 90 days, and email campaign results. That led Dominique to explain UTM codes, small tags added to the end of a link so Google Analytics can tell which flyer, QR code, or newsletter sent each visitor. Another participant showed a 'second brain' for a large project. They drop meeting notes into VS Code, and the AI turns them into a leadership dashboard and even builds Power Automate flows and Power BI reports. Token-saving tips followed: ask the AI to set up a folder structure that works for AI, and remember that scripts the AI writes and runs do not use tokens. Dominique recommended pointing the AI at design.va.gov so reports use official VA colors, fonts, and components. Finally, Dominique explained what a skill is and created an 'AP style' skill in Claude desktop, tested it on a deliberately terrible blog post, and ran it with a slash command. The big theme: you do not need to be a software engineer to build useful tools.",
+ "chapters": [
+  {
+   "time": "00:14",
+   "title": "A rocky start: a forced update and no sound",
+   "explanation": "Dominique's Mac had just been updated, and none of the AI apps were reinstalled yet, so the session ran from a Windows computer. Then Dominique could not hear anyone, even though everyone else could hear each other. Rather than stall, Dominique asked a participant to start sharing something they had built while Dominique fixed the audio. Later in the session Dominique summed up the lesson with a laugh: don't update your computer right before a presentation (though in this case there was no choice). It is a good reminder that tech hiccups happen to everyone, even the person running the AI sessions."
+  },
+  {
+   "time": "02:47",
+   "title": "Show-and-tell: a one-page benefits comparison",
+   "explanation": "A participant was frustrated that comparing benefit plans during open season meant clicking from page to page. So they built one page that shows every dental plan option together. You can filter to 'standard' or 'high' options, see contact phone numbers (which they checked were correct), and watch a countdown to when open season starts. They used VS Code and Python, and the Halloween colors came from building it in October. They also used 'test-driven development,' writing small automatic checks (unit tests and regression tests) to make sure changes do not break anything. They admitted they built it 'selfishly' for their own needs, which is often the best place to start."
+  },
+  {
+   "time": "06:20",
+   "title": "Building your own named AI agents with skills",
+   "explanation": "After the previous week's talk about giving AI agents skills, the same participant built a small 'team' of agents. An agent is an AI set up with a specific role and instructions. One, a 'data report officer,' reads their CSV spreadsheet files and applies business rules they wrote into its skill, so it already knows what to look for. The other, a 'software developer,' troubleshoots code, checks it is correct, and looks for possible security problems. For the benefits page, they started by giving the AI a spreadsheet of the official plan information, so it understood the data before building anything. This shows how a skill turns a general AI into a specialist."
+  },
+  {
+   "time": "08:24",
+   "title": "A resume-to-job matching web app",
+   "explanation": "The participant also showed a live web app. You paste in your resume and click 'find matching jobs.' One part searches for related federal job postings, and a second part compares your resume against each one and explains whether you are a match and what you might change. It is written in Python using Streamlit (a tool for turning Python into simple web apps) and hosted for free on Render, which is why it takes about a minute to 'wake up.' Privacy was designed in: it only holds your resume while you are using it and deletes everything when you leave. They ran into security issues early and fixed them. It started as a process-improvement class project and grew from there."
+  },
+  {
+   "time": "11:27",
+   "title": "You don't have to be a software engineer",
+   "explanation": "Dominique asked about the participant's background. They studied IT in college, but this was the first app they ever finished, and it took several weeks. They can read Python and JavaScript but forget the exact punctuation, which the AI handles. Dominique shared a similar story: an information systems degree and some coding dabbling, but no apps until AI arrived. Dominique described themselves as 'more of an ideas guy' who wondered, 'Can I make an app that does X?' and then did. The participant's advice: you do not need a traditional degree, but you do need to stay consistent and keep trying after mistakes. Dominique added that if something breaks, you can ask the AI to fix it, and with Git you can roll back to a version that worked."
+  },
+  {
+   "time": "16:23",
+   "title": "A Google Analytics dashboard, and keeping secret keys secret",
+   "explanation": "A web manager borrowed Dominique's earlier social media reporting idea and applied it to every website they manage. Using the Google Analytics API (a direct, behind-the-scenes connection to the data), they built a dashboard of users, clicks, and trends going back as far as Google allowed. They said they would never have known how to set up an API connection, but Claude walked them through it: 'Go here, do this.' Claude also warned them repeatedly not to paste the secret access key into the chat. It should go in a protected file. When they slipped, Claude told them to get a new key. Dominique explained these are '.env' files that hold secrets. The dashboard now also checks site quality scores and rebuilds itself every Monday."
+  },
+  {
+   "time": "18:52",
+   "title": "Saving SharePoint analytics before they disappear",
+   "explanation": "The same participant said SharePoint's built-in analytics are hard to use, and leaders wanted to know which of their many sites get the most views. So they asked Claude simple questions: 'What access do you have to my SharePoint? What analytics can you get? Try this page.' Claude explored and found a lot. One important discovery: SharePoint only keeps analytics for 90 days, unlike Google Analytics, which keeps years. So a weekly job now copies the numbers into a JSON file (a simple data file) to build their own history. The dashboard shows top pages, news posts, documents, and outdated content that needs review. For their email newsletter tool, there is no API, so they still export a CSV by hand each month."
+  },
+  {
+   "time": "23:53",
+   "title": "Tips from a non-programmer, and why data is powerful",
+   "explanation": "The web manager is a trained graphic designer and communicator, not a programmer. One lesson: if you do not like something in the generated page, do not edit the HTML yourself. Tell Claude to change it, because the next automatic rebuild will overwrite your edit. Most of their progress came from asking Claude, 'Can you do this? What can you see here?', which they compared to opening a mystery grab bag. Their email dashboard showed that changing send times increased how many people opened messages, which gave them evidence to show leaders. Dominique told a story of finding that a mass email was overwhelming a website, so pages took 30+ seconds to load. Dominique also suggested asking Claude how to set up Google Analytics to record more useful information."
+  },
+  {
+   "time": "29:43",
+   "title": "Where do visitors come from? UTM codes explained",
+   "explanation": "Google Analytics can be overwhelming, and Claude helped the participant filter it to just their section and group traffic sources. They were surprised that AI assistants were sending visitors. They wanted to know whether visitors came from emails, Facebook, or YouTube. Dominique introduced UTM codes: extra tags added to the end of a web address, such as '?utm_source=flyer&utm_medium=qr_code&utm_campaign=...'. The link still goes to the same page, but Google Analytics records where the visitor came from. Dominique showed a free online builder where you fill in source, medium, campaign name, and ID. A participant noted Hootsuite can add UTM codes automatically. You can even turn a tagged link into a QR code for a flyer and see exactly how many people scanned it."
+  },
+  {
+   "time": "36:36",
+   "title": "A project 'second brain' that builds its own dashboards",
+   "explanation": "Another participant built a 'second brain,' inspired by Dominique's, for a large organization-wide project with more meetings than anyone can attend. They gathered public project websites and playbooks, and now they drag each meeting's notes or transcript into VS Code. The AI digests them and updates a dashboard showing leaders progress and open actions. Using connectors (Microsoft's published connections) and with co-authoring turned on, the AI was building Power Automate flows, Power BI dashboards, and a Power App from VS Code. Their token-saving tips: tell the AI to 'create a folder structure that works for AI,' and let it write README files and its own scripts and skills. Dominique added that scripts the AI writes and runs do not use tokens."
+  },
+  {
+   "time": "44:35",
+   "title": "Make it look official: point the AI at design.va.gov",
+   "explanation": "How did the dashboard get official VA colors? The participant includes the VA design guide's GitHub repository in everything they build, so the AI stays consistent. They admitted results can start to look like 'AI slop,' meaning everything looks too similar. Dominique recommended telling the AI to use design.va.gov, the VA Design System website, when you start a project. It shows the official colors, fonts, icons, cards, pagination (the page-number buttons), and modals (pop-up boxes), so the AI can copy the correct look. Dominique joked that their reports looked so official and polished that they became the go-to 'report guy,' and would much rather teach everyone else to do the same."
+  },
+  {
+   "time": "47:55",
+   "title": "Claude Code vs. Cowork, and what a skill is",
+   "explanation": "Claude desktop's Code area was still not available at work. Dominique mentioned hearing, after updating at home, that Cowork was being phased out. Dominique liked Cowork as a less 'techy' version, but Claude Code can do basically everything Cowork could. It just looks scary because it resembles a code editor, though it feels a lot like VS Code. Dominique asked the group what a skill does, and a participant gave a great answer. A skill is like telling the AI, 'This is your job. You are such-and-such, and you will do X, Y, Z.' You define the rules once, save the skill in your project folder, and then you never have to repeat your prompt. You just hand it the assignment."
+  },
+  {
+   "time": "50:19",
+   "title": "Demo: building an AP style skill in Claude desktop",
+   "explanation": "Dominique once made a skill to fix articles that were not in AP style (the writing rules many news outlets use). In Claude desktop, Dominique first tried Claude's built-in 'skill creator' skill, which could not save because of permissions. So Dominique asked Claude to write out the skill text, then used the Create Skill screen: name it 'ap-style-skill,' paste the instructions, and add a description. To test it, Dominique asked for 'a very poorly structured blog post about GI Bill benefits' and got a comically bad one. Then Dominique typed a forward slash, picked the skill from the list, and it rewrote the post. Other skill ideas: turn one article into posts for each social platform, apply SEO best practices, or turn raw data into a Word report with charts."
+  },
+  {
+   "time": "58:17",
+   "title": "AI-built SharePoint pages, and the inbox demo that didn't happen",
+   "explanation": "A participant shared their favorite trick. Log in to a site, then let Playwright (the tool that lets AI control a browser) read the screen and do the work. It created two SharePoint pages while they did other work. Two hours later they made their usual edits, checked everything, and published. Dominique had planned to show VS Code sorting an Outlook inbox. It worked on the Mac, opening each email, reading it, and applying a category or moving it to a folder. On Windows, the sign-in was blocked. Dominique also reflected that the web manager simply connected to an API while Dominique had been clicking through live web pages: 'Why did I limit myself?' Check for an API first."
+  }
+ ],
+ "keyTakeaways": [
+  "You do not need to be a software engineer. Participants with no programming jobs built real, useful tools by describing what they wanted and iterating with AI.",
+  "Start with a problem that bugs you personally. 'Selfish' projects, like a one-page benefits comparison, are great first builds.",
+  "Never paste secret keys or passwords into an AI chat. Store them in a protected '.env' file, and if one gets exposed, get a new one.",
+  "Before automating clicks on a website, ask whether there is an API. A direct data connection is usually faster and more reliable.",
+  "If a tool deletes its history (SharePoint analytics keeps only 90 days), have the AI save a copy on a schedule so you build your own history.",
+  "Add UTM codes to links in newsletters, social posts, and QR codes so Google Analytics shows exactly which campaign sent each visitor.",
+  "Point the AI at design.va.gov so reports and apps use official VA colors, fonts, and components.",
+  "Ask the AI to 'create a folder structure that works for AI.' Scripts the AI writes and runs do not use tokens.",
+  "A skill is a saved job description for the AI: define the rules once, then run it with a forward slash and its name.",
+  "If you do not like something the AI generated, ask the AI to change it instead of hand-editing, or the next rebuild will undo your edit."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code with GitHub Copilot",
+   "whatItIs": "A free program for working with files and code, with an AI assistant built in.",
+   "howItWasUsed": "Participants used it to build the benefits comparison page and the project 'second brain,' and to have AI build Power Platform flows and SharePoint pages."
+  },
+  {
+   "name": "Claude desktop",
+   "whatItIs": "Anthropic's Claude AI as an app on your computer.",
+   "howItWasUsed": "A participant used it to build analytics dashboards. Dominique used it to create and test an AP style skill."
+  },
+  {
+   "name": "Claude Code / Claude Cowork",
+   "whatItIs": "Two working areas inside Claude desktop: Code looks like a code editor and Cowork is a friendlier project space.",
+   "howItWasUsed": "Discussed. Code was still unavailable at work, and Dominique said Code can do basically everything Cowork could."
+  },
+  {
+   "name": "Python",
+   "whatItIs": "A popular programming language.",
+   "howItWasUsed": "Used for the benefits comparison page and the resume-to-job matcher."
+  },
+  {
+   "name": "Streamlit",
+   "whatItIs": "A free tool for turning Python code into simple web apps.",
+   "howItWasUsed": "It was the framework behind the resume-to-job matching app."
+  },
+  {
+   "name": "Render",
+   "whatItIs": "A web hosting service with a free tier.",
+   "howItWasUsed": "Hosted the resume-to-job matcher for free, which is why it takes about a minute to start up."
+  },
+  {
+   "name": "USAJOBS",
+   "whatItIs": "The federal government's official job listings website.",
+   "howItWasUsed": "The resume matcher searches for jobs like those posted there and compares them to your resume."
+  },
+  {
+   "name": "Google Analytics (and its API)",
+   "whatItIs": "Google's free website traffic measurement tool, with an API for pulling data automatically.",
+   "howItWasUsed": "A participant connected Claude to it through the API to build an automatic weekly website dashboard."
+  },
+  {
+   "name": "Siteimprove",
+   "whatItIs": "A service that scores websites on quality, accessibility, and search performance.",
+   "howItWasUsed": "Added to the dashboard to flag when quality scores drop."
+  },
+  {
+   "name": "SharePoint",
+   "whatItIs": "Microsoft's platform for internal team websites.",
+   "howItWasUsed": "Claude pulled usage analytics and saved weekly snapshots. A participant also had AI create new SharePoint pages."
+  },
+  {
+   "name": "GovDelivery (Granicus)",
+   "whatItIs": "An email newsletter service used by many government agencies.",
+   "howItWasUsed": "Its delivery data is exported to CSV by hand monthly for the dashboard. It was mentioned as a place to add UTM codes."
+  },
+  {
+   "name": "Hootsuite",
+   "whatItIs": "A social media scheduling and analytics tool.",
+   "howItWasUsed": "Its reporting inspired the analytics dashboards. It can automatically add UTM codes to links."
+  },
+  {
+   "name": "UTM / campaign URL builder",
+   "whatItIs": "A free web form that adds tracking tags to a link for you.",
+   "howItWasUsed": "Dominique showed how to fill in source, medium, campaign name, and ID to produce a tagged link."
+  },
+  {
+   "name": "Power Automate, Power BI, Power Apps",
+   "whatItIs": "Microsoft tools for automating workflows, making data dashboards, and building simple apps.",
+   "howItWasUsed": "A participant had the AI in VS Code build flows, dashboards, and an app for a project tracker."
+  },
+  {
+   "name": "VA Design System (design.va.gov)",
+   "whatItIs": "The VA's public website showing official colors, fonts, icons, and page components.",
+   "howItWasUsed": "Recommended as the reference to give the AI so reports and apps look officially VA."
+  },
+  {
+   "name": "Playwright",
+   "whatItIs": "A free tool that lets AI control a web browser by clicking, typing, and reading the screen.",
+   "howItWasUsed": "Used to have AI create SharePoint pages and, in Dominique's Mac demo, to sort Outlook email."
+  },
+  {
+   "name": "Git",
+   "whatItIs": "A tool that saves the history of changes to your files.",
+   "howItWasUsed": "Mentioned as a safety net that lets the AI roll back to a previous working version."
+  },
+  {
+   "name": "Rank Math",
+   "whatItIs": "A WordPress plugin known for search engine optimization (SEO) guidance.",
+   "howItWasUsed": "Dominique built a personal SEO skill based on the best practices published on its website."
+  }
+ ],
+ "tips": [
+  "Build for your own pain point first. A 'selfish' tool you will actually use is the best first project.",
+  "Give the AI the official source data (for example a spreadsheet) first so it understands the information before building anything.",
+  "Create specialist agents by writing their role and rules into a skill, for example a 'data report' agent that knows your business rules or a 'developer' agent that checks code for security problems.",
+  "If your app handles personal information like resumes, design it to delete data as soon as the user leaves.",
+  "When you are unsure how to connect to a service, ask the AI to walk you through it step by step. That is how one participant set up a Google Analytics API connection.",
+  "Store API keys in a protected .env file, never in the chat. If you accidentally expose one, generate a new one.",
+  "Ask the AI open questions like 'What access do you have to my SharePoint? What analytics can you get?' to discover what is possible.",
+  "Schedule the AI to rebuild reports automatically (for example every Monday) and to save data snapshots from tools that delete history.",
+  "Ask Claude how it can help you set up Google Analytics to record more useful information.",
+  "Use a free UTM builder to tag links with source, medium, and campaign, and add tags to every link in newsletters and social posts.",
+  "Put a UTM-tagged link into a QR code on a flyer to measure how many people scanned it.",
+  "When showing an AI-built page in a meeting, open it in a separate, external browser window so others can see it clearly.",
+  "Tell the AI to 'create a folder structure that works for AI' so it writes its own README, scripts, and skills and wastes fewer tokens.",
+  "Let the AI write small Python scripts for repetitive work, because running those scripts does not use tokens.",
+  "Tell the AI to follow design.va.gov (or the VA design system GitHub repository) for official colors, fonts, icons, cards, pagination, and modals.",
+  "If Claude's built-in skill creator cannot save, ask Claude to write out the skill text and paste it into the Create Skill screen yourself.",
+  "Test a new skill with deliberately bad input (like a poorly written blog post) to see whether it works.",
+  "Let the AI draft routine pages while you do other work, then review, edit, and publish them yourself.",
+  "Avoid updating your computer or apps right before a demo or presentation."
+ ],
+ "examplePrompts": [
+  "What access do you have to my SharePoint? What kind of analytics can you get out of it? Try this page and see if it works.",
+  "Hey Claude, how can you help me with data gathering from Google Analytics? Are there any settings you can change, update, or add to help me gather more useful information?",
+  "Create a folder structure that works for AI.",
+  "When I make a report, please use design.va.gov for the correct colors, fonts, icons, and components.",
+  "Can you write out the skill you created so I can add it myself?",
+  "List all the steps to confirm that a blog post is in AP style.",
+  "Write me a very poorly structured blog post about GI Bill benefits.",
+  "/ap-style-skill (run on the blog post to convert it to AP style)",
+  "This is your job: you are a [role]. You will do X, Y, and Z. (how a participant described writing a skill)"
+ ],
+ "cautions": [
+  "Never paste API keys, tokens, or passwords into an AI chat. Claude itself warned a participant about this and told them to get a new key after exposing one.",
+  "Apps that handle personal information (like resumes) should not store it longer than needed. Security issues came up early in one build and had to be fixed.",
+  "If you hand-edit a file that the AI regenerates automatically, your edit will be overwritten. Ask the AI to make the change in its instructions instead.",
+  "AI-generated designs can start to look generic. Add your own judgment and design touches.",
+  "Review AI-created content, such as SharePoint pages, before publishing it.",
+  "Some built-in analytics (like SharePoint's) delete data after a set period, so save copies if you need history.",
+  "Free hosting may be slow to start and is not a fit for official services. Use approved platforms for work tools.",
+  "Work sign-in rules may block some browsers or devices, so a setup that works on one computer may fail on another.",
+  "Avoid updating your computer right before a presentation."
+ ],
+ "qa": [
+  {
+   "question": "How did you get the AI to build agents with names and skills?",
+   "answer": "The participant gave each agent a role and business rules in a skill and pointed it at their CSV files, so it already knew what to look for. They started by giving it the official data in a spreadsheet."
+  },
+  {
+   "question": "Did you go to college for this, and is this your first app?",
+   "answer": "The participant studied IT, but this was the first app they took to completion, over several weeks. They can read Python but forget exact syntax. Their advice: you do not need a traditional degree, but you do need to keep practicing and learning from mistakes."
+  },
+  {
+   "question": "How did you connect the Google Analytics API to your AI? Did you have to generate a token?",
+   "answer": "Claude walked the participant through every step ('go here, do this'), including finding the token. It insisted the token go into a protected file rather than the chat."
+  },
+  {
+   "question": "Are you using UTM codes?",
+   "answer": "Not yet. The participant had heard of 'campaign' tracking but not the name. Dominique explained UTM codes and showed a builder tool. Another participant noted Hootsuite can add them automatically."
+  },
+  {
+   "question": "Can this AI-built dashboard be opened in a separate browser so everyone can see it?",
+   "answer": "Yes. The participant copied the address into an external browser window and shared that instead."
+  },
+  {
+   "question": "Were you really able to build Power Automate flows end to end from VS Code?",
+   "answer": "Yes. The keys are having the right connectors (Microsoft publishes connectors for Power Apps) and turning on co-authoring so the AI can build flows, Power BI dashboards, and apps."
+  },
+  {
+   "question": "How did you get your app to look like official VA colors and styles?",
+   "answer": "The participant includes the VA design guide's GitHub repository in every project. Dominique recommended pointing the AI at design.va.gov for official colors, fonts, icons, and components."
+  },
+  {
+   "question": "Does anybody know what a skill does?",
+   "answer": "A participant explained it is like giving the AI a job description ('you are such-and-such, you will do X, Y, Z') saved in your project folder. Then you do not have to repeat your prompt; you just give it the assignment."
+  },
+  {
+   "question": "Is your sign-in failing because you're not logged in?",
+   "answer": "Dominique was logged into the enterprise account, but the sign-in page rejected the browser on that Windows computer. A participant suggested checking the setting that chooses where the agent runs (local versus Copilot). Dominique planned to experiment after updating."
+  }
+ ],
+ "demos": [
+  {
+   "what": "One-page dental plan comparison for open season (participant)",
+   "steps": [
+    "Start with a spreadsheet of the official plan information.",
+    "Use VS Code, AI, and Python to build a single page showing all plans.",
+    "Add filters for standard and high options, contact numbers, and a countdown to open season.",
+    "Write unit and regression tests to catch errors as changes are made.",
+    "Style it with Halloween colors and share it with coworkers in Teams."
+   ],
+   "outcome": "A quick-reference page that replaces clicking through multiple pages to compare plans."
+  },
+  {
+   "what": "Resume-to-job matching web app (participant)",
+   "steps": [
+    "Paste your resume into the text box.",
+    "Click 'find matching jobs.'",
+    "The discovery part searches for related federal job postings.",
+    "The analysis part compares your resume to each posting and explains whether you match and what to change.",
+    "Data is deleted when you leave the app."
+   ],
+   "outcome": "A working Python/Streamlit app hosted free on Render that helps newcomers make sense of federal job searches."
+  },
+  {
+   "what": "Analytics dashboards built with Claude (participant)",
+   "steps": [
+    "Ask Claude to walk you through connecting to the Google Analytics API and store the key in a protected file.",
+    "Build a dashboard of users, clicks, and trends, and add site quality scores.",
+    "Schedule it to rebuild every Monday.",
+    "Ask Claude what SharePoint analytics it can access and save weekly snapshots to a JSON file because SharePoint deletes data after 90 days.",
+    "Import a monthly CSV export from the email newsletter tool."
+   ],
+   "outcome": "Automatic weekly dashboards for a public website, a large SharePoint hub, and email campaigns, giving evidence for communication decisions."
+  },
+  {
+   "what": "Creating UTM-tagged links",
+   "steps": [
+    "Open a free campaign URL builder.",
+    "Enter the page address.",
+    "Fill in campaign source (for example 'flyer'), medium (for example 'qr_code'), campaign name, and campaign ID.",
+    "Copy the resulting link, which now ends with tags like '?utm_source=flyer&utm_medium=qr_code...'.",
+    "Use it in newsletters or social posts, or turn it into a QR code."
+   ],
+   "outcome": "Visits from that link show up in Google Analytics labeled with the campaign, so you can see what is working."
+  },
+  {
+   "what": "Project 'second brain' that builds leadership dashboards (participant)",
+   "steps": [
+    "Gather public project websites and playbooks into a VS Code project.",
+    "Drag in meeting notes and transcripts as they come in.",
+    "Let the AI digest them and update a dashboard of progress and open actions.",
+    "Connect needed data through connectors and turn on co-authoring.",
+    "Ask the AI what a real deployment would look like, and let it build Power Automate flows, Power BI dashboards, and a Power App."
+   ],
+   "outcome": "A continuously updated project tracker for leaders, built over a few days with modest token use."
+  },
+  {
+   "what": "Building and testing an AP style skill in Claude desktop (Dominique)",
+   "steps": [
+    "Ask Claude to list the steps for checking that a blog post follows AP style.",
+    "Try Claude's 'skill creator' skill. When it cannot save, ask Claude to write out the skill text.",
+    "Open Create Skill, name it 'ap-style-skill,' paste the instructions, and add a description.",
+    "Ask Claude to write a deliberately poor blog post about GI Bill benefits.",
+    "Type a forward slash, choose the AP style skill from the list, and run it on the post."
+   ],
+   "outcome": "The skill rewrote the bad post in AP style and can now be reused on any article with one slash command."
+  }
+ ],
+ "publicLinks": [
+  "https://design.va.gov",
+  "https://www.usajobs.gov",
+  "https://streamlit.io",
+  "https://render.com",
+  "https://rankmath.com"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20261029_130221-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

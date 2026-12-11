@@ -1,0 +1,274 @@
+{
+ "slug": "2026-08-13-video-clips-and-videos-with-ai",
+ "date": "2026-08-13",
+ "title": "Cutting video clips and building videos with AI (FFmpeg, HyperFrames, and Codespaces)",
+ "oneLiner": "Dominique has the AI automatically cut a long public video into clips with captions, then tries to combine them into an edited video with HyperFrames, and when the work laptop blocks it, moves the whole job to a computer in the cloud called a GitHub Codespace.",
+ "type": "office-hours",
+ "durationMin": 60,
+ "topics": [
+  "media"
+ ],
+ "summary": "The session opened with quick tips. Hootsuite's MCP connection can search the captions of every post you've published, so you can find old content even if it was never tagged. Pointing the AI at the VA.gov Design System link makes reports look polished and consistent. Dominique also showed a small app, a WordPress Blog Post Cleaner, that strips out junk code (like non-breaking spaces) that sneaks in when you paste text from Word. The main event was video editing with AI. Dominique introduced HyperFrames, a free tool from HeyGen that builds videos out of web page code (HTML), installed with one command from its GitHub page. Then came FFmpeg, a free tool that cuts and converts video. Dominique gave the AI a long public panel video plus its SRT caption file and asked it to find every part where one particular speaker talked, cut those into clips, make a caption file for each clip, and write a social media caption for each. The AI read the transcript to work out who was speaking, cut nine clips, and 'rebased' each clip's captions to start at zero. Next, Dominique asked HyperFrames to stitch the clips together with title slides showing each question. The work Mac's security settings blocked some newly downloaded programs, so the AI packaged the project into a GitHub repo and Dominique launched a Codespace, a Linux computer in the cloud. The HyperFrames studio editor opened there, and Dominique showed how you can edit text, fonts, and colors like a web page. A layout bug was fixed by pasting a screenshot and describing the problem. Lessons: work computers may block things, cloud computers can help, and give the AI requirements up front. As Dominique put it, 'I'm just doing what the AI tells me.'",
+ "chapters": [
+  {
+   "time": "00:06",
+   "title": "Finding old posts by searching captions, and making reports look official",
+   "explanation": "Finding a past post in Hootsuite is hard unless you tagged it when you scheduled it. Dominique discovered that the Hootsuite MCP connection can search the captions of everything you've published, so the AI can hunt down every post on a topic for you. If Hootsuite is also open in VS Code's browser, the AI might even add tags to the posts it finds, an automatic tagging ability the team never had. For reports, Dominique copies the link to the VA.gov Design System's GitHub page and tells the AI 'make it look like this,' and it does quite well. X data still isn't available through the MCP, so export it from analytics or have the AI download it in the browser."
+  },
+  {
+   "time": "04:04",
+   "title": "Show and tell: a WordPress Blog Post Cleaner",
+   "explanation": "Dominique noticed that blog posts written in something like Microsoft Word and pasted into WordPress bring along hidden junk code, such as '&nbsp;' (a non-breaking space), which messes up formatting. So Dominique built a small app: paste your content, it analyzes it using basic rules and highlights what needs fixing, and you click to copy the cleaned code back into WordPress's code editor. Dominique said a favorite approach is actually to ask GitHub Copilot to analyze the code and talk it through. It's a good example of a small, useful tool anyone could build to fix an everyday annoyance."
+  },
+  {
+   "time": "05:52",
+   "title": "Start every project with a new folder",
+   "explanation": "Before starting, Dominique made a 'hyperframes training' folder. The rule: whenever you start a new project in VS Code, create a new folder first, then click Open Folder and choose it. That tells VS Code, 'we're working in this folder.' The Explorer panel then shows all the files for that project, and anything the AI creates lands there. Dominique also clarified a point of confusion: the AI being used is Claude, accessed through GitHub Copilot Enterprise, which is how Dominique gets Claude at work."
+  },
+  {
+   "time": "06:35",
+   "title": "What is HyperFrames? Videos made from web page code",
+   "explanation": "HeyGen is an AI company best known for realistic talking avatars and 'digital twins.' It recently released HyperFrames, which lets AI agents create videos by writing code. Web pages are built with HTML, and modern pages already include motion and video. HyperFrames turns that web-building ability into video-making: titles, slides, animations, and clips are all HTML that gets turned into a video. Because AIs are very good at writing HTML, they're good at building videos this way. Dominique shared the HyperFrames GitHub page in the chat."
+  },
+  {
+   "time": "08:39",
+   "title": "Installing a tool from GitHub with one command",
+   "explanation": "The HyperFrames GitHub page shows a one-line install command for adding it as a 'skill' to your AI. Dominique clicked copy, pasted it to the AI in VS Code, and said 'run this code, please.' Dominique explained the permission settings: Default makes you click Allow each time, while Autopilot, Dominique's preference, lets the AI proceed and is supposed to stop if something looks dangerous, though you should keep an eye on it. The first attempt hit an error, but the AI found a workaround on its own and reported that 26 skills were installed. Dominique's reaction: 'I love AI. It's the best thing ever.'"
+  },
+  {
+   "time": "12:16",
+   "title": "FFmpeg: the free tool that cuts video",
+   "explanation": "Dominique asked the AI 'Do you have FFmpeg access?' FFmpeg is a free, powerful tool for cutting, converting, and inspecting video and audio files. It comes with a helper called ffprobe that reads details like length. Dominique clarified a mix-up: you don't need HyperFrames just to make clips; FFmpeg handles that. HyperFrames is for assembling clips into a finished video with motion graphics. The work computer blocked running programs from one folder, so the AI used an established workaround of running the tool from a temporary location."
+  },
+  {
+   "time": "14:11",
+   "title": "Auto-clipping one speaker from a long video",
+   "explanation": "Dominique dropped a long public panel video and its SRT caption file into the project folder and asked the AI to find every section where one particular speaker was talking, make clips, create a caption file for each clip, and write a social caption for each. An SRT file is a text transcript with timestamps showing exactly when each line was said, so FFmpeg can find the spot and cut there. The captions didn't say who was talking, so the AI read the transcript for clues, like a host addressing the speaker by title, meaning the next answer was theirs. It added a 1.5-second buffer, remembering that from a similar earlier project, and cut nine clips."
+  },
+  {
+   "time": "18:51",
+   "title": "Why clip captions get 'rebased' to zero",
+   "explanation": "A caption file marks time from the start of the video. A line said five minutes into the full video is stamped at five minutes. When you cut a clip out, that clip has its own start at zero, so its captions need new timestamps that also start at zero. That adjustment is called rebasing. Dominique opened clip one's caption file to show that it starts at zero. Without rebasing, a clip's captions would appear minutes late, or never. Dominique mentioned there are different caption formats, like SRT and SBV, but they all mark time this way."
+  },
+  {
+   "time": "21:19",
+   "title": "Weak computer? Use a GitHub Codespace",
+   "explanation": "Dominique said VS Code on Windows usually allows more, but that computer is too weak for heavy video work. Rendering video, the step where a project becomes a final video file, takes a lot of computer power, as anyone who has used Adobe Premiere knows. If your computer isn't powerful enough, GitHub Codespaces lets you rent a computer in the cloud. You can ask your AI to spin one up and send the heavy work there. Dominique had done this before for HyperFrames rendering and offered to cover setting one up in a future session."
+  },
+  {
+   "time": "22:40",
+   "title": "AI-written social captions for each clip",
+   "explanation": "Next, the AI read each clip's captions and wrote a social media caption for it. Dominique hadn't given any requirements, so the captions came out long, probably Facebook-style. Next time, Dominique would add a rule like 'no more than 200 characters.' Dominique also pointed out that, with the Hootsuite MCP connected, the AI could push all the clips, caption files, and social captions straight into Hootsuite and add them to the calendar. Then Dominique played a clip to show it worked, and a colleague confirmed the audio came through."
+  },
+  {
+   "time": "24:52",
+   "title": "Combining clips with HyperFrames, and hitting a wall",
+   "explanation": "With nine clips ready, Dominique asked HyperFrames to combine them into one video, with a slide before each clip showing the question the speaker was about to answer, pulled from the full caption file, and to open the HyperFrames editor on localhost, meaning a web page running on your own computer. The AI loaded the HyperFrames skills, but the work Mac's managed security settings blocked newly downloaded programs it needed, and blocked running them from the Documents folder. The AI tried workarounds, then agreed a cloud computer would sidestep the restrictions. Dominique said it would have been easy on a personal computer."
+  },
+  {
+   "time": "31:29",
+   "title": "Plan B: moving the project to a Codespace",
+   "explanation": "The AI checked for GitHub CLI, which would let it create a repo and upload files without help. It isn't allowed on the work Mac, so Dominique created an empty repo on GitHub by hand and gave the AI the address. The AI prepared everything, including a 'dev container' recipe that tells the cloud computer what to install, and pushed it to the repo. Dominique clicked the green Code button, then Codespaces, then created a space; it installed Node, FFmpeg, and a browser. Dominique noted the Codespace now gives only four processor cores instead of the more powerful machines it used to allow, and admitted: 'I'm just doing what the AI tells me.'"
+  },
+  {
+   "time": "43:07",
+   "title": "Editing a video like a web page in HyperFrames Studio",
+   "explanation": "Dominique pasted the AI's commands into the Codespace terminal, and the HyperFrames studio editor opened in the browser. It slowly loaded about 21 minutes of video: question slides, then clips. Dominique accidentally hit render on the full video, which ran slowly on four cores, and later canceled it. The fun part: because everything is HTML, you can click on text and change the font, size, and color, or select a button and use a color picker with RGB or hex color codes. Dominique tried a red heading but noted that red text isn't great for accessibility (Section 508). The editor also has layers, like other video tools."
+  },
+  {
+   "time": "53:16",
+   "title": "Fixing a layout bug with a screenshot",
+   "explanation": "The question slides weren't filling the whole screen. Dominique took a screenshot, pasted it into the AI chat, and wrote: 'The slides in between are not taking up the full space. Can we fix that?' The AI found the cause, a missing style rule, fixed it, pushed the change, and gave a command to run in the Codespace. After stopping the preview with Ctrl+C and restarting it, the slides were full size, and turned out to be animated, sliding in. Dominique said that on a personal computer the AI could edit the project directly and this back-and-forth would be instant, and planned to repeat the session on Windows."
+  }
+ ],
+ "keyTakeaways": [
+  "Hootsuite's MCP connection can search the captions of all your published posts, which helps you find old content you never tagged.",
+  "Point the AI at a design system link (like the VA.gov Design System) and say 'make it look like this' for polished, consistent reports.",
+  "Always start a project by creating a new folder and opening it in VS Code.",
+  "Many free tools can be installed by copying the command from their GitHub page and asking your AI to run it.",
+  "With a video and its SRT caption file, the AI can use FFmpeg to find exact moments and cut clips automatically.",
+  "Give requirements up front, such as 'captions no longer than 200 characters,' or you'll get generic results.",
+  "If your work computer blocks a tool or is too slow, a GitHub Codespace gives you a computer in the cloud to run it on.",
+  "HyperFrames lets you edit a video like a web page (text, fonts, colors, animation) and ask the AI to change things.",
+  "A screenshot plus a one-sentence description is a fast way to report a visual problem to the AI.",
+  "You don't need to understand every command. Dominique: 'I'm just doing what the AI tells me.' But always review the results, like whether each clip is right."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Hootsuite MCP",
+   "whatItIs": "A connection that lets an AI read and work with your Hootsuite posts and data.",
+   "howItWasUsed": "Dominique used it to search the captions of past posts to build a report, and noted it could push clips and captions into the Hootsuite calendar."
+  },
+  {
+   "name": "VA.gov Design System",
+   "whatItIs": "VA's public set of design rules and building blocks for web pages, published on GitHub.",
+   "howItWasUsed": "Dominique gives its link to the AI so reports match VA's look."
+  },
+  {
+   "name": "WordPress",
+   "whatItIs": "A popular system for publishing websites and blog posts.",
+   "howItWasUsed": "Dominique's Blog Post Cleaner app fixes text before it goes into WordPress's code editor."
+  },
+  {
+   "name": "VS Code",
+   "whatItIs": "A free program for working with files and code, with an AI chat built in.",
+   "howItWasUsed": "Where the whole video project was run, using Claude through GitHub Copilot Enterprise."
+  },
+  {
+   "name": "GitHub Copilot Enterprise (Claude)",
+   "whatItIs": "The work AI assistant in VS Code, which gives access to Claude models.",
+   "howItWasUsed": "It installed HyperFrames, cut the clips, wrote captions, and set up the Codespace project."
+  },
+  {
+   "name": "HyperFrames (by HeyGen)",
+   "whatItIs": "A free tool that lets AI build videos by writing web page code (HTML), with a studio editor.",
+   "howItWasUsed": "Installed as an AI skill and used to combine clips with question slides into one video."
+  },
+  {
+   "name": "HeyGen",
+   "whatItIs": "An AI company known for realistic talking avatars and digital twins.",
+   "howItWasUsed": "Mentioned as the maker of HyperFrames."
+  },
+  {
+   "name": "FFmpeg (and ffprobe)",
+   "whatItIs": "A free, powerful tool for cutting, converting, and inspecting video and audio files.",
+   "howItWasUsed": "The AI used it to cut nine clips from a long video using the caption timestamps."
+  },
+  {
+   "name": "SRT caption files",
+   "whatItIs": "Text files with captions and timestamps that line up with a video.",
+   "howItWasUsed": "The AI read the full SRT to find the speaker's sections and made a new SRT for each clip."
+  },
+  {
+   "name": "npx / Node.js",
+   "whatItIs": "Node.js runs JavaScript programs on your computer; npx downloads and runs a tool in one step.",
+   "howItWasUsed": "Used to install HyperFrames and to run its check and preview commands."
+  },
+  {
+   "name": "GitHub and GitHub Codespaces",
+   "whatItIs": "GitHub stores code projects; Codespaces gives you a temporary computer in the cloud that runs a project.",
+   "howItWasUsed": "The project was pushed to a GitHub repo and opened in a Codespace when the work Mac blocked needed programs."
+  },
+  {
+   "name": "GitHub CLI",
+   "whatItIs": "A typed-command tool that lets your AI create repos and upload files to GitHub for you.",
+   "howItWasUsed": "It isn't allowed on Dominique's work Mac, so the repo had to be created by hand."
+  },
+  {
+   "name": "Adobe Premiere",
+   "whatItIs": "Professional video editing software.",
+   "howItWasUsed": "Mentioned to explain why rendering video takes a lot of computer power."
+  }
+ ],
+ "tips": [
+  "To find old Hootsuite posts, ask the AI to search post captions through the Hootsuite MCP instead of scrolling week by week.",
+  "For better-looking reports, copy the VA.gov Design System link, give it to the AI, and say 'make it look like this.'",
+  "For X data the MCP can't reach, export it from Hootsuite analytics and hand it over, or have the AI download it in the browser; it can unzip the file and read the CSV.",
+  "Create a new folder for every project, then in VS Code use Open Folder so the AI works in the right place.",
+  "To install a tool from GitHub, copy the install command from its page, paste it to your AI, and say 'run this code, please.'",
+  "If you use Autopilot, keep an eye on what the AI is doing.",
+  "Ask 'Do you have [tool] installed?' or 'Do you have FFmpeg access?' before starting a task that depends on it.",
+  "When something errors out, paste the error into the chat and explain what's going on so the AI can find a workaround.",
+  "Add requirements like 'captions no more than 200 characters' to get social captions you can actually use.",
+  "If your computer is weak or locked down, ask the AI to set up a GitHub Codespace and move the heavy work there.",
+  "To launch a Codespace: create a repo, let the AI push the project to it, then click the green Code button, choose Codespaces, and create one.",
+  "Don't hit render on a long video unless you need to; it can tie up a small cloud computer for a long time.",
+  "To report a visual problem, take a screenshot, paste it into the chat, and describe what looks wrong."
+ ],
+ "examplePrompts": [
+  "Do you have HyperFrames installed?",
+  "Run this code, please. [pasted install command from the HyperFrames GitHub page]",
+  "Do you have FFmpeg access?",
+  "I added a video file and associated SRT. I would like to find all the sections where [speaker] was speaking and make clips. Also, I would like you to create individual SRT files for each clip and write a social media caption based on each clip's SRT file.",
+  "I want to combine them into an overall video using HyperFrames. I would like you to scan the full SRT file and find the questions or prompts that the host is giving to [speaker] before they answer in the clips, and put a slide between each clip with the question or prompt they are about to answer or react to. Make sure to load the HyperFrames video editor on localhost.",
+  "Since this isn't working on my Mac, can we whip up a Codespace and run it?",
+  "I can create a repo. Tell me how to set it up.",
+  "[screenshot] The slides in between are not taking up the full space. Can we fix that?"
+ ],
+ "cautions": [
+  "Work computers may block newly downloaded programs or certain folders; work within those rules and ask IT when you need something allowed.",
+  "Anything in a public GitHub repo can be seen by anyone; think about what files and videos you upload before choosing public.",
+  "The AI inside a Codespace may be a different (free, personal-account) AI than your work GitHub Copilot Enterprise. Dominique hadn't figured out how to connect the two.",
+  "Free Codespaces may now be limited to smaller machines (four cores in the demo), so rendering long videos can be very slow.",
+  "Autopilot is supposed to stop before doing something dangerous, but keep an eye on it.",
+  "Dominique didn't check whether every clip was perfect in this demo. Always review AI-made clips and captions before publishing.",
+  "AI-written social captions need clear requirements and human review.",
+  "Red text and other color choices can create accessibility (Section 508) problems.",
+  "Rendering video uses a lot of computer power; starting a long render by accident can freeze things up."
+ ],
+ "qa": [
+  {
+   "question": "How did you get a MacBook as a work computer?",
+   "answer": "The team had a spare Mac from video work. Macs were used because the standard Windows laptops struggle with heavy video editing software."
+  },
+  {
+   "question": "So the Codespace is made in GitHub?",
+   "answer": "Yes. First you create a repo on GitHub and push the project into it, then you create the Codespace from that repo's green Code button."
+  }
+ ],
+ "demos": [
+  {
+   "what": "WordPress Blog Post Cleaner",
+   "steps": [
+    "Paste blog content into the app.",
+    "It analyzes the text with basic rules and highlights junk code like non-breaking spaces.",
+    "Click to copy the clean code.",
+    "Paste it back into WordPress's code editor."
+   ],
+   "outcome": "Clean, properly formatted blog post code."
+  },
+  {
+   "what": "Installing HyperFrames with one command",
+   "steps": [
+    "Create and open a new project folder in VS Code.",
+    "Copy the install command from the HyperFrames GitHub page.",
+    "Paste it to the AI and say 'run this code, please.'",
+    "Let the AI work around the first error."
+   ],
+   "outcome": "26 HyperFrames skills installed and wired up for GitHub Copilot and other AI agents."
+  },
+  {
+   "what": "Auto-clipping one speaker from a long video",
+   "steps": [
+    "Put the video and its SRT caption file in the project folder.",
+    "Ask the AI to find every section where one speaker talks, cut clips, make an SRT for each, and write social captions.",
+    "The AI reads the transcript to work out who is speaking.",
+    "FFmpeg cuts the clips with a small buffer.",
+    "Each clip's captions are rebased to start at zero.",
+    "Play a clip to check it."
+   ],
+   "outcome": "Nine clips, each with its own caption file and a draft social caption."
+  },
+  {
+   "what": "Combining the clips into one video in a Codespace",
+   "steps": [
+    "Ask HyperFrames to add question slides between clips and open the editor on localhost.",
+    "When the work Mac blocks needed programs, ask the AI to move the job to a Codespace.",
+    "Create an empty GitHub repo and give the AI its address.",
+    "The AI pushes the project, including a dev container recipe.",
+    "Create a Codespace from the repo's Code button and paste the AI's commands into its terminal.",
+    "Open the HyperFrames studio editor in the browser."
+   ],
+   "outcome": "A roughly 21-minute assembled video with animated question slides, editable like a web page; full rendering was slow on the four-core cloud machine."
+  },
+  {
+   "what": "Fixing a layout bug with a screenshot",
+   "steps": [
+    "Take a screenshot of the problem.",
+    "Paste it into the chat with a one-line description.",
+    "The AI finds and fixes the missing style rule and pushes the change.",
+    "Stop the preview with Ctrl+C, pull the update, and restart the preview."
+   ],
+   "outcome": "The question slides filled the whole screen and were animated."
+  }
+ ],
+ "publicLinks": [
+  "https://github.com/heygen-com/hyperframes",
+  "https://www.heygen.com",
+  "https://design.va.gov (VA.gov Design System; Dominique searched for its GitHub page, 'vets design system')"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260813_130332-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

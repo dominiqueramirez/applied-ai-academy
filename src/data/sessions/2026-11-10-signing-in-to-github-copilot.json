@@ -1,0 +1,213 @@
+{
+ "slug": "2026-11-10-signing-in-to-github-copilot",
+ "date": "2026-11-10",
+ "title": "Signing in to GitHub Copilot inside VS Code (and what to do when it fails)",
+ "oneLiner": "Dominique helps two colleagues do the final step of the VA setup, signing in to GitHub Copilot from VS Code, then shows how to pick a model, set permissions, organize project folders, and have the AI check your installed software.",
+ "type": "tutorial",
+ "durationMin": 21,
+ "topics": [
+  "setup"
+ ],
+ "summary": "This short session picks up where the access tutorial left off. Two colleagues had already joined VA's GitHub, requested Copilot, and had IT install VS Code and the supporting software. Now they needed to connect the AI. Dominique first had one colleague confirm on myapps.microsoft.com that the GitHub Enterprise app request was already done. Then came the main event: open VS Code (not the Terminal, which looks similar and confused one person), click the GitHub icon at the bottom right that says 'use AI features', and choose 'Continue with GHE.com', not the fancy Google, Apple, or GitHub buttons. When asked for the instance, type VA's GitHub Enterprise address and press Enter. For the first colleague it failed. Opening VA's GitHub Enterprise site in a browser and signing in there first, then clicking Retry in VS Code, got it to the 'Authorize' step, but the connection still didn't stick, even on VPN. Dominique pointed them to VA's internal GitHub Enterprise support community for help. The second colleague got straight through. Clicking the GitHub icon showed 'Copilot Enterprise' with 0% of credits used, proof it worked. Dominique then explained choosing a model (Sonnet 5.5 as a daily driver, Opus 5.5 for heavier work, Gemini 4 Carbon as a new option), why bigger models are slower, why you should create a fresh folder for every project, and how setting permissions to Autopilot stops constant 'Allow' prompts. Finally, the AI checked whether Python, Node.js, and Git were working, and offered to fix a Python setting itself.",
+ "chapters": [
+  {
+   "time": "00:55",
+   "title": "Where we're starting from",
+   "explanation": "Dominique explained the session would connect GitHub Copilot to VS Code, and invited anyone to follow along. The assumption: you've already done steps 1 and 2 (joined VA's GitHub and requested Copilot access) and step 3 (VS Code and the other approved software are installed). To double-check step 1, Dominique had a colleague go to myapps.microsoft.com, click 'Add apps', and look for the GitHub Enterprise Managed User (OIDC) app. Since it showed as already requested, they moved on."
+  },
+  {
+   "time": "03:37",
+   "title": "That's the Terminal, not VS Code",
+   "explanation": "One colleague opened a window that wasn't VS Code. It was a terminal, a black text window where you type commands. It's an easy mix-up for beginners. Dominique had them close it and open the app named Visual Studio Code from the taskbar or Start menu. Lesson: VS Code has a sidebar, an editor area, and a chat panel; a terminal is just a blank text window with a blinking cursor."
+  },
+  {
+   "time": "04:04",
+   "title": "The sign-in click path",
+   "explanation": "At the bottom right of VS Code is a small GitHub icon that says something like 'use AI features'. Click it. Dominique's warning: 'Don't click anything else, even when I say words.' Everyone is tempted by the big buttons with logos for Google, Apple, or GitHub, but those are wrong for VA. Choose 'Continue with GHE.com' at the bottom (GHE stands for GitHub Enterprise). A box appears at the top asking for your GHE.com instance. Type VA's GitHub Enterprise address and press Enter."
+  },
+  {
+   "time": "05:12",
+   "title": "When sign-in fails",
+   "explanation": "For the first colleague, VS Code said it failed to sign in. Dominique's fix: go back to the guide page, click 'Join VA's GitHub' again, and Ctrl-click the link to VA's GitHub Enterprise site so it opens in a browser tab. It showed they were already added and logged in. Back in VS Code, clicking Retry worked, and it moved on to asking them to authorize GitHub Enterprise. Dominique guessed it just needed them signed in to GitHub in the browser first. The browser then sends you back to VS Code; click Open."
+  },
+  {
+   "time": "07:25",
+   "title": "Ignore the free plan prompt",
+   "explanation": "After authorizing, a prompt appeared about signing up for a free Copilot plan. Dominique said to close it: you're not signing up for anything, because VA already provides you an enterprise seat. A related browser prompt asks whether to always allow it to open VS Code links. It doesn't matter much which you pick, since you'll most likely only do this sign-in once."
+  },
+  {
+   "time": "07:48",
+   "title": "Still stuck? Check VPN and get help",
+   "explanation": "The first colleague's connection kept bouncing back to the sign-in screen even though their VPN was connected. Dominique said it isn't supposed to do that. Near the end, Dominique showed them step 4 on the guide page, a link to VA's GitHub Enterprise user community, and pointed them to a person there who had once helped Dominique get unstuck. The general lesson: confirm you're on VPN, retry, and if it still fails, ask VA's GitHub Enterprise support people rather than guessing."
+  },
+  {
+   "time": "09:23",
+   "title": "How to tell it worked",
+   "explanation": "The second colleague had connected successfully, so Dominique had them share their screen. To confirm it worked, click the GitHub icon at the very bottom right corner of VS Code. It showed 'Copilot Enterprise' and that they had used 0% of their credits so far. That status is your proof that VS Code is connected to VA's GitHub Copilot, and that you can go into the chat box and start asking the AI to do things."
+  },
+  {
+   "time": "09:47",
+   "title": "Choosing a model",
+   "explanation": "Below the chat box, the model picker says 'Auto'. Dominique suggested choosing at least Sonnet 5.5, Dominique's daily driver. Opus 5.5 is more powerful but costs more credits. Gemini 4 Carbon, Google's newest top model, was also available. Clicking the arrow next to a model opens pricing details, and at that moment Gemini 4 Carbon cost the same as Sonnet 5.5. Dominique's rule of thumb: decide if you want to work faster or more detail-oriented. Bigger, more powerful models think longer, so tasks take more time."
+  },
+  {
+   "time": "11:36",
+   "title": "One folder per project",
+   "explanation": "Before starting work, create a folder on your computer (in OneDrive or on your hard drive). Dominique uses one main folder, such as 'VS Code' or 'VS Code apps', and inside it a new subfolder for every project. A fresh folder gives the AI a fresh context: it only sees files for that project, and you can find your work later, just like organizing reports into folders. Dominique had the successful colleague create a 'VS Code' folder with a 'test' subfolder."
+  },
+  {
+   "time": "16:57",
+   "title": "Ask the AI to check your software",
+   "explanation": "A colleague asked whether Node.js and the other programs need to be connected separately. Dominique's answer: as long as they're installed, the AI can use them. To prove it, they typed into VS Code chat: 'Are Python, Node.js, and Git set up and running?' The AI started checking, asking for permission (click Allow) to run commands. It found all three installed, with two notes: Git's user name and email weren't set yet, which you need before saving changes; and Python wasn't on the system 'path', so typing python opened a Microsoft Store placeholder. It offered to fix the path itself."
+  },
+  {
+   "time": "18:00",
+   "title": "Autopilot permissions",
+   "explanation": "Each time the AI wants to run a command, it asks you to click Allow. To stop that, open 'Default permissions' under the chat box and choose Autopilot. Dominique said Autopilot is now the default in Claude, and that in more than a year of use Dominique hasn't had any emergencies. Early on, people worried about what the AI might do; now most just let it work. The colleague chose to keep clicking Allow for now, which is fine too."
+  },
+  {
+   "time": "19:49",
+   "title": "Let the AI fix your computer setup",
+   "explanation": "When the AI offered to add Python 3.14 to the user path, Dominique said to answer yes. The bigger idea: at this point you're letting the AI tell you how to use your computer. If you don't know how to make something work, ask the AI how to do it, or ask it to do it. Dominique also noted the check was slow because Gemini 4 Carbon is a heavy, thoughtful model: a trade-off between power and speed."
+  }
+ ],
+ "keyTakeaways": [
+  "Before connecting, you need: VA GitHub membership, Copilot access, and VS Code (plus Git, Node.js, Python) installed by IT.",
+  "Make sure you open VS Code, not a terminal window.",
+  "Click the GitHub icon at the bottom right of VS Code, then 'Continue with GHE.com'. Never use the Google, Apple, or regular GitHub buttons.",
+  "Type VA's GitHub Enterprise address when asked for the GHE.com instance, then authorize in your browser.",
+  "If sign-in fails, sign in to VA's GitHub Enterprise site in your browser first, confirm VPN is on, and click Retry; if it still fails, contact VA's GitHub Enterprise support community.",
+  "Confirm success by clicking the bottom-right GitHub icon: it should say 'Copilot Enterprise' and show credits used.",
+  "Pick a model below the chat box: Sonnet 5.5 for everyday work, Opus 5.5 for heavier jobs; bigger models are slower and cost more credits.",
+  "Make a new folder for every project so the AI starts with a clean, focused context.",
+  "Set 'Default permissions' to Autopilot to stop constant Allow prompts, if you're comfortable.",
+  "Ask the AI to check and fix your setup, for example: 'Are Python, Node.js, and Git set up and running?'"
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free code editor from Microsoft with a built-in AI chat panel.",
+   "howItWasUsed": "The app being connected to GitHub Copilot."
+  },
+  {
+   "name": "GitHub Copilot (Enterprise)",
+   "whatItIs": "VA's AI subscription that powers the chat in VS Code with a choice of models.",
+   "howItWasUsed": "Signed in through the GHE.com option; confirmed by the 'Copilot Enterprise' status."
+  },
+  {
+   "name": "GitHub Enterprise Cloud",
+   "whatItIs": "VA's private business version of GitHub, using VA single sign-on.",
+   "howItWasUsed": "Signing in to it in a browser first helped get past a failed connection."
+  },
+  {
+   "name": "Microsoft My Apps (myapps.microsoft.com)",
+   "whatItIs": "Microsoft's page for requesting and opening work apps.",
+   "howItWasUsed": "Used to confirm the GitHub Enterprise app had already been requested."
+  },
+  {
+   "name": "Terminal",
+   "whatItIs": "A text-only window where you type commands to your computer.",
+   "howItWasUsed": "Opened by mistake instead of VS Code."
+  },
+  {
+   "name": "Claude Sonnet 5.5 / Opus 5.5",
+   "whatItIs": "Anthropic AI models available through GitHub Copilot.",
+   "howItWasUsed": "Recommended choices in the model picker: Sonnet for everyday tasks, Opus for more power at higher cost."
+  },
+  {
+   "name": "Gemini 4 Carbon",
+   "whatItIs": "Google's newest top AI model at the time, available through GitHub Copilot.",
+   "howItWasUsed": "A colleague used it to check their software; it was thorough but slow."
+  },
+  {
+   "name": "VPN (Cisco AnyConnect)",
+   "whatItIs": "Software that connects your computer securely to the VA network from elsewhere.",
+   "howItWasUsed": "Checked as a possible cause of the failed sign-in."
+  },
+  {
+   "name": "Python, Node.js, Git",
+   "whatItIs": "Supporting programs the AI uses to run scripts, apps, and track changes.",
+   "howItWasUsed": "The AI checked that they were installed and working."
+  }
+ ],
+ "tips": [
+  "If you're not sure step 1 is done, go to myapps.microsoft.com, click Add apps, and see if the GitHub Enterprise app already shows as requested.",
+  "Open the app named Visual Studio Code, not a terminal.",
+  "Click only what you're told during sign-in; the big logo buttons are the wrong choice for VA.",
+  "If VS Code says sign-in failed, open VA's GitHub Enterprise site in your browser (Ctrl-click the link in the guide), make sure you're signed in, then go back to VS Code and click Retry.",
+  "Close any prompt about signing up for a free Copilot plan; VA provides your seat.",
+  "Click the arrow next to a model name to see its pricing details before choosing it.",
+  "Use Sonnet 5.5 for most tasks; switch to a more powerful model only when you need more detail, since it's slower and costs more.",
+  "Create a main folder (for example 'VS Code') and a new subfolder for each project (for example 'test').",
+  "Under the chat box, set Default permissions to Autopilot if you're tired of clicking Allow.",
+  "When the AI offers to fix a setup problem (like adding Python to your PATH), it's generally fine to say yes."
+ ],
+ "examplePrompts": [
+  "Are Python, Node.js, and Git set up and running?",
+  "Yes, add Python 3.14 to my user PATH."
+ ],
+ "cautions": [
+  "Do not sign in with Google, Apple, or a regular GitHub account; use the GitHub Enterprise (GHE.com) option with VA single sign-on.",
+  "Be connected to the VA network or VPN while signing in.",
+  "Sign-in can fail for unclear reasons even when everything looks right; ask VA's GitHub Enterprise support channel instead of creating workarounds.",
+  "More powerful models use more credits and take longer.",
+  "Git needs your name and email configured before the AI can save (commit) changes; let the AI help set this up.",
+  "Turning on Autopilot means the AI runs commands without asking; only do it once you're comfortable."
+ ],
+ "qa": [
+  {
+   "question": "Did you get your GitHub account set up?",
+   "answer": "One colleague had and connected easily; the other had requested access but ran into sign-in failures, which Dominique troubleshot live."
+  },
+  {
+   "question": "Do Node.js and the other programs need to be connected to VS Code separately?",
+   "answer": "No. As long as they're installed, the AI can find and use them. You can ask the AI to check that they're working."
+  },
+  {
+   "question": "Should I change the permissions setting now, or will changing settings cause problems?",
+   "answer": "Changing to Autopilot doesn't cause problems, but it's fine to keep clicking Allow if you prefer."
+  },
+  {
+   "question": "Why is the AI taking so long to check my software?",
+   "answer": "Because a very powerful model (Gemini 4 Carbon) was selected; bigger models think more, which takes longer."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Connecting VS Code to VA's GitHub Copilot",
+   "steps": [
+    "Confirm prerequisites: joined VA's GitHub (checked on myapps.microsoft.com), requested Copilot, and VS Code plus Git, Node.js, and Python installed.",
+    "Connect to the VA network or VPN.",
+    "Open Visual Studio Code (not a terminal).",
+    "Click the GitHub icon at the bottom right that says 'use AI features'.",
+    "Ignore the Google, Apple, and GitHub buttons; click 'Continue with GHE.com'.",
+    "In the box at the top asking for your GHE.com instance, type VA's GitHub Enterprise address and press Enter.",
+    "If it says sign-in failed: open VA's GitHub Enterprise site in your browser, confirm you're signed in, return to VS Code, and click Retry.",
+    "Click Continue, then Authorize GitHub Enterprise in the browser.",
+    "When the browser offers to open VS Code, click Open.",
+    "Close any 'sign up for a free plan' prompt.",
+    "Click the bottom-right GitHub icon to confirm it says 'Copilot Enterprise' with credits shown."
+   ],
+   "outcome": "One colleague connected successfully; the other got to the authorize step but the connection didn't stick and was referred to VA's GitHub Enterprise support community."
+  },
+  {
+   "what": "First steps after connecting: model, folder, and a software check",
+   "steps": [
+    "Under the chat box, changed the model from Auto to a specific model (Sonnet 5.5 recommended; the colleague tried Gemini 4 Carbon).",
+    "Opened pricing details by clicking the arrow next to the model.",
+    "Created a 'VS Code' folder with a 'test' subfolder for the first project.",
+    "Asked the AI: 'Are Python, Node.js, and Git set up and running?' and clicked Allow when prompted.",
+    "Read the AI's report: all three installed; Git still needed a user name and email; Python wasn't on the PATH.",
+    "Accepted the AI's offer to add Python to the user PATH."
+   ],
+   "outcome": "The colleague's AI was working and had diagnosed their remaining setup issues on its own."
+  }
+ ],
+ "publicLinks": [
+  "https://myapps.microsoft.com"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Connecting%20GitHub%20Copilot%20to%20VS%20Code-20261110_144014-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

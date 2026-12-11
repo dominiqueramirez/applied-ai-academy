@@ -1,0 +1,211 @@
+{
+  "slug": "ai-teams",
+  "order": 18,
+  "module": "Automation",
+  "level": "Power user",
+  "title": "What's next: from chatbots to AI teams",
+  "subtitle": "AI is moving from one helper you chat with to a team of helpers you manage.",
+  "minutes": 12,
+  "icon": "Users",
+  "summary": "The next shift in AI is from giving one chatbot a task to giving a team of AI agents a job. A manager agent hands pieces of work to specialists and brings the result back to you for review. This lesson explains that shift, the skills you'll need to manage it well, and how to keep learning as AI keeps changing.",
+  "youWillLearn": [
+    "How AI is moving from tasks to jobs, and from waiting to walking away",
+    "What manager agents and specialist subagents are",
+    "What context engineering means and why it matters",
+    "How to decide what an agent should be allowed to do, and where humans sign off",
+    "How to keep up, and what your next step can be"
+  ],
+  "sections": [
+    {
+      "id": "the-big-shift",
+      "heading": "The big shift: from chatting to managing",
+      "body": "Today, most of us are the project manager. You ask the AI to research, then to write, then to edit, and you carry each result to the next step yourself.\n\nNewer platforms flip that around. You talk to one **manager AI**. It hands research to a researcher AI, findings to a writer AI, the draft to an editor AI, and returns the finished product to you. Helpers like these are often called {{subagent|subagents}}.\n\nIn a 2026 session, Dominique pointed to a few examples: **Paperclip**, which puts a team structure on top of Claude or ChatGPT; **Buzz** from Block, a Slack-style chat space where people and bots work together; **Slack Code**; and **Grok Bot**. Most weren't available at VA; the point was to understand where AI is heading. The animation shows a manager agent handing out work, with results flowing back to a human reviewer.",
+      "animation": "ai-teams"
+    },
+    {
+      "id": "tasks-to-jobs",
+      "heading": "From tasks to jobs, and from waiting to walking away",
+      "body": "Two shifts happen at once. First, you stop giving one-time **tasks** and start giving ongoing **jobs**. Second, work goes from **synchronous** (ask, wait, read) to **asynchronous** (assign the job and leave). Some agents even get their own computer in the cloud, so they keep working when your laptop is off.\n\nScheduled work is already here: one web manager's analytics dashboard rebuilds itself every Monday. Still, walking away is hard. Dominique prefers to watch, because the AI sometimes goes off the rails.",
+      "compare": {
+        "left": {
+          "title": "Chatbot thinking",
+          "items": [
+            "A one-time task",
+            "\"Research these organizations and create a spreadsheet.\"",
+            "You wait for the answer",
+            "You carry results from step to step"
+          ]
+        },
+        "right": {
+          "title": "Agent thinking",
+          "items": [
+            "An ongoing job with responsibilities",
+            "\"You're responsible for maintaining our stakeholder database. Research organizations, update our records, identify missing information, and flag anything requiring human review.\"",
+            "You assign it and walk away",
+            "A manager agent passes work between specialists"
+          ]
+        }
+      }
+    },
+    {
+      "id": "chief-of-staff",
+      "heading": "A \"chief of staff\" and its specialists",
+      "body": "On personal time, Dominique runs a side business with AI \"employees.\" A **chief of staff** bot hands tasks to social media, web developer, graphic designer and archivist bots, then gets reports back.\n\nYou can get a small taste at work today. In one session, the AI in VS Code opened eight Microsoft 365 Copilot tabs and ran a different search in each, one AI directing another. At a show-and-tell, a team member showed AI \"agents\" they had named and given their own skills.",
+      "callout": {
+        "type": "va",
+        "title": "Personal setups stay personal",
+        "body": "The bot teams Dominique described run on personal accounts and aren't available or allowed on VA computers. Keep personal AI tools and VA work completely separate, and use only approved tools for work."
+      }
+    },
+    {
+      "id": "context-engineering",
+      "heading": "Context engineering: set your agents up to succeed",
+      "body": "Early on, the hot skill was **prompt engineering**: wording a request just right. Now Dominique talks about **context engineering**: making sure the agent has the **information, instructions, files, tools, connections and permissions** it needs, and knows **when to ask a human**. A great prompt gets you one great answer. A well-built setup gets you reliable work again and again.\n\nYou've already learned the building blocks: [skills](/learn/skills) are instructions, [MCP](/learn/mcp-connectors) supplies tools, and handoff files carry information forward.\n\nDominique's manager checklist:\n\n1. Define the outcome you want.\n2. Assign which agent owns which work.\n3. Set guardrails.\n4. Decide where a human must sign off.\n5. Check whether the work was actually good.",
+      "image": {
+        "src": "/media/engine/slide13.jpg",
+        "alt": "Slide from the 'Unboxing the AI Engine' deck showing a complete enterprise AI ecosystem, with models, data, tools and guardrails working together.",
+        "caption": "The bigger picture: models, data, tools and guardrails working together as one system."
+      }
+    },
+    {
+      "id": "should-it",
+      "heading": "Not \"can it?\" but \"should it?\"",
+      "body": "Dominique walked through what an agent might be allowed to do, as a personal view:\n\n- **Reading email:** fine for some people, but not for anyone handling sensitive or private information.\n- **Sending email:** usually no.\n- **Changing files:** fine for apps you can rebuild, not for important records or Veteran files.\n- **Publishing to a website** without a human looking: concerning.\n- **Accessing internal systems:** scary.\n- **Spending money:** no.\n\nThe key idea: good agent design isn't about maximum freedom. It's about the *right* amount of freedom. A colleague added that having access isn't enough; higher-risk AI uses must be assessed under federal AI policy.",
+      "callout": {
+        "type": "warning",
+        "title": "The responsibility is yours",
+        "body": "A community member put it bluntly: if something you launch with AI causes harm, saying \"the AI told me\" won't protect you. Give agents only the access they truly need."
+      }
+    },
+    {
+      "id": "humans-and-records",
+      "heading": "Humans in the loop, and federal records",
+      "body": "Even outside work, Dominique reviews every AI-written post in a personal project against the original source before publishing, because the AI sometimes makes assumptions and calls them \"best practice.\" At work, that review matters even more.\n\nThere's also a records question. A participant shared National Archives (NARA) guidance on AI and the Federal Records Act. Their summary: when a **prompt** and a **response** lead to a **decision or work product**, they may be federal records. And when AIs prompt other AIs, that whole chain may matter for records requests and legal reviews. Members also warned: don't assume the AI tool's chat history is your official record.",
+      "callout": {
+        "type": "va",
+        "title": "Know your records duties",
+        "body": "Rules for AI chats as records were still taking shape in late 2026. Read [NARA's AI guidance](https://www.archives.gov/files/records-mgmt/policy/nara-fra-ai-guidance.pdf), talk to your records officer, and follow current VA policy."
+      }
+    },
+    {
+      "id": "keep-up",
+      "heading": "AI is moving fast: how to keep up",
+      "body": "Dominique started the community partly because a week away from AI can leave you behind. Ways to keep up:\n\n- **Weekly office hours.** In 2026, Dominique ran beginner-friendly Applied AI Office Hours on Thursdays at 1 PM ET, open to all.\n- **Show-and-tell.** Seeing coworkers' builds proves you don't have to be an expert. Browse the [showcase](/showcase).\n- **AI news channels.** Dominique watches AI channels on YouTube instead of TV, the source of most project ideas. Two favorites are linked below.\n- **\"Speed dating for AI.\"** Just choose one tool, then switch every few months as tools leapfrog each other.\n\nIn mid-2026, Dominique shared broad themes from a VA AI leadership meeting: more access to tools, plus governance, guardrails and training. Watch for official VA announcements.",
+      "image": {
+        "src": "/media/images/ai-moving-fast.jpg",
+        "alt": "Chart titled 'AI is moving fast' showing that in November 2026 a newer model, Gemini 4 Carbon, outperformed the former top model at about half the price of Opus 5.5 in VS Code.",
+        "caption": "As of November 2026: a newer model beat the former leader at half the price. Expect today's names and prices to change."
+      }
+    },
+    {
+      "id": "your-next-step",
+      "heading": "Your next step",
+      "body": "You've made it through the whole course. Remember: as Dominique put it, \"the majority of us are not software engineers and yet we're able to create some amazing stuff.\" A participant's advice for newcomers: start with something that annoys you. Then follow the path you've learned:",
+      "steps": [
+        {
+          "title": "Pick one annoying, repetitive task",
+          "body": "Something small that you just know has a better way."
+        },
+        {
+          "title": "Ask the AI how it would solve it",
+          "body": "Use Plan mode and tell it to ask you clarifying questions."
+        },
+        {
+          "title": "Do it together, and watch",
+          "body": "Let the agent work while you check results. Keep sensitive data out of unapproved tools."
+        },
+        {
+          "title": "Save it as a skill",
+          "body": "Say \"make a skill out of what we just did,\" so next time takes seconds."
+        },
+        {
+          "title": "Share it",
+          "body": "Bring it to show-and-tell. Your win might spark someone else's."
+        }
+      ],
+      "callout": {
+        "type": "dominique",
+        "title": "Dominique's challenge",
+        "body": "Stop asking \"How could AI help me?\" and start asking **\"If I had an AI employee for this, what would its job be?\"** Dominique's goal is for all of us to be the people who *have* AI agents, not the people replaced by them."
+      }
+    }
+  ],
+  "tryIt": [
+    {
+      "title": "Design your five-person AI team",
+      "body": "Imagine five specialist AI employees. (Dominique's list: research, writing, editing, social media and analytics bots.) For each, write down:\n\n- Its job and responsibilities\n- The information, files and tools it needs\n- Who it talks to\n- What it can do alone, and what needs your approval\n\nThen ask an approved AI tool: \"What am I missing? Which of these permissions would be risky?\""
+    },
+    {
+      "title": "Turn a task into a job description",
+      "body": "Take a recent prompt, like \"Summarize this report.\" Rewrite it as an ongoing job with responsibilities and a line saying what to flag for human review. Compare the two."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What's the difference between giving an AI a task and giving it a job?",
+      "a": "A task is one-time (\"make this spreadsheet\"). A job is an ongoing responsibility (\"maintain this database and flag anything that needs human review\")."
+    },
+    {
+      "q": "What is context engineering?",
+      "a": "Making sure an agent has the information, instructions, files, tools, connections and permissions it needs, and knows when to ask a human."
+    },
+    {
+      "q": "What question should guide agent permissions?",
+      "a": "Not \"Can it do this?\" but \"Should it be allowed to?\" Give agents the right amount of freedom, not the maximum."
+    },
+    {
+      "q": "Can AI prompts and responses be federal records?",
+      "a": "They can, especially when they lead to a decision or work product, per National Archives guidance. Check with your records officer and current VA policy."
+    }
+  ],
+  "keyTerms": [
+    "agent",
+    "subagent",
+    "prompt-engineering",
+    "human-in-the-loop",
+    "federal-record",
+    "approved-tool",
+    "workflow",
+    "second-brain"
+  ],
+  "relatedSessions": [
+    "2026-08-27-from-chatbots-to-ai-teams",
+    "2026-04-23-ai-basics-and-homemade-tools",
+    "2026-10-29-show-and-tell-utm-codes-first-skill",
+    "2026-09-04-interactive-dashboard-then-pdf",
+    "2026-11-12-building-and-sharing-skills",
+    "2026-10-15-research-assistant-and-vs-code-tour"
+  ],
+  "links": [
+    {
+      "label": "AI Teams page",
+      "url": "https://dominiqueramirez.github.io/ai-teams/",
+      "note": "Dominique's public explainer on the shift to teams of AI agents."
+    },
+    {
+      "label": "NARA guidance on AI and federal records",
+      "url": "https://www.archives.gov/files/records-mgmt/policy/nara-fra-ai-guidance.pdf",
+      "note": "National Archives guidance on applying the Federal Records Act to AI."
+    },
+    {
+      "label": "@aiadvantage on YouTube",
+      "url": "https://www.youtube.com/@aiadvantage",
+      "note": "One of the AI news channels Dominique follows."
+    },
+    {
+      "label": "@mreflow on YouTube",
+      "url": "https://www.youtube.com/@mreflow",
+      "note": "One of the AI news channels Dominique follows."
+    },
+    {
+      "label": "Showcase",
+      "url": "/showcase",
+      "note": "See what community members have built."
+    },
+    {
+      "label": "Prompt library",
+      "url": "/prompts",
+      "note": "Ready-to-copy prompts to start your next project."
+    }
+  ]
+}

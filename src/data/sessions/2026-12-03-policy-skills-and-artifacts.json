@@ -1,0 +1,336 @@
+{
+ "slug": "2026-12-03-policy-skills-and-artifacts",
+ "date": "2026-12-03",
+ "title": "Skills that reformat policies, a benefits memory game, Claude artifacts, and a live VS Code setup",
+ "oneLiner": "Participants showed a Claude skill that converts medical center policies into a new format and a self-built booking app, Dominique showed a Veterans benefits memory game and explained Claude artifacts, and the session ended with a hands-on VS Code setup for a beginner.",
+ "type": "office-hours",
+ "durationMin": 96,
+ "topics": [
+  "skills",
+  "apps",
+  "setup"
+ ],
+ "summary": "This long office hours mixed show-and-tell with a live help session. First, a participant showed a Claude skill they built to convert medical center policies into standard operating procedures, a formatting chore that used to take hours. The skill asks a few questions, reformats the document, renumbers attachments, and marks anything uncertain in red for a person to check. Dominique used it to explain a simple way to make any skill: work back and forth with the AI until the result is right, then tell it to save all those steps as a skill. Another participant described a report tool and a barbershop booking app built on free Cloudflare services, which led Dominique to explain free ways to put a website online, like Cloudflare Pages and GitHub Pages. Dominique then showed Benefit Match, a memory card game built in an afternoon from the public federal benefits booklet, where each match teaches a real Veterans benefit and links to the official page. Dominique explained the method: brainstorm ideas with the AI, ask it for a product requirements document, then hand that document to VS Code and say 'make this.' Next came Claude artifacts, which are small apps or documents saved inside Claude that you can reopen and keep editing. Dominique reminded everyone that GitHub Copilot in VS Code is not for personal or health information, while VA's Claude Desktop is approved for it. The last half hour was a live walkthrough: signing in, turning on AI features in VS Code, picking a model, making a project folder, and asking the AI to check for required software. It found several tools missing, which showed why you should install Git, GitHub CLI, Node.js, and Python before building.",
+ "chapters": [
+  {
+   "time": "00:12",
+   "title": "Show-and-tell: a skill that converts policies into SOPs",
+   "explanation": "Dominique opened by inviting anyone to show something they built, since people like seeing real examples from coworkers. A participant's facility had to review its medical center policies and convert many of them into standard operating procedures (SOPs), which means a lot of fussy formatting: bold text, headers, and hanging indents. The participant formatted one policy perfectly with Claude, then asked Claude to turn that process into a skill. Now the skill starts by asking questions: are you creating, updating, or converting a document, what type is it now, what type should it become, and how many attachments are there? Then it does the conversion. Dominique liked that it shows how a skill can contain a whole step-by-step workflow, not just one instruction."
+  },
+  {
+   "time": "07:05",
+   "title": "Red flags for human review, and the other 'MCP'",
+   "explanation": "When the conversion finished, the new document marked changes and anything questionable in red, like a reference to double-check or a missing date, so a person knows exactly what to review. It also renumbered attachments and suggested index keywords. Dominique asked what 'MCP' meant, since in AI it usually means Model Context Protocol. Here it meant Medical Center Policy. The group laughed that VA acronyms often collide with tech terms, just like 'SI.' The participant also noted that uploading files straight from a shared network drive was not working in Claude Desktop or Copilot, so they copy and paste the file into the chat instead."
+  },
+  {
+   "time": "10:22",
+   "title": "Edit documents by just asking",
+   "explanation": "Dominique pointed out that you don't have to open Word or Acrobat to make small changes. You can read a document and tell Claude, for example, 'In section 3, subsection A, number one, change patient to client,' and it will edit the file for you, even PDFs. You still need to do your Section 508 accessibility checks afterward. The participant described working with Claude like normal chat first, then saying 'create a Word document,' which opens the document beside the chat so you can keep refining it back and forth. That is exactly how the SOP skill was made: get the output right, then save the steps."
+  },
+  {
+   "time": "14:29",
+   "title": "Projects keep your work organized",
+   "explanation": "Someone suggested in chat running the skill inside a project, which is like a dedicated folder in the AI tool where all related chats and files live. That way every converted document is in one place, the AI can check whether a document was already done, and it can learn patterns to improve the instructions over time. Dominique agreed and gave a personal example: a ChatGPT project set up with a client's brand colors, fonts, and style guide. Dominique just describes the image wanted, and every result follows the brand rules and lands in the same place."
+  },
+  {
+   "time": "16:57",
+   "title": "One AI controlling another",
+   "explanation": "Dominique described having one AI run another. Claude, Dominique's main AI, does not make images. So Claude opens ChatGPT in its built-in browser, goes to the client's image project, and asks it to create about ten images. Then Claude builds an artifact, a little web page, showing all the images so Dominique can rate each one and pick the best. This avoids paying extra for a separate image service when Dominique already has a ChatGPT account."
+  },
+  {
+   "time": "19:04",
+   "title": "Usage limits and a booking app",
+   "explanation": "A participant described a 'drop bucket' tool: drop in a CSV data file and it asks whether to build a PowerPoint or a dashboard. They hit Claude's usage limit, which resets after a set number of hours, so they switched to VS Code to keep working. They found Microsoft 365 Copilot would hand over code but not show what the app looks like. They are also building a barbershop booking app using Hono, Cloudflare Workers, and a Cloudflare D1 database. It is serverless, meaning they don't need their own server, and the database stops two people from booking the same time slot."
+  },
+  {
+   "time": "22:13",
+   "title": "A website and brand kit built overnight",
+   "explanation": "Dominique had built a test website for a local barber. After making a brand kit, Dominique handed it to Claude (probably the Fable model, used outside VA) and said, 'Build me a website,' went to bed, and woke up to a finished site. The AI also produced a whole set of branded materials: a cleaned-up logo, color palette, business cards, letterhead, flyers, kids' certificates, social media posts, email signatures, and video graphics. Dominique noted that a project like this would have been impossible before, and now it's routine."
+  },
+  {
+   "time": "26:49",
+   "title": "Free ways to put a website online",
+   "explanation": "Dominique explained free hosting. On Cloudflare, you build and deploy a site and get a temporary address ending in '.pages.dev', so your site may already be online without you realizing it. The participant's Cloudflare Workers app had a similar '.workers.dev' address, and another app was hosted on Render. Dominique also uses GitHub Pages, publishing a site from a GitHub account as a static page, such as dominiqueramirez.github.io. Dominique admitted making a personal GitHub account before realizing VA provides one."
+  },
+  {
+   "time": "29:56",
+   "title": "Which AI tools people actually use",
+   "explanation": "Someone asked if ChatGPT is still available at VA; a participant said yes. That participant sometimes runs writing through a second tool, like Perplexity, to compare wording, but uses VS Code for bigger work, including a recent web page redesign. They shared a tip: in VS Code, when the AI shows you HTML code, a small globe icon at the top of that panel shows a preview of what the page will look like. Dominique said that after getting Claude and GitHub Copilot in VS Code, ChatGPT stopped feeling necessary."
+  },
+  {
+   "time": "33:38",
+   "title": "Updated Copilot guide and the PII/PHI rule",
+   "explanation": "Dominique reminded everyone about the updated guide for getting GitHub Copilot at VA, built partly by recording real setup sessions. It has screenshots, approved software versions, official download links, and step-by-step IT request instructions. Lessons in it include: don't use your personal GitHub account, and only install TRM-approved versions, since a coworker's too-new version of Node.js was removed. Dominique stressed a rule printed at the top: do not put personal information (PII) or health information (PHI) into GitHub Copilot in VS Code."
+  },
+  {
+   "time": "36:45",
+   "title": "Who can see a GitHub Pages site? And the server problem",
+   "explanation": "A participant asked whether people need a VA GitHub Enterprise account to view a page like Dominique's guide. Dominique explained the guide is on a personal GitHub account, not an official VA one, so anyone can open it. Dominique had heard that pages published from the enterprise account might require an enterprise login but hadn't tested it. The participant's workaround was interactive HTML files shared through SharePoint or Teams that open with one click. Dominique summed it up: 'Our ability to build is outpacing our ability, or permission, to have a server.'"
+  },
+  {
+   "time": "40:15",
+   "title": "Benefit Match: learning benefits through a game",
+   "explanation": "Dominique noticed that a government website offered simple educational arcade games and wondered: could a game help Veterans learn about benefits? Staying away from the politics on that site, Dominique downloaded the public 2026 federal benefits booklet and asked the AI to make a memory game. In Benefit Match you flip cards to find pairs. Each match explains a real benefit, like the home loan guarantee or community care, tells you the booklet page it came from, and links to the official VA page. It has difficulty levels, and Dominique earned only one star on their own game. Ideas from the chat included using it in new employee orientation and making training courses more fun."
+  },
+  {
+   "time": "48:24",
+   "title": "From idea to app with a PRD",
+   "explanation": "Dominique explained how the game was made. First, brainstorm with the AI; Dominique liked both a bingo idea and a memory-match idea. Then ask, 'Please give me a PRD for the memory match concept.' A PRD, or product requirements document, lists everything the app should have and do. Dominique admitted to not writing it or even reading it, just handing the document to VS Code and saying 'make this.' It took about an hour of back and forth to get the look and feel right."
+  },
+  {
+   "time": "49:30",
+   "title": "Claude artifacts: your own little apps",
+   "explanation": "An artifact is something Claude builds and saves, like a flyer, a page, or a small working app, that you can reopen and edit anytime from the Artifacts section. Outside VA, Dominique can even install an artifact as its own app and share it. Dominique built a personal invoicing app this way instead of paying for a subscription, and a trip planner shared with family that had a schedule and map links for each leg of the drive. Artifacts can also talk back to Claude, so an app could have its own AI helper. A participant imagined an artifact where you drag in a PDF, click a button, and download a converted file."
+  },
+  {
+   "time": "58:46",
+   "title": "Why there are so many 'Copilots'",
+   "explanation": "A participant noticed Copilot seems stronger in VS Code than in Microsoft 365. Dominique explained these are different products with confusingly similar names: Microsoft 365 Copilot is built into Office apps, while GitHub Copilot lives in VS Code. Microsoft owns both, but people drop the first word, so 'Copilot' can mean either. GitHub Copilot does better at coding because VS Code is built for coding. Dominique also described a Browser Control setup, where the VS Code agent opens Microsoft 365 Copilot in a separate browser, has it write code, and pulls the result back, which can save usage."
+  },
+  {
+   "time": "1:05:12",
+   "title": "Live setup: turning on Copilot in VS Code",
+   "explanation": "A participant who had finished getting access but didn't know what to do next shared their screen. Dominique walked them through it: sign in to VA's GitHub Enterprise in the browser, open VS Code, find the icon just left of the bell in the bottom-right corner, and click 'Enable AI features.' Trust the prompts and sign in. Hovering over the GitHub icon should say Copilot Enterprise. In the chat, pick 'Agent' mode and choose a model. Dominique uses Opus 5.5 for important work and Sonnet 5.5 for simple tasks, and pinned the model so it stays easy to pick. They also changed the color theme under File, Preferences, Themes."
+  },
+  {
+   "time": "1:12:07",
+   "title": "Make a project folder and check your tools",
+   "explanation": "Next, Dominique had the participant create a 'VS Code Apps' folder in OneDrive and a 'Testing' subfolder inside it, then use File, Open Folder to open it. Opening a folder tells the AI to focus only on what's inside it, rather than every file on your computer. Dominique switched permissions to the more hands-off level, now called assisted permissions and formerly autopilot, so it doesn't ask before every small step. Then Dominique asked the AI to check whether Git, GitHub CLI, Node.js, and Python were installed and working. The answer: none were found. The fix is section 4 of the guide, which covers requesting the software from IT."
+  },
+  {
+   "time": "1:17:26",
+   "title": "What each tool is for",
+   "explanation": "Dominique explained why the missing tools matter. Node.js lets your computer act like a real web server, so you can build and run web apps, even ones with a database, just for yourself. Python lets the AI write small scripts, for example to pull names and numbers out of an Access database. Git keeps a history of your project so you can go back if something breaks. GitHub lets you put your code online. Without these, the AI falls back on a built-in Windows tool called PowerShell, which Dominique hasn't had much success with. So get the software installed before you start building."
+  },
+  {
+   "time": "1:19:11",
+   "title": "Ideas: phone books, SharePoint, and artifacts",
+   "explanation": "The participant wanted to turn a staff phone book, stored in an Access file people must download, into something easier to search. Dominique suggested asking the AI to put it into a SharePoint list, using VS Code's built-in browser, which can visit your SharePoint site and make changes for you. One key point: if you want the AI to see a file, save it in the folder VS Code has open. For a SharePoint redesign mockup made in Claude, Dominique suggested asking the AI to move and recolor SharePoint's page sections to match it. A participant added that Claude could see the live SharePoint site, while VS Code only had a screenshot."
+  }
+ ],
+ "keyTakeaways": [
+  "An easy way to make a skill: work with the AI until the output is exactly right, then tell it to save all the steps as a skill. Tweak it as new situations come up.",
+  "Have your skill mark changes and anything uncertain in red, so a human knows exactly what to review.",
+  "You can ask the AI to edit a Word document or PDF for you, but you still need to check accessibility afterward.",
+  "Use projects to keep related chats, files, and outputs together and give the AI consistent background, like brand colors and style rules.",
+  "To build an app, brainstorm with the AI, ask for a product requirements document (PRD), then give the PRD to VS Code and say 'make this.'",
+  "Claude artifacts let you build small personal apps and documents you can reopen and edit anytime.",
+  "Free options like Cloudflare Pages and GitHub Pages let you put a simple website online without your own server.",
+  "Do not put PII or PHI into GitHub Copilot in VS Code; Dominique said VA's Claude Desktop is the tool approved for that kind of data.",
+  "Before building in VS Code, make sure Git, GitHub CLI, Node.js, and Python are installed. Ask the AI to check for you.",
+  "Open a specific project folder in VS Code so the AI focuses only on those files, and save any file you want the AI to use into that folder."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Claude Desktop",
+   "whatItIs": "The desktop app version of Anthropic's Claude AI assistant.",
+   "howItWasUsed": "A participant built a policy-to-SOP skill in it. Dominique showed artifacts and said VA's version is approved for PII and PHI."
+  },
+  {
+   "name": "Claude artifacts",
+   "whatItIs": "Documents, pages, or small apps that Claude builds and saves so you can reopen and edit them.",
+   "howItWasUsed": "Dominique showed a saved flyer and described a personal invoicing app and trip planner. A participant made a SharePoint redesign mockup and an app from an onboarding manual."
+  },
+  {
+   "name": "Claude projects and ChatGPT projects",
+   "whatItIs": "Workspaces inside an AI tool that keep related chats, files, and standing instructions together.",
+   "howItWasUsed": "Suggested for organizing SOP conversions. Dominique uses a ChatGPT project holding a client's brand guide for image generation."
+  },
+  {
+   "name": "ChatGPT",
+   "whatItIs": "OpenAI's AI chat assistant, which can also create images.",
+   "howItWasUsed": "Dominique has Claude open ChatGPT in a browser to generate images inside a branded project."
+  },
+  {
+   "name": "VS Code with GitHub Copilot",
+   "whatItIs": "A free code editor with GitHub's AI assistant built in.",
+   "howItWasUsed": "Dominique built Benefit Match in it and walked a participant through setting it up live."
+  },
+  {
+   "name": "Microsoft 365 Copilot",
+   "whatItIs": "Microsoft's AI assistant inside Office apps like Word, Excel, and Outlook.",
+   "howItWasUsed": "Compared with GitHub Copilot; a participant found it gave code but no preview of the app."
+  },
+  {
+   "name": "Cloudflare (Pages, Workers, D1)",
+   "whatItIs": "A company offering free tiers for hosting websites (Pages), running small server programs (Workers), and storing data (D1).",
+   "howItWasUsed": "Dominique hosts sites on Cloudflare for free. A participant is building a barbershop booking app on Workers and D1."
+  },
+  {
+   "name": "Hono",
+   "whatItIs": "A small framework for building web servers and APIs, popular with Cloudflare Workers.",
+   "howItWasUsed": "A participant used it in their appointment-booking app."
+  },
+  {
+   "name": "Render",
+   "whatItIs": "A service for hosting web apps online.",
+   "howItWasUsed": "A participant hosts one of their apps there."
+  },
+  {
+   "name": "GitHub Pages",
+   "whatItIs": "A free GitHub feature that publishes a simple website straight from your files.",
+   "howItWasUsed": "Dominique hosts sites, including the Copilot guide, on dominiqueramirez.github.io."
+  },
+  {
+   "name": "Perplexity",
+   "whatItIs": "An AI search and answer tool.",
+   "howItWasUsed": "A participant sometimes uses it to compare how different AI tools word something."
+  },
+  {
+   "name": "Git, GitHub CLI, Node.js, and Python",
+   "whatItIs": "Free programs that the AI uses behind the scenes to track changes, talk to GitHub, run web apps, and run scripts.",
+   "howItWasUsed": "The AI checked the participant's computer and found them missing, so the next step was requesting them from IT."
+  },
+  {
+   "name": "PowerShell",
+   "whatItIs": "A command tool built into Windows.",
+   "howItWasUsed": "Dominique noted the AI tries to use it when Python and Node.js are missing, with less success."
+  },
+  {
+   "name": "SharePoint lists",
+   "whatItIs": "Table-like lists of information you can view and search on a SharePoint site.",
+   "howItWasUsed": "Suggested as a better home for a staff phone book currently kept in an Access file."
+  }
+ ],
+ "tips": [
+  "To create a skill, finish one task with the AI until it's perfect, then say something like 'Save all the steps we just went through as a skill.'",
+  "Build questions into your skill, like 'What type of document are you starting with?', so it walks you through a workflow.",
+  "Ask your skill to highlight changes and anything it isn't sure about in red so you can review quickly.",
+  "If uploading from a shared network drive fails, copy the file and paste it into the chat instead.",
+  "Start in regular chat, and when the content is close, ask the AI to 'create a Word document' so you can keep editing beside the chat.",
+  "Set up a project with your brand colors, fonts, and style guide so every request follows them automatically.",
+  "In VS Code, click the small globe icon at the top of an HTML code panel to preview how the page looks.",
+  "Brainstorm app ideas with the AI, ask it for a PRD, and give the PRD to VS Code to build.",
+  "In VS Code, click the icon just left of the bell in the bottom-right corner and choose 'Enable AI features' to turn on Copilot.",
+  "Pin your favorite model in VS Code's model picker so it's always easy to select.",
+  "Create a 'VS Code Apps' folder in OneDrive with a subfolder for each project, and open that folder in VS Code before you start.",
+  "Change VS Code chat permissions to assisted permissions if you don't want it asking before every small step.",
+  "Ask the AI to check that Git, GitHub CLI, Node.js, and Python are installed and working before building anything.",
+  "If you want the AI to use a file, save it into the project folder VS Code has open.",
+  "If you need a website up quickly to show someone, try free hosting on Cloudflare Pages or GitHub Pages.",
+  "Pin a chat in Claude if an artifact you made doesn't show up in the Artifacts list."
+ ],
+ "examplePrompts": [
+  "Save all the steps we just went through as a skill.",
+  "In section 3, subsection A, number one, change 'patient' to 'client.'",
+  "Create a Word document from this.",
+  "I like the bingo concept and the memory match concept. Please give me a PRD for the memory match concept.",
+  "Here is the PRD. Make this.",
+  "Make me an invoice system.",
+  "Build me a website. (given a brand kit)",
+  "Create an application based on this document, as an artifact.",
+  "Check whether Git, GitHub CLI, Node.js, and Python are installed and working.",
+  "Go to this SharePoint page, take all the names and phone numbers out of the Access file, and put them into the SharePoint site as a list.",
+  "I got this design from Claude Desktop. Can you help me implement the changes to my SharePoint site so it looks this way?"
+ ],
+ "cautions": [
+  "Never put PII or PHI into GitHub Copilot in VS Code. Dominique said VA's Claude Desktop is approved for that data. Always confirm current VA rules before using sensitive information.",
+  "Only install TRM-approved software versions. A coworker's newer, unapproved Node.js was removed during an IT check.",
+  "Don't use a personal GitHub account when setting up GitHub Copilot at VA.",
+  "AI-edited documents and PDFs still need Section 508 accessibility checks.",
+  "AI tools have usage limits that reset after a set time. If you hit one, wait or switch to another approved tool.",
+  "Without Git, GitHub CLI, Node.js, and Python installed, the AI in VS Code will struggle to build apps.",
+  "Some Claude features available outside VA, such as installing an artifact as an app or sharing artifacts, may not be in VA's version.",
+  "A page published from VA's enterprise GitHub may not be viewable by people without an enterprise account; Dominique hadn't tested this.",
+  "When making content for Veterans, Dominique advised staying neutral and avoiding political messaging that could turn your audience away.",
+  "'MCP' and 'SI' mean different things in VA and in AI, so spell out acronyms to avoid confusion.",
+  "VS Code may not be able to paste custom HTML designs directly into SharePoint. Expect to recreate the look with SharePoint's own page sections."
+ ],
+ "qa": [
+  {
+   "question": "When you say MCP, what does it mean? I'm used to it meaning Model Context Protocol.",
+   "answer": "In that example it meant Medical Center Policy, a VA document type."
+  },
+  {
+   "question": "Is it Claude Desktop that won't upload files from a shared drive, or everything?",
+   "answer": "The participant said both Claude Desktop and Copilot refused uploads from a shared network drive. Copying and pasting the file into the chat worked."
+  },
+  {
+   "question": "Is ChatGPT still available to us?",
+   "answer": "A participant said yes. Dominique said they barely use it now, since Claude and GitHub Copilot in VS Code cover their needs."
+  },
+  {
+   "question": "Do people need a GitHub Enterprise account to view a page like your guide?",
+   "answer": "Not for Dominique's guide, because it's on a personal GitHub account. Pages published from VA's enterprise account might require an enterprise login, but Dominique hadn't tested that."
+  },
+  {
+   "question": "Can you use artifacts with patient information?",
+   "answer": "Dominique said yes, because they are inside VA's Claude, which is approved for PII and PHI."
+  },
+  {
+   "question": "Did you build the memory game as an artifact or in VS Code?",
+   "answer": "In VS Code, but it could easily have been built as an artifact."
+  },
+  {
+   "question": "Why does Copilot seem stronger in VS Code than in Microsoft 365?",
+   "answer": "They are different products that share a name. GitHub Copilot in VS Code sits in a tool designed for coding, while Microsoft 365 Copilot wasn't designed mainly for building apps."
+  },
+  {
+   "question": "I got access to GitHub Copilot. Now what do I do?",
+   "answer": "Dominique walked through it live: enable AI features in VS Code, confirm Copilot Enterprise, choose Agent mode and a model, create and open a project folder, and ask the AI to check for the required software."
+  },
+  {
+   "question": "Do I need to request all four programs?",
+   "answer": "Yes: Git, GitHub CLI, Node.js, and Python. Follow section 4 of the guide, and wait to start building until they're installed."
+  },
+  {
+   "question": "Once I have the software, what's my next step for redesigning my SharePoint site?",
+   "answer": "Give your AI tool the design and ask it to help implement it. VS Code can log in to SharePoint through its browser and rearrange and recolor page sections to get close to the design."
+  },
+  {
+   "question": "Why does one participant's SharePoint mockup look so much better than mine?",
+   "answer": "It was made in Claude, which could see the live SharePoint site. The other was made in VS Code from a screenshot, so it came out generic."
+  }
+ ],
+ "demos": [
+  {
+   "what": "A Claude skill that converts medical center policies into SOPs (shown by a participant)",
+   "steps": [
+    "Format one policy perfectly by working back and forth with Claude.",
+    "Ask Claude to turn that process into a skill.",
+    "Run the skill. It asks whether you are creating, updating, or converting a document, the starting and ending types, and how many attachments there are.",
+    "Paste in the source document.",
+    "Review the output, where changes and questions are marked in red and attachments are renumbered with placeholders."
+   ],
+   "outcome": "Properly formatted SOP drafts that save the team hours of manual formatting."
+  },
+  {
+   "what": "Benefit Match, a Veterans benefits memory game",
+   "steps": [
+    "Download the public 2026 federal benefits booklet for Veterans, dependents, survivors, and caregivers.",
+    "Brainstorm game ideas with the AI.",
+    "Ask for a PRD for the memory-match idea.",
+    "Hand the PRD to VS Code and say 'make this.'",
+    "Refine the look and feel over about an hour, then publish it online."
+   ],
+   "outcome": "A working memory game with difficulty levels. Each match explains a benefit, cites the booklet page, and links to the official VA page."
+  },
+  {
+   "what": "Live VS Code and GitHub Copilot setup for a beginner",
+   "steps": [
+    "Sign in to VA's GitHub Enterprise in a web browser.",
+    "Open VS Code and click 'Enable AI features' from the icon beside the bell in the bottom-right corner.",
+    "Confirm the account shows Copilot Enterprise.",
+    "Choose Agent mode and a model, then pin it.",
+    "Create a 'VS Code Apps' folder in OneDrive with a 'Testing' subfolder and open it in VS Code.",
+    "Set chat permissions to assisted permissions.",
+    "Ask the AI to check for Git, GitHub CLI, Node.js, and Python."
+   ],
+   "outcome": "Copilot was working, but the required programs were missing, so the next step was requesting them from IT."
+  }
+ ],
+ "publicLinks": [
+  "https://dominiqueramirez.github.io",
+  "https://www.va.gov",
+  "https://pages.cloudflare.com",
+  "https://developers.cloudflare.com/workers",
+  "https://hono.dev",
+  "https://render.com",
+  "https://pages.github.com",
+  "https://www.perplexity.ai"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20261203_130312-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

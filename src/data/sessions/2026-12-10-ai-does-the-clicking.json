@@ -1,0 +1,357 @@
+{
+ "slug": "2026-12-10-ai-does-the-clicking",
+ "date": "2026-12-10",
+ "title": "Letting AI do the clicking: browser control, form-filling skills, and a 3D animation in Blender",
+ "oneLiner": "Dominique showed how an AI in VS Code can browse and research for you, fill out forms from a short phrase, publish a web page from an email, and build a 3D animation in Blender, then showed how Copilot in Excel lets you 'chat with your data.'",
+ "type": "office-hours",
+ "durationMin": 74,
+ "topics": [
+  "browser",
+  "skills",
+  "media"
+ ],
+ "summary": "Dominique started with a simple discovery: instead of searching websites by hand, let the AI do it. Asked to find an approved tool for adding audio to blog posts, Dominique had the AI in VS Code open a separate Chrome browser using Playwright and search VA's approved-software list and internal pages, while Dominique stayed logged in. It came back with a short report comparing options, workflows, and where to get more information. Dominique then explained the Browser Control folder, where the AI opens and works in web pages for you, and shared how it turned a staff biography sent by email into a finished page on a WordPress website in under a minute. Two building blocks make this work: skills, which are saved step-by-step instructions, and a bookmarks.md file that maps simple phrases like 'TMS' or 'software request' to the right web page. Dominique shared a software-update skill in the chat for others to copy. A reminder: VS Code is not approved for personal or health information, so don't automate forms that contain it there. Next, Dominique showed a short animation of the USS Arizona Memorial, made in the free 3D program Blender, with the AI using a Blender MCP connection to build the scene, lighting, cameras, and an animated end card, all from a short, plain prompt. The group talked about other free, approved tools like GIMP, FFmpeg, and HyperFrames, how to connect an MCP server by just asking the AI, and why Dominique rarely runs out of tokens. Dominique also showed that Copilot inside Excel can answer questions about a large spreadsheet, so you may not need to build an agent. A participant's closing advice for beginners: start with something that annoys you and solve that.",
+ "chapters": [
+  {
+   "time": "03:07",
+   "title": "Let the AI do your research",
+   "explanation": "Dominique was asked to find a tool for adding audio narration to blog posts on VA News, preferably something already approved. Instead of hunting through websites by hand, Dominique asked the AI to do it. The AI opened a separate Chrome browser using a tool called Playwright and searched VA's list of approved software. When that didn't work, it searched VA's internal cloud services pages, which it could reach because Dominique was logged in. It found cloud text-to-speech services that already had high-level federal security approval, and it noted that a popular voice tool Dominique likes outside VA wasn't approved at the needed level. It also outlined a semi-automatic workflow and listed where to go for more information."
+  },
+  {
+   "time": "9:32",
+   "title": "Browser Control and the Agents view",
+   "explanation": "Dominique explained the setup: in VS Code with GitHub Copilot, there is a folder called 'Browser Control.' Dominique opens the newer Agents view, starts a chat in that folder, and the AI opens and works in web pages in an external browser. Dominique tried a live demo of starting a leave request, but it couldn't log in because Dominique wasn't on the VA network or VPN. A participant noted the timekeeping site had also added an extra verification step. Normally, when connected, it starts filling out the request. When a participant asked how it worked without credentials, Dominique laughed and admitted it did ask for them; it only works when you are already logged in on the network."
+  },
+  {
+   "time": "12:22",
+   "title": "From an email to a published web page",
+   "explanation": "Dominique showed a staff biography page published on a WordPress website using only VS Code and an external browser. The bio arrived in Outlook as a PDF plus a photo. The AI used the WordPress REST API, a way for programs to talk to the website directly. It first studied every existing bio to learn the correct format. Then it pulled the text out of the PDF, uploaded the photo with alt text, placed the photo on the left and text on the right, added headings like career history and education, and filled in the title, subtitle, web address, and dates. After the analysis, publishing took less than a minute. Dominique offered a recorded session for anyone with a WordPress site."
+  },
+  {
+   "time": "15:28",
+   "title": "What can you automate? 'All of the things.'",
+   "explanation": "When asked what can be automated, Dominique answered, 'All of the things.' With browser control, the AI can enter data into web forms for you. Dominique has skills that go from nothing to a submitted leave request or software request without typing much at all. For example, typing 'software request' plus a program name triggers the right skill and opens the right page from the bookmarks file. During the demo the AI started a request on its own, and Dominique had to tell it to stop, a reminder to keep an eye on what it is doing."
+  },
+  {
+   "time": "18:29",
+   "title": "Inside a form-filling skill",
+   "explanation": "A participant asked whether this needs special setup or just Python and Playwright. Dominique opened the software-update skill. It's a plain text file that describes the job: open the IT general request form in the Playwright-controlled Chrome, then answer each question the same way every time, with prewritten text saying an update notification appeared and asking IT to push the update. Dominique made it because programs like VS Code constantly nag about updates and Dominique can't install them without admin rights. Now Dominique just types 'software update VS Code.' Dominique shared the skill in the chat and suggested pasting it into VS Code and asking it to save it as a skill."
+  },
+  {
+   "time": "22:36",
+   "title": "A bookmarks file for your AI",
+   "explanation": "Dominique showed the bookmarks.md file. To make it, Dominique pointed the AI at the resources page on the VA employee intranet and said, in effect, copy all of these links into a bookmarks file. Now, saying a site name like 'TMS,' 'leave,' or 'my calendar' makes the AI open the matching link in the browser it controls. Dominique admitted a normal browser bookmark bar can do something similar, but this works by just asking in chat. If you don't give a direct web address, the AI checks the bookmarks file first."
+  },
+  {
+   "time": "24:31",
+   "title": "Skills for repetitive forms, and a PII warning",
+   "explanation": "If you fill out the same form over and over, Dominique suggested a skill that pre-fills everything that never changes and leaves only the parts you need to enter yourself. You could connect it to a short phrase like the name of the form. A participant asked about a request system used through SharePoint sites; Dominique said that would work too. One important caution: VS Code is not approved for personal or health information (PII or PHI). Dominique doesn't use that kind of data, so it's fine for these tasks, but be careful if your forms include it."
+  },
+  {
+   "time": "27:22",
+   "title": "What VS Code actually is",
+   "explanation": "For a newcomer, Dominique explained that VS Code stands for Visual Studio Code. The word 'code' makes it sound scarier than it is. Dominique reminded people that none of the regular builders are trained software engineers; the AI writes the code. The chat box in VS Code works just like a ChatGPT chat box: it's where you talk to the AI. What makes VS Code different is that it lets you use AI models from several companies. Copilot Fusion automatically picks the least expensive model that can handle your request and gives a discount. Dominique recommended trying Gemini 4 Neon. You don't pay personally; Dominique's guide explains how to get access at VA."
+  },
+  {
+   "time": "30:56",
+   "title": "A 3D animation in Blender, with no 3D experience",
+   "explanation": "Dominique got Blender installed, a free, open-source 3D program that is approved in VA's TRM, though Dominique had never used it. For the 85th anniversary of the attack on Pearl Harbor, Dominique asked the AI, using Google's Gemini 4 Neon in VS Code, to help make a 3D animation of the USS Arizona Memorial. Dominique shared the prompt to show how simple it was: 'I'm interested in using Blender to create a 3D render of a monument. Maybe the Pearl Harbor memorial. Can you help me set this up?' The AI searched Sketchfab for ready-made models, built wireframes, added color, a flag, cameras, and lighting, and even recreated the animated VA seal end card from example videos."
+  },
+  {
+   "time": "38:47",
+   "title": "Finding other approved apps, and a download shortcut",
+   "explanation": "A participant asked how to find other apps like Blender. Dominique said to search VA's TRM and check that the specific version is approved, then let OIT install it. Dominique worries when IT asks people to download programs themselves, because they may get the wrong version or source. That's why the guide lists official links. Dominique shared a shortcut used on a new computer: once VS Code was connected, Dominique pointed it at the guide and asked it to download Git, Node.js, Python, and GitHub CLI from the official TRM-approved links into one folder, ready for the IT technician to install."
+  },
+  {
+   "time": "42:40",
+   "title": "GIMP, MCP servers, and repetitive image work",
+   "explanation": "A participant mentioned GIMP, a free, open-source image editor that is TRM-approved, and said built-in AI image tools have also improved this year. Dominique has started checking whether open-source programs have an MCP server, a connector that lets your AI tool control the program. Blender has one made by its community, and GIMP appears to have one too. That means you could have the AI handle repetitive jobs, like resizing lots of images or converting JPG files to WebP."
+  },
+  {
+   "time": "44:14",
+   "title": "Video editing with FFmpeg and HyperFrames",
+   "explanation": "Dominique apologized for the jargon and explained it. FFmpeg is a command-line tool for working with video: cutting it up, converting it, and pulling out single frames as screenshots. HyperFrames, from HeyGen, is an open-source tool that turns HTML and animation into video, and you can use it like a skill with your AI. Dominique uses both, plus an SRT subtitle file, so the AI can figure out where cuts should go. When asked how to make animated training videos on a work computer, Dominique said Claude Opus 5.5 can create full animations in JavaScript code, and HyperFrames can turn them into a video file."
+  },
+  {
+   "time": "48:00",
+   "title": "Connecting an MCP server is easier than it sounds",
+   "explanation": "A participant asked: if a program has an MCP server, do you just ask VS Code to connect to it? Dominique said yes. With Blender open, the AI told Dominique each step: reload the add-on, open the MCP tab, and click 'Start MCP server.' It reported it was listening on port 9876. 'Do I know anything about ports? No,' Dominique said. 'The thing told me to do it, I did it, and it worked.' Dominique called these AI tools the first technology that teaches you how to use it. The participant added that if you don't know what to ask, you can say what you want to do and ask the AI how to ask."
+  },
+  {
+   "time": "49:55",
+   "title": "Running out of tokens, and keeping work and personal separate",
+   "explanation": "A participant who ran out of usage a year ago asked if that's still a problem. Dominique rarely hits limits and had used only 8 percent of the month's allowance by December 10, even after the animation. Dominique guessed that people who run out may be carrying on very long conversations instead of starting fresh ones. The participant had been building on a personal laptop with another AI tool and keeping it completely separate from VA work. They also shared how an AI helped them turn an old text-only program into a point-and-click app in about four hours, so coworkers could finally use it."
+  },
+  {
+   "time": "1:00:26",
+   "title": "You may not need an agent: chat with your spreadsheet",
+   "explanation": "Someone had asked Dominique for help building an agent to answer questions about a spreadsheet. Dominique realized they didn't need one: Copilot is now built into Excel and can read the data directly. Dominique asked questions like 'Where can I get a wheelchair?' and it scanned about 1,700 rows, listed matching items, and gave links that jump to the exact cells. It can also do things like highlight matching items in red, and it saves your past chats. Dominique admitted to assuming they already knew Office well and missing these new AI features. A participant mentioned Microsoft is shifting toward Copilot being the main place you work, with apps like Excel and Word inside it."
+  },
+  {
+   "time": "1:07:29",
+   "title": "Weekly briefings and building Power Automate flows",
+   "explanation": "A participant wanted a weekly AI briefing emailed on topics they follow and wondered if Power Automate could do it. Dominique had tested Power Automate that morning. A flow meant to reply to comments in the team chat had failed many times, so Dominique used Browser Control in VS Code to log in to Power Automate and build the flow from a plain description. Watching it drag and connect blocks on the screen taught Dominique how to build flows: 'Oh, that's easy.' Dominique suggested opening Power Automate in VS Code's browser and describing the automation you want."
+  },
+  {
+   "time": "1:11:37",
+   "title": "Advice for newcomers: start with an annoyance",
+   "explanation": "A participant who felt overwhelmed at first by all the tools shared what helped: pick something that irritates you or is a pain to do, and start there. Their example was a confusing school schedule spread across many links that their child kept asking about. Over a weekend they built a small app that shows what's happening on any given day. Dominique cheered them on as a fellow vibe coder and explained that the team's web address still says 'vibe coding' from its original name, because those addresses are hard to change."
+  }
+ ],
+ "keyTakeaways": [
+  "Before searching websites by hand, ask your AI tool to do the searching and write up what it finds.",
+  "An AI in VS Code can control a separate Chrome browser with Playwright. It can only reach internal sites when you're on the VA network and logged in.",
+  "A skill is just a text file of steps. For forms you fill out often, write down the answers that never change and let the AI fill them in.",
+  "A bookmarks.md file that maps simple phrases to web addresses lets you open sites by name in chat.",
+  "VS Code is not approved for PII or PHI, so don't automate forms with that information there.",
+  "Watch what the AI is doing in the browser and tell it to stop if it starts something you didn't intend.",
+  "Free, approved programs like Blender and GIMP can be controlled by AI through MCP servers. To connect one, ask the AI to walk you through it.",
+  "Check the TRM for both the program and the specific version, and let OIT install it.",
+  "To avoid running out of usage, start new conversations instead of continuing very long ones.",
+  "Before building an agent to answer questions about a spreadsheet, try the Copilot already built into Excel."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code with GitHub Copilot (Agents view)",
+   "whatItIs": "A free code editor with an AI assistant; the Agents view is a newer screen for running AI agent chats.",
+   "howItWasUsed": "Dominique runs a Browser Control folder in the Agents view to research, fill forms, publish web pages, and build automations."
+  },
+  {
+   "name": "Playwright",
+   "whatItIs": "A free tool that lets a program control a web browser like a person would.",
+   "howItWasUsed": "The AI used it to open and operate a separate Chrome browser for research and form filling."
+  },
+  {
+   "name": "Copilot Fusion",
+   "whatItIs": "A setting in GitHub Copilot that automatically picks the least expensive AI model able to handle your request.",
+   "howItWasUsed": "Dominique explained it gives a discount compared to picking a model yourself."
+  },
+  {
+   "name": "Gemini 4 Neon",
+   "whatItIs": "One of Google's Gemini AI models, available in GitHub Copilot.",
+   "howItWasUsed": "Dominique used it to build the Blender animation and recommended trying it."
+  },
+  {
+   "name": "Claude Opus 5.5, Sonnet 5.5, and Haiku 5.5",
+   "whatItIs": "Anthropic's Claude AI models, from most capable (Opus) to fastest and lightest (Haiku).",
+   "howItWasUsed": "Shown in the model list. Dominique said Opus 5.5 can create animated videos in JavaScript."
+  },
+  {
+   "name": "WordPress REST API",
+   "whatItIs": "A way for programs to create and edit pages on a WordPress website directly, without clicking through the admin screens.",
+   "howItWasUsed": "The AI used it to publish a staff biography page from an emailed PDF and photo."
+  },
+  {
+   "name": "bookmarks.md",
+   "whatItIs": "A plain text file Dominique made that lists website names, trigger words, and links for the AI.",
+   "howItWasUsed": "The AI checks it to open the right page when Dominique says a short phrase."
+  },
+  {
+   "name": "Software update request skill",
+   "whatItIs": "A skill file with steps for filling out the IT request form to update already-installed software.",
+   "howItWasUsed": "Dominique shared it in the chat so others can save it in VS Code."
+  },
+  {
+   "name": "Blender",
+   "whatItIs": "A free, open-source program for 3D modeling and animation.",
+   "howItWasUsed": "The AI built a USS Arizona Memorial animation in it, with cameras, lighting, and an end card."
+  },
+  {
+   "name": "Blender MCP server",
+   "whatItIs": "A community-made connector that lets an AI tool control Blender.",
+   "howItWasUsed": "Dominique started it from Blender's MCP tab so VS Code could send commands to Blender."
+  },
+  {
+   "name": "Sketchfab",
+   "whatItIs": "A website with ready-made 3D models.",
+   "howItWasUsed": "Dominique turned on Sketchfab access so the AI could look for existing models to start from."
+  },
+  {
+   "name": "GIMP",
+   "whatItIs": "A free, open-source image editor, similar to Photoshop.",
+   "howItWasUsed": "A participant said it's TRM-approved. Dominique noted it seems to have an MCP server for automating image tasks."
+  },
+  {
+   "name": "FFmpeg",
+   "whatItIs": "A free command-line tool for cutting, converting, and pulling frames from video.",
+   "howItWasUsed": "Dominique uses it with HyperFrames and subtitle files to have the AI edit videos."
+  },
+  {
+   "name": "HyperFrames (by HeyGen)",
+   "whatItIs": "An open-source tool that turns HTML and animation into video files.",
+   "howItWasUsed": "Recommended for making animated videos, used like a skill with the AI."
+  },
+  {
+   "name": "Microsoft 365 Copilot in Excel",
+   "whatItIs": "The AI assistant built into Excel that can read and analyze the data in your spreadsheet.",
+   "howItWasUsed": "Dominique asked it questions about a 1,700-row inventory sheet, and it answered with links to the exact cells."
+  },
+  {
+   "name": "Power Automate",
+   "whatItIs": "Microsoft's tool for building automatic workflows using drag-and-drop blocks.",
+   "howItWasUsed": "Dominique had the AI build a flow in Power Automate through Browser Control. It was suggested for a weekly briefing email."
+  },
+  {
+   "name": "VA Technical Reference Model (TRM)",
+   "whatItIs": "VA's official list of which software and versions are approved.",
+   "howItWasUsed": "Used to confirm Blender and GIMP are approved and to find official download links."
+  }
+ ],
+ "tips": [
+  "When asked to find a tool or information, have the AI search for you in a browser while you're logged in, and ask for a short report.",
+  "Make a dedicated folder, like 'Browser Control,' for chats where the AI works in web pages.",
+  "Connect to the VA network or VPN before asking the AI to open internal sites.",
+  "Before automating a type of web page, have the AI study existing examples so it copies the right format.",
+  "To share a skill, paste the skill text into VS Code and ask it to save it as a skill.",
+  "Build a bookmarks file quickly by pointing the AI at a page full of useful links and asking it to copy them into a bookmarks.md file.",
+  "For a form you repeat often, put the answers that never change into a skill and leave only the variable fields for yourself.",
+  "Try Copilot Fusion to save on usage, and test Gemini 4 Neon.",
+  "Once VS Code is connected, ask it to download approved installers from official TRM links into one folder for IT.",
+  "Look for MCP servers for open-source programs you use, so the AI can automate repetitive work like resizing images or converting JPG to WebP.",
+  "If you don't know how to set something up, ask the AI to walk you through it step by step.",
+  "If you don't know what to ask, describe what you want to do and ask the AI how to ask for it.",
+  "Start new conversations with fresh context instead of very long threads to stretch your usage.",
+  "Before building an agent for a spreadsheet, open the spreadsheet and ask Copilot in Excel your questions.",
+  "To learn Power Automate, watch the AI build a flow in the browser, then copy its approach.",
+  "Start with a small, annoying problem in your own life or work and build a fix for that."
+ ],
+ "examplePrompts": [
+  "Find an approved tool I can use to embed audio narration into blog posts.",
+  "Software update VS Code",
+  "Software request Blender",
+  "Show me my bookmarks.",
+  "Copy all of the links on this page and put them in a bookmarks file.",
+  "Open my Microsoft Teams Applied AI team.",
+  "I have Blender open. Can you access it?",
+  "I'm interested in using Blender to create a 3D render of a monument. Maybe the Pearl Harbor memorial. Can you help me set this up? Is there already a 3D version of that monument we can start with, or does it need to be created from scratch?",
+  "Can you download Git, Node.js, Python, and GitHub CLI using the official TRM-approved download links?",
+  "Where can I get a wheelchair? (asked of Copilot in Excel)",
+  "Can you highlight any orthotics in red?",
+  "Open Power Automate and make me an automation that does X."
+ ],
+ "cautions": [
+  "VS Code (GitHub Copilot) is not approved for PII or PHI. Don't use it to automate forms or pages containing that information.",
+  "Browser automation only works on internal VA sites when you're on the network or VPN, and some sites add extra verification that can block it.",
+  "Keep watching the AI as it works in the browser; Dominique had to tell it to stop when it started a request on its own.",
+  "Review anything the AI fills out before it's submitted.",
+  "Check the TRM for both the program and its version, and let OIT install software. Downloading the wrong version or from the wrong source can cause problems.",
+  "Updating software on a VA Mac usually needs admin rights, which most users don't have, so request updates through IT.",
+  "Commercial AI tools without the right federal security approval can't be used for VA work, even if they're great outside VA.",
+  "Keep personal AI tools and VA work completely separate. Don't bring VA data into personal tools.",
+  "Very long conversations use up tokens quickly; start fresh chats.",
+  "Be careful sharing work you did outside VA; Dominique chose not to show personal video projects to avoid any issues."
+ ],
+ "qa": [
+  {
+   "question": "How are you doing this without entering your credentials?",
+   "answer": "Dominique admitted it actually does ask for them. It works when you're already logged in on the VA network. In the live demo, Dominique wasn't on VPN, so it couldn't log in."
+  },
+  {
+   "question": "What are all the things we can automate?",
+   "answer": "'All of the things.' With browser control, the AI can enter data into forms and complete tasks from start to finish, like a leave request or software request."
+  },
+  {
+   "question": "Did you set up something special for browser control, or just Python and Playwright?",
+   "answer": "Dominique showed the skill file, a text file describing each step and the standard answers, plus a Browser Control folder and a bookmarks.md file. The AI uses a Playwright-controlled Chrome browser."
+  },
+  {
+   "question": "Do you need an admin account to update software on your Mac?",
+   "answer": "Yes. That's why Dominique uses the skill to request updates from IT instead of installing them directly."
+  },
+  {
+   "question": "What is VS Code, and do we pay for it personally?",
+   "answer": "VS Code is Visual Studio Code, a place where you chat with AI models from several companies. You don't pay personally; Dominique's guide explains how to get access at VA."
+  },
+  {
+   "question": "Are there other apps like Blender we can get? Do we just look in the TRM?",
+   "answer": "Search the TRM and check that the specific version is approved. Blender is the one Dominique knew about; a participant added GIMP for images."
+  },
+  {
+   "question": "Does OIT have to install it, or can we install it ourselves?",
+   "answer": "OIT installed Blender for Dominique, and Dominique recommends letting OIT do it. You can have VS Code download the official installers into a folder for them."
+  },
+  {
+   "question": "If a program has an MCP server, do you just ask VS Code to connect to it?",
+   "answer": "Yes. The AI will tell you each step, like clicking 'Start MCP server' in Blender, and then connect."
+  },
+  {
+   "question": "What can I use to make animated videos for training on a work computer?",
+   "answer": "Claude Opus 5.5 can create animations in JavaScript code, and HyperFrames can turn them into a video file."
+  },
+  {
+   "question": "Do you still run out of tokens for the month?",
+   "answer": "Dominique rarely does, with only about 8 percent used by December 10, and suspects long conversations without fresh starts are the usual cause."
+  },
+  {
+   "question": "Could I set up a weekly AI briefing emailed to me, maybe with Power Automate?",
+   "answer": "Possibly. Dominique suggested opening Power Automate through Browser Control in VS Code and describing the automation so the AI builds it, and offered to try it together in a session."
+  }
+ ],
+ "demos": [
+  {
+   "what": "AI-driven research for an approved text-to-speech tool",
+   "steps": [
+    "Ask the AI in VS Code to find an approved tool for adding audio to blog posts.",
+    "The AI opens an external Chrome browser using Playwright.",
+    "It searches VA's approved-software list, then VA's internal cloud services pages while Dominique is logged in.",
+    "It compares options by security approval level and outlines a text-to-MP3-to-blog workflow.",
+    "It writes a report with links and next steps."
+   ],
+   "outcome": "A ready-made report from a task Dominique would have done slowly by hand."
+  },
+  {
+   "what": "Publishing a staff biography from an email to a WordPress site",
+   "steps": [
+    "Point the AI at the email containing a bio PDF and a photo.",
+    "The AI studies existing bios on the site through the WordPress REST API to learn the format.",
+    "It extracts the PDF text and uploads the photo with alt text.",
+    "It builds the page with the photo on the left, headings, title, subtitle, web address, and dates."
+   ],
+   "outcome": "A finished bio page published in under a minute after the analysis."
+  },
+  {
+   "what": "Software update request from a two-word phrase",
+   "steps": [
+    "Type 'software update' plus the program name.",
+    "The AI finds the request page in bookmarks.md and opens it in Playwright-controlled Chrome.",
+    "The skill fills every standard answer and adds prewritten text asking IT to push the update."
+   ],
+   "outcome": "A completed IT request in seconds; the skill was shared in the chat."
+  },
+  {
+   "what": "USS Arizona Memorial animation in Blender",
+   "steps": [
+    "Get Blender, a TRM-approved free program, installed by IT.",
+    "Ask the AI in VS Code, using Gemini 4 Neon, whether it can access Blender, then follow its steps to start the Blender MCP server.",
+    "Give a short prompt asking for a 3D render of the Pearl Harbor memorial.",
+    "Allow Sketchfab access so it can look for existing models.",
+    "Show it example videos of the animated VA seal for the end card.",
+    "Let it build the wireframes, color, flag, cameras, and lighting, then render a video."
+   ],
+   "outcome": "A short animated video with a recreated VA seal end card, made on Dominique's first try using Blender."
+  },
+  {
+   "what": "Chatting with a spreadsheet using Copilot in Excel",
+   "steps": [
+    "Open the spreadsheet and the Copilot pane in Excel.",
+    "Ask a plain question, like where to get a certain item.",
+    "Copilot scans all the rows and lists the matches with links to the exact cells.",
+    "Ask follow-ups, like highlighting matching items in red."
+   ],
+   "outcome": "Answers from about 1,700 rows without building a custom agent."
+  }
+ ],
+ "publicLinks": [
+  "https://www.blender.org",
+  "https://www.gimp.org",
+  "https://ffmpeg.org",
+  "https://sketchfab.com",
+  "https://playwright.dev",
+  "https://news.va.gov",
+  "https://make.powerautomate.com"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20261210_130024-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

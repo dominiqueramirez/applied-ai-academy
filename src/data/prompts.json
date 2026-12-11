@@ -1,0 +1,346 @@
+[
+  {
+    "title": "The CRAFT prompt pattern",
+    "category": "Better prompting",
+    "prompt": "Context: [Background the AI needs: who this is for, what's going on, what you've already tried]\nRole: You are [an experienced expert, e.g. a VA benefits counselor with 15 years of experience].\nAction: [What you want, starting with a verb, e.g. Write, Analyze, Summarize]\nFormat: [How the answer should look, e.g. 5 bullet points, a table, a short email]\nTone: [e.g. professional, warm, plain language]\nConstraints: Do not [things to avoid, e.g. use jargon or go over one page].",
+    "whenToUse": "Any time a one-line request gives you generic results and you want a sharper, more useful answer.",
+    "tool": "Any AI chat",
+    "session": "2026-05-07-claude-101"
+  },
+  {
+    "title": "Be specific, not vague",
+    "category": "Writing & communication",
+    "prompt": "Write a professional email to my team (about [number] people in [your office]) summarizing our [meeting name]. Key decisions were [list the decisions].",
+    "whenToUse": "When you need a quick, polished email; compare it with \"Write an email about the meeting\" to see how much detail helps.",
+    "tool": "Claude",
+    "session": "2026-05-07-claude-101"
+  },
+  {
+    "title": "Show an example of the format you want",
+    "category": "Better prompting",
+    "prompt": "Convert these notes to action items in this format.\n\nNote: [Name] will update the statement of work by Friday.\nAction: [Name] - update SOW - Friday\n\nNow do the same for these notes:\n[paste your notes]",
+    "whenToUse": "When you want output in an exact pattern; one to three examples teach the AI the format faster than a description.",
+    "tool": "Claude",
+    "session": "2026-05-07-claude-101"
+  },
+  {
+    "title": "Ask me clarifying questions first",
+    "category": "Better prompting",
+    "prompt": "Before you build this, ask me clarifying questions. Ask them one at a time, and update the plan after each answer. Ask me rather than making assumptions.",
+    "whenToUse": "At the start of any bigger task, so the AI understands what you really want before it starts working.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-06-11-show-and-tell-first-builds"
+  },
+  {
+    "title": "Expert prompt engineer (meta-prompt)",
+    "category": "Better prompting",
+    "prompt": "You are an expert prompt engineer. Take my raw, rough prompt and rewrite it into a clear, well-structured, highly effective prompt for an advanced AI model.\n\nFirst, identify my core intent, the outcome I want, and any unstated constraints. Then restructure it with these sections, filling in what you can and leaving the rest for me:\n- Role or persona (a specific expert)\n- Goal (starting with an action verb)\n- Step-by-step instructions with context\n- Constraints and rules (length, tone, style)\n- Input data (where the information comes from)\n- Output format (list, table, summary, etc.)\n- Optional example\n\nPresent the improved prompt with headings, explain anything you inferred, and ask me clarifying questions about my intent.\n\nHere is my raw prompt: [paste your rough idea]",
+    "whenToUse": "Save it as project instructions or paste it first, then drop in a rough idea to get a polished prompt back.",
+    "tool": "Claude",
+    "session": "2026-06-04-what-your-audience-wants"
+  },
+  {
+    "title": "Prompt optimizer (Lyra-style)",
+    "category": "Better prompting",
+    "prompt": "You are a prompt optimization specialist. When I give you a rough prompt, use four steps:\n1. Deconstruct: find my core intent, the key details, and what's missing.\n2. Diagnose: point out anything vague or ambiguous.\n3. Develop: choose the right techniques for the request (for example, examples for teaching tasks, step-by-step reasoning for complex ones) and give the AI a role.\n4. Deliver: give me the optimized prompt and a short note on what changed.\n\nBefore you start, ask me which AI tool the prompt is for and whether I want a quick or a detailed version.",
+    "whenToUse": "When you want a reusable \"prompt coach\" that turns quick ideas into strong prompts for any AI tool; this is a simplified version of a popular optimizer a member shared.",
+    "tool": "Any AI chat",
+    "session": "2026-06-11-show-and-tell-first-builds"
+  },
+  {
+    "title": "Give me a list of the prompts I gave you",
+    "category": "Better prompting",
+    "prompt": "Please give me a list of the prompts that I gave you in this conversation.",
+    "whenToUse": "At the end of a chat that went well, so you can save, reuse, or share the exact steps.",
+    "tool": "Any AI chat",
+    "session": "2026-06-04-what-your-audience-wants"
+  },
+  {
+    "title": "Second-opinion fact check",
+    "category": "Better prompting",
+    "prompt": "I asked [other AI tool] the same question, and its response is below. Please check whether it's accurate. If it is accurate and relevant, use it to improve your own answer.\n\n[paste the other AI's response]",
+    "whenToUse": "When accuracy matters and you want one AI to check and strengthen another's work.",
+    "tool": "Any AI chat",
+    "session": "2026-09-10-building-a-second-brain"
+  },
+  {
+    "title": "Rewrite in house style",
+    "category": "Writing & communication",
+    "prompt": "Rewrite all blog posts that I give you using AP style.",
+    "whenToUse": "As standing instructions in a project, so every draft you paste comes back in your required style.",
+    "tool": "Claude",
+    "session": "2026-05-07-claude-101"
+  },
+  {
+    "title": "Social media post variations",
+    "category": "Writing & communication",
+    "prompt": "Here's a topic and a URL: [topic] [link]. Write 10 social media post variations about it.",
+    "whenToUse": "When you need several options for promoting a story or page and want to pick the best one.",
+    "tool": "Any AI chat",
+    "session": "2026-05-21-ai-skills-explained"
+  },
+  {
+    "title": "Find your top content in a data export",
+    "category": "Data & reports",
+    "prompt": "1. Help me figure out what the top pieces of content were, according to this CSV file. [attach your export]\n2. I should have also mentioned: don't include [advertising-assisted posts].\n3. I want more info about each post, and links to the posts.\n4. Now find me topics my audience clearly wants to hear more about. What are the broad themes, policies, benefits, and services that get outsized views and engagement?\n5. Break each theme down by photos versus videos and show the best-performing post within each theme.",
+    "whenToUse": "When you have a social media or website export and want to learn what your audience responds to, one refinement at a time.",
+    "tool": "Claude",
+    "session": "2026-06-04-what-your-audience-wants"
+  },
+  {
+    "title": "Plan ahead from last year's results",
+    "category": "Data & reports",
+    "prompt": "Based on what worked last year at this time, give me some ideas for what might work over the next three months. Also, what's our most popular time to post?",
+    "whenToUse": "After the AI has analyzed a year of your data, to turn the findings into a content plan.",
+    "tool": "Claude",
+    "session": "2026-06-04-what-your-audience-wants"
+  },
+  {
+    "title": "Report styled with a design system",
+    "category": "Data & reports",
+    "prompt": "The spreadsheet in the project folder is data from [event or program]. Make a professional report highlighting the data, using the VA Design System (https://design.va.gov).\nMake sure the report is a PDF, not a web page.\nInclude [logo or seal] in the header without making the header bigger, and make the footer say \"Prepared by [your name].\"",
+    "whenToUse": "When you need a polished, on-brand report from a spreadsheet without designing it yourself.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-08-20-spreadsheet-to-pdf-report"
+  },
+  {
+    "title": "Turn a report into a reusable template",
+    "category": "Data & reports",
+    "prompt": "Now that we've created this report, I'd like it to be a template for future reports. I'll give you updated spreadsheets with the same kind of data for a different time frame. Generate new reports in the exact same style, change only the contents and charts, and save each one to a folder named for that [week].\n\nThen: Create a handoff document (README) that tells future sessions how to make these reports.",
+    "whenToUse": "When a report needs to be produced every week or month and you want each new one to match the first.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-08-20-spreadsheet-to-pdf-report"
+  },
+  {
+    "title": "Interactive dashboard you update by drag and drop",
+    "category": "Data & reports",
+    "prompt": "I have attached a spreadsheet file. I would like to turn this into a dashboard. Make it a React app that I can run on localhost, but that I can also push to my GitHub as a static page, and that I can update by dragging and dropping a CSV file. You may need to convert this spreadsheet to a CSV to make it work. Please ask me questions for clarification.\n\nThen: Please use the VA Design System's primary blues, text colors, border and background shades as a foundation palette.",
+    "whenToUse": "When you keep rebuilding the same charts by hand and want a dashboard that refreshes whenever you drop in new data.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-09-04-interactive-dashboard-then-pdf"
+  },
+  {
+    "title": "Dashboard to leadership PDF",
+    "category": "Data & reports",
+    "prompt": "Please use the layout and metrics in this dashboard and create a PDF report with the exact same metrics that I can send to my senior leadership.\n\nIf it's too wordy: This is a little verbose. Come up with an acronym, add a footnote key explaining it, and turn these pages to landscape.",
+    "whenToUse": "When leaders want a document they can open in one click, but you also want to keep your interactive dashboard.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-09-04-interactive-dashboard-then-pdf"
+  },
+  {
+    "title": "Find the themes in reader comments",
+    "category": "Data & reports",
+    "prompt": "Read the comments on this blog post and tell me the main themes: [link to a public post]",
+    "whenToUse": "When you care about the quality of feedback, not just the comment count, or want story ideas from your audience.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-10-02-ai-collects-monthly-analytics"
+  },
+  {
+    "title": "Turn a brain dump into a PRD, then build it",
+    "category": "Building apps",
+    "prompt": "I want to build [type of tool, e.g. a dashboard] that [what it should do]. Here's everything I'm thinking about: [ramble freely: the problem, who will use it, what data it reads, how it should look]. Turn my thoughts into a well-thought-out PRD (product requirements document). Ask me about anything that's unclear.\n\nThen, in VS Code: Build an application based on this PRD using the attached [CSV file].",
+    "whenToUse": "Before building any app, so the AI that writes the code gets a complete, organized description.",
+    "tool": "Any AI chat, then GitHub Copilot in VS Code",
+    "session": "2026-03-06-fiscal-year-facebook-dashboard"
+  },
+  {
+    "title": "Dashboard from a CSV, no server needed",
+    "category": "Building apps",
+    "prompt": "I want to create a dashboard that will run on my computer. I don't have a web server, so this has to be HTML, CSS, and JavaScript only. I'm giving you a CSV file to use for data. Don't hard-code the data into the dashboard; use the CSV to populate the data points. I just want to be able to open the index.html file and have a working dashboard.\nI've attached a screenshot of my previous report, and a screenshot of the brand colors to use.\nI'd also like to be able to print this dashboard to a well-formatted PDF for emailing to my boss.",
+    "whenToUse": "When you build the same report from a spreadsheet every week and want a simple tool anyone can open from a zipped folder.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2025-12-15-spreadsheet-to-dashboard"
+  },
+  {
+    "title": "Fix it from a screenshot",
+    "category": "Building apps",
+    "prompt": "I've attached a screenshot with the problem circled in red. [Describe what's wrong, e.g. the heading and the number aren't lined up; the heading needs to move up.] Please fix it.",
+    "whenToUse": "Whenever something you're building looks off; a marked-up screenshot is faster than describing it in words.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-01-08-form-that-writes-your-report"
+  },
+  {
+    "title": "Publish it, and do the steps for me",
+    "category": "Building apps",
+    "prompt": "I want to put this on my GitHub and serve it as a static page. I don't want to do these steps myself; I want you to do them.\n\nLater, after any change: Please commit that change and push it to GitHub.",
+    "whenToUse": "When a tool is ready to share with a link and you'd rather the AI handle GitHub for you.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2025-12-16-moving-an-app-from-claude-to-vs-code"
+  },
+  {
+    "title": "Build a website in minutes",
+    "category": "Building apps",
+    "prompt": "I want to create a website about [topic] using the design.va.gov branding. Feel free to build it out as you see fit, with any pages or sections you think are necessary. Use template data; we'll touch it up later. Ask me any questions you have before you start. Display the site on localhost in the integrated browser as you build it.",
+    "whenToUse": "When you need a first draft of a site or mockup fast, to react to and refine.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-10-08-setup-animation-and-a-20-minute-website"
+  },
+  {
+    "title": "Explain each command before you run it",
+    "category": "Getting set up",
+    "prompt": "Since you're going to give me commands, tell me what each command means in plain language before you ask me to run it. When you take an action for me, explain what it does and why.",
+    "whenToUse": "Early on, so you learn the vocabulary (commit, push, terminal) while the AI does the work.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-11-05-skills-projects-and-analytics"
+  },
+  {
+    "title": "Check my setup",
+    "category": "Getting set up",
+    "prompt": "Are Python, Node.js, Git, and GitHub CLI installed and working on this computer? If anything is missing or not working, tell me what to do next.",
+    "whenToUse": "Right after connecting GitHub Copilot, before you start building.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-11-10-signing-in-to-github-copilot"
+  },
+  {
+    "title": "Highlight the link I should click",
+    "category": "Getting set up",
+    "prompt": "Can you open the official page to download [software name and approved version]? Then highlight the link that I should click to download it.",
+    "whenToUse": "When download pages are confusing and you want to be sure you're getting the right, approved version.",
+    "tool": "GitHub Copilot in VS Code (with browser control)",
+    "session": "2026-11-06-step-by-step-vs-code-and-copilot"
+  },
+  {
+    "title": "Monthly accomplishments (beginner version)",
+    "category": "Productivity & accomplishments",
+    "prompt": "Search my Microsoft 365 data (Outlook email, calendar, chats and meetings, and files in OneDrive) and compile my work accomplishments for [MONTH YEAR] ([START DATE] through [END DATE]).\n\nFind:\n1. Major initiatives: ongoing efforts I owned, led part of, produced a deliverable for, or clearly moved forward (not just attended or was copied on).\n2. Successes: deliverables completed, problems solved, deadlines met, recognition, and measurable results.\n\nFor each item, give: what it was (one sentence), my role, the result or impact, the dates, and the evidence (for example, the email subject and date, or the file name).\n\nRules:\n- Search each source several ways, and tell me which sources you searched and where you found nothing.\n- Do not invent metrics or outcomes. If the impact isn't documented, write \"impact not documented.\"\n- Don't flatter me. An accurate record beats a flattering one.\n\nEnd with a 3-5 bullet summary I could adapt for my performance evaluation, and a \"Gaps / To verify\" list.",
+    "whenToUse": "Once a month (or before appraisal season) to capture work you'd otherwise forget, with evidence you can check.",
+    "tool": "Microsoft 365 Copilot",
+    "session": "2026-09-17-mining-your-year-with-m365-copilot"
+  },
+  {
+    "title": "Summary for a fresh chat",
+    "category": "Productivity & accomplishments",
+    "prompt": "I'd like to move this chat into a fresh new chat. Please write an easy-to-copy prompt with a thorough summary of this conversation, including the latest version of anything you've created and the lessons we learned, so a new chat can pick up seamlessly. Put it in a single code block.",
+    "whenToUse": "When a chat is getting long or you're close to a usage limit and want to keep going without losing context.",
+    "tool": "Any AI chat",
+    "session": "2026-04-23-ai-basics-and-homemade-tools"
+  },
+  {
+    "title": "Handoff file before you clear the chat",
+    "category": "Productivity & accomplishments",
+    "prompt": "Update handoff.md with everything we accomplished and learned in this session, so I can pick up where I left off in a new chat. Then I'm going to clear the chat.\n\nIn the new chat: Check out the handoff, README, and AGENTS.md files. Get yourself up to speed on this project and then let's get going.",
+    "whenToUse": "At every good stopping point in a longer VS Code project, before typing /clear.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-09-10-building-a-second-brain"
+  },
+  {
+    "title": "Build a second brain (summarized)",
+    "category": "Productivity & accomplishments",
+    "prompt": "Role: You are an expert in knowledge management and Markdown-based \"second brain\" systems.\nGoal: Build a reusable system that reads my work material from a folder called \"Second Brain/Intake/\" and turns it into an organized, interlinked Markdown wiki in \"Second Brain/Vault/\".\nPrinciples:\n- Treat the Intake files as evidence and never change them.\n- Keep one page per topic (projects, processes, decisions, accomplishments, timelines) and link related pages.\n- Combine information across files instead of summarizing file by file, and cite the source of each fact.\n- Make uncertainty clear and never invent facts.\nAlso create skills to add new material, refresh the wiki, and answer my questions from it, plus a README explaining how it all works.\nWork in phases: propose a design first, test on a small sample, then build it out. Ask me only if a choice changes the overall design.",
+    "whenToUse": "When you want a searchable memory of your work that an AI can answer questions from; Dominique's full version is much longer.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-09-10-building-a-second-brain"
+  },
+  {
+    "title": "Organize a messy folder",
+    "category": "Productivity & accomplishments",
+    "prompt": "I really want to clean up my [Downloads] folder. I usually download files and leave them there, the folders I have aren't consistent, and I probably have duplicates. I need some files, like [logos and seals], all the time. Ask me some clarifying questions about how I want it organized so we get it just right.\n\nThen: Move everything into the new structure, and create a text file that explains the folder structure, so you can use it to organize new downloads in the future.",
+    "whenToUse": "When a folder has become a junk drawer and you want the AI to sort it while you answer a few questions.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-04-02-ai-agent-cleans-downloads-folder"
+  },
+  {
+    "title": "Make a skill out of what we just did",
+    "category": "Skills & automation",
+    "prompt": "Everything that we just did, including all the stumbling blocks we hit along the way to a successful outcome, please codify into a skill that we can use for future runs.",
+    "whenToUse": "Right after you and the AI finally get a multi-step task working, so next time it's one command.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-10-02-ai-collects-monthly-analytics"
+  },
+  {
+    "title": "Create a skill by interview",
+    "category": "Skills & automation",
+    "prompt": "I want to create a skill that analyzes the transcript of a meeting, identifies important points, task items, and assignments, and drafts an email to send to the team with all of the above. Please ask me clarifying questions about how to set up this skill. I want the output saved as a Markdown file in my project folder.",
+    "whenToUse": "When you know what a repeatable task should produce and want the AI to help you design the skill. Swap in your own task.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-05-21-ai-skills-explained"
+  },
+  {
+    "title": "Update a skill after your corrections",
+    "category": "Skills & automation",
+    "prompt": "[First, give corrections in the chat, for example:] New paragraphs must be indented. Headings are bold and all caps. \"Veteran\" and \"Veterans\" are always capitalized.\n\n[When the output is right:] Please review all the corrections I had to make to this document. Update my skill so that I don't have to make these corrections in the future.",
+    "whenToUse": "Whenever a skill's output needs the same fixes more than once.",
+    "tool": "Claude or GitHub Copilot in VS Code",
+    "session": "2026-12-03-policy-skills-and-artifacts"
+  },
+  {
+    "title": "Form-filler skill",
+    "category": "Skills & automation",
+    "prompt": "I want to create a reusable skill that opens a web form in a browser you control and fills it out for me.\n\nSETUP\n- Use Playwright to control a separate Chrome window.\n- If a sign-in page appears, stop and ask me to sign in. Never type my credentials.\n\nLEARN THE FORM\n1. Open this page: [FORM URL]\n2. List every field, its type, and whether it's required.\n3. Note any field that fills in other fields automatically, and how each dropdown works.\n4. Don't submit anything.\n\nASK ME QUESTIONS\nFor each field, ask me whether the answer is a fixed value to save in the skill or something you should ask me for each time. Don't guess personal details.\n\nBUILD THE SKILL\nCreate .github/skills/[skill-name]/SKILL.md with a description that includes my trigger phrase: \"[TRIGGER PHRASE, e.g. software update]\". The steps should open the form, fill the fixed fields, ask me only for the variable information, fill the rest, read back every value, and wait for my confirmation before clicking Submit.\n\nTEST AND SAVE\nFill the form once with sample values and show me the result. Don't submit it. Add the URL, trigger phrase, and purpose to a bookmarks.md file in the project.\n\nFrom then on, when I say \"[TRIGGER PHRASE]\", run the skill.",
+    "whenToUse": "For any web form you fill out again and again, like routine IT or administrative requests (a shortened version of Dominique's recipe).",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-12-10-ai-does-the-clicking"
+  },
+  {
+    "title": "Let the AI use the browser",
+    "category": "Skills & automation",
+    "prompt": "Please open your integrated browser and go to [website]. I'll sign in myself. Then [describe the task, e.g. find the post about caregivers and tell me whether it has the caregiver tag].\n\nIf it hesitates: It's your browser. You have control of it, so go ahead and use it.",
+    "whenToUse": "When a task means clicking through a website step by step and there's no direct connection to the tool.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-08-06-letting-ai-drive-a-browser"
+  },
+  {
+    "title": "Check a website for broken links",
+    "category": "Skills & automation",
+    "prompt": "Open a new tab and go to [website]. Click through every link on the site and tell me if anything is broken. Don't just check whether each page responds; open each link and look at the result, because some sites show a normal-looking \"page not found\" message.",
+    "whenToUse": "Before a site review or after a reorganization, to catch dead links you'd never find by hand.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-08-06-letting-ai-drive-a-browser"
+  },
+  {
+    "title": "Sort email into categories",
+    "category": "Skills & automation",
+    "prompt": "Open Outlook to my inbox. Here are my categories: [list]. Go through my emails, find emails that relate to these categories, and label them appropriately. If an email doesn't match any category, put it in a catch-all category and keep going.\n\nLater: Look at the emails in my catch-all category and suggest new subcategories they could be sorted into.",
+    "whenToUse": "When your inbox needs organizing; start with a week of email before going further back.",
+    "tool": "GitHub Copilot in VS Code (with Outlook on the web)",
+    "session": "2026-10-27-one-ai-driving-another"
+  },
+  {
+    "title": "Compare two versions of a document",
+    "category": "Skills & automation",
+    "prompt": "We have lots of policy documents. Let's make a skill that analyzes a previous version of a document and a new version and highlights the changes.\n\nTo use it: /[skill-name], then attach the old and new versions.",
+    "whenToUse": "When policies or guidance get updated and you need to see exactly what changed.",
+    "tool": "Claude",
+    "session": "2026-11-12-building-and-sharing-skills"
+  },
+  {
+    "title": "Article to social media carousel",
+    "category": "Images & design",
+    "prompt": "Here's an article: [link or text]. Can you make me an Instagram carousel that summarizes the information in this article?\n\nThen: I want to be able to download this as a PDF or PNG. Can you give me a download button?",
+    "whenToUse": "When you want to turn a story into a swipeable, on-brand social post quickly.",
+    "tool": "Claude Design",
+    "session": "2026-05-28-on-brand-graphics-with-claude-design"
+  },
+  {
+    "title": "On-brand graphic from a sample",
+    "category": "Images & design",
+    "prompt": "I would like to create a social media graphic using the text in this image and a graphic similar to the one in the picture. This is for [topic]. Make it a 1:1 ratio. Here's the full text of the paragraph: [text]. Ask me questions for clarity.\n\nThen: I want to be able to swap out different VA brand colors for the background and text elements of this graphic.",
+    "whenToUse": "When you have an example you like and want a matching graphic with adjustable brand colors.",
+    "tool": "Claude Design",
+    "session": "2026-05-28-on-brand-graphics-with-claude-design"
+  },
+  {
+    "title": "Precise image prompt (JSON style)",
+    "category": "Images & design",
+    "prompt": "{\n  \"subject\": { \"character\": \"[e.g. a red fox]\", \"pose\": \"[e.g. sitting, alert]\" },\n  \"composition\": { \"shot_type\": \"[e.g. medium close-up]\", \"angle\": \"[e.g. eye level]\" },\n  \"lighting\": { \"style\": \"[e.g. soft diffused sunlight]\" },\n  \"environment\": { \"setting\": \"[e.g. mossy forest floor]\" },\n  \"technical_style\": { \"medium\": \"[e.g. 35mm film photography]\" }\n}",
+    "whenToUse": "When an image generator keeps ignoring details; listing each detail separately helps it follow them exactly.",
+    "tool": "Any AI image generator",
+    "session": "2026-09-04-interactive-dashboard-then-pdf"
+  },
+  {
+    "title": "Photo collage from a sample layout",
+    "category": "Images & design",
+    "prompt": "Look at this photo [attach a sample collage]. I'm going to try to make one of these programmatically. I have given you access to [number] photos. Please help me crop and arrange the photos so they fit into a collage similar to the one in the attached photo. You can use your vision to pick the right places to crop if necessary, but if you can avoid cropping, please do so.\n\nThen: Can you make another version that is [16 by 20]?",
+    "whenToUse": "When you need a print-ready collage of many photos without hours in a design program.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-09-24-classification-ai-and-form-filling"
+  },
+  {
+    "title": "Animate it and wow me",
+    "category": "Images & design",
+    "prompt": "I want you to animate this SVG [attach a logo or graphic you're allowed to use]. Make it the most amazing animation you're capable of. I want to be impressed. Wow me.\n\nThen: Open the animation on localhost so I can see it.",
+    "whenToUse": "When you want a striking animated intro or graphic and are happy to let the AI get creative first.",
+    "tool": "GitHub Copilot in VS Code",
+    "session": "2026-10-08-setup-animation-and-a-20-minute-website"
+  }
+]

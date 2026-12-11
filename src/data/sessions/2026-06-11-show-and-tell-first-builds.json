@@ -1,0 +1,306 @@
+{
+ "slug": "2026-06-11-show-and-tell-first-builds",
+ "date": "2026-06-11",
+ "title": "Show-and-tell: colleagues' first AI builds and a tour of VA's AI tools",
+ "oneLiner": "Two colleagues showed real tools they built with AI despite not being programmers, and Dominique compared what each VA-provided AI tool can and can't do.",
+ "type": "office-hours",
+ "durationMin": 61,
+ "topics": [
+  "basics",
+  "tools",
+  "apps"
+ ],
+ "summary": "This office hours started as an open floor and turned into a show-and-tell. A newcomer asked where to even begin with AI, and the group's answer was simple: pick a boring, repetitive task from your own job, describe it to the AI in plain English, and ask it how to get it done. Dominique shared a favorite trick: tell the AI to explain every action it takes (like 'commit' or 'push'), so you slowly learn the vocabulary while it works. A colleague added that each chat should stay focused on one job, because long, wandering chats make the AI confused. Then two colleagues showed what they had built. One used GitHub Copilot in VS Code to find web links for about 1,600 old journal articles in a public web archive. That colleague tested on small random samples first, checked the results, then ran the full job in about an afternoon instead of answering requests by hand forever. Another used Claude, asking endless questions, to build a request-tracking app in Microsoft Power Apps and SharePoint for their supervisor. Along the way the group covered Plan mode versus Agent mode, approval settings, why project folders should live on your computer instead of OneDrive, and what tokens and context windows are. In the last part, Dominique toured the VA-provided AI tools: the VA Claude pilot (strong, but no web search and no image making), the VA ChatGPT pilot (no image making), Perplexity (can make images and offers a free Pro upgrade), and Microsoft 365 Copilot (can search your email, Teams and SharePoint). The big message for beginners: none of the presenters are software engineers. They just had a need, stayed curious, and kept asking the AI questions.",
+ "chapters": [
+  {
+   "time": "00:06",
+   "title": "Welcome, and 'where do I even start?'",
+   "explanation": "Dominique explained that these calls are not an official program. Dominique works on VA's Digital Media Engagement Team, simply loves AI, and wants to help people use it in real work. A newcomer asked if there is a template for writing up AI 'use cases' (ideas for how AI could help) and a group that collects them. A colleague wasn't aware of one central place, though prompt libraries were being worked on. The colleague's advice was to pick a repetitive task you do, tell the AI what it is and what you want, and ask how to do it. AI tools are very good at teaching you how to use them, so when you're stuck, ask the AI itself."
+  },
+  {
+   "time": "05:43",
+   "title": "Make the AI explain what it's doing",
+   "explanation": "Dominique shared a 'hack' for working in VS Code with GitHub Copilot. When the AI works, it uses strange words like 'grep' (search inside files), 'commit' (save a snapshot of changes), 'push' (send those changes up to GitHub), 'curl' (fetch something from the internet) or 'cd' (move into a folder). Dominique didn't know any of these at first. So Dominique told the AI to explain each step in plain words while doing it, and asked it to remember that preference. Over time you start to understand what's happening, just by watching and reading its little explanations."
+  },
+  {
+   "time": "07:35",
+   "title": "Keep each chat focused on one job",
+   "explanation": "A colleague warned that a chat is like a running memory. If you wander off topic, the AI keeps all of that in mind, and the longer the chat gets, the more it can confuse itself and start making things up (called 'hallucinating'). The colleague said models have a 'smart zone' of roughly 120,000 tokens (pieces of words) before quality slips. The colleague's tips: plan what you want in a Word document first, keep the chat on that plan, and when a new idea pops up, start a new chat for it. Another suggestion was to talk to the AI casually, like an old-school internet chat room."
+  },
+  {
+   "time": "09:00",
+   "title": "'The first software that teaches you how to use it'",
+   "explanation": "Dominique said AI is like the first operating system that will tell you how to use itself. When Dominique first installed VS Code and connected GitHub Copilot, Dominique had no idea what to do next, so Dominique simply asked the AI. It explained which extra software was needed, and Dominique checked that each one was on VA's approved software list (the TRM). Dominique shared a guide listing the pieces: VS Code (the main app where the AI lives), Node.js (lets you run a website on your own computer), Python (handy for spreadsheets and files), and Git. If you don't know what a terminal is, ask the AI, or just let the AI type the terminal commands for you. The key ingredients are patience and curiosity."
+  },
+  {
+   "time": "12:40",
+   "title": "Success story: 1,600 article links found in an afternoon",
+   "explanation": "A colleague had a list of about 1,600 old scientific articles, each with a title and a DOI (a permanent ID number for research papers). People kept emailing the colleague for PDFs that had to be found by hand. The colleague described the problem to the AI and asked it to search the Internet Archive's Wayback Machine, find the matching PDF link for each article, check it, and save the results to a file. The first try mixed in web pages instead of PDFs. So the colleague made a test: pick 15 random articles, 10 separate times (150 total), PDFs only. That came back 100% correct, and about 75 were spot-checked by hand. The full run found about 95%. Only 74 older articles weren't in the archive."
+  },
+  {
+   "time": "19:03",
+   "title": "Ask, Plan and Agent modes, and asking clarifying questions",
+   "explanation": "Someone asked if the AI picked a web-scraping tool on its own. Dominique had suggested add-ons like Playwright or Firecrawl, but the colleague just asked the AI if it could do the job, and it could. The colleague explained the modes in VS Code: Ask mode answers questions without changing anything, Plan mode helps you design the job step by step, and Agent mode actually does the work. The colleague asked in Plan mode, 'Am I considering everything? What am I missing?', added its suggestions to the plan, then switched to Agent mode to build. Dominique's pro tip: tell the AI to ask you clarifying questions. Otherwise it may build a perfect tool that does exactly what you didn't want."
+  },
+  {
+   "time": "22:12",
+   "title": "Approval settings and where to keep project folders",
+   "explanation": "The AI asks for permission before creating or changing files. You can have it ask every time, use an 'autopilot' style where it only asks about risky things, or let it do everything on its own. The colleague started cautious but got tired of clicking 'Allow' every 35 seconds. For a fresh start the colleague opens a new VS Code window and a new chat. A key tip: keep project folders on your own computer's drive, not in OneDrive or a shared drive. If a file is open somewhere else or being synced while the AI tries to write to it, you get permission errors and the AI can stall. The colleague keeps one folder called 'VS Code' with a subfolder for each project."
+  },
+  {
+   "time": "24:34",
+   "title": "You don't type code, and picking a model",
+   "explanation": "Dominique cleared up a big misunderstanding: nobody here is typing Python into the chat. Dominique doesn't know Python at all. You ask in plain English and the AI writes the code. You can also switch between AI 'models' (different AI brains) like Claude Opus, Sonnet and Haiku, plus some GPT models. A slightly older model can still be very smart and get a lot done. Dominique also explained why not to store projects in OneDrive when using GitHub. GitHub already keeps a copy of your work online, so OneDrive becomes a second backup that 'fights' with it while syncing. On a new computer, you just connect to GitHub and your files come back down."
+  },
+  {
+   "time": "28:09",
+   "title": "Success story: a request tracker built with Claude and Power Apps",
+   "explanation": "Another colleague needed a way to track requests for information and media questions that came in. This colleague used Claude to design a tracker, then had the AI provide a walkthrough for rebuilding it in Microsoft Power Apps, connected to SharePoint and Power Automate, so the colleague's supervisor could view and edit entries. It records things like case number, date received, deadline, topic, request type and who asked. It also keeps a contact list, a timeline of each request, and folders for supporting documents. It took a while partly because of repeatedly running out of tokens. The colleague asked Claude to explain every tiny thing that wasn't clear, and even to point to reference videos."
+  },
+  {
+   "time": "37:11",
+   "title": "Does starting a new chat save tokens? (Context windows)",
+   "explanation": "A participant asked if starting a new chat helps with token use. Dominique said it can. The 'context window' is like your computer's RAM, its short-term memory. It's how many words the AI can hold in one conversation before it starts forgetting earlier parts. Some newer models can hold up to about a million tokens, depending on setup. Even so, when a chat gets huge, it's smart to clear it out and start fresh. Dominique added that if a long chat got you to a working result, that's fine too. The goal is a result that works."
+  },
+  {
+   "time": "38:13",
+   "title": "Helper projects, prompt optimizers and artifacts",
+   "explanation": "The colleague showed small helpers saved as Claude 'projects' (folders with saved instructions you can return to). One is a strict 'red team' reviewer that picks apart drafts. Another is a prompt optimizer that rewrites plain-language requests into stronger prompts. The colleague drafts prompts in Perplexity and brings them to Claude, and tells the AI to ask questions one at a time. Dominique then explained artifacts: a mini website or app Claude builds inside the chat, in its own sandbox, where you can test and tweak an idea. Once it works, Dominique asks Claude for a prompt or the code to rebuild it in VS Code. Dominique also pointed to the 'prompt improver' prompt Dominique had shared the week before, and said a prompt that improves your other prompts is a common, useful trick."
+  },
+  {
+   "time": "41:53",
+   "title": "Tour of VA's AI tools: Claude and ChatGPT",
+   "explanation": "Dominique walked through the AI tools VA staff can use through pilot programs. Claude is Dominique's favorite for most things. Newer models come with stronger safety 'guardrails' that refuse certain risky questions (for example, about hacking or dangerous biology), and sometimes a request gets handed to an older model instead. Two big limits in the VA Claude pilot: it can't search the web (asked about a recent sports game, it said that was past its knowledge cutoff) and it can't make images. In the VA ChatGPT pilot, image making is also turned off. Asked for a picture, it produced only a basic drawn graphic. Both tools have 'Projects,' which are great for tasks you repeat."
+  },
+  {
+   "time": "49:21",
+   "title": "Perplexity, connectors and Microsoft 365 Copilot",
+   "explanation": "Perplexity is another VA-provided AI tool. In its settings (under preferences) you can choose an image model, either GPT Image 2 or Google's Nano Banana 2, so you can make images without paying for a personal AI plan. Its 'Computer' agent (an AI that does tasks for you on a remote server) didn't work for Dominique. Perplexity lists many 'connectors' (links to your email, files and so on), but turning them on needs admin permission. The VA Claude pilot's Microsoft 365 connector does work, so Dominique can search email through Claude. Microsoft 365 Copilot can also search your email, Teams messages and SharePoint."
+  },
+  {
+   "time": "55:44",
+   "title": "Installing VS Code at VA, and closing thoughts",
+   "explanation": "A participant asked whether VS Code could just be downloaded from the web. On a VA computer you request it through IT, and since it's on the approved list, it shouldn't be a hard sell. If you manage your own computer (for example, a contractor laptop), follow your organization's process. Dominique closed by saying that none of the presenters write code for a living. They just had needs and used AI to meet them. Knowing what's possible is the key, so bring what you've built to show others. Asked whether the pilots continue later in the year, Dominique said there was no news yet. Last tip: if Perplexity opens on the free tier, look for the free upgrade to Pro."
+  }
+ ],
+ "keyTakeaways": [
+  "Start with a boring, repetitive task from your own job and describe it to the AI in plain English. Ask it how it would solve it.",
+  "Tell the AI to explain each action it takes (like commit, push or grep). You'll learn the vocabulary while it works.",
+  "Keep each chat focused on one job. When a new idea comes up or the chat gets very long, start a new chat.",
+  "Use Plan mode first, ask 'What am I missing?', and tell the AI to ask you clarifying questions before it builds anything. Then switch to Agent mode.",
+  "Test on a small random sample before running a big job, and spot-check the results by hand.",
+  "Keep coding project folders on your computer's own drive, not in OneDrive or shared drives. Let GitHub be your online copy.",
+  "You don't need to know Python or any other coding language. The AI writes the code from your plain-English requests.",
+  "Different VA AI tools are good at different things. For example, Perplexity can make images, Microsoft 365 Copilot can search your email and Teams, and the VA Claude pilot can't search the web.",
+  "On a VA computer, request software like VS Code, Node.js, Python and Git through IT, and check it's on the approved list (TRM) first."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free app from Microsoft for working with code and files, where you can chat with an AI helper.",
+   "howItWasUsed": "Dominique and a colleague used it with GitHub Copilot to build tools by chatting in plain English."
+  },
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "An AI assistant that works inside VS Code and lets you pick models like Claude or GPT.",
+   "howItWasUsed": "It powered the article-link project, with Ask, Plan and Agent modes and approval settings."
+  },
+  {
+   "name": "GitHub",
+   "whatItIs": "A website that stores your project files online and keeps a history of every change.",
+   "howItWasUsed": "Dominique explained it acts as your backup, so you can pull your projects down onto a new computer."
+  },
+  {
+   "name": "Git",
+   "whatItIs": "Free software on your computer that tracks changes to your files and talks to GitHub.",
+   "howItWasUsed": "Listed in Dominique's setup guide as software to install."
+  },
+  {
+   "name": "Node.js",
+   "whatItIs": "Free software that lets your computer run small web apps locally.",
+   "howItWasUsed": "Listed as needed software for running a 'local host' preview of apps you build."
+  },
+  {
+   "name": "Python",
+   "whatItIs": "A popular programming language the AI can write and run for you.",
+   "howItWasUsed": "Installed so the AI can process spreadsheets and files. The colleague's project ran Python the AI wrote."
+  },
+  {
+   "name": "Claude",
+   "whatItIs": "An AI chat assistant made by Anthropic, available at VA through a pilot program.",
+   "howItWasUsed": "Used to design the request tracker and helper projects. Dominique showed its artifacts, projects and Microsoft 365 connector."
+  },
+  {
+   "name": "ChatGPT",
+   "whatItIs": "An AI chat assistant made by OpenAI, available at VA through a pilot program.",
+   "howItWasUsed": "Dominique showed that the VA version can't make real images and felt slow."
+  },
+  {
+   "name": "Perplexity",
+   "whatItIs": "An AI search and chat tool that lets you pick from several companies' AI models.",
+   "howItWasUsed": "Dominique used it to make images with GPT Image 2 or Nano Banana 2. A colleague drafts prompts in it."
+  },
+  {
+   "name": "Microsoft 365 Copilot",
+   "whatItIs": "Microsoft's AI assistant built into Outlook, Teams, SharePoint and other Office apps.",
+   "howItWasUsed": "Dominique used it to search emails, Teams messages and SharePoint."
+  },
+  {
+   "name": "Microsoft Power Apps",
+   "whatItIs": "A Microsoft tool for building simple business apps without much coding.",
+   "howItWasUsed": "A colleague rebuilt an AI-designed request tracker as a Power App."
+  },
+  {
+   "name": "Power Automate",
+   "whatItIs": "A Microsoft tool that runs automatic steps, like 'when a form is filled, save it here.'",
+   "howItWasUsed": "Connected to the request tracker app and SharePoint."
+  },
+  {
+   "name": "SharePoint",
+   "whatItIs": "Microsoft's system for team websites, lists and shared files.",
+   "howItWasUsed": "Stored the request tracker's data so a supervisor could check and edit it."
+  },
+  {
+   "name": "Internet Archive Wayback Machine",
+   "whatItIs": "A free public website that saves copies of old web pages and files.",
+   "howItWasUsed": "The AI searched it to find PDF links for about 1,600 old articles."
+  },
+  {
+   "name": "Playwright",
+   "whatItIs": "A tool that lets an AI open and control a web browser.",
+   "howItWasUsed": "Suggested as an add-on for web scraping, though the colleague didn't end up needing it."
+  },
+  {
+   "name": "Firecrawl",
+   "whatItIs": "A tool that helps an AI collect information from websites.",
+   "howItWasUsed": "Mentioned as another optional web-scraping add-on."
+  },
+  {
+   "name": "OneDrive",
+   "whatItIs": "Microsoft's cloud storage that automatically syncs your files.",
+   "howItWasUsed": "Dominique warned not to keep coding projects there because syncing can clash with the AI writing files."
+  }
+ ],
+ "tips": [
+  "Tell VS Code's AI to explain each step and command while it works, and ask it to remember that you want explanations.",
+  "Write out what you want in a document first, then keep the chat focused on that plan.",
+  "Start a new chat for a new idea, or when the current chat has become very long.",
+  "In Plan mode, ask 'Am I considering everything? What am I missing?', add the suggestions to the plan, then switch to Agent mode to build.",
+  "Tell the AI to ask you clarifying questions, and to ask them one at a time so you aren't overwhelmed.",
+  "Before running a big job, test it on small random samples (for example, 15 items, repeated 10 times), then spot-check the results yourself.",
+  "Keep all projects in one local folder on your computer (for example, a folder named 'VS Code' with one subfolder per project), not in OneDrive or a shared drive.",
+  "If approval pop-ups get tiring, consider an autopilot-style setting that only asks about risky actions. Know what you're allowing.",
+  "Try an idea as a Claude artifact first, then ask Claude for a prompt or the code so you can rebuild and polish it in VS Code.",
+  "Put a prompt you reuse into a Claude project (like a 'prompt optimizer' or a strict 'red team' reviewer) so you can come back to it.",
+  "Ask the AI to explain anything you don't understand, and to point you to reference videos if needed.",
+  "In Perplexity, go to settings, then preferences, then the AI section, and choose GPT Image 2 or Nano Banana 2 to make images.",
+  "If Perplexity opens on the free tier, look for the option to upgrade to Pro at no cost.",
+  "Use Microsoft 365 Copilot when you need to search across your email, Teams messages and SharePoint."
+ ],
+ "examplePrompts": [
+  "When you run a command or take an action for me, tell me what it does and what it means in plain language.",
+  "I have a CSV file with the DOI number and title for 1,600 articles. These PDFs are on the Internet Archive's Wayback Machine. Can you take each DOI and title, search the Internet Archive, find the matching PDF link, make sure it's correct, and put the results in a file for me?",
+  "Take 15 random articles, 10 different times, for 150 articles total. Only get PDFs, not HTML pages. Test and verify each one.",
+  "Am I considering everything? What am I missing?",
+  "Before you build this, ask me clarifying questions.",
+  "Ask me questions one at a time, and update the plan after each answer.",
+  "Give me a prompt so I can rebuild this artifact in VS Code.",
+  "Who did the Knicks lose to? (Used to test whether the VA Claude pilot can look things up on the web. It can't.)"
+ ],
+ "cautions": [
+  "Long chats that wander off topic can confuse the AI and lead to wrong or made-up answers. Keep chats focused.",
+  "Don't keep coding projects in OneDrive or shared folders. Syncing and open files can block the AI from writing and cause errors.",
+  "Settings that let the AI act without asking are convenient, but it won't stop to check with you. Choose them knowingly.",
+  "The VA Claude pilot can't search the web and has a knowledge cutoff, so it may not know recent events.",
+  "Neither the VA Claude pilot nor the VA ChatGPT pilot can make real images. Perplexity is the VA-provided option for images.",
+  "Newer models have safety guardrails and may refuse some questions, or hand a request to an older model.",
+  "On VA computers, software must be requested through IT and should be on VA's approved software list (TRM). Don't install it yourself.",
+  "Connectors in Perplexity need admin permission. Request access through proper channels instead of working around it.",
+  "Use VA-provided AI tools for work instead of personal paid accounts.",
+  "Pilot programs are temporary, and future access isn't guaranteed.",
+  "Very long conversations use up tokens quickly and can hit usage limits.",
+  "Always spot-check what the AI produces, even when early tests look perfect."
+ ],
+ "qa": [
+  {
+   "question": "Is there a template for writing AI use cases, and a group at VA that collects them?",
+   "answer": "No one on the call knew of a single central place, though prompt libraries were being developed. The advice was to start with a repetitive task, describe it to the AI, and ask it how to accomplish it."
+  },
+  {
+   "question": "Where can I find good learning resources? There's so much out there.",
+   "answer": "The group's view was that the best learning is hands-on. Work with the AI on a real task and ask it to teach you. Online course sites can help too."
+  },
+  {
+   "question": "When you typed into VS Code, did it automatically pick a tool to scrape the web?",
+   "answer": "The colleague didn't install any special scraping add-on. The colleague simply asked whether the AI could do it, it said yes, and it handled the job."
+  },
+  {
+   "question": "How did you get Python and the extensions started, and how do you start a new chat?",
+   "answer": "The AI started Python and the extensions it needed on its own, asking for approval when needed. For a fresh start, open a new VS Code window and a new chat, and pick a project folder on your local drive."
+  },
+  {
+   "question": "Would starting a new chat help with running out of tokens?",
+   "answer": "It can. Newer models have bigger context windows, but clearing out a huge chat and starting fresh helps the AI stay sharp and saves tokens."
+  },
+  {
+   "question": "Can a tool like the request tracker be shared with other locations?",
+   "answer": "Yes, that was the builder's goal once the supervisor finished testing it."
+  },
+  {
+   "question": "Did you use Claude to build the tracker?",
+   "answer": "Yes. The colleague built it with Claude through a long conversation, then used an artifact and a Claude project to keep the work organized."
+  },
+  {
+   "question": "Can I just download VS Code from the website?",
+   "answer": "On a VA computer, request it through IT. It's on the approved list, so it shouldn't be a problem. On a computer your own organization manages, follow its process."
+  },
+  {
+   "question": "Is there any news on whether the AI pilots continue later this year?",
+   "answer": "Dominique hadn't heard anything new and promised to share news when there is some."
+  },
+  {
+   "question": "Do you have Perplexity Pro?",
+   "answer": "Yes. If it opens on the free tier, there's an option to upgrade to Pro at no cost, so do that."
+  }
+ ],
+ "demos": [
+  {
+   "what": "AI-built list of web archive links for about 1,600 old research articles",
+   "steps": [
+    "Start with a CSV file listing each article's title and DOI.",
+    "Describe the problem to GitHub Copilot in VS Code in plain English, using Plan mode first.",
+    "Ask the AI what's missing from the plan, then switch to Agent mode.",
+    "Have it search the Internet Archive for each article's PDF link.",
+    "Fix the first results (it grabbed some web pages) by requiring PDFs only.",
+    "Test on 15 random articles, 10 times over, and spot-check the results by hand.",
+    "Run the full list (about an hour and a half) and share the finished file."
+   ],
+   "outcome": "About 95% of the links were found in an afternoon. Only 74 older articles weren't in the archive, which replaced a slow, manual email process."
+  },
+  {
+   "what": "Request and media-question tracker built with Claude, Power Apps and SharePoint",
+   "steps": [
+    "Describe the tracking need to Claude and build a first version as an artifact.",
+    "Ask Claude to explain every unclear step and point to reference material.",
+    "Rebuild it in Power Apps connected to SharePoint and Power Automate.",
+    "Add fields for case number, dates, deadline, topic, request type and requester.",
+    "Add a contact list, a timeline for each request, and supporting-document folders."
+   ],
+   "outcome": "A working app a supervisor can open to view or edit requests and look up past responses."
+  },
+  {
+   "what": "Making an image in Perplexity",
+   "steps": [
+    "Open Perplexity settings, then preferences.",
+    "Pick GPT Image 2 or Nano Banana 2 as the image model.",
+    "Ask for an image in the chat."
+   ],
+   "outcome": "It made a real image, unlike the VA ChatGPT pilot, which could only produce a simple drawn graphic."
+  }
+ ],
+ "publicLinks": [],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260611_130241-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

@@ -1,0 +1,202 @@
+{
+  "slug": "which-ai-tool",
+  "order": 6,
+  "module": "Tools & setup",
+  "level": "Beginner",
+  "title": "The AI tool lineup: which AI is which?",
+  "subtitle": "Copilot, Claude, ChatGPT, Gemini, Perplexity: a friendly field guide to all the names.",
+  "minutes": 11,
+  "icon": "LayoutGrid",
+  "summary": "There are a lot of AI tools, and several of them are called Copilot. This lesson sorts out who's who, explains why the same AI \"brain\" shows up inside many different apps, and shows you how to pick the right model size so you don't burn through your allowance.",
+  "youWillLearn": [
+    "The difference between Microsoft 365 Copilot and GitHub Copilot",
+    "What Claude, ChatGPT, Gemini, NotebookLM, and Perplexity are each good at",
+    "Why the same model can live inside many different apps (\"harnesses\")",
+    "How to choose between big and small models like Opus, Sonnet, and Haiku"
+  ],
+  "sections": [
+    {
+      "id": "brains-and-bodies",
+      "heading": "Brains and bodies: models vs. tools",
+      "body": "People mix up two different things when they talk about AI.\n\nThe **{{model|model}}** is the brain: the part that reads your words and writes an answer. Claude, GPT, and Gemini are model families from three companies: Anthropic, OpenAI, and Google.\n\nThe **tool** is the app you type into, like a chat website, a desktop app, or a chat panel in VS Code. Dominique calls the app wrapped around the brain a **{{harness|harness}}**.\n\nThe confusing part: one brain can live in many bodies. When a participant asked, \"What is Claude?\", Dominique explained that the same Claude shows up in a web chat, in VS Code, inside Microsoft 365 Copilot, and in a desktop app. Same brain, different harness, different buttons and limits.",
+      "callout": {
+        "type": "analogy",
+        "title": "Think of a car engine",
+        "body": "The model is the engine. The harness is the car built around it. The same engine can power a sedan or a pickup truck, but only the truck can haul lumber. A harness that can reach your files and browser lets the same brain do more."
+      }
+    },
+    {
+      "id": "two-copilots",
+      "heading": "The two Copilots",
+      "body": "Several products are called Copilot. The two you'll hear about most are completely different.\n\n**{{m365-copilot|Microsoft 365 Copilot}}** lives inside Outlook, Teams, Word, and the other Office apps. Its superpower: it can search *your* email, chats, meetings, and files. On a VA computer, press the Windows key and type `Copilot`.\n\n**{{github-copilot|GitHub Copilot}}** is the AI inside VS Code, a free program for working with files. It lets you choose from many models (Claude, Gemini, GPT) and can create files, build apps, and do multi-step jobs on your computer. GitHub is owned by Microsoft, which adds to the confusion.\n\nSo when someone says \"I asked Copilot,\" it's fair to ask: which one?",
+      "compare": {
+        "left": {
+          "title": "Microsoft 365 Copilot",
+          "items": [
+            "Built into Outlook, Teams, Word, and Excel",
+            "Searches your own email, chats, meetings, and files",
+            "Great for finding and summarizing your work"
+          ]
+        },
+        "right": {
+          "title": "GitHub Copilot (in VS Code)",
+          "items": [
+            "Lets you pick from many models",
+            "Creates files, builds apps, and can drive a browser",
+            "Not approved for PII or PHI (personal or health information)"
+          ]
+        }
+      }
+    },
+    {
+      "id": "claude-family",
+      "heading": "Claude: one name, many doors",
+      "body": "{{claude|Claude}}, made by Anthropic, is Dominique's favorite AI for most things. It comes in several forms:\n\n- **Claude on the web:** a chat window with **{{ai-project|Projects}}** (saved instructions and files, so Claude behaves the same way every time) and **{{artifact|artifacts}}** (small apps or pages Claude builds right in the chat).\n- **{{claude-desktop|Claude Desktop}}:** an app with three areas. *Chat* is a plain chatbot. *Cowork* works inside a folder on your computer. *Code* is the most capable, and Dominique uses it for almost every kind of work, not just coding.\n- **{{claude-code|Claude Code}}:** Anthropic's AI helper that reads, writes, and runs things in a project folder.\n- **Claude Design:** makes graphics, slides, and animations from your brand colors, logos, and fonts. Dominique calls it amazing, but it burns through usage fast.\n\nOne surprise: Claude can *read* images but can't *draw* them. For pictures, use a different tool.",
+      "callout": {
+        "type": "va",
+        "title": "VA availability, as of late 2026",
+        "body": "This changed often during 2026. Treat it as a snapshot and check current VA guidance:\n\n- VA acquired Claude for Government and ChatGPT Enterprise for Department-wide use in October 2026, with a phased rollout.\n- In VA's Claude Desktop, Cowork and Code were turned off at first. Claude Design arrived in November 2026.\n- Web search in VA's Claude was disabled for a while.\n- Perplexity worked on the VA network with VA sign-in.\n- For Veteran data, use only a tool VA has approved for it."
+      }
+    },
+    {
+      "id": "chatgpt-google-perplexity",
+      "heading": "ChatGPT, Google's tools, and Perplexity",
+      "body": "**{{chatgpt|ChatGPT}}** (OpenAI) is where many people start. It has Projects too, plus **custom GPTs**: saved versions of ChatGPT with fixed instructions, so you never retype the same directions. Dominique likes it for turning rambling ideas into a clear plan before building.\n\n**Google's tools** got a solo video tour from Dominique:\n\n- **{{gemini|Gemini}}** is Google's chat assistant. Google is especially strong at images and video.\n- **Gems** are reusable mini-apps inside Gemini, a lot like custom GPTs.\n- **{{notebooklm|NotebookLM}}** answers *only* from documents you give it and shows where each answer came from. It can also make flashcards, quizzes, and podcast-style audio.\n- **Stitch** designs websites. One sentence, \"build me a website about mental health,\" produced a brand kit and four pages.\n\nGoogle's tools generally didn't open on the VA network in 2026, but Gemini *models* did appear inside VS Code. Same brain, different harness.\n\n**{{perplexity|Perplexity}}** is an AI search engine. It answers with web sources you can check, lets you switch models, and can make images. Dominique suggested it when Claude's web search was off.",
+      "callout": {
+        "type": "tip",
+        "title": "Same idea, different names",
+        "body": "A **custom GPT** and a **Gem** both save instructions you reuse. **Projects**, **Notebooks** (in Gemini and Microsoft 365 Copilot), and **NotebookLM** all keep the AI focused on files you choose. Learn the idea once and you'll spot it everywhere."
+      }
+    },
+    {
+      "id": "which-tool",
+      "heading": "So which one should I use?",
+      "animation": "tool-picker",
+      "body": "Each tool has strengths, and trying them is how you learn. Here's a starting point (play with the chooser below):\n\n- **Find something in your own email, chats, or files:** Microsoft 365 Copilot.\n- **Build a tool or report, or let AI work on files on your computer:** GitHub Copilot in VS Code (non-sensitive data only).\n- **Write, brainstorm, or reuse instructions:** Claude or ChatGPT, with a Project.\n- **Answers only from documents you trust:** NotebookLM, or a Project or Notebook.\n- **Web research or an image:** Perplexity.\n- **Veteran personal or health information:** only a tool VA has approved for it.\n\nUsing more than one is fine. If you run low on usage in one tool, Dominique notes the same models are often available in another tool you already have."
+    },
+    {
+      "id": "model-tiers",
+      "heading": "Big brain or small brain? Opus, Sonnet, and Haiku",
+      "animation": "model-tiers",
+      "body": "Most tools let you choose *which* model to use. Claude's family ({{opus-sonnet-haiku|Opus, Sonnet, and Haiku}}) is a good example:\n\n- **Opus:** the most capable, for hard, complicated work. Also the slowest and most expensive.\n- **Sonnet:** the middle option. A great daily driver that handles most things.\n- **Haiku:** the smallest, fastest, and cheapest. Good for tiny jobs like changing a button color.\n\nBigger models drain your limited allowance faster. In VS Code during 2026, Opus cost roughly **two to three times** as much as Sonnet, and it's slower because it thinks longer.\n\nDominique's strategy: **start big, then switch smaller.** Use Opus to plan or build the first version of something important, then switch to Sonnet or Haiku for tweaks. And if a cheaper model gets stuck, try a stronger one. One participant's Excel macro problem stumped even IT until Opus found the real issue.\n\n> \"If you don't need it, don't use Opus.\" (Dominique)",
+      "callout": {
+        "type": "warning",
+        "title": "Don't build apps with Haiku",
+        "body": "In one test, Haiku ignored the design instructions, skipped the VA seal, and didn't produce a working website. Save Haiku for touch-ups."
+      }
+    },
+    {
+      "id": "model-picker",
+      "heading": "The model picker, Auto, and \"What model are you?\"",
+      "body": "In VS Code, the **model picker** sits just below the chat box:\n\n- It starts on **Auto**, which tries to use the least expensive model that can do the job. Auto gives a small discount and often picks Sonnet anyway.\n- Hover over a model, or click the arrow next to it, to see its cost before choosing.\n- Open *Other models* and pin your favorites so they stay on top.\n- Microsoft 365 Copilot has its own picker. In late 2026, its Claude options appeared only in the web version.\n\nNot sure which model you're talking to? **Ask it.** Dominique typed `What model of Opus are you?` into Microsoft 365 Copilot, and it answered. If a model won't respond, switching to another is a quick first fix."
+    },
+    {
+      "id": "moving-fast",
+      "heading": "AI is moving fast",
+      "image": {
+        "src": "/media/images/ai-moving-fast.jpg",
+        "alt": "Chart titled AI is moving fast. In VS Code, Gemini 4 Carbon scores 60 on an intelligence index, beating Claude Opus 5.5 (59) and the former top model, Claude Fable 5.1 (49), at half the credit cost of Opus 5.5.",
+        "caption": "November 2026: a brand-new Gemini model out-scored the former top model at about half the price of Opus 5.5 in VS Code."
+      },
+      "body": "New models arrive almost every month. In 2026 alone, Claude went from Opus 4.7 to Opus 5.5, Sonnet 5.5 arrived, and Google's Gemini 4 models landed in VS Code. Dominique noted that even \"weaker\" new models beat anything available a year earlier.\n\nThat's why this lesson keeps saying *as of late 2026*. The names will change. The ideas won't:\n\n1. Models are brains. Tools are bodies.\n2. Pick the tool that can reach what you need.\n3. Pick the smallest model that does the job well.\n4. Use only approved tools for work, and check current VA guidance before trusting any list, including this one.\n\nAnd remember: AI chats you use for work can count as {{federal-record|federal records}}."
+    }
+  ],
+  "tryIt": [
+    {
+      "title": "Ask your AI who it is",
+      "body": "In an AI tool you have at work, such as Microsoft 365 Copilot, type: `What model are you, and what can't you do?` Then ask: `What kinds of tasks would another AI tool handle better?` Two minutes, and you'll know your tool's limits."
+    },
+    {
+      "title": "Same question, two tools",
+      "body": "Ask two different tools the same harmless question, like `Explain what a token is in two sentences, using a kitchen analogy.` Compare: which answer was clearer, and did either show sources? Keep personal or sensitive information out."
+    },
+    {
+      "title": "Tour the model picker (if you have VS Code)",
+      "body": "Click the model picker below the VS Code chat box. Hover over three models to compare costs. Pin one big model (like Opus) and one everyday model (like Sonnet), then ask the everyday one: `Suggest five names for a team newsletter.`"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What's the difference between Microsoft 365 Copilot and GitHub Copilot?",
+      "a": "Microsoft 365 Copilot lives in Office apps and searches your own email, chats, meetings, and files. GitHub Copilot lives in VS Code, offers many models, and can create files and build things on your computer."
+    },
+    {
+      "q": "What does \"same model, different harness\" mean?",
+      "a": "The model is the AI brain; the harness is the app around it. Claude, for example, appears in a web chat, VS Code, Microsoft 365 Copilot, and a desktop app, each with different buttons and limits."
+    },
+    {
+      "q": "You're building the first version of a new app. Which Claude model do you start with?",
+      "a": "Start big with Opus, then switch to Sonnet (or Haiku for tiny tweaks) to save your allowance. Don't build the app with Haiku."
+    },
+    {
+      "q": "How can you find out which model you're talking to?",
+      "a": "Ask it: \"What model are you?\" Dominique did this to learn which Opus version was inside Microsoft 365 Copilot."
+    },
+    {
+      "q": "Why does this lesson keep saying \"as of late 2026\"?",
+      "a": "New models and tool changes arrive almost monthly, and VA's approved tools change too. Always check current VA guidance."
+    }
+  ],
+  "keyTerms": [
+    "model",
+    "harness",
+    "m365-copilot",
+    "github-copilot",
+    "claude",
+    "claude-desktop",
+    "claude-code",
+    "artifact",
+    "ai-project",
+    "chatgpt",
+    "gemini",
+    "notebooklm",
+    "perplexity",
+    "opus-sonnet-haiku",
+    "approved-tool"
+  ],
+  "relatedSessions": [
+    "2026-10-01-show-and-tell-tokens-and-design",
+    "2026-10-22-first-look-at-claude-desktop",
+    "2026-06-17-tour-of-google-ai-tools",
+    "2026-09-17-mining-your-year-with-m365-copilot",
+    "2026-06-11-show-and-tell-first-builds",
+    "2026-05-07-claude-101"
+  ],
+  "links": [
+    {
+      "label": "Dominique's Claude FedStart 101 guide",
+      "url": "https://dominiqueramirez.github.io/claude-fedstart-101/",
+      "note": "A friendly training site about using Claude, built with Claude."
+    },
+    {
+      "label": "Claude",
+      "url": "https://claude.ai",
+      "note": "Anthropic's Claude on the web."
+    },
+    {
+      "label": "ChatGPT",
+      "url": "https://chatgpt.com",
+      "note": "OpenAI's chat assistant."
+    },
+    {
+      "label": "Perplexity",
+      "url": "https://www.perplexity.ai",
+      "note": "AI search that shows sources you can check."
+    },
+    {
+      "label": "NotebookLM",
+      "url": "https://notebooklm.google.com",
+      "note": "Google's AI that answers only from your documents (may not open on the VA network)."
+    },
+    {
+      "label": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/",
+      "note": "A public site that compares AI models on capability and price."
+    },
+    {
+      "label": "Next: Getting AI on your VA computer",
+      "url": "/learn/getting-set-up",
+      "note": "How to get VS Code and GitHub Copilot at VA."
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+ "slug": "2026-10-27-one-ai-driving-another",
+ "date": "2026-10-27",
+ "title": "Using one AI to drive another: sorting a huge Outlook inbox with Microsoft 365 Copilot and VS Code",
+ "oneLiner": "Dominique helps a colleague with tens of thousands of emails by pairing Microsoft 365 Copilot (which can search Outlook but cannot move mail) with GitHub Copilot in VS Code (which can click around Outlook on the web), then shows how to label emails with Outlook categories.",
+ "type": "build-session",
+ "durationMin": 46,
+ "topics": [
+  "m365",
+  "browser"
+ ],
+ "summary": "A colleague came to this one-on-one session with a big, common problem: years of work email, tens of thousands of messages, that they wanted sorted by topic, even when the topic is not in the subject line. They also wanted to spot trends. Dominique started in Microsoft 365 Copilot Chat, which can search your Outlook mailbox through a feature called Work IQ, and suggested its 'Think Deeper' option. When asked, Copilot admitted it could find and summarize emails but could not actually move them into folders. So Dominique used a trick from their 'second brain' project: let one AI drive another. They set up a fresh project folder in VS Code, opened Microsoft 365 Copilot inside VS Code's built-in browser, and asked it for links to one week of topic-related emails. Then GitHub Copilot (using the Opus model) opened each email in its own tab, ready to be moved. Dominique explained why to start small: asking an AI to do too much in one shot gives worse results, so go a week, or at most a month, at a time. The colleague confirmed this from experience: when they asked Copilot to review a whole year, it 'went off the deep end.' Next came a simpler idea: skip the list and have the AI work straight through the inbox, using Outlook's Move button or, better, Outlook categories (color labels) so mail does not have to change folders. Dominique demonstrated on their own screen by having the AI create a 'web updates' category and apply it. The session ended with a practical plan: define your categories, add a 'catch-all' bucket, let the AI work through the inbox in the background, then mine the catch-all for new categories.",
+ "chapters": [
+  {
+   "time": "00:04",
+   "title": "Opening Microsoft 365 Copilot Chat and picking 'Think Deeper'",
+   "explanation": "Dominique likes holding these one-on-one help sessions inside the team's Teams channel so anyone else with a question can drop in. The first step was opening Microsoft 365 Copilot Chat, the AI assistant that comes with VA's Microsoft 365 apps. Dominique pasted the link into the meeting chat. The colleague's version showed 'Work IQ,' which lets Copilot look at your work information, such as your Outlook inbox. Next to it was a setting set to 'Auto.' Dominique hoped to choose a Claude model there, but it was not offered for this colleague, so they chose 'Think Deeper.' That option makes the AI take more time to reason before answering, which helps with bigger questions."
+  },
+  {
+   "time": "01:37",
+   "title": "The goal: sorting a giant inbox by topic",
+   "explanation": "The colleague explained their need. Record-keeping is part of their job, so they keep a huge amount of email. They wanted the AI to look at as much as possible and group messages by subject, including when the real topic is buried in the body instead of the subject line. Some emails fit more than one topic. They also wanted a 'tea leaf reading': trends over time, and how their work lines up with the rules and programs they are responsible for. Dominique restated the goal in plain terms: you want to organize your emails, putting each into the right folder based on what it is about. Restating the goal like this before you start is a good habit."
+  },
+  {
+   "time": "05:28",
+   "title": "Ask the AI what it can do: Copilot can't move mail",
+   "explanation": "Before building anything, Dominique had the colleague simply ask Microsoft 365 Copilot whether it could put emails into a folder. The answer: it can help find and organize information, but it cannot actually move messages into an Outlook folder. This is a great beginner habit. Ask the AI directly what it can and cannot do before you spend time on a plan. Since Copilot could search the mailbox but not take action, Dominique turned to a tool that can take action: GitHub Copilot in VS Code, which can click buttons on web pages using its built-in browser."
+  },
+  {
+   "time": "06:43",
+   "title": "Setting up a fresh VS Code workspace with Copilot inside it",
+   "explanation": "Dominique had the colleague make a new folder (named something like 'email') inside their main VS Code projects folder so this experiment would not mix with other work. Finding that folder took a minute. It had ended up in an odd spot on the C drive near installation files, a reminder to know where your project folders live. In VS Code they used File, then Open Folder, then Select Folder. They clicked Manage, then Trust, on the light gray bar at the top. Then View, then Browser, and typed the Microsoft 365 Copilot Chat address. Dominique suggested narrowing the file Explorer panel for more room, and reassured the colleague while they signed in: 'Don't worry, I can't see it unless you hit the eyeball.'"
+  },
+  {
+   "time": "12:16",
+   "title": "Ask for email links, one week at a time",
+   "explanation": "In Copilot Chat (still on Think Deeper), the colleague asked it to find all emails in their inbox related to their main work topic, include links to each email in Outlook on the web, and limit it to a date range. The colleague asked how far back they could go. Dominique said to try just one week to see how it goes. The reasoning: if you ask an AI to do a whole lot in one shot, you get worse results. A week, or at most a month, at a time works better. The bigger plan was to later build a skill that has VS Code ask Copilot for one week at a time, all the way back as far as needed, and then use the browser to file each email."
+  },
+  {
+   "time": "17:10",
+   "title": "One AI driving another: the 'second brain' trick",
+   "explanation": "The colleague asked whether this was something new. Dominique explained it came from their 'second brain' project, where one AI controls another. Each AI has a different strength. Microsoft 365 Copilot has full access to your Outlook inbox. GitHub Copilot in VS Code has an AI that can perform actions in a browser. Put them together and you get search plus action. Dominique had the colleague switch VS Code's model from Auto to Opus 5.5, then type something like: 'I had Microsoft 365 Copilot gather a list of emails. Can you open these emails in a new tab? I have this open in your integrated browser.' Telling it where the page is helps, because sometimes the AI is confused and needs permission to use the page."
+  },
+  {
+   "time": "20:48",
+   "title": "Opening each email in its own tab, and a sign-in hiccup",
+   "explanation": "After the colleague approved sharing the page, the AI read Copilot's results, found eight emails, and started opening each one in a new tab. Dominique was honest that they had not tried this exact thing before. They suggested switching from Default permissions to Autopilot so the AI would stop asking for approval at every step. The tabs then hit a sign-in page. Dominique noted it would have been smarter for the AI to open one email first and get you signed in before opening the rest. The fix was easy: sign in on one tab, then tell the AI to refresh the others. It then sent each tab back to its original email link."
+  },
+  {
+   "time": "23:03",
+   "title": "Scaling up: thousands of emails and the Move button",
+   "explanation": "The colleague asked: what if I want 1,200 emails? Dominique's answer: go slowly and methodically, but you do not have to sit and watch, so 'set it and forget it.' The bigger question is where the list comes from. Dominique suggested a simpler path: skip the list and have Opus in VS Code go straight through the inbox, open each email, read it, decide its topic, file it, and move on to the next. They pointed out the 'Move' button at the top of an open email in Outlook on the web. The AI can click that button just like you would. It can even create a new folder first and move every matching email into it. Hiding the Explorer panel gives the browser more room."
+  },
+  {
+   "time": "28:17",
+   "title": "Let the AI find the topics, and why smaller asks work better",
+   "explanation": "The colleague wondered about a fully open-ended request, comparing it to a starship captain telling the crew to 'just go out there.' Could the AI look through everything and discover the topics on its own? They noted their email contains no PII or PHI. They also shared experience: they had good results giving detailed summaries to Claude, which they felt showed more intuition and creativity. But when they asked Microsoft 365 Copilot to review a whole month or year of work, it took a '100,000-foot view,' got the wrong idea, wandered into unrelated folders, and 'went off the deep end.' That backs up Dominique's earlier advice: break big jobs into small, step-by-step pieces."
+  },
+  {
+   "time": "32:48",
+   "title": "Outlook categories: labels instead of folders",
+   "explanation": "Dominique suggested an alternative to moving mail: Outlook categories. These are colored labels you attach to an email without moving it out of your inbox, and you can attach more than one. That fits emails that belong to several topics. For an open-ended approach, have the AI go through emails one by one, keep a log of the kinds of emails it sees, and when a topic shows up often enough (say, more than five times), create a category for it. Then it goes back and labels the earlier matches and keeps labeling new ones as it goes. By the end, your whole inbox is categorized. The colleague also hoped to find emails they had sent that never got a reply."
+  },
+  {
+   "time": "39:30",
+   "title": "Demo: creating a 'web updates' category",
+   "explanation": "To prove the idea, Dominique shared their own screen. They had asked the AI, working in Outlook on the web, to create a 'web updates' category, find the most recent email about website updates, and add the category to it. The colleague asked whether Dominique had given it some kind of special search string. No, Dominique just told it what to do in plain English. The AI ran a search, selected the right email, created the new category, and applied the label. Dominique's recommendation: if you like this approach, have the AI create a category, then search your inbox and apply that category to every email about that topic."
+  },
+  {
+   "time": "42:18",
+   "title": "A full plan: preset categories, a catch-all, and attachments",
+   "explanation": "Can you list several categories at once? Yes. Create them ahead of time and tell the AI, 'Here are my categories. Find emails that relate to them and label them.' Add a 'catch-all' category for anything that does not fit, so the AI can keep moving. Afterward, have the AI study the catch-all to find subcategories you did not think of, create them, and move those emails out. You have to be comfortable letting it run on its own, which is fine for a huge inbox. Dominique admitted to having about 30,000 unread emails: 'I know the pain.' What about attachments? Probably not by default, but you can tell it to. It can click to open attachments and read them, or take screenshots."
+  }
+ ],
+ "keyTakeaways": [
+  "Before planning, ask the AI directly what it can and cannot do. Microsoft 365 Copilot said it could search email but not move messages into folders.",
+  "Different AI tools have different strengths. Microsoft 365 Copilot can see your mailbox, while GitHub Copilot in VS Code can click and act inside a web browser.",
+  "You can have one AI 'drive' another by opening Microsoft 365 Copilot Chat inside VS Code's built-in browser.",
+  "Start small. Ask for one week of email at a time, or at most a month, because big one-shot requests give worse results.",
+  "Make a separate project folder for each experiment and know where it lives on your computer.",
+  "When the AI needs a login, sign in on one tab first, then tell it to refresh the rest.",
+  "Outlook categories (colored labels) can be better than folders, because an email can carry several labels and stay in your inbox.",
+  "For big sorting jobs, define your categories, add a catch-all, let the AI work in the background, then mine the catch-all for new categories.",
+  "If you want the AI to read attachments, tell it to. It may not do so by default."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Microsoft 365 Copilot Chat",
+   "whatItIs": "Microsoft's AI assistant for work, which can search your Outlook, Teams, and files.",
+   "howItWasUsed": "Used to find topic-related emails from one week and return links to them. It confirmed it could not move emails itself."
+  },
+  {
+   "name": "Work IQ (in Microsoft 365 Copilot)",
+   "whatItIs": "A Microsoft 365 Copilot feature that lets the AI draw on your work data, such as your inbox.",
+   "howItWasUsed": "Gave Copilot access to the colleague's mailbox. Its mode was changed from Auto to 'Think Deeper.'"
+  },
+  {
+   "name": "VS Code",
+   "whatItIs": "A free Microsoft program for working with files and code that can host an AI assistant.",
+   "howItWasUsed": "Held a new project folder and used its built-in browser to open Microsoft 365 Copilot and Outlook on the web."
+  },
+  {
+   "name": "GitHub Copilot with Claude Opus 5.5",
+   "whatItIs": "The AI assistant inside VS Code, here set to use a strong Claude model.",
+   "howItWasUsed": "Read Copilot's list of emails, opened each in its own tab, and was shown how it could move or label emails."
+  },
+  {
+   "name": "VS Code built-in browser",
+   "whatItIs": "A web browser inside VS Code that the AI can see and control.",
+   "howItWasUsed": "Opened with View, then Browser, to run Microsoft 365 Copilot Chat and Outlook on the web where the AI could act."
+  },
+  {
+   "name": "Outlook on the web",
+   "whatItIs": "The browser version of Microsoft Outlook email.",
+   "howItWasUsed": "The AI opened emails here and was shown the Move button and categories it could use to organize mail."
+  },
+  {
+   "name": "Outlook categories",
+   "whatItIs": "Colored labels you can attach to emails in Outlook without moving them.",
+   "howItWasUsed": "Dominique had the AI create a 'web updates' category and apply it, and recommended categories as the main sorting method."
+  },
+  {
+   "name": "Claude (web)",
+   "whatItIs": "Anthropic's AI assistant used in a web browser.",
+   "howItWasUsed": "The colleague said it did a better job than Microsoft 365 Copilot of building a framework from their detailed work summaries."
+  }
+ ],
+ "tips": [
+  "Open Microsoft 365 Copilot Chat in a browser at m365.cloud.microsoft/chat.",
+  "If you see a mode setting next to Work IQ, try 'Think Deeper' for complex requests.",
+  "Ask the AI directly whether it can do the action you need (for example 'Can you move emails into a folder?') before you build a plan.",
+  "Create a new subfolder in your VS Code projects folder for each new experiment, then use File, then Open Folder, then Select Folder, and click Manage, then Trust.",
+  "In VS Code, use View, then Browser, to open Microsoft 365 Copilot or Outlook on the web where GitHub Copilot can work with it.",
+  "Narrow or hide the Explorer panel on the left to give the browser more room.",
+  "Ask for links to the emails in Outlook on the web so another AI can open them.",
+  "Give a date range and start with one week to test before going bigger.",
+  "Tell the VS Code AI where the page is, for example 'I have this open in your integrated browser,' and approve its request to share the page.",
+  "If many tabs land on a sign-in page, sign in on one tab and then tell the AI to refresh the others.",
+  "Switch to Autopilot for long, repetitive jobs so the AI does not stop for approval at every step.",
+  "Point out the Outlook 'Move' button or categories to the AI so it knows which controls to use.",
+  "Create your categories up front, list them in the prompt, and include a catch-all for anything that does not fit.",
+  "After the run, have the AI analyze the catch-all to suggest new subcategories.",
+  "If you want attachments considered, explicitly tell the AI to open and read them."
+ ],
+ "examplePrompts": [
+  "Are you able to put emails in a folder?",
+  "Find all of the emails in my inbox from the past week that are related to [topic], and include links to those emails in Microsoft Outlook on the web.",
+  "I had Microsoft 365 Copilot gather a list of emails. Can you open these emails in a new tab? I have this open in your integrated browser.",
+  "Try refreshing all those tabs now that I've signed in in one of the tabs.",
+  "Open Outlook to my inbox.",
+  "Create a 'web updates' category, find the most recent email related to website updates, and add it to that category.",
+  "Here are my categories: [list]. Go through my emails, find emails that relate to these categories, and label them appropriately. If an email doesn't match any category, put it in a catch-all category and keep going.",
+  "If an email has to do with the following topics, move it to a folder called [name]. Keep going until you can't find any more emails related to that topic.",
+  "Look at the emails in my catch-all category and suggest new subcategories they could be sorted into."
+ ],
+ "cautions": [
+  "Asking an AI to review a huge amount of email in one shot can backfire. It may lose focus, misunderstand, and wander into unrelated folders.",
+  "Microsoft 365 Copilot cannot move emails by itself. Do not assume an AI can take an action until you have asked or tested it.",
+  "Test on a small sample (one week) before letting the AI act on thousands of emails.",
+  "Autopilot means the AI acts without asking, so use it only once you trust the process.",
+  "Only point AI tools at data they are approved for. The colleague confirmed their email had no PII or PHI before using VS Code with it.",
+  "This approach was new and experimental. Dominique had not tried opening emails in tabs this way before, so expect some trial and error."
+ ],
+ "qa": [
+  {
+   "question": "Can Microsoft 365 Copilot put emails into folders for me?",
+   "answer": "No. When asked, it said it can help find and organize information but cannot actually move messages into Outlook folders. That is why GitHub Copilot in VS Code was used to take the actions."
+  },
+  {
+   "question": "How far back can I search?",
+   "answer": "Do not go back too far at first. Try one week to see how it goes, then work back week by week (or at most a month at a time), possibly using a skill to automate the repetition."
+  },
+  {
+   "question": "Is this something new you're trying?",
+   "answer": "Yes. It came from Dominique's 'second brain' project: letting one AI control another, using Microsoft 365 Copilot's access to your inbox and VS Code's ability to take actions in a browser."
+  },
+  {
+   "question": "Is it looking through everything or just the date range?",
+   "answer": "It is looking through the results Microsoft 365 Copilot returned for that date range."
+  },
+  {
+   "question": "What if I wanted to look at 1,200 emails?",
+   "answer": "Go slowly and methodically, but you do not have to watch. An easier route than building a list is to have the VS Code AI go straight through your inbox, open each email, analyze it, file or label it, and move on."
+  },
+  {
+   "question": "Could I give it a general search pattern, like *.* on an old hard drive?",
+   "answer": "Potentially. But you can simply tell it to open Outlook to your inbox and work through emails one by one based on the topics you describe."
+  },
+  {
+   "question": "Could I ask it to discover the topics on its own?",
+   "answer": "Yes. Have it go through emails, keep a log of the kinds of emails it finds, create a category once a topic shows up often enough, and apply it to past and future matches."
+  },
+  {
+   "question": "How do you know it's been categorized?",
+   "answer": "You will see the category label appear on the email in Outlook once the AI applies it."
+  },
+  {
+   "question": "Can I list several categories in one request?",
+   "answer": "Yes. Create the categories ahead of time, list them, and tell the AI to find and label matching emails, with a catch-all for anything that does not fit."
+  },
+  {
+   "question": "Will it also go through attachments?",
+   "answer": "Probably not unless you tell it to. It can click to open attachments like Word documents and read them or take screenshots."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Pairing Microsoft 365 Copilot (search) with GitHub Copilot in VS Code (action) to open topic-related emails",
+   "steps": [
+    "Create a new folder for the experiment inside the main VS Code projects folder.",
+    "In VS Code, choose File, then Open Folder, select the new folder, and click Manage, then Trust.",
+    "Open View, then Browser, go to Microsoft 365 Copilot Chat, and sign in.",
+    "Set the Work IQ mode to 'Think Deeper.'",
+    "Ask Copilot to find inbox emails about a topic from the past week, with links to each email in Outlook on the web.",
+    "In VS Code's chat, switch the model to Opus 5.5.",
+    "Tell it that Microsoft 365 Copilot gathered a list of emails in the integrated browser and ask it to open each one in a new tab.",
+    "Approve sharing the page (or switch to Autopilot).",
+    "Sign in on one tab, then tell the AI to refresh the others."
+   ],
+   "outcome": "The AI found eight emails from Copilot's results and opened each in its own Outlook tab, ready to be moved or labeled."
+  },
+  {
+   "what": "Having the AI create and apply an Outlook category",
+   "steps": [
+    "Open Outlook on the web in the AI-controlled browser.",
+    "Ask the AI to create a 'web updates' category, find the most recent email about website updates, and add the category to it.",
+    "Watch as it searches, selects the email, creates the category, and applies the label."
+   ],
+   "outcome": "The new category appeared on the correct email. This showed the AI can label mail directly, and Dominique called the approach 'easier than I thought.'"
+  }
+ ],
+ "publicLinks": [
+  "https://m365.cloud.microsoft/chat"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FVibeCoding%2FShared%20Documents%2FGeneral%2FRecordings",
+  "inFolder": true
+ }
+}

@@ -1,0 +1,202 @@
+{
+  "slug": "agents",
+  "order": 14,
+  "module": "Automation",
+  "level": "Next steps",
+  "title": "Agents: AI that does the work, not just the talking",
+  "subtitle": "Meet the kind of AI that can open your files, make a plan, and finish the job while you supervise.",
+  "minutes": 14,
+  "icon": "Bot",
+  "summary": "A chatbot tells you how to do something. An agent actually does it: it reads your files, makes a plan, and carries it out. This lesson shows how to work with an agent safely in VS Code, from picking the right mode to deciding how much freedom to give it.",
+  "youWillLearn": [
+    "The difference between a chatbot and an AI agent",
+    "When to use Ask, Plan and Agent mode in VS Code",
+    "What Default Approvals, Bypass Approvals and Autopilot each allow",
+    "Safety habits for agent work: move instead of delete, watch closely, check the results",
+    "How to pick a model and effort level, and leave instructions for next time"
+  ],
+  "sections": [
+    {
+      "id": "chatbots-talk-agents-do",
+      "heading": "Chatbots talk. Agents do.",
+      "body": "Most people meet AI as a **chatbot**: you ask how to tidy a messy folder, it gives you a list of steps, and *you* do the clicking.\n\nAn **agent** can take action. In VS Code with GitHub Copilot, the AI can look at the files in the folder you open, create folders, move files, run commands, and open websites. You describe the goal, and it does the steps while you watch.\n\nThe animation below shows one request handled both ways: the chatbot hands you instructions, and the agent does the work.",
+      "animation": "chatbot-vs-agent",
+      "callout": {
+        "type": "analogy",
+        "title": "GPS vs. a driver",
+        "body": "A chatbot is like a GPS: it tells you every turn, but you drive. An agent is like a driver: you say where to go, and it takes you there. You still sit up front and can say \"stop.\""
+      }
+    },
+    {
+      "id": "ask-plan-agent",
+      "heading": "Ask, Plan, Agent: pick the right mode",
+      "body": "The VS Code chat box has a mode switch. Dominique's pattern: **get options in Ask, plan in Plan, act in Agent.** When a colleague wanted new dashboard icons, Dominique used Ask mode to get a list of options, let the colleague choose, then switched to Agent mode to apply it. Left in Agent mode, the AI would have made that choice itself.",
+      "steps": [
+        {
+          "title": "Ask mode: just talk",
+          "body": "It answers and suggests options but changes nothing. Use it for \"give me five choices.\""
+        },
+        {
+          "title": "Plan mode: think first",
+          "body": "It asks you questions and writes a plan without touching your files. Review it and ask, \"What am I missing?\""
+        },
+        {
+          "title": "Agent mode: do it",
+          "body": "It does the work: creating, moving and editing files or running commands. Switch here once you like the plan."
+        }
+      ],
+      "callout": {
+        "type": "dominique",
+        "title": "Dominique's tip",
+        "body": "Add this line before the AI plans anything: **\"Please ask me clarifying questions.\"** Otherwise it guesses. Your answers make the result fit how you actually work."
+      }
+    },
+    {
+      "id": "approval-levels",
+      "heading": "How much freedom? Approval levels",
+      "body": "VS Code also lets you choose how often the agent must ask permission. Try the slider below.\n\n- **Default Approvals:** asks before each action. Safest, but you click \"Allow\" a lot.\n- **Bypass Approvals:** skips permission prompts, even for risky actions like editing files or running commands.\n- **Autopilot:** approves every step itself, keeps going until it decides the job is done, retries on errors, and even **answers its own clarifying questions** so it never stalls.\n\nThat last part surprised Dominique on a recording: Autopilot answered questions meant for Dominique (\"a little scary\"). The fix was switching back to Default Approvals and asking it to repeat the questions. In another session, Autopilot submitted a leave request without asking first.\n\nThe prompts can feel annoying, but Dominique says they exist for a reason: otherwise the AI \"could just go rogue and start deleting all your stuff.\"",
+      "animation": "approval-levels",
+      "callout": {
+        "type": "warning",
+        "title": "Turn Autopilot off while you answer questions",
+        "body": "Use Default Approvals while planning. Save Autopilot for long, repetitive work you already trust, and keep watching."
+      }
+    },
+    {
+      "id": "downloads-demo",
+      "heading": "Real example: cleaning up a messy Downloads folder",
+      "body": "In a solo recording, Dominique let an agent tackle a Downloads folder full of duplicates and logos downloaded again and again because the first copy couldn't be found. Watch it in the [Downloads folder session](/sessions/2026-04-02-ai-agent-cleans-downloads-folder).",
+      "steps": [
+        {
+          "title": "Check what it can see",
+          "body": "First question: \"Do you have access to my Downloads folder?\""
+        },
+        {
+          "title": "Pick a model and Plan mode",
+          "body": "Sonnet instead of the pricier Opus, to save the monthly allowance. Plan mode, so nothing moved yet."
+        },
+        {
+          "title": "Describe the mess and ask for questions",
+          "body": "Using voice typing (Windows key + H), Dominique described the problem and asked for clarifying questions."
+        },
+        {
+          "title": "Answer its questions",
+          "body": "Dominique chose topic folders with file-type subfolders, a brand-assets folder for logos, a \"review and delete\" folder for likely duplicates, plus archives, installers, personal and catch-all folders."
+        },
+        {
+          "title": "Approve a plan that moves, never deletes",
+          "body": "Moves only, so every change could be undone."
+        },
+        {
+          "title": "Switch to Agent mode and let it run",
+          "body": "About 720 loose items became roughly a dozen tidy folders, with 119 likely duplicates set aside. Cost: about 1% of the monthly allowance."
+        }
+      ],
+      "callout": {
+        "type": "va",
+        "title": "Know what's in the folder",
+        "body": "An agent can read everything in the folder you open. As of late 2026, VS Code with GitHub Copilot was **not approved for PII or PHI**. Keep Veteran personal and health information out of it, and check current VA guidance."
+      }
+    },
+    {
+      "id": "move-dont-delete",
+      "heading": "Safety habit: move, don't delete",
+      "body": "Dominique insists that agents **move files instead of deleting them**, because an AI once deleted all of Dominique's files. When backing up to OneDrive, Dominique's agent first did a read-only survey, then made a plan, then *copied* the files rather than moving them.\n\n- Start with: \"Look, but don't change anything yet.\"\n- Ask it to move or copy, never delete.\n- Send anything questionable to a \"review\" folder so *you* decide.\n- Practice on things you could rebuild, not important records.\n- Careful when screen sharing: the agent may list personal files."
+    },
+    {
+      "id": "watch-what-it-does",
+      "heading": "Watch what it actually does",
+      "body": "Agents can sound busy when they aren't. In the Downloads demo, the AI kept saying it was \"evaluating\" and \"writing the script,\" but nothing changed. Dominique stopped it, switched to Default Approvals, and asked directly whether it was moving files. It had been doing nothing.\n\nDominique's lesson: \"Sometimes you have to get a hold of the AI and see what it's doing.\" Agents can loop or wander off task while still reporting progress.\n\n- Keep the folder or web page open beside the chat.\n- Press stop any time something looks wrong.\n- You can type new instructions while it works; it picks them up at its next chance.\n- Check the final result yourself.",
+      "callout": {
+        "type": "tip",
+        "title": "Questions that get a straight answer",
+        "body": "- \"Are you stuck?\"\n- \"Can you give me the path to the folder where you are actually doing the work? I don't see anything happening.\"\n- \"Are you actually moving any files?\""
+      }
+    },
+    {
+      "id": "models-and-effort",
+      "heading": "Picking a model and an effort level",
+      "body": "Dominique always picks the model manually: click **Auto** under the chat box to open the model menu. The community's rule of thumb as of late 2026:\n\n- **Opus** (most powerful, priciest): complicated work or the first build of something important.\n- **Sonnet**: everyday and routine jobs, like the Downloads cleanup.\n- **Haiku**: very simple changes. It struggled with browser tasks.\n\nIf a lighter model keeps getting stuck, switch up mid-task. In one session, Sonnet stalled on a dashboard and Opus finished it.\n\n**Effort level** is how long the AI thinks. Use higher effort for big jobs you can walk away from, and lower effort for quick back-and-forth. Members put it as \"plan in low, build in high.\" Bigger models and higher effort both use more monthly credits; hover over the Copilot icon at the bottom of VS Code to check usage.",
+      "callout": {
+        "type": "va",
+        "title": "Model names change fast",
+        "body": "Names like Opus 5.5 and Sonnet 5.5 were current as of late 2026. Your menu may differ; follow current VA guidance on approved tools."
+      }
+    },
+    {
+      "id": "leave-instructions",
+      "heading": "Leave instructions for next time",
+      "body": "At the end, Dominique asked the agent to write a text file explaining the new folder structure, since it \"might be useful for you too\" next time. The file said where new files go, and that anything that doesn't fit goes in the miscellaneous folder.\n\nUse this habit everywhere. Before clearing a long chat, ask for a {{handoff|handoff document}}, then have the next chat read it. And if you'll repeat the job, turn it into a skill: [Skills: teach your AI a task once](/learn/skills)."
+    }
+  ],
+  "tryIt": [
+    {
+      "title": "Practice the Ask, Plan, Agent pattern on a junk folder",
+      "body": "1. Make a folder called `Agent Practice` with 10 or so harmless files (blank documents, copies of a public flyer).\n2. In VS Code, use `File > Open Folder` to open it.\n3. In **Ask** mode: \"How would you organize these files?\"\n4. In **Plan** mode: \"Make a plan to organize these files into folders. Move files, never delete. Please ask me clarifying questions first.\"\n5. Answer its questions and read the plan.\n6. Switch to **Agent** mode with **Default Approvals** and say \"Go ahead.\" Watch the folder as files move."
+    },
+    {
+      "title": "Ask for a note to your future self",
+      "body": "When it's done, type: \"Create a text file that explains this folder structure, so you can follow it next time.\" Read it. Could a coworker follow it too?"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What's the main difference between a chatbot and an AI agent?",
+      "a": "A chatbot answers and gives you instructions. An agent takes action itself, like moving files or running commands, while you supervise."
+    },
+    {
+      "q": "You want five icon ideas to choose from, without anything changing yet. Which mode do you use?",
+      "a": "Ask mode. Once you've chosen, switch to Agent mode to apply it."
+    },
+    {
+      "q": "Why did Dominique turn Autopilot off during the question-and-answer stage?",
+      "a": "Autopilot never stalls, so it answered its own clarifying questions. Default Approvals made it wait for Dominique's real answers."
+    },
+    {
+      "q": "The agent says it's working, but nothing in the folder is changing. What should you do?",
+      "a": "Stop it and ask directly: \"Are you actually moving any files?\" Agents can loop while claiming progress, so check real results."
+    }
+  ],
+  "keyTerms": [
+    "agent",
+    "chatbot",
+    "agent-mode",
+    "autopilot",
+    "opus-sonnet-haiku",
+    "thinking",
+    "premium-requests",
+    "human-in-the-loop",
+    "handoff",
+    "github-copilot"
+  ],
+  "relatedSessions": [
+    "2026-04-02-ai-agent-cleans-downloads-folder",
+    "2025-12-18-polishing-a-dashboard-with-screenshots",
+    "2026-08-20-spreadsheet-to-pdf-report",
+    "2026-06-11-show-and-tell-first-builds",
+    "2026-10-27-teaching-ai-a-scheduling-website",
+    "2026-09-04-interactive-dashboard-then-pdf"
+  ],
+  "links": [
+    {
+      "label": "Get set up with VS Code and GitHub Copilot",
+      "url": "/setup",
+      "note": "The steps to get an AI agent on a VA computer."
+    },
+    {
+      "label": "Watch the Downloads folder cleanup",
+      "url": "/sessions/2026-04-02-ai-agent-cleans-downloads-folder",
+      "note": "The full solo recording, including the Autopilot surprise."
+    },
+    {
+      "label": "Next lesson: Skills",
+      "url": "/learn/skills",
+      "note": "Teach your agent a task once so it repeats it the same way."
+    },
+    {
+      "label": "Prompt library",
+      "url": "/prompts",
+      "note": "Ready-to-copy prompts from the community."
+    }
+  ]
+}

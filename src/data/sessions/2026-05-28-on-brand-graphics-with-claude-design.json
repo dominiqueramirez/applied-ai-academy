@@ -1,0 +1,230 @@
+{
+ "slug": "2026-05-28-on-brand-graphics-with-claude-design",
+ "date": "2026-05-28",
+ "title": "Making on-brand social media graphics with Claude Design",
+ "oneLiner": "Dominique shows Claude Design, a tool that builds editable, VA-branded graphics from a plain-English request, and makes a research-summary graphic live for a participant.",
+ "type": "office-hours",
+ "durationMin": 32,
+ "topics": [
+  "media"
+ ],
+ "summary": "This shorter session introduced Claude Design, a newer feature from Anthropic (the company behind Claude) that creates graphics, web pages, and even animations from a plain-English description. VA's approved version of Claude does not include it yet, so Dominique demonstrated it on a personal account using only public content, explaining that people across VA have access to different tools, and it helps to see what is coming.\n\nDominique started with a real problem: Instagram posts cannot include clickable links, so it is hard to send people to an article. Dominique gave Claude Design an article and asked for an Instagram carousel (a swipeable set of images) summarizing it. The result pulled out a quote and key numbers and used VA colors, fonts, and the VA seal.\n\nThe secret was a 'design system,' a saved set of brand rules (colors, fonts, logos, page styles) that Claude Design uses for everything it makes. VA publishes its design system publicly on GitHub, so Dominique had Claude Design read it and build a VA design system automatically.\n\nA participant who works in VA research described short animated slideshows they used to make to get people to read research summaries. Dominique built a square social media graphic live from a public research summary. Claude Design asked clarifying questions, made a to-do list, pulled VA logos from the design system, and checked its own work.\n\nThe key lesson for beginners: unlike a regular AI image, everything Claude Design makes is built like a small web page, so every word, shape, and color stays editable. You can add 'tweaks' (sliders and switches for colors and styles), export to Canva or VS Code, or just tell it, 'move the logo down 50 pixels,' as if talking to a web developer.",
+ "chapters": [
+  {
+   "time": "00:07",
+   "title": "Solving Instagram's 'no links' problem",
+   "explanation": "Instagram does not allow clickable links in regular posts, which makes it hard to point people to an article. Dominique's workaround: give Claude Design the article and ask for an Instagram carousel, a set of images people swipe through, that summarizes it. The AI did all of it. It pulled a quote from the article, found the key numbers and put them in a table, and ended with the website address to visit. It also used VA's branding, including the seal, the proper fonts, and VA colors. Dominique stressed, 'I didn't create any of this.'"
+  },
+  {
+   "time": "01:55",
+   "title": "Why show tools VA doesn't have yet?",
+   "explanation": "Claude Design is not part of VA's version of Claude yet, so Dominique used a personal Claude account for the demo. Dominique explained the thinking: VA keeps getting access to new tools, but not everyone at VA has access to the same ones. If the sessions only covered what everyone can use today, they would miss a lot. So the plan is to show useful tools now, so people are ready when, as Dominique expects, those tools become available at VA too."
+  },
+  {
+   "time": "02:35",
+   "title": "What Claude Design is, and what 'tweaks' are",
+   "explanation": "Claude Design is a recently released feature from Anthropic, the company that makes Claude. You describe what you want, and it designs it. For the carousel, it defaulted to a square 1080-by-1080 pixel size, and Dominique also had it add a download button. Dominique then asked for 'tweaks,' which are controls added to the design so you can change parts of it without starting over, like switching accent colors. Dominique imagined adding more tweaks later, such as swapping the blue background for VA's red or green brand colors with a matching gradient. Claude Design use counts against your usage, which you can check under Settings and then Usage, and you reach it at claude.ai/design."
+  },
+  {
+   "time": "05:05",
+   "title": "Design systems: teaching Claude your brand",
+   "explanation": "Before making anything, Claude Design has you build a 'design system,' a saved collection of your brand's rules: colors, fonts, heading styles, logos, buttons, and alert boxes. Here is the clever part: VA publishes its design system publicly on GitHub, the documentation behind design.va.gov. Dominique asked Claude where it was, then had Claude Design read it and build a VA design system automatically, including fonts, heading structure, primary and neutral colors, alert styles, and logo files. That setup conversation was long. Claude even warned that starting a new chat would save over 200,000 tokens, so Dominique avoided chatting in it further."
+  },
+  {
+   "time": "08:11",
+   "title": "What can you make with it?",
+   "explanation": "Once your design system exists, every new project can use it. Dominique listed options: graphics, mobile app screens, web pages, social media images, and motion graphics, meaning short animations. Examples included an animated 'lower third' (the name-and-title bar that slides in at the bottom of a video), an animated press-release graphic, or a small animated 'follow us' button. A participant who does a lot of photo editing asked about Photoshop. Dominique said Claude Design is not great for editing photos, but it is a good place to create a background or template, which you can then combine with photos you edited in Photoshop."
+  },
+  {
+   "time": "11:27",
+   "title": "A participant's request: bringing research summaries to life",
+   "explanation": "A participant who works in VA research described something they used to do in an older version of Adobe Express: turn a paragraph-long research summary into a short animated slideshow, one sentence per slide, fading in and out over an image with music, ending on the VA logo. The goal was to get people to actually read the summary instead of facing a block of text. That feature had been removed from Adobe Express. They shared a public research summary about a new artificial lung material, and Dominique set out to see what Claude Design could do with it."
+  },
+  {
+   "time": "13:45",
+   "title": "Building a graphic live",
+   "explanation": "Dominique started a new project using the VA design system, chose 'high fidelity' (a finished-looking design), and picked a brand-new Claude Opus model. The prompt asked for a social media graphic using the article's image and text, at a 1:1 (square) ratio, with the full paragraph pasted in. Even without being told to, Claude Design asked clarifying questions: how many design directions (one, to save time), how much text (a short one- or two-sentence summary), whether to feature the main statistic as a big number (yes), where it would be posted (Instagram), and what tone (clean and clinical). Dominique appreciated being asked instead of having it guess."
+  },
+  {
+   "time": "17:02",
+   "title": "Watching it work: assets and logos pulled in",
+   "explanation": "Claude Design made a to-do list and began gathering assets, the pieces it would use, like fonts, an illustration, and logos. Because the full VA design system was loaded, it already had access to VA seals and logo files. The participant noticed how big some of the logo files were, and Dominique joked about often hunting for the right logo, which this saves. Dominique gave credit to whoever put VA's design system on GitHub, because it takes so much work out of making on-brand designs."
+  },
+  {
+   "time": "18:20",
+   "title": "Other platforms, and wireframes vs. finished designs",
+   "explanation": "A participant asked whether other AI platforms offer something similar. Dominique was not sure, but said there are add-ons for VS Code that work much like Claude Design, which could be a future lesson since it is unclear when VA will get Claude Design itself. Dominique also explained the two starting options. A wireframe is a rough layout showing where things go, without real styling or your design system, and it uses fewer tokens. High fidelity is the polished version. Many people start with a wireframe, get the layout right, then move to high fidelity."
+  },
+  {
+   "time": "20:20",
+   "title": "The result, and why everything stays editable",
+   "explanation": "The finished graphic had a simple flat lung illustration, a short headline, the key statistic, VA research branding at the top, and the VA mark, publisher, and date at the bottom. Claude Design 'verified' its work, then suggested next steps: a tall version for Instagram Stories, a slot for licensed artwork instead of its drawing, and easy wording changes. Dominique's biggest point: this is not a flat picture like ChatGPT makes. It is built like a small web page (HTML), so every word, shape, and circle is separately editable. You could even make a better illustration elsewhere and tell it to swap it in, then reuse the whole thing as a template."
+  },
+  {
+   "time": "22:53",
+   "title": "Sharing, exporting, and adding tweaks",
+   "explanation": "Under Share, you can send a design to Canva to keep editing there, or export it as a ZIP file and open it in VS Code with an AI assistant, since AI tools are great at working with HTML. You can also ask for a button to download it as a PNG image or PDF. Dominique then typed a tweak request: 'I want to be able to swap out different VA brand colors for the background and text elements of this graphic.' Dominique had learned from others that it pays to think carefully about your tweaks, for example asking for a gradient control where you choose radial or straight and how far it reaches, much like in Photoshop."
+  },
+  {
+   "time": "26:20",
+   "title": "Adding tweaks later and talking to it like a web developer",
+   "explanation": "A participant asked whether tweaks must be planned up front. No: Dominique added tweaks to the earlier carousel after it was built, including style presets and a headline editor. Direct drag-and-drop editing was not available, but you can just talk to it. Dominique had uploaded a correct set of logos and said the ones in use were wrong; it swapped them. Then: make the logos bigger on slides 2 through 7, and move slide 1's logo down about 50 pixels. 'You can just talk to it as though it was a web developer.' The new graphic's tweak panel soon appeared, with VA background colors, text colors, and accent bar options."
+  },
+  {
+   "time": "30:21",
+   "title": "Wrap-up",
+   "explanation": "Dominique called this 'a very, very basic' look at Claude Design: one graphic made in a few minutes. Dominique, who studied business administration and information systems rather than design, said that is exactly why these tools are appealing: the AI handles design know-how. Dominique offered to send the finished graphic to the participant, mentioned that the tool can also make motion graphics like animated lower thirds for videos, and invited everyone to ask questions in the team chat."
+  }
+ ],
+ "keyTakeaways": [
+  "Claude Design creates graphics, web pages, and animations from a plain-English request, but it was not yet available in VA's version of Claude.",
+  "Start by building a design system (your brand's colors, fonts, and logos) so every design comes out on-brand.",
+  "VA's design system is public on GitHub, and Claude Design can read it to build a VA design system for you.",
+  "Designs are built like web pages, so every word, color, and shape stays editable, unlike a flat AI-generated image.",
+  "Use 'tweaks' to add simple controls, like color switches, so you can adjust a design without starting over; you can add them any time.",
+  "Talk to it like a web developer: 'make the logos bigger on slides 2 through 7' or 'move the logo down 50 pixels.'",
+  "Choose a wireframe to sketch a layout cheaply, then high fidelity for the finished design.",
+  "Export to Canva, download as PNG or PDF, or take the files into VS Code for more AI editing.",
+  "Long design conversations use a lot of tokens; start a new chat when the AI suggests it."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Claude Design",
+   "whatItIs": "A feature from Anthropic that designs graphics, web pages, and animations from a plain-English description.",
+   "howItWasUsed": "Dominique used it to make a VA-branded Instagram carousel and, live, a square research graphic."
+  },
+  {
+   "name": "Claude (Opus)",
+   "whatItIs": "Anthropic's most capable AI model family.",
+   "howItWasUsed": "Dominique chose a brand-new Opus model to power the live design."
+  },
+  {
+   "name": "VA Design System (design.va.gov)",
+   "whatItIs": "VA's public collection of web design rules, colors, fonts, components, and logos, with its documentation published on GitHub.",
+   "howItWasUsed": "Claude Design read it to automatically build a VA design system for on-brand graphics."
+  },
+  {
+   "name": "GitHub",
+   "whatItIs": "A website where people and organizations publish and share project files.",
+   "howItWasUsed": "It is where VA's design system documentation is publicly available."
+  },
+  {
+   "name": "Canva",
+   "whatItIs": "An online graphic design tool.",
+   "howItWasUsed": "Claude Design can send a finished design to Canva for further editing."
+  },
+  {
+   "name": "VS Code",
+   "whatItIs": "A free program for editing files and projects that can include an AI assistant.",
+   "howItWasUsed": "A design exported as a ZIP can be opened there and edited with AI; VS Code add-ons that mimic Claude Design were mentioned."
+  },
+  {
+   "name": "Adobe Photoshop",
+   "whatItIs": "Professional photo editing software.",
+   "howItWasUsed": "Suggested for editing photos, which can then be placed into a Claude Design template."
+  },
+  {
+   "name": "Adobe Express",
+   "whatItIs": "Adobe's simple online design tool.",
+   "howItWasUsed": "A participant used to make animated research slideshows there before that feature was removed."
+  },
+  {
+   "name": "ChatGPT",
+   "whatItIs": "OpenAI's AI assistant, which can create images.",
+   "howItWasUsed": "Contrasted with Claude Design because its images are flat pictures; suggested as a way to create an illustration to swap in."
+  }
+ ],
+ "tips": [
+  "To get around Instagram's lack of links, have AI turn an article into a carousel that summarizes it.",
+  "Build a design system first; for VA branding, point Claude Design at VA's public design system on GitHub.",
+  "If the AI says starting a new chat will save tokens, do it.",
+  "Pick 'wireframe' to work out a layout cheaply, then 'high fidelity' for the finished piece.",
+  "Ask for only one design direction when you want faster results and fewer tokens used.",
+  "Ask the AI to add a download button so you can save designs as PNG or PDF.",
+  "Spend time defining good tweaks, such as specific color sets or a gradient control, for finer control later.",
+  "Give exact instructions like a web developer would get, such as 'lower the logo about 50 pixels.'",
+  "Upload correct logo files and tell the AI to swap them in.",
+  "If the AI's illustration is weak, create a better one elsewhere and tell Claude Design to swap it in as an asset.",
+  "Keep a finished design as a reusable template and change the text each time.",
+  "Use Claude Design for backgrounds and templates, and Photoshop for photo edits, then combine them."
+ ],
+ "examplePrompts": [
+  "Here's an article. Can you make me an Instagram carousel that summarizes the information in this article?",
+  "Where is the VA design system on GitHub?",
+  "I would like to create a social media graphic using the text in this image and a graphic similar to the one in the picture. This is for an artificial lung. Make it a 1:1 ratio. Here's the full text of the paragraph. Ask me questions for clarity.",
+  "I want to be able to swap out different VA brand colors for the background and text elements of this graphic.",
+  "Give me some tweaks.",
+  "The logos we've been using are the wrong ones. I was just given the correct files. Swap them in for the logos that are already present.",
+  "On slides 2 through 7, increase the size of the logos. On slide 1, lower the logo a little bit, maybe 50 pixels lower.",
+  "I want to be able to download this as a PDF or PNG. Can you give me a download button?"
+ ],
+ "cautions": [
+  "Claude Design was not available in VA's version of Claude at the time; Dominique demonstrated it on a personal account using only public article content.",
+  "Long design conversations can use hundreds of thousands of tokens; Claude warned that starting a new chat would save over 200,000.",
+  "Claude Design use counts against your account's usage limits; check Settings and then Usage.",
+  "AI-drawn illustrations may need to be replaced with proper licensed artwork; Claude Design offered a placeholder for that.",
+  "Claude Design is not a photo editor; use a dedicated photo editing tool for photos.",
+  "Dominique did not show work made for an outside client on the recording; do not share others' work without permission."
+ ],
+ "qa": [
+  {
+   "question": "Can it help with photo editing, like in Photoshop?",
+   "answer": "Not really. It is better for making a background or template graphic, which you can then combine with photos you edited in Photoshop."
+  },
+  {
+   "question": "Could it recreate the short animated slideshows I used to make for research summaries in Adobe Express?",
+   "answer": "Dominique tried it live and built a square social media graphic from a research summary in a few minutes. Claude Design can also make motion graphics, so animated versions are possible."
+  },
+  {
+   "question": "Have you tried this on other AI platforms?",
+   "answer": "Dominique was not sure others have it, but there are VS Code add-ons that work much like Claude Design, which could be a future session."
+  },
+  {
+   "question": "Can you add tweaks after the fact, or do you have to get it all right the first time?",
+   "answer": "You can add them any time. Dominique added tweaks to the earlier carousel after it was finished."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Instagram carousel summarizing an article",
+   "steps": [
+    "Open Claude Design and select your VA design system.",
+    "Give it the article and ask for an Instagram carousel that summarizes it.",
+    "Ask for a download button.",
+    "Later, ask for tweaks such as color and style options.",
+    "Upload corrected logos and give size and position fixes in plain English."
+   ],
+   "outcome": "A swipeable, VA-branded carousel with a quote, key statistics, and a closing call to visit the website."
+  },
+  {
+   "what": "Building a VA design system from GitHub",
+   "steps": [
+    "Ask Claude where VA's design system lives on GitHub.",
+    "In Claude Design, start a new design system and point it at that public repository.",
+    "Let it pull in fonts, colors, heading styles, alerts, and logo files.",
+    "Start a fresh chat afterward to avoid using huge amounts of tokens."
+   ],
+   "outcome": "A reusable VA design system available to every future project."
+  },
+  {
+   "what": "A square research-summary graphic built live",
+   "steps": [
+    "Start a new project with the VA design system and choose high fidelity.",
+    "Pick a model and describe the graphic, pasting the research summary and the article image.",
+    "Answer the clarifying questions about directions, amount of text, featured statistic, platform, and tone.",
+    "Let it gather assets, build the graphic, and verify its work.",
+    "Edit any text directly, then add a tweak for swapping VA brand colors."
+   ],
+   "outcome": "A clean, clinical 1:1 Instagram graphic with VA research branding, an illustration, a headline, and a featured statistic, plus a color-tweak panel."
+  }
+ ],
+ "publicLinks": [
+  "https://claude.ai/design",
+  "https://design.va.gov",
+  "https://www.research.va.gov"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260528_134216-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

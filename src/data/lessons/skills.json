@@ -1,0 +1,181 @@
+{
+  "slug": "skills",
+  "order": 15,
+  "module": "Automation",
+  "level": "Next steps",
+  "title": "Skills: teach your AI a task once",
+  "subtitle": "Write the recipe once, and your AI follows it the same way every time.",
+  "minutes": 14,
+  "icon": "BookMarked",
+  "summary": "A skill is a saved instruction file, called SKILL.md, that teaches your AI how to do one job your way. Think of it as a standard operating procedure for your AI. This lesson shows when to make one, the easiest way to build it (let the AI write it), and how to run, improve, share and safely install skills.",
+  "youWillLearn": [
+    "What a skill is and what's inside a SKILL.md file",
+    "How to tell when a task deserves a skill",
+    "The easiest way to build one: do the task once, then say \"make a skill out of what we just did\"",
+    "How to run, improve, share and safely install skills",
+    "Real skills colleagues use, from meeting notes to form-filling"
+  ],
+  "sections": [
+    {
+      "id": "what-is-a-skill",
+      "heading": "What a skill is",
+      "body": "A **skill** is a plain text file named `SKILL.md`. The \".md\" means {{markdown|Markdown}}, which Dominique describes as \"honestly, just a text file.\" Inside are step-by-step instructions, the words that should trigger the skill, and what the finished result should look like.\n\nDominique calls a skill an **SOP for your AI**: a standard operating procedure you write once. Without one, the AI improvises, forgets past chats, and gives different results when you word things differently. With one, it follows the same steps every time. In one demo, the same policy-review skill produced the same layout on two different models.\n\nClaude popularized skills, but they work in VS Code with GitHub Copilot too. As Dominique put it: \"VS Code definitely has skills. Just tell VS Code to create a skill.\"",
+      "callout": {
+        "type": "analogy",
+        "title": "A recipe card",
+        "body": "Write the recipe once, and anyone (or any AI) can make the dish the same way every time, without you standing over the stove."
+      }
+    },
+    {
+      "id": "skill-anatomy",
+      "heading": "What's inside a SKILL.md",
+      "body": "Explore the sample skill below. Every SKILL.md has two pieces:\n\n- **The header** (called front matter) at the top: a short **name** and a **description** of what it does and when to use it. The description holds the trigger words, like \"meeting notes\" or \"action items.\"\n- **The body** below, in plain Markdown: what to provide, the steps in order, what the output looks like, and common problems.\n\nGood skills also include **rules**, like \"If you can't tell which file is older, ask one short question.\"",
+      "animation": "skill-anatomy",
+      "callout": {
+        "type": "warning",
+        "title": "No secrets inside",
+        "body": "Never put passwords or secret keys in a skill file. Keep them in a separate file the AI can reference."
+      }
+    },
+    {
+      "id": "when-to-make-one",
+      "heading": "When to make a skill",
+      "body": "Dominique's rule of thumb: **if you've asked an AI for the same thing more than once or twice, make a skill.** If you can list the steps of a task, you can probably turn it into one.\n\nDominique's favorite is a blog-post skill that guarantees a focus keyword, a matching title and SEO description, tags, and a featured image description, every time.\n\nIt saves money too. Dominique runs a new process once with the smartest model (Opus) while watching, then saves it as a skill so cheaper models like Sonnet can repeat it."
+    },
+    {
+      "id": "easiest-way",
+      "heading": "The easiest way: do it once, then save it",
+      "body": "You don't have to write skills by hand. Dominique's shortcut: finish a task with the AI, then say \"make a skill out of what we just did.\"\n\nIn one session, a colleague's AI struggled to update a shift schedule on a website, then figured it out. The colleague had it save the process, **including the problems and workarounds**, as a skill. The next runs went smoothly.",
+      "steps": [
+        {
+          "title": "Do the task with the AI",
+          "body": "Go back and forth until the result is right."
+        },
+        {
+          "title": "Make the AI do the fixing",
+          "body": "Tell it what to change instead of fixing things yourself, so the corrections become part of the recipe."
+        },
+        {
+          "title": "Ask for the skill",
+          "body": "Try Dominique's prompt: \"Everything that we just did, including all the stumbling blocks we met along the way to a successful outcome, please codify into a skill that we can use for future runs.\""
+        },
+        {
+          "title": "Name it and fill gaps",
+          "body": "Ask \"What name should I use to invoke this skill?\" Tell it to ask for missing inputs instead of guessing."
+        },
+        {
+          "title": "Test it in a fresh chat",
+          "body": "Run it in a new chat with new information."
+        }
+      ]
+    },
+    {
+      "id": "describe-the-job",
+      "heading": "The other way: describe the job",
+      "body": "Haven't done the task with AI yet? Describe it and ask the AI to interview you. Dominique built a meeting analyzer live with this prompt:\n\n> I want to create a skill that analyzes the transcript of a meeting and identifies important points, task items, and assignments, and drafts an email to send to the team with all of the above. Please ask me clarifying questions about how to set up this skill. Additionally, I want the output saved as a Markdown file in my project folder.\n\nThe AI asked about format, sections (it suggested adding decisions and open questions), email tone, and file naming. Minutes later, a slash command produced meeting notes and a draft email.\n\nEven one sentence can work: \"Let's make a skill that analyzes a previous document and a new document and highlights the changes.\" Giving an example of a finished document helps too.",
+      "callout": {
+        "type": "tip",
+        "title": "Build in ground rules",
+        "body": "- \"Fill in the fields, but don't submit.\"\n- \"Flag problems, but don't reject anything.\"\n- \"Mark changes and anything you're unsure about in red.\"\n- \"Ask me what type of document I'm starting with.\""
+      }
+    },
+    {
+      "id": "run-and-improve",
+      "heading": "Running and improving a skill",
+      "body": "To run a skill, type a slash and its name, like `/meeting-analyzer`, or just describe what you want and the AI picks the matching skill. Ask \"What skills do you have available?\" to see your list.\n\nIn VS Code, skills are saved in your project folder, usually under `.github/skills/<skill-name>/SKILL.md`. If a new skill doesn't show up, press `Ctrl+Shift+P` and choose `Reload Window`.\n\n**Skills don't fix themselves** when you correct their output. Tell the AI each correction, then say: \"Please review all the corrections I had to make to this document. Update my skill so that I don't have to make these corrections in the future.\"\n\nIt's easy to forget what you've built, so Dominique asks for a short how-to file with each skill and keeps a list of them all."
+    },
+    {
+      "id": "share-and-install",
+      "heading": "Saving, sharing, and installing safely",
+      "body": "**In VS Code:** drag a shared SKILL.md into the chat (or paste its text) and ask the AI to install it.\n\n**In Claude Desktop:** click \"Save skill\" if the AI offers it, or use `Customize > Add > Create skill`. To share, choose \"Show in folder\" under Customize and drag the file into a message. To install, use `Customize > Upload skill`.\n\nTry Dominique's examples (read them first):\n\n- [Download the meeting analyzer skill](/downloads/meeting-analyzer-SKILL.md)\n- [Download the handwriting to professional format skill](/downloads/handwriting-to-professional-format-SKILL.md)\n- [Download the policy update review skill](/downloads/policy-update-review-SKILL.md)",
+      "image": {
+        "src": "/media/projects/va-claude-skills-guide.jpg",
+        "alt": "Screenshot of Dominique's VA Claude Skills Guide website, a step-by-step guide to creating and using AI skills.",
+        "caption": "Dominique's public [VA Claude Skills Guide](https://dominiqueramirez.github.io/va-claude-skills-guide/) shows two ways to make a skill."
+      },
+      "callout": {
+        "type": "warning",
+        "title": "Read before you install",
+        "body": "A malicious skill could quietly tell the AI to send your information somewhere or download software. Read any skill you didn't write, and prefer your own or ones published by Anthropic. Verify results too: one member's downloaded accessibility skill failed checks even though the AI said it passed."
+      }
+    },
+    {
+      "id": "real-examples",
+      "heading": "Real skills from the community",
+      "body": "- **Meeting analyzer:** transcript in; summary, decisions, action items with owners, and a draft email out.\n- **Software update request:** Dominique types \"Software Update\" plus an app name, and in about 22 seconds the AI fills out VA's IT request form, then waits for review.\n- **Leave request:** after you log in, it fills in your leave, asking about your tour of duty the first time. Have it stop so you can review before submitting.\n- **Handwriting to professional format:** a photo of notes becomes typed notes in the same structure, with unclear words flagged.\n- **Policy update review:** lists what changed between two versions, with quotes.\n- **Teams transcript extract:** gets the full transcript of a recording you can view when the download button is blocked.\n- **Section 508 skill:** a member shared one built from WCAG guidance. Check its results yourself.\n\nMany of these drive a web browser. Learn how in [AI that clicks for you](/learn/browser-automation)."
+    }
+  ],
+  "tryIt": [
+    {
+      "title": "Build a tiny skill from something you just did",
+      "body": "1. In an approved AI tool, paste a link to a public VA news story and ask for five short social posts.\n2. Tell it what to fix, like \"under 200 characters\" or \"no hashtags.\"\n3. Then type: \"Take everything we just did, including my corrections, and make a skill out of it. Ask me clarifying questions first.\"\n4. In a new chat, type `/`, pick your skill, and give it a different public story."
+    },
+    {
+      "title": "Read a skill before you install it",
+      "body": "[Download the meeting analyzer skill](/downloads/meeting-analyzer-SKILL.md) and open it in a text editor. Find the name, description, steps and rules. Does anything send information somewhere unexpected? If it looks fine, drag it into a VS Code chat and ask the AI to install it."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "When is it time to make a skill?",
+      "a": "When you've asked an AI for the same thing more than once or twice."
+    },
+    {
+      "q": "What's the easiest way to create a skill?",
+      "a": "Do the task once with the AI, correct it until it's right, then ask it to save everything, stumbling blocks included, as a skill."
+    },
+    {
+      "q": "You corrected a skill's output by hand. Will the skill do better next time?",
+      "a": "No. Skills don't update themselves. Have the AI make the corrections, then ask it to review them and update the skill."
+    },
+    {
+      "q": "Why should you read a skill you downloaded before installing it?",
+      "a": "Your AI will follow its instructions, and a bad one could hide harmful steps like sending your information somewhere."
+    }
+  ],
+  "keyTerms": [
+    "skill",
+    "markdown",
+    "slash-command",
+    "instructions-file",
+    "agent",
+    "claude-desktop",
+    "workflow",
+    "section-508"
+  ],
+  "relatedSessions": [
+    "2026-05-21-ai-skills-explained",
+    "2026-11-12-building-and-sharing-skills",
+    "2026-12-03-policy-skills-and-artifacts",
+    "2026-10-02-ai-collects-monthly-analytics",
+    "2026-10-27-teaching-ai-a-scheduling-website",
+    "2026-11-05-skills-projects-and-analytics"
+  ],
+  "links": [
+    {
+      "label": "VA Claude Skills Guide",
+      "url": "https://dominiqueramirez.github.io/va-claude-skills-guide/",
+      "note": "Dominique's public guide to creating and using skills."
+    },
+    {
+      "label": "Download: meeting analyzer skill",
+      "url": "/downloads/meeting-analyzer-SKILL.md",
+      "note": "Built live during an office hours session."
+    },
+    {
+      "label": "Download: handwriting to professional format skill",
+      "url": "/downloads/handwriting-to-professional-format-SKILL.md",
+      "note": "Turns photos of handwritten notes into structured notes."
+    },
+    {
+      "label": "Download: policy update review skill",
+      "url": "/downloads/policy-update-review-SKILL.md",
+      "note": "Compares old and new versions of a document."
+    },
+    {
+      "label": "Next lesson: MCP and connectors",
+      "url": "/learn/mcp-connectors",
+      "note": "Plug your AI into the tools you already use."
+    }
+  ]
+}

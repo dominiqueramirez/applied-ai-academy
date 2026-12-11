@@ -1,0 +1,223 @@
+{
+  "slug": "vibe-coding-first-app",
+  "order": 10,
+  "module": "Building",
+  "level": "Next steps",
+  "title": "Vibe coding: build your first app (no coding required)",
+  "subtitle": "Describe the tool you wish you had, and let AI write the code while you steer.",
+  "minutes": 14,
+  "icon": "Hammer",
+  "summary": "Vibe coding means building a small app by describing it to an AI in plain English. You steer; the AI writes the code. This lesson covers what makes a great first project and the recipe the Applied AI team used again and again, from a sample file to a tool you can share.",
+  "youWillLearn": [
+    "What vibe coding is, and why \"built with AI\" is not the same as \"has AI inside\"",
+    "How to pick a good first project (boring, repetitive, and a little selfish)",
+    "The recipe: sample file, screenshots, a PRD, Plan mode, then Agent mode",
+    "How to test, fix one thing at a time, and check the numbers"
+  ],
+  "sections": [
+    {
+      "id": "what-is-vibe-coding",
+      "heading": "What is vibe coding?",
+      "body": "**Vibe coding** means building software by describing what you want in plain words and letting an AI write the code. AI researcher Andrej Karpathy coined the term. You explain, look at the result, and say what to change.\n\nThe Applied AI community started in December 2025 as \"Vibe Coding,\" a place where Dominique helped coworkers build small tools. It was renamed in April 2026, because AI turned out to be useful for much more than apps.\n\nDominique's big idea: where you used to *wish* an app existed, now you can just make it. You don't need to know how to code, and the AI will even explain how to use itself if you ask.",
+      "image": {
+        "src": "/media/images/vibe-coding.jpg",
+        "alt": "AI-made illustration of a neon-lit home office with code on screens, a 'Vibe Coding' sign, and a person typing on a laptop.",
+        "caption": "The AI-made welcome image from the team's original \"Vibe Coding\" days."
+      }
+    },
+    {
+      "id": "built-with-not-inside",
+      "heading": "Built with AI is not the same as AI inside",
+      "body": "This is the first thing Dominique tells people. A tool you build *with* AI does not have AI living *inside* it. Once it's built, it's plain code that runs on its own.\n\nSo a dashboard you vibe-code won't chat with you or summarize your posts. It does exactly what it was built to do, and it expects the *same kind of file* every time. (A few tools truly need AI to run, like one that reads numbers from screenshots. Those stay inside an AI platform.)",
+      "callout": {
+        "type": "analogy",
+        "title": "The robot and the bookshelf",
+        "body": "Picture a robot that builds you a bookshelf. When it's done, the robot leaves. The bookshelf holds books well, but it won't recommend one. Your AI-built app is the bookshelf."
+      }
+    },
+    {
+      "id": "first-projects",
+      "heading": "Pick a great first project",
+      "body": "The easiest wins, Dominique says, turn one thing into another:\n\n- **Converters.** A caption file in one format becomes another (for example, VTT to SRT).\n- **Report generators.** A data export becomes the exact email leadership wants. One tool turned a manager's 20 to 30 minutes of weekly copy-and-paste into seconds.\n- **Dashboards.** A spreadsheet you update every week becomes charts you can drop into a report.\n\nLook for **boring, repetitive tasks**. A weekly chore you automate once saves you time 52 times a year. And be a little **selfish**: a problem that bugs *you* is the best first build, because you'll use it. One colleague's first app compared benefit plans for open season.",
+      "callout": {
+        "type": "dominique",
+        "title": "Dominique's standing offer",
+        "body": "Bring a boring, repetitive task, and let's automate it. If you keep doing something wasteful and know there must be a better way, you can probably build it."
+      }
+    },
+    {
+      "id": "the-recipe",
+      "heading": "The recipe, step by step",
+      "body": "The pattern the team used again and again. Steps 4 to 9 happen in VS Code with GitHub Copilot (see [Getting set up](/setup)).",
+      "steps": [
+        {
+          "title": "Pick one problem",
+          "body": "Write one exact sentence about the task. \"Posts we publish\" and \"comments we receive\" are different questions."
+        },
+        {
+          "title": "Gather a real sample file and screenshots",
+          "body": "Export a real sample of the data, ideally as a CSV. Screenshot the look you want: your old report, a site you like, your brand colors."
+        },
+        {
+          "title": "Have a chat AI write a PRD, and read it",
+          "body": "A **PRD** is a written wish list for your app. Ramble to a chat AI, attach your sample, and say: *\"Turn my thoughts into a well-thought-out PRD.\"* Then read it. If it says \"make slides,\" the app will."
+        },
+        {
+          "title": "Make a new, empty folder and open it in VS Code",
+          "body": "Keep one main folder (Dominique's is \"VS Code Apps\") with a subfolder per app. Add your sample file, then use `File > Open Folder`."
+        },
+        {
+          "title": "Start in Plan mode and let it ask questions",
+          "body": "Paste your PRD and add: *\"Ask me any questions you have before you start.\"* Turn Autopilot off, or the AI may answer its own questions."
+        },
+        {
+          "title": "Switch to Agent mode and let it build",
+          "body": "Say go: *\"Build an application based on this PRD using the attached CSV file.\"* Read what the agent asks before clicking Allow."
+        },
+        {
+          "title": "Test, one change at a time",
+          "body": "Ask for one fix per message. Paste errors and screenshots into the chat."
+        },
+        {
+          "title": "Check the numbers against the source",
+          "body": "Compare a few values with your original spreadsheet. Looks can fool you."
+        },
+        {
+          "title": "Save and share",
+          "body": "Zip the folder to share a tool that runs on someone's computer (it won't open inside Teams' file viewer). Or publish it with [GitHub Pages](/learn/git-and-github) if it's public-safe."
+        }
+      ]
+    },
+    {
+      "id": "where-it-lives",
+      "heading": "Tell the AI where your app will live",
+      "body": "Say this up front, or the AI picks for you. In one session it built a Python app that free GitHub hosting can't run. Phrases that work:\n\n- *\"No web server. HTML, CSS, and JavaScript only. It must work just by opening index.html.\"*\n- *\"Build it as a React web app that runs as a static page on my GitHub.\"*\n\nYou don't need to know what React means; the AI does. Also say *\"read the data from the file, don't hard-code it,\"* so you can drop in new data every week.",
+      "compare": {
+        "left": {
+          "title": "Lives on your computer",
+          "items": [
+            "A small folder of HTML, CSS, and JavaScript",
+            "Open index.html and drag in your file",
+            "Zip and share it (about 7 KB)",
+            "Your data never goes online"
+          ]
+        },
+        "right": {
+          "title": "Public page (GitHub Pages)",
+          "items": [
+            "Anyone with the link can open it",
+            "Free hosting, nothing to install",
+            "Never put sensitive data or secrets in it"
+          ]
+        }
+      },
+      "callout": {
+        "type": "warning",
+        "title": "Keep sensitive data out",
+        "body": "As of late 2026, VS Code with GitHub Copilot is **not approved for PII or PHI**. Use public or made-up data, use only approved tools for Veteran data, and check current VA guidance."
+      }
+    },
+    {
+      "id": "test-loop",
+      "heading": "Test, give feedback, repeat",
+      "animation": "build-loop",
+      "body": "Building with AI is a loop: you describe, the AI builds, you test, you give feedback, and around you go. Expect a few laps.\n\n- **One change per message.** Easier for the AI to get right and for you to check.\n- **Paste the error.** The AI can usually fix it without you understanding a word.\n- **Circle it in red.** Draw on a screenshot and paste it in. The AI once fixed two sections it was never told the names of.\n- **Give the right answer.** \"This should read December 3 to December 9. Please figure out why it's wrong.\"\n- **Ask for options first.** Use Ask mode for \"show me some icon choices,\" then Agent mode to apply your pick.",
+      "callout": {
+        "type": "tip",
+        "title": "Fixed? Allegedly.",
+        "body": "The AI will say it fixed something. Check for yourself. Dominique treats every fix as \"allegedly\" done until it shows up on screen."
+      }
+    },
+    {
+      "id": "sample-data",
+      "heading": "Sample data, edge cases, and checking the math",
+      "body": "Built-in **sample data** shows design changes instantly, but test with **real** files too. One dashboard looked perfect on samples, then showed today's date everywhere with real files.\n\nTry the **edge cases**: very long text, date ranges that cross months (\"Dec 31 – 6\" became \"Dec 31 – Jan 6\"), and multi-tab spreadsheets (a CSV saves only one tab).\n\nThen **check the math**. One dashboard showed dates a day early because of time zones. Another time, odd numbers came from the export itself, which stamped every row with one date. When something looks off, open the raw file."
+    },
+    {
+      "id": "showcase",
+      "heading": "See it in action",
+      "image": {
+        "src": "/media/projects/clinic-map.jpg",
+        "alt": "Interactive U.S. map titled '25 VA Clinics Opened', with red clinic labels and a sidebar of filters.",
+        "caption": "Dominique's Clinic Map app, built with AI in VS Code."
+      },
+      "body": "Dominique's team announced new clinics on a crowded U.S. map that took Photoshop work to update. So Dominique had a chat AI write a PRD for a React app, built it in VS Code, and refined it with plain feedback: match this screenshot, use one darker color, add a high-resolution export. Now labels drag anywhere and clinics filter by date.\n\nTry the [Clinic Map](https://dominiqueramirez.github.io/clinic-map/), the [VTT to SRT converter](https://dominiqueramirez.github.io/vtt-to-srt-converter/), or browse the [Showcase](/showcase)."
+    }
+  ],
+  "tryIt": [
+    {
+      "title": "Write your first PRD (no install needed)",
+      "body": "Pick a small, boring task. In an approved chat AI, describe what goes in and what should come out. Then type: *\"Turn my thoughts into a well-thought-out PRD for a simple web app. Ask me questions first.\"* Read the PRD and cross out what you don't need. Use only public or made-up details."
+    },
+    {
+      "title": "Build a tiny converter",
+      "body": "With VS Code and GitHub Copilot set up, make an empty folder called `word-list-tool` and open it with `File > Open Folder`. In Plan mode, type: *\"Build a one-page tool, HTML, CSS, and JavaScript only, that works by opening index.html. I paste words, one per line, and get a comma-separated list. Ask me questions before you start.\"* Build it in Agent mode, then test a long list and an empty box."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You built a dashboard with AI. Can it chat with you about trends in your data?",
+      "a": "No. It was built *with* AI but has no AI inside. It's plain code that charts your file."
+    },
+    {
+      "q": "Why start every app in a new, empty folder?",
+      "a": "The folder sets what the AI can see. It keeps projects separate and gives the AI less to read."
+    },
+    {
+      "q": "Why tell the AI where the app will live?",
+      "a": "Otherwise it may build something you can't use, like a Python app GitHub Pages can't run."
+    },
+    {
+      "q": "Your app's monthly numbers look strange. What should you do?",
+      "a": "Compare a few values with the source and open the raw file. The export itself may be the problem."
+    }
+  ],
+  "keyTerms": [
+    "vibe-coding",
+    "prd",
+    "csv",
+    "vs-code",
+    "folder",
+    "agent-mode",
+    "autopilot",
+    "static-site",
+    "github-pages",
+    "react",
+    "zip"
+  ],
+  "relatedSessions": [
+    "2025-12-15-spreadsheet-to-dashboard",
+    "2026-01-08-form-that-writes-your-report",
+    "2026-01-16-one-click-leadership-report-app",
+    "2026-02-19-building-an-interactive-map-app",
+    "2026-03-20-monthly-averages-app",
+    "2026-07-23-spreadsheets-into-web-apps"
+  ],
+  "links": [
+    {
+      "label": "Clinic Map (live app)",
+      "url": "https://dominiqueramirez.github.io/clinic-map/",
+      "note": "An interactive map built with this recipe."
+    },
+    {
+      "label": "VTT to SRT Converter",
+      "url": "https://dominiqueramirez.github.io/vtt-to-srt-converter/",
+      "note": "A classic first project: a file converter."
+    },
+    {
+      "label": "Getting set up",
+      "url": "/setup",
+      "note": "How to get VS Code and GitHub Copilot at VA."
+    },
+    {
+      "label": "Safety first",
+      "url": "/learn/safety-first",
+      "note": "What data is safe to use with which tools."
+    },
+    {
+      "label": "Next: data and dashboards",
+      "url": "/learn/data-to-dashboards",
+      "note": "Turn spreadsheets into insight."
+    }
+  ]
+}

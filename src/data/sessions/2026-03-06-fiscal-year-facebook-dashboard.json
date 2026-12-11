@@ -1,0 +1,277 @@
+{
+ "slug": "2026-03-06-fiscal-year-facebook-dashboard",
+ "date": "2026-03-06",
+ "title": "Building a fiscal-year Facebook metrics dashboard from Hootsuite exports",
+ "oneLiner": "Dominique and a colleague turned two years of Facebook data exports into an interactive web dashboard with filters, keyword search and click-through links, published free on GitHub Pages in one session.",
+ "type": "build-session",
+ "durationMin": 91,
+ "topics": [
+  "apps",
+  "data"
+ ],
+ "summary": "A colleague had been asked for two fiscal years of Facebook results (views, engagement, posts and followers) and was stuck printing PDF reports from Hootsuite. Dominique showed a better path. First, export the data as CSV files instead of PDFs, because a CSV is pure data while a PDF is mostly layout. Next, make a project folder with a reusable name. Then ask an AI, Gemini this time, to write a product requirements document (PRD), attaching the real data files so it understands them. They read the PRD together and fixed a misunderstanding before handing it to the Claude Opus 4.6 agent in VS Code. While the agent built, Dominique talked about how permissions work, why coding by hand would take forever, and why getting the prompt right matters most, using a leave-donation pledge page as an example. The finished dashboard accepted Hootsuite's zip files by drag and drop, showed totals, trend and content-type charts, and a sortable table of top posts with links to the originals. Everything runs in the browser, so no data is sent anywhere. Dominique published it to GitHub Pages, then improved it live: rows that expand to show the full post, and a total-posts counter that updates with filters. The keyword search turned out to be the star, producing an instant year-long report on any topic. They also learned to read the numbers carefully: one unusual post skewed an average, and a fiscal-year mislabel briefly made the data look broken. The colleague estimated the tool already saved one and a half to two hours.",
+ "chapters": [
+  {
+   "time": "00:03",
+   "title": "Warm-up: a retirement countdown app",
+   "explanation": "The session opened with a quick chat about the Microsoft 365 Copilot app that now appears on VA computers. Dominique noted it can make graphics, though Dominique mostly uses other AI tools that get new models quickly. Then Dominique showed a fun side project published on GitHub: a federal retirement countdown calculator. You enter a birth date, a service start date and any military service you plan to buy back, and it shows how long until you reach goals like 30 years of service or minimum retirement age, with scenarios such as retiring at 60, 62, or a custom date. It shows how AI makes small 'just for fun' apps easy to create."
+  },
+  {
+   "time": "03:59",
+   "title": "The request, and naming the project",
+   "explanation": "The colleague explained the task: provide Facebook numbers for two fiscal years, including views, engagements, posts and followers. Right now the colleague exports PDFs from Hootsuite and clicks through menus to find each number. The idea was to drop those exports into a generator that produces clean charts. Dominique asked the colleague to name the app and suggested 'FY Facebook Metrics' instead of using specific years, so it still makes sense next year. The first step of any app, Dominique explained, is to go to your apps folder and make a new folder with that name."
+  },
+  {
+   "time": "09:05",
+   "title": "Why CSV beats PDF, and letting the app unzip",
+   "explanation": "Dominique asked the colleague to re-export as CSV. AI can read PDFs, but a PDF's insides look more like a web page, full of headings, paragraph markers, links and instructions about where things sit on the page. A CSV is just the data, laid out like a spreadsheet, which is much simpler for an app to use. Hootsuite delivered each year as a separate zip file, a single file with several reports packed inside. Rather than unzipping them by hand, Dominique wanted the app itself to open zip files. Then, in VS Code, File, then Open Folder, opened the new project folder in a fresh window."
+  },
+  {
+   "time": "13:38",
+   "title": "Writing the PRD with a different AI",
+   "explanation": "Dominique used Gemini to write the PRD, describing the goal out loud: a dashboard that displays Hootsuite metrics from zip files of CSV reports, one for each fiscal year, built as a React web app and hosted on GitHub as a static page. Dominique attached the zip files so Gemini could see the real data. Dominique likes mixing tools: have ChatGPT write a PRD and run it in Claude, or have one AI write a prompt for another. Dominique also has a 'prompt improver' project that applies prompt-writing best practices to whatever Dominique says. Asked about keeping a library of prompts, Dominique said each project is different, so prompts are made up as needed."
+  },
+  {
+   "time": "17:49",
+   "title": "Reading and correcting the PRD",
+   "explanation": "They read the PRD together. It called for drag-and-drop upload of zip files, unzipping and reading the CSVs right in the browser, total reach, clicks, shares and engagement, trend and content-type charts, a sortable leaderboard of top posts, date and post-type filters, a keyword search box, and links to each original post. It also required that all data be processed in the browser and never sent to outside servers. Dominique asked the AI to support any two fiscal years, not just these two. When the AI misread a note about the sample files in the folder, Dominique corrected it: those files are for reference while building, not something the final app should look for."
+  },
+  {
+   "time": "27:16",
+   "title": "How much freedom to give the agent",
+   "explanation": "Dominique handed the PRD to the Claude Opus 4.6 agent in VS Code and clicked to allow all commands. Dominique immediately added a warning: this is not advised for everyone. There is a trade-off between how much the agent can do on its own and how much control you keep over your computer. Dominique is comfortable because there is no health data or Social Security numbers on that machine, but most people should keep an eye on what the agent does. Dominique also noted a common snag: sometimes the agent quietly waits for your input while you wait for it."
+  },
+  {
+   "time": "31:39",
+   "title": "How long would this take by hand?",
+   "explanation": "The colleague asked how long it would take to code this manually. Dominique's answer: forever. As a teenager, Dominique taught themselves the BASIC programming language on a very old computer with no disk drive, so every program vanished at shutdown and had to be rebuilt the next day. Coding is not just typing commands; it takes careful thought about how to store and organize data, plus design work like picking colors. Dominique called themselves an idea person who never had 80 spare hours to turn ideas into apps. Now, with AI writing the code, 'anytime you have an idea, you can make it.'"
+  },
+  {
+   "time": "37:22",
+   "title": "It is all in the prompt: the leave-donation page",
+   "explanation": "The colleague said writing prompts was the hardest part. Dominique agreed and shared an example: a pledge page, styled like a crowdfunding site, for the federal Voluntary Leave Transfer Program, which lets employees donate leave to coworkers facing emergencies. A person can tell their story and share photos, and supporters pledge hours, then download the official form or follow a link to the OPM website. A single page like that is easy. Turning it into a system for all federal employees needs databases, user accounts and permission levels, so Dominique is spending hours getting that prompt exactly right first."
+  },
+  {
+   "time": "42:59",
+   "title": "First test and publishing to GitHub Pages",
+   "explanation": "The app opened in VS Code's built-in browser, and the first test was dragging the zip files onto it. It worked. Dominique then typed 'Please push to my GitHub.' The GitHub command-line tool was not installed, so the agent asked Dominique to create an empty repository named FY Facebook Metrics on the GitHub website. Dominique took a screenshot of the new repository, and the agent read the username and address from it, connected the project, and pushed the code. After a deploy step and turning on GitHub Pages in the repository's settings, using a link the agent supplied, the live dashboard link went into the chat."
+  },
+  {
+   "time": "50:16",
+   "title": "Feedback round: rows that expand",
+   "explanation": "Dominique noticed the top-posts table cut off long post text and asked the agent to make each row clickable so it expands to show the full post. Dominique explained this is called an accordion: when you click something on a web page and it opens downward to reveal more. The colleague wished each post had a short title. Dominique explained the app has no AI inside it to write titles, but the colleague could add a title column to the spreadsheet by hand or ask ChatGPT to draft titles, while checking for hallucinations, meaning made-up answers. After the edit, a refresh with Ctrl+R and a fresh drag-and-drop showed the new expanding rows."
+  },
+  {
+   "time": "56:43",
+   "title": "Sorting, filtering, and instant campaign reports",
+   "explanation": "Exploring the dashboard, they sorted posts by reach, engagement rate and clicks, opened original posts from their links, and used a date-range filter that Dominique 'knew it could do but didn't know it would.' The trend chart showed both years back to back rather than side by side, which was fine for now. The real surprise was keyword search: typing a topic instantly filtered every chart and total to just those posts, effectively producing a year-long campaign report in seconds. Dominique called it 'probably the easiest way ever' to find all your content on a topic, compared with digging through Hootsuite."
+  },
+  {
+   "time": "1:03:03",
+   "title": "Built with AI, but no AI inside",
+   "explanation": "The colleague asked whether any CSV could be dropped in. Dominique said no: the dashboard expects the exact same Hootsuite report every time, because it looks for specific column names. 'It was built with AI, but it doesn't have AI in it,' so it cannot figure out that a column moved or was renamed. The good news: it works with just one file, so the colleague can export a single month or year and drop it in, or load everything and use the date filter. Dominique encouraged the colleague to play with it, write down any desired changes, and come back to add them."
+  },
+  {
+   "time": "1:13:04",
+   "title": "Reading the numbers carefully",
+   "explanation": "Two lessons in checking results. First, the content-type chart suggested link posts got far more engagement than photo posts, but filtering showed one unusual, high-interest news post was pulling the average up. One outlier can skew an average. Second, some data looked incomplete, which turned out to be a labeling mix-up. The federal fiscal year runs October 1 to September 30 and is named for the year it ends in, so one export had been labeled with the wrong year. Dominique admitted first suspecting the app was broken. They also added a total-posts card that updates with every filter and search."
+  },
+  {
+   "time": "1:23:12",
+   "title": "Next steps and time saved",
+   "explanation": "The colleague's next wish was comparing the same post across Facebook, Instagram, X and LinkedIn. Dominique explained the challenge: there is no shared ID linking copies of a post on different platforms. One idea is a similarity score, treating posts as the same if their text is, say, 50 percent alike and they went out within two days. Dominique suggested testing that idea separately before adding it to a dashboard that already works. To use the tool, the colleague just clicks the saved link and drags in the zip files. The colleague estimated it had already saved one and a half to two hours."
+  }
+ ],
+ "keyTakeaways": [
+  "Export data as CSV, not PDF. CSV is pure data; PDF is mostly page layout.",
+  "Give your project a reusable name, like 'FY Facebook Metrics' instead of specific years.",
+  "Have an AI write your PRD, and attach real sample data files so it understands what it is working with.",
+  "Read the PRD before building and correct anything the AI misunderstood.",
+  "Ask for privacy in the design: have all data processed in the browser so nothing is sent to outside servers.",
+  "Think carefully before letting an agent run all commands without asking; most people should review what it does.",
+  "An AI-built app is not AI-powered. It needs the exact same report format every time.",
+  "A keyword search across your posts can work as an instant campaign report.",
+  "Check surprising results for outliers and labeling mistakes before drawing conclusions.",
+  "Test risky new features separately before adding them to an app that already works."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free code editor from Microsoft that is on VA's approved software list.",
+   "howItWasUsed": "Where the dashboard was built, tested in a built-in browser, and pushed to GitHub."
+  },
+  {
+   "name": "GitHub Copilot (agent)",
+   "whatItIs": "An AI assistant inside VS Code that can build and change apps on its own.",
+   "howItWasUsed": "Built the dashboard from the PRD, made fixes, and published it."
+  },
+  {
+   "name": "Claude Opus 4.6",
+   "whatItIs": "Anthropic's most capable AI model at the time, strong at coding.",
+   "howItWasUsed": "Selected as the model inside Copilot that wrote the code."
+  },
+  {
+   "name": "Gemini",
+   "whatItIs": "Google's AI assistant.",
+   "howItWasUsed": "Wrote the PRD after Dominique described the app and attached the zip files."
+  },
+  {
+   "name": "ChatGPT",
+   "whatItIs": "OpenAI's AI chat assistant.",
+   "howItWasUsed": "Mentioned for writing PRDs or prompts to run in another AI, and as a way to draft post titles."
+  },
+  {
+   "name": "Microsoft 365 Copilot app",
+   "whatItIs": "Microsoft's AI assistant app available on work computers.",
+   "howItWasUsed": "Briefly discussed at the start; Dominique noted it can create graphics."
+  },
+  {
+   "name": "Hootsuite",
+   "whatItIs": "A tool for scheduling social media posts and measuring results.",
+   "howItWasUsed": "Source of the two fiscal years of Facebook data, exported as zip files of CSV reports."
+  },
+  {
+   "name": "GitHub and GitHub Pages",
+   "whatItIs": "A website for storing code, plus a free feature that turns a project into a public website.",
+   "howItWasUsed": "Stored the dashboard's code and hosted the live dashboard."
+  },
+  {
+   "name": "React",
+   "whatItIs": "A popular toolkit for building interactive web apps.",
+   "howItWasUsed": "The kind of web app requested in the PRD."
+  },
+  {
+   "name": "JSZip",
+   "whatItIs": "A code library that opens zip files inside a web browser.",
+   "howItWasUsed": "Lets the dashboard read Hootsuite zip files without unzipping them first."
+  },
+  {
+   "name": "PapaParse",
+   "whatItIs": "A code library that reads CSV files in a web browser.",
+   "howItWasUsed": "Turns the CSV reports into data the dashboard can chart."
+  },
+  {
+   "name": "Prompt improver",
+   "whatItIs": "Dominique's own AI project that rewrites rough ideas into well-structured prompts.",
+   "howItWasUsed": "Mentioned as how Dominique avoids writing long prompts by hand."
+  }
+ ],
+ "tips": [
+  "Name projects so they can be reused, for example 'FY Facebook Metrics' rather than 'FY24-25 Facebook.'",
+  "Start every project by creating a folder for it, then open that folder in VS Code with File, then Open Folder.",
+  "When asking an AI for a PRD, attach your actual data files and state the app type (React) and where it will live (a static page on GitHub).",
+  "Try writing the PRD or prompt in one AI and running it in another.",
+  "Ask the app to accept zip files directly so users do not have to unzip anything.",
+  "Make sure the PRD says the app should work for any time period, not just the sample data.",
+  "If the agent cannot reach GitHub on its own, create the empty repository yourself, screenshot it, and paste the screenshot into the chat.",
+  "After publishing, turn on GitHub Pages in the repository settings; ask the agent for the exact link.",
+  "After an update, refresh with Ctrl+R and re-drop your files to see the changes.",
+  "Use the keyword search to pull every post about a topic for an instant campaign summary.",
+  "Keep a running list of features you want and bring it to your next session.",
+  "Save the dashboard link to your browser favorites."
+ ],
+ "examplePrompts": [
+  "I want to build a product requirements document for a dashboard that displays the metrics exported from Hootsuite. The data comes as zip files that contain multiple report files in comma-separated values (CSV) format, one zip file for each of two fiscal years. I want to display all of this data in a dashboard. I want a React-based web application, and I'm going to host it on my GitHub as a static page.",
+  "I am attaching the zip files for you to review in creating this dashboard PRD.",
+  "Please add to this prompt that there are two zip files included in the project folder that we're going to be referencing. Also keep in mind that this is not specifically for these two fiscal years, but for any two fiscal years, since we might want to use this in the future.",
+  "I'm not trying to create an app that references local files. The zip files will be uploaded by the user to the static GitHub page. While building, it needs to know the two files are in the project folder so it can reference them, but don't make local file referencing a feature of the app.",
+  "Please push to my GitHub.",
+  "In the Post Leaderboard section, I can't read the full text of the posts. Can you make them clickable so that when I click on a row it displays the full text of the post, like an accordion?",
+  "In this dashboard, it never says how many posts there were. This number should be displayed and be updated based on any filters or searches applied at the time."
+ ],
+ "cautions": [
+  "Allowing an agent to run every command without asking trades security for speed. Dominique does not recommend it for everyone; most people should review what it does, especially on a computer with sensitive data.",
+  "Design apps so data is processed in the browser and never sent to outside servers, especially when sharing a public link.",
+  "An AI-built dashboard needs the exact same export format every time. Changing reports or column names will break it.",
+  "If you use AI to write summaries or titles for your data, check them for hallucinations.",
+  "One unusual post can make an average misleading. Look at the individual posts behind surprising results.",
+  "Label fiscal-year data carefully. The federal fiscal year starts October 1 and is named for the year it ends.",
+  "A PDF export loses the interactive filters and search, so share the live dashboard link when you can.",
+  "Which AI tools are available to government users can change, so it helps to be comfortable with more than one.",
+  "Very long folder paths, such as deep OneDrive folders, can cause build errors; the agent may need a workaround."
+ ],
+ "qa": [
+  {
+   "question": "Should you keep a directory of your prompts so you can reuse them?",
+   "answer": "Dominique writes them as needed, because each project is different. A tool that improves rough prompts helps more than a fixed library."
+  },
+  {
+   "question": "Do you want a PDF export, or will you share the link and files?",
+   "answer": "The colleague preferred the fewest clicks for leadership, which suggested PDF. Dominique pointed out a PDF loses the ability to filter and interact, so they kept the interactive version and noted PDF export could be added later."
+  },
+  {
+   "question": "How long would it take you to code something like this by hand?",
+   "answer": "Forever. Writing the code takes a huge amount of thought and time, which is exactly why letting the AI do the coding opens the door to building ideas."
+  },
+  {
+   "question": "Can the dashboard summarize each post into a short title?",
+   "answer": "Not by itself, because the app has no AI inside it. You could add your own titles in the spreadsheet or have ChatGPT draft a title column, but you would need to check it for made-up answers."
+  },
+  {
+   "question": "Can I drop any CSV file into the dashboard?",
+   "answer": "No. It is built for this specific Hootsuite report and looks for the same column names every time. Export the same report each time, for any date range."
+  },
+  {
+   "question": "Does it need both fiscal-year files, or can I load just one?",
+   "answer": "One file works. You can load a single year or month, or load everything and use the date filter."
+  },
+  {
+   "question": "Can we see how the same post did on each platform?",
+   "answer": "It is tricky, because nothing links copies of a post across platforms. A text-similarity approach might work, matching posts with similar text published within a couple of days, but it should be tested separately first. It would also need the same kind of exports from every platform."
+  },
+  {
+   "question": "How do I get back to the dashboard each time?",
+   "answer": "Click the link shared in the chat, save it to your favorites, and drag your zip files onto the page."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Federal retirement countdown calculator",
+   "steps": [
+    "Enter a birth date and a federal service start date.",
+    "Add any years of military service you plan to buy back.",
+    "View the countdown to milestones like 30 years of service and minimum retirement age.",
+    "Try scenarios such as age 60, age 62, or a custom target date."
+   ],
+   "outcome": "A fun, shareable app built for the team that shows how quick small AI-built tools can be."
+  },
+  {
+   "what": "FY Facebook Metrics dashboard",
+   "steps": [
+    "The colleague exported each fiscal year's Facebook data from Hootsuite as a zip file of CSVs.",
+    "Dominique created a project folder and opened it in VS Code.",
+    "Gemini wrote a PRD from a spoken description plus the attached zip files; Dominique reviewed and corrected it.",
+    "The PRD went to the Claude Opus 4.6 agent in Copilot, which built a React dashboard.",
+    "Tested by dragging the zip files onto the app in VS Code's built-in browser."
+   ],
+   "outcome": "An interactive dashboard with totals, trend and content-type charts, a sortable top-posts table with links, date and type filters, and keyword search, all processed in the browser."
+  },
+  {
+   "what": "Publishing to GitHub Pages and improving it live",
+   "steps": [
+    "Asked the agent to push to GitHub; created an empty repository on the GitHub website when asked.",
+    "Pasted a screenshot so the agent could read the repository address, then let it push and deploy.",
+    "Enabled GitHub Pages in the repository settings using the agent's link.",
+    "Requested expandable accordion rows for full post text, then refreshed and re-dropped files to test.",
+    "Requested a total-posts card that updates with filters; the agent built and pushed it automatically."
+   ],
+   "outcome": "A live dashboard link the colleague can use anytime, updated within minutes of each request."
+  },
+  {
+   "what": "Leave-donation pledge page",
+   "steps": [
+    "A person shares their story and photos explaining why they need donated leave.",
+    "Coworkers pledge hours of leave.",
+    "After pledging, they can download the official form or follow a link to the OPM website and send it to HR."
+   ],
+   "outcome": "A single-page app that collected leave pledges, now being planned as a larger system for all federal employees."
+  }
+ ],
+ "publicLinks": [
+  "https://www.opm.gov"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FVibeCoding%2FShared%20Documents%2FGeneral%2FRecordings",
+  "inFolder": true
+ }
+}

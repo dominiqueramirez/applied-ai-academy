@@ -1,0 +1,268 @@
+{
+ "slug": "2026-11-06-step-by-step-vs-code-and-copilot",
+ "date": "2026-11-06",
+ "title": "Step by step: getting VS Code and GitHub Copilot at VA",
+ "oneLiner": "Dominique walks a colleague through every step of getting VA access to GitHub Copilot, checking which software versions are approved, requesting the software install, and signing in to Copilot from VS Code.",
+ "type": "tutorial",
+ "durationMin": 55,
+ "topics": [
+  "setup",
+  "safety"
+ ],
+ "summary": "Dominique recorded this walkthrough to update an older how-to guide and to help a colleague who had started the process but didn't know what came next. First, Dominique explained that GitHub Copilot is a different product from Microsoft 365 Copilot: it is the subscription that lets VS Code talk to many AI models, including Claude Opus, Sonnet, and Haiku and Google's Gemini. VA provides it as an enterprise license, and it must not be used with PII or PHI. The process has four parts. One: join VA's GitHub Enterprise Cloud by requesting an app called GitHub Enterprise Managed User (OIDC) from Microsoft's My Apps page, pasting the required justification, and waiting about an hour for your account to be created. Two: sign in to VA's GitHub Enterprise site and request Copilot access, which takes minutes. Three: figure out which software you need and which versions VA allows, by looking up each one on the VA Technical Reference Model (TRM) and reading the 'Decision' tab. Installing the wrong version can get software silently removed later. Four: submit a software request through VA's IT service portal, using the 'additional approved software' option, which trips many people up. Once IT installs everything, you sign in to Copilot from the GitHub icon at the bottom right of VS Code using the 'GHE.com' option, not the Google, Apple, or regular GitHub buttons. Along the way, Dominique let the AI find official download pages and even highlight the exact link to click. Dominique also corrected an earlier mistake: you do NOT need to create your own personal GitHub account.",
+ "chapters": [
+  {
+   "time": "00:06",
+   "title": "Why this video, and a browser skill",
+   "explanation": "Dominique explained the goal: record the real process so the old how-to guide can be updated, since some steps changed and a couple were wrong. Dominique was working in VS Code's 'agents view' and had just created a skill: typing the word 'Chrome' (or 'open Chrome' or 'open browser') makes the AI open a separate Chrome window that it controls through Playwright. Dominique used it to open the guide. Dominique also admitted it 'probably could have gotten there faster by myself', a reminder that AI isn't always the quickest path for tiny tasks."
+  },
+  {
+   "time": "02:00",
+   "title": "What GitHub Copilot is, and what it's not for",
+   "explanation": "Two products share the name Copilot. Microsoft 365 Copilot is the assistant inside Office apps. GitHub Copilot is a separate subscription (GitHub is owned by Microsoft, which adds to the confusion) that lets a tool like VS Code use many AI models: Claude Opus, Sonnet, and Haiku, Google Gemini models, some older models, and briefly even an NVIDIA model. VA provides it as an enterprise license, assigning 'seats' to people who need it, so you don't get a personal bill. One firm rule: GitHub Copilot and VS Code are not approved for PII or PHI. At the time, that work was limited to tools like the Claude and ChatGPT pilot programs and the Claude Desktop app being rolled out across VA. If your work needs Veteran data, Dominique suggested waiting for Claude Desktop."
+  },
+  {
+   "time": "11:23",
+   "title": "Step 1: Join VA's GitHub Enterprise Cloud",
+   "explanation": "Before anything else, get on the VA network or VPN; Dominique's own guide wouldn't load until reconnecting. Then, from the guide, click 'Join VA's GitHub'. Go to myapps.microsoft.com (Ctrl-click or Command-click so it opens in a new tab, since you'll flip back to the guide). Click 'Add apps', find 'GitHub Enterprise Managed User (OIDC)', and click Add. Copy the justification text from the guide and paste it in; a missing or too-long justification causes an error and is not manually reviewed. A message then says you're approved but it may take time. The guide says about 40 minutes; the colleague said it was more than 30. Dominique's advice: give it an hour."
+  },
+  {
+   "time": "12:58",
+   "title": "Step 2: Sign in and request Copilot",
+   "explanation": "Behind the scenes, VA creates your GitHub account for you in Microsoft Entra ID, VA's sign-in system. This is single sign-on, so you log in with your VA identity. If you try too early, you'll see 'Unsuccessful OIDC authorization' or 'No access to enterprise'; that just means your account isn't ready yet. Once it works, go to the Copilot access request page linked in the guide, read the terms, check 'acknowledge', and click 'Create'. This part is quick, usually within a few minutes. You can test by visiting VA's GitHub Enterprise site again."
+  },
+  {
+   "time": "14:30",
+   "title": "Step 3: Check approved versions on the VA TRM",
+   "explanation": "While you wait, figure out your software. The guide lists other editors, but Dominique only recommends VS Code. For each program, look it up on the VA Technical Reference Model (TRM), which lists approved software. Dominique's shortcut: search the web for 'VA TRM' plus the software name. On the entry, open the 'Decision' tab, scroll to the bottom, and find the authorized version for the current year. An 'x' (like 22.x) means any version that starts with that number. Why this matters: people have installed the newest version, built apps, and later found the software removed in a sweep."
+  },
+  {
+   "time": "16:30",
+   "title": "The approved versions at the time",
+   "explanation": "At the time of recording, the TRM showed: VS Code 1.x; Git 2.51.x; Node.js 22.x (not the newest release, which was around 26, and this exact mix-up got a coworker's install removed); Python 3.14.x; and GitHub CLI 2.x. Some TRM pages were broken or had moved that day, so Dominique also pointed out that VA's internal approved software list shows the approved version. Always re-check, because these numbers change."
+  },
+  {
+   "time": "20:00",
+   "title": "Git vs. GitHub vs. GitHub CLI",
+   "explanation": "Dominique cleared up three confusing names. Git is version-control software on your computer; it keeps track of every change to your files so you can go back. GitHub is a website where you save and share that code. GitHub CLI (command line interface) lets your computer, and therefore your AI, talk to GitHub directly. GitHub CLI isn't required, but it lets the AI handle the steps non-developers don't know, like 'commit', 'push', and 'clone'. If you're not sure how to set it up, tell the AI: 'I've got GitHub CLI installed. Please set it up for me.'"
+  },
+  {
+   "time": "22:15",
+   "title": "Let the AI help you set up the AI",
+   "explanation": "One of the best things about AI, Dominique said, is that it will tell you how to use itself. Before getting VS Code, Dominique used the Claude and ChatGPT pilot tools to walk through finding and installing everything. Dominique then had the AI in VS Code open the official download pages for VS Code, Python, Git, Node.js, and GitHub CLI, matching the approved versions. This avoids downloading from sketchy websites. The official VS Code page is code.visualstudio.com/download."
+  },
+  {
+   "time": "28:47",
+   "title": "'Highlight the link I should click'",
+   "explanation": "The Git for Windows download page had so many links it was hard to tell which one to use. Since the AI was driving the browser, Dominique asked it to highlight the link to click, and it did, drawing attention to the exact download. Dominique called this 'Barney style' and planned to turn it into a skill: whenever you're looking for something on a page, the AI circles it or points an arrow at it. On a Mac, Dominique noted, Git was much harder: it pushed toward Homebrew and ended up requiring Xcode to build it."
+  },
+  {
+   "time": "34:21",
+   "title": "Step 4: Request the software install from IT",
+   "explanation": "Next, ask VA IT to install the software through VA's IT service portal. Submit a request and choose 'Software Request', not a general request. Answer 'No' to 'submitting on behalf of someone else' so your information fills in. The tricky part: do not type the software into the 'software on demand' field, because it will be rejected. Instead, click the option for additional approved software, then type each name and pick it from the dropdown, which even shows the approved version. Dominique tried letting the AI fill the form, but it didn't know about that hidden option."
+  },
+  {
+   "time": "38:08",
+   "title": "Filling in the software list and submitting",
+   "explanation": "Add each program from the dropdown: Node.js; Git (choose the one from Software Freedom Conservancy); Visual Studio Code (typing 'VS Code' won't find it); GitHub CLI (type 'GitHub command line interface', since 'CLI' alone won't show it); and Python (the first result, showing 3.14). For justification, Dominique writes: 'The software is needed for AI automation. All software is TRM approved.' Fill in the remaining fields, click Next, and review. It usually shows an error; scroll down to find a checkbox you missed, check it, then submit. Expect it to take a few days, and share the official download links with IT."
+  },
+  {
+   "time": "42:41",
+   "title": "Step 5: Connect VS Code to Copilot",
+   "explanation": "Once the software is installed, open VS Code and click the GitHub icon at the bottom right. If you're not signed in, it offers to set up AI features with Copilot; click to start. A panel shows sign-in choices like Google, Apple, or GitHub. Don't use those. At the bottom is a small blue link to sign in with GitHub Enterprise (GHE.com). A box at the top asks for your GitHub Enterprise Cloud address; type VA's address. Your browser opens, you sign in with single sign-on, click 'Authorize', see 'Succeeded', and click the button to reopen VS Code. You now have AI."
+  },
+  {
+   "time": "47:00",
+   "title": "Claude Desktop: the easier road ahead",
+   "explanation": "The colleague said it felt like a lot of steps, and Dominique agreed. Dominique explained that Claude Desktop, being rolled out at VA, is 'the full package' because the AI comes built in. Dominique called it a harness: the app around the AI. You wouldn't need to join a GitHub enterprise or connect an AI to an editor, though you might still want Git, Node.js, or Python. Dominique expects many people to go that route, but noted that VS Code with Copilot was still more powerful at the time, because the VA Claude Desktop lacked Claude Code."
+  },
+  {
+   "time": "50:14",
+   "title": "An old mistake, and why Dominique does this",
+   "explanation": "Dominique pointed to an older two-part setup training in the Applied AI team and warned that it told people to create a personal GitHub account first. That was wrong: your VA GitHub account is created for you through Entra ID with single sign-on, and you never need a GitHub account with a personal email. Dominique's own guide sits on a personal GitHub Pages site for the same reason and should really live on VA's GitHub: 'don't be like me.' Dominique also explained this isn't actually their job. At VA since 2013, Dominique worked on the team running VA's main social media channels (around 2.7 million followers) and now works on the web team. 'Nobody was like, hey, you're gonna be the AI dude,' but setup was so hard that Dominique wanted to make it easier for everyone."
+  }
+ ],
+ "keyTakeaways": [
+  "GitHub Copilot (AI models inside VS Code) is a different product from Microsoft 365 Copilot (AI inside Office apps).",
+  "Do not use VS Code or GitHub Copilot for PII or PHI; use an approved tool for Veteran data.",
+  "Be on the VA network or VPN before starting.",
+  "Step 1: request the 'GitHub Enterprise Managed User (OIDC)' app at myapps.microsoft.com with the exact justification text from the guide, then wait about an hour.",
+  "Step 2: sign in to VA's GitHub Enterprise site and request Copilot access (acknowledge, then Create); this takes minutes.",
+  "Step 3: check each program's approved version on the VA TRM 'Decision' tab before installing; wrong versions can be removed without warning.",
+  "Step 4: request the install through VA's IT portal as a Software Request, using the additional approved software option, not the 'software on demand' box.",
+  "Step 5: in VS Code, click the GitHub icon at the bottom right and sign in with the GitHub Enterprise (GHE.com) option, not Google, Apple, or regular GitHub.",
+  "You do NOT need a personal GitHub account; VA creates yours through single sign-on.",
+  "Ask the AI to find official download pages, or even highlight the exact link to click, so you never download from a random site."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free code editor from Microsoft that can hold an AI chat assistant.",
+   "howItWasUsed": "The main app everyone is getting access to; Dominique also used it to drive a browser and find download pages."
+  },
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "An AI subscription that lets VS Code use many AI models; VA provides enterprise seats.",
+   "howItWasUsed": "The access being requested; it powers the AI chat in VS Code."
+  },
+  {
+   "name": "Microsoft 365 Copilot",
+   "whatItIs": "Microsoft's AI assistant inside Office apps like Word and Outlook.",
+   "howItWasUsed": "Mentioned only to clear up that it's a different product from GitHub Copilot."
+  },
+  {
+   "name": "GitHub Enterprise Cloud",
+   "whatItIs": "The business version of GitHub that VA runs for its employees, with single sign-on.",
+   "howItWasUsed": "You join it (step 1) and request Copilot through it (step 2)."
+  },
+  {
+   "name": "Microsoft My Apps (myapps.microsoft.com)",
+   "whatItIs": "Microsoft's page for requesting and opening work apps tied to your account.",
+   "howItWasUsed": "Used to request the 'GitHub Enterprise Managed User (OIDC)' app."
+  },
+  {
+   "name": "Microsoft Entra ID",
+   "whatItIs": "Microsoft's sign-in and identity system that VA uses for work accounts.",
+   "howItWasUsed": "Creates your VA GitHub account automatically so you can use single sign-on."
+  },
+  {
+   "name": "VA Technical Reference Model (TRM)",
+   "whatItIs": "VA's list of approved technologies, including which software versions are allowed.",
+   "howItWasUsed": "Checked on the 'Decision' tab for the approved version of each program."
+  },
+  {
+   "name": "Git",
+   "whatItIs": "Version-control software that tracks every change to your files.",
+   "howItWasUsed": "One of the programs to request; approved version at the time was 2.51.x."
+  },
+  {
+   "name": "GitHub CLI",
+   "whatItIs": "A command line tool that lets your computer and AI talk directly to GitHub.",
+   "howItWasUsed": "Recommended but optional; lets the AI handle GitHub tasks for you. Approved version at the time was 2.x."
+  },
+  {
+   "name": "Node.js",
+   "whatItIs": "Software that runs JavaScript programs on your computer; many AI-built apps need it.",
+   "howItWasUsed": "One of the programs to request; approved version at the time was 22.x, not the newest."
+  },
+  {
+   "name": "Python",
+   "whatItIs": "A popular programming language the AI often uses to run scripts.",
+   "howItWasUsed": "One of the programs to request; approved version at the time was 3.14.x."
+  },
+  {
+   "name": "Playwright",
+   "whatItIs": "A tool that lets the AI open and control a web browser.",
+   "howItWasUsed": "Dominique's 'Chrome' skill uses it; the AI opened download pages and highlighted the right link."
+  },
+  {
+   "name": "Claude Desktop",
+   "whatItIs": "Anthropic's AI app for your computer, with the AI built in.",
+   "howItWasUsed": "Described as the simpler, PHI/PII-capable option being rolled out at VA, though it lacked Claude Code at the time."
+  },
+  {
+   "name": "Homebrew and Xcode",
+   "whatItIs": "Mac tools for installing software (Homebrew) and building software (Xcode).",
+   "howItWasUsed": "Dominique needed them to install Git on a Mac, which was a big hassle."
+  }
+ ],
+ "tips": [
+  "Get on the VA network or VPN before you start any step.",
+  "Ctrl-click (Windows) or Command-click (Mac) links in the guide so they open in new tabs and you can keep the guide open.",
+  "Copy the justification text from the guide exactly when requesting the GitHub Enterprise app; missing or long text causes an error and won't be manually reviewed.",
+  "After requesting the app, wait about an hour before trying to sign in to VA's GitHub Enterprise site.",
+  "If you see 'Unsuccessful OIDC authorization' or 'No access to enterprise', your account just isn't ready yet. Wait and try again.",
+  "To find approved versions fast, search the web for 'VA TRM' plus the software name, open the 'Decision' tab, and scroll to the bottom.",
+  "Install the approved version, not the newest one, to avoid having it removed in a sweep (Node.js is the common trap).",
+  "In the IT software request, click the additional approved software option before typing names, not the 'software on demand' box.",
+  "Search names that work in the request form: 'Visual Studio Code' (not 'VS Code'), 'GitHub command line interface' (not 'CLI'), and Git from 'Software Freedom Conservancy'.",
+  "Justification text Dominique uses: 'The software is needed for AI automation. All software is TRM approved.'",
+  "If the request form shows an error after Next, scroll down to find an unchecked checkbox.",
+  "Give the IT technician the official download links so there's no guesswork.",
+  "When signing in from VS Code, skip the Google, Apple, and GitHub buttons and click the small blue GitHub Enterprise (GHE.com) link at the bottom.",
+  "If you don't know how to set up a tool like GitHub CLI, ask the AI to set it up for you.",
+  "Ask the AI to highlight the exact link or button you need on a busy web page."
+ ],
+ "examplePrompts": [
+  "Chrome [plus a web address] (using Dominique's custom skill to open an AI-controlled Chrome window)",
+  "Can you open the official page to download the VS Code app?",
+  "Can you open the official page to download Python version 3.14.x?",
+  "Can you open the official page to download Git version 2.51.x for Windows?",
+  "Can you open the official page to download Node.js version 22.x?",
+  "Can you open the official page to download GitHub CLI version 2.x?",
+  "Can you highlight the link that I should click to download this software?",
+  "I've got GitHub command line interface installed. Please set it up for me.",
+  "Can you open a ticket for me to install software?"
+ ],
+ "cautions": [
+  "GitHub Copilot and VS Code are not approved for PII or PHI. Use an approved tool, such as the VA Claude Desktop app or the official pilot programs at the time, for Veteran data.",
+  "Installing a version that isn't on the TRM (for example, the newest Node.js) can get the software removed without notice, breaking apps you built.",
+  "Only download software from official pages, never from random download sites.",
+  "Don't create a personal GitHub account for VA work; VA's account is created for you through Entra ID single sign-on.",
+  "TRM pages and approved versions change; the versions in this video are a snapshot and should be re-checked.",
+  "The AI can make mistakes filling in forms (it chose a general request, and missed the additional approved software option); watch it and correct it.",
+  "The IT software request can take a few days.",
+  "Installing Git on a Mac may require extra tools (Homebrew, Xcode) and be time-consuming."
+ ],
+ "qa": [
+  {
+   "question": "I already did the 'join GitHub' request and got the approved message. Where do I go next, and where do I find Claude?",
+   "answer": "Wait about an hour for your account to be created, sign in to VA's GitHub Enterprise site, request Copilot access, then request VS Code and the supporting software from IT. Claude models are available inside VS Code through GitHub Copilot once you sign in."
+  },
+  {
+   "question": "Do I really need GitHub CLI?",
+   "answer": "No, it's optional, but it makes things easier because the AI can handle GitHub tasks (commit, push, clone) for you instead of you doing them by hand."
+  },
+  {
+   "question": "How long does the 'join GitHub' approval take?",
+   "answer": "The page says about 40 minutes; the colleague said more than 30. Dominique suggests waiting an hour."
+  },
+  {
+   "question": "How long does the software install request take?",
+   "answer": "Usually a few days, depending on IT."
+  },
+  {
+   "question": "Why is this so many steps?",
+   "answer": "Because you have to get the editor, get permission for an AI, and connect them. Claude Desktop, being rolled out at VA, should be simpler because the AI comes built in."
+  }
+ ],
+ "demos": [
+  {
+   "what": "The complete VA access process for VS Code and GitHub Copilot",
+   "steps": [
+    "Before starting: connect to the VA network or VPN.",
+    "Step 1 (join VA's GitHub): open the guide and click 'Join VA's GitHub'. Go to myapps.microsoft.com in a new tab. Click 'Add apps'. Find 'GitHub Enterprise Managed User (OIDC)' and click Add.",
+    "Step 1 continued: copy the justification text from the guide into the request; missing or lengthy justifications cause an error and are not manually reviewed. A message says you're approved but it may take time (about 40 minutes per the page; plan on an hour).",
+    "Step 2 (request Copilot): after your account is created in Entra ID, open VA's GitHub Enterprise Cloud site and sign in with single sign-on. If you see 'Unsuccessful OIDC authorization / No access to enterprise', wait longer.",
+    "Step 2 continued: open the Copilot access request page from the guide, read it, click acknowledge, and click Create. This finishes within minutes; test by visiting the GitHub Enterprise site again.",
+    "Step 3 (check versions): for VS Code, Git, Node.js, Python, and GitHub CLI, search 'VA TRM' plus the name, open the 'Decision' tab, scroll to the bottom, and note the approved version. At recording time: VS Code 1.x, Git 2.51.x, Node.js 22.x, Python 3.14.x, GitHub CLI 2.x.",
+    "Step 3 continued: find each official download page (Dominique had the AI find them; VS Code's is code.visualstudio.com/download) and save the links for IT.",
+    "Step 4 (request the install): in VA's IT service portal, submit a request and choose Software Request. Answer 'No' to 'on behalf of someone else'.",
+    "Step 4 continued: don't use the 'software on demand' field. Click the additional approved software option and add Node.js, Git (Software Freedom Conservancy), Visual Studio Code, GitHub command line interface, and Python from the dropdown.",
+    "Step 4 continued: justification: 'The software is needed for AI automation. All software is TRM approved.' Fill in remaining fields (phone, employee or contractor), click Next, fix the usual error by checking the checkbox further down, and submit. Expect a few days.",
+    "Step 5 (connect): once installed, open VS Code, click the GitHub icon at the bottom right, and choose to use AI features with Copilot.",
+    "Step 5 continued: ignore the Google, Apple, and GitHub sign-in buttons; click the small blue link to continue with GitHub Enterprise (GHE.com). Enter VA's GitHub Enterprise Cloud address in the box at the top.",
+    "Step 5 continued: your browser opens; sign in with single sign-on, click Authorize, confirm it says Succeeded, then click to reopen VS Code. AI chat is now available."
+   ],
+   "outcome": "The colleague's software request was submitted live, and the remaining sign-in steps were explained for when the software arrives (completed in a follow-up session)."
+  },
+  {
+   "what": "Letting the AI find official download pages and highlight the right link",
+   "steps": [
+    "Used Dominique's 'Chrome' skill so the AI could control a Chrome window with Playwright.",
+    "Asked the AI to open the official download page for each program at the approved version.",
+    "On the crowded Git for Windows page, asked the AI to highlight the link to click.",
+    "Copied each official link into the meeting chat for the colleague to give to IT."
+   ],
+   "outcome": "All five official download links were gathered with no guesswork, and Dominique decided to make 'highlight what I need' into a skill."
+  }
+ ],
+ "publicLinks": [
+  "https://myapps.microsoft.com",
+  "https://code.visualstudio.com/download"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/How%20to%20Get%20Access%20to%20VS%20Code%20_%20Github%20Copilot-20261106_142923-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

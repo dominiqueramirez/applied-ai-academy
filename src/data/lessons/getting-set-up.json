@@ -1,0 +1,190 @@
+{
+  "slug": "getting-set-up",
+  "order": 8,
+  "module": "Tools & setup",
+  "level": "Next steps",
+  "title": "Getting AI on your VA computer (VS Code + GitHub Copilot)",
+  "subtitle": "The five-step journey from \"I want AI that works with my files\" to your first prompt.",
+  "minutes": 13,
+  "icon": "Wrench",
+  "summary": "Getting an AI that works with your own files onto a VA computer takes a few requests and some patience. This lesson walks through the five-part journey (join VA's GitHub, request Copilot, check approved versions, ask IT for the software, and sign in), the mistakes that trip people up, and how to tell it worked.",
+  "youWillLearn": [
+    "Why an AI on your computer can do more than a web chatbot",
+    "The five steps to get VS Code and GitHub Copilot at VA, in order",
+    "How to check approved software versions on the VA TRM",
+    "How to sign in the right way, and fix common errors"
+  ],
+  "sections": [
+    {
+      "id": "why",
+      "heading": "Why bother? AI that works with your files",
+      "body": "{{github-copilot|GitHub Copilot}} inside {{vs-code|VS Code}} is different. It runs on your computer, so the AI works with files right where they are: sorting a folder, turning a spreadsheet into a report, building a small app, or driving a web browser while you watch. As Dominique says, it's not just a chatbot. It actually does work for you.\n\nDominique's simple way to picture the pieces:\n\n- **VS Code** is where you talk to the AI.\n- **GitHub Copilot** is the AI.\n- **{{python|Python}}** and **{{nodejs|Node.js}}** are tools the AI uses for scripts, charts, PDFs, and previewing web apps.\n- **{{git|Git}}** and **{{github|GitHub}}** track changes and back up your work.",
+      "callout": {
+        "type": "warning",
+        "title": "Not for Veteran personal or health data",
+        "body": "VS Code with GitHub Copilot is **not approved for {{pii|PII}} or {{phi|PHI}}**. If your work needs Veteran personal or health data, use a tool VA has approved for it, and check with your privacy or IT staff first."
+      }
+    },
+    {
+      "id": "before-you-start",
+      "heading": "Before you start",
+      "image": {
+        "src": "/media/projects/va-copilot-guide-v2.jpg",
+        "alt": "Screenshot of the GitHub Copilot setup guide website. A sidebar lists the steps: join VA GitHub, request Copilot access, find approved software versions, request software, connect Copilot to VS Code, and start using Copilot. The main area shows a Before you start section with a No PII or PHI warning.",
+        "caption": "Dominique's VA Copilot guide, version 2: screenshots of every step, tips, and a checklist."
+      },
+      "body": "After stumbling through this process personally, Dominique built a free public guide from recordings of real help sessions. **[Dominique's VA Copilot guide](https://dominiqueramirez.github.io/va-copilot-guide-v2/) is the always-current, step-by-step source**, with the exact clicks and screenshots. This lesson gives you the big picture.\n\nBefore step 1:\n\n- **Get on the VA network or {{vpn|VPN}}.** Some pages won't load otherwise.\n- **Ctrl-click** (Command-click on a Mac) the guide's links so they open in new tabs and you keep your place.\n- **Do NOT create a personal GitHub account.** VA creates your work account for you through {{sso|single sign-on}}. Dominique once told people to make their own account first and later called that a mistake: it led to two accounts and confusion.\n- **Skip any \"Copilot Free\" offer.** VA provides a paid enterprise seat.\n- **Go slowly** and read each pop-up before you click."
+    },
+    {
+      "id": "five-steps",
+      "heading": "The five-step journey",
+      "animation": "setup-map",
+      "body": "Steps 1 and 2 take about an hour, mostly waiting. Step 4 can take a few days, depending on IT. Click each stop on the map, then read the details below.",
+      "steps": [
+        {
+          "title": "Join VA's GitHub Enterprise",
+          "body": "Go to [My Apps](https://myapps.microsoft.com), click `Add apps`, find **GitHub Enterprise Managed User (OIDC)**, and click Add. When it asks why, paste the justification text **exactly** as the guide gives it. A missing or too-long justification is rejected automatically, and no person reviews it. Your account is then built behind the scenes. Give it about an hour."
+        },
+        {
+          "title": "Request Copilot access",
+          "body": "Sign in to VA's GitHub Enterprise address (it's in the setup guide) with your VA single sign-on. Open the guide's Copilot request page, check `acknowledge`, and click `Create`. This takes minutes."
+        },
+        {
+          "title": "Check approved versions on the VA TRM",
+          "body": "The **{{trm|TRM}}** (Technical Reference Model) is VA's list of approved software. Search the web for `VA TRM` plus the program's name, open the **Decision** tab, and scroll to the bottom for this year's approved version. An `x` means \"anything\": `22.x` is any version starting with 22. Request the *approved* version, not the newest."
+        },
+        {
+          "title": "Ask IT to install the software",
+          "body": "In VA's IT service portal, submit a software request. Don't type the programs into the usual software box (they get rejected). Choose the option for **additional approved software**, then pick each one from the dropdown: Visual Studio Code, Git (from Software Freedom Conservancy), Node.js, Python, and GitHub CLI. Search names that work: `Visual Studio Code` (not \"VS Code\") and `GitHub command line interface` (not \"CLI\"). Dominique's justification: `The software is needed for AI automation. All software is TRM approved.` If you see an error after Next, scroll down for a checkbox you missed."
+        },
+        {
+          "title": "Sign in from VS Code with GHE.com",
+          "body": "Once everything is installed, open VS Code and click the GitHub icon at the bottom right (it may say *use AI features*). **Ignore the big Google, Apple, and GitHub buttons.** Click the small link to **Continue with GHE.com** (GitHub Enterprise). In the box at the top of the window, type VA's GitHub Enterprise address from the guide and press Enter. Sign in when your browser opens, click `Authorize`, and reopen VS Code. Close any free-plan prompt."
+        }
+      ]
+    },
+    {
+      "id": "trm-versions",
+      "heading": "Approved version, not newest (the Node.js trap)",
+      "body": "This one bites people. A coworker of Dominique's installed the newest Node.js, built apps with it, and later found it removed from their computer, because that version wasn't approved yet. It wasn't really their fault. Most people don't track software versions.\n\nThe fix: check the TRM Decision tab before you request, download only from official pages, and give IT the official download links so there's no guesswork.",
+      "callout": {
+        "type": "va",
+        "title": "Example versions at the time of recording (November 2026)",
+        "body": "A snapshot, not a rule. Approved versions change, so always re-check the TRM:\n\n- VS Code: 1.x\n- Git: 2.51.x\n- Node.js: 22.x (the newest release, around 26, was *not* approved)\n- Python: 3.14.x\n- GitHub CLI: 2.x"
+      }
+    },
+    {
+      "id": "did-it-work",
+      "heading": "How to tell it worked (and your first five minutes)",
+      "body": "Click the GitHub icon at the very bottom right of VS Code. It should say **Copilot Enterprise** and show how much of your monthly {{premium-requests|credits}} you've used (0% on day one). If it says **Free**, you signed in the wrong way; see the next section.\n\nThen do what Dominique has every new person do:\n\n1. **Pick a model.** Under the chat box, switch *Auto* to an everyday model like Sonnet. Save the big models for big jobs.\n2. **Make a project folder.** Create a main projects folder with a new subfolder inside, open it with `File > Open Folder`, and click `Trust` if asked.\n3. **Ask the AI to check your setup:** `Are Python, Node.js, and Git set up and running?`\n4. **Let it fix what it finds.** In one session, it noticed Python wasn't on the system *path* and offered to fix it. Saying yes is generally fine.\n\nNew to the VS Code window? The [computer basics lesson](/learn/computer-basics) gives you the tour."
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "When something goes wrong",
+      "body": "Almost everyone hits a bump. The common ones:\n\n- **\"Unsuccessful OIDC authorization\" or \"No access to enterprise\":** you're just early. Your account isn't built yet. Wait (up to an hour) and try again.\n- **VS Code says \"Copilot Free\":** you're signed in to the wrong (personal) GitHub account. Click the Accounts icon above the gear at the bottom left, sign out, fully close and reopen VS Code, and choose `Continue with GHE.com`. A small blue enterprise icon above the gear means you're signed in correctly.\n- **Sign-in keeps failing:** confirm you're on VPN. Sign in to VA's GitHub Enterprise site in your browser first, then go back to VS Code and click `Retry`.\n- **A black window with a blinking cursor opened:** that's a terminal, not VS Code. Open *Visual Studio Code* instead.\n- **VS Code offers an update:** you likely lack admin rights, so ask IT to do it.\n- **Still stuck:** ask in VA's GitHub Enterprise support community on Teams (linked in the guide). Dominique is a volunteer helper, not IT, and can't fix accounts.",
+      "callout": {
+        "type": "dominique",
+        "title": "Dominique's tip",
+        "body": "Find official support *before* you need it. While you wait for your account to be built, join the GitHub Copilot community channels listed in the guide."
+      }
+    },
+    {
+      "id": "ai-helps",
+      "heading": "Let the AI help you set up the AI",
+      "body": "One of Dominique's favorite things about AI: it's the first software that will teach you how to use it. When Dominique first connected Copilot and had no idea what to do next, the answer was simply to ask it.\n\n- Ask it to open the **official** download page for each program at the approved version, so you never land on a sketchy site.\n- On a crowded download page, ask: `Can you highlight the link that I should click?` When the AI is driving the browser, it can point right at it.\n- Confused by a screen? Paste a screenshot into the chat and ask what to do. Keep personal information out of the picture."
+    },
+    {
+      "id": "claude-desktop-road",
+      "heading": "The other road: Claude Desktop",
+      "body": "If five steps sounds like a lot, you're not alone. A colleague said exactly that, and Dominique agreed.\n\n**{{claude-desktop|Claude Desktop}}**, rolling out across VA in late 2026, is what Dominique calls \"the full package\": the AI comes built into the app, so there's no GitHub enterprise to join and no editor to connect. You might still want Git, Node.js, or Python.\n\nThe trade-off, as of late 2026: VS Code with GitHub Copilot was still more powerful, because VA's Claude Desktop didn't include Claude Code yet. Dominique expected many people to take the Claude Desktop road anyway. Check current VA guidance for what's available to you, and see [which AI is which](/learn/which-ai-tool) for the bigger picture."
+    }
+  ],
+  "tryIt": [
+    {
+      "title": "Do a pre-flight check",
+      "body": "Open [Dominique's guide](https://dominiqueramirez.github.io/va-copilot-guide-v2/) and confirm:\n\n- You're on the VA network or VPN.\n- You are *not* signed in to a personal GitHub account on your work computer.\n- You've found the guide's links to the GitHub Copilot community channels.\n\nThen start step 1."
+    },
+    {
+      "title": "Confirm you're on Copilot Enterprise",
+      "body": "After step 5, click the GitHub icon at the bottom right of VS Code. Does it say *Copilot Enterprise*? If it says *Free*, follow the fix in the troubleshooting section."
+    },
+    {
+      "title": "Your first real prompt",
+      "body": "Open a new `test` folder in VS Code, pick Sonnet, and type: `Are Python, Node.js, and Git set up and running? Explain what you find in plain English.` Let it fix small problems it offers to fix."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Should you create a personal GitHub account before you start?",
+      "a": "No. VA creates your work GitHub account through single sign-on. A personal account leads to confusion and the wrong (free) plan."
+    },
+    {
+      "q": "What does \"Unsuccessful OIDC authorization\" usually mean?",
+      "a": "You're too early. Your enterprise account is still being built. Wait about an hour and try again."
+    },
+    {
+      "q": "On the TRM, what does `22.x` mean, and why does it matter?",
+      "a": "Any version starting with 22. Install the approved version, not the newest, or the software may be removed later."
+    },
+    {
+      "q": "Which sign-in option do you choose in VS Code?",
+      "a": "The small `Continue with GHE.com` link, then VA's GitHub Enterprise address. Never the Google, Apple, or regular GitHub buttons."
+    },
+    {
+      "q": "How can you tell setup worked?",
+      "a": "Click the GitHub icon at the bottom right of VS Code. It should say Copilot Enterprise, not Free, and show your credit usage."
+    }
+  ],
+  "keyTerms": [
+    "github-copilot",
+    "github",
+    "vs-code",
+    "trm",
+    "sso",
+    "vpn",
+    "git",
+    "nodejs",
+    "python",
+    "cli",
+    "approved-tool",
+    "pii",
+    "phi",
+    "premium-requests",
+    "claude-desktop"
+  ],
+  "relatedSessions": [
+    "2026-11-06-step-by-step-vs-code-and-copilot",
+    "2026-11-10-signing-in-to-github-copilot",
+    "2026-09-11-github-copilot-setup-part-1",
+    "2026-09-11-github-copilot-setup-part-2",
+    "2026-05-14-github-copilot-on-your-va-computer",
+    "2026-11-19-setup-guide-accessibility-3d"
+  ],
+  "links": [
+    {
+      "label": "Dominique's VA Copilot guide (version 2)",
+      "url": "https://dominiqueramirez.github.io/va-copilot-guide-v2/",
+      "note": "The always-current, step-by-step setup guide with screenshots."
+    },
+    {
+      "label": "Microsoft My Apps",
+      "url": "https://myapps.microsoft.com",
+      "note": "Where you request the GitHub Enterprise app in step 1."
+    },
+    {
+      "label": "Download VS Code (official page)",
+      "url": "https://code.visualstudio.com/download",
+      "note": "Share official links like this with IT."
+    },
+    {
+      "label": "Academy setup page",
+      "url": "/setup",
+      "note": "A quick setup checklist on this site."
+    },
+    {
+      "label": "Computer basics for AI",
+      "url": "/learn/computer-basics",
+      "note": "Tour the VS Code window before you start."
+    }
+  ]
+}

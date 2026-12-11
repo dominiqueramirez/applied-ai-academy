@@ -1,0 +1,174 @@
+{
+  "slug": "tokens-and-memory",
+  "order": 3,
+  "module": "Foundations",
+  "level": "Beginner",
+  "title": "Tokens, context windows, and why long chats go bad",
+  "subtitle": "Why your AI gets forgetful and expensive in long chats, and the simple fix.",
+  "minutes": 12,
+  "icon": "Coins",
+  "summary": "AI tools count everything in tokens, and they can only hold so many in mind at once. Because the AI re-reads the whole chat with every message, long conversations get worse and burn through your allowance. Learn the fix: fresh chats, handoff files, and the right-size model.",
+  "youWillLearn": [
+    "What a token is and why AI tools count them",
+    "What a context window is, and what \"compacting\" means",
+    "Why every message makes the AI re-read the whole chat",
+    "How to start fresh without losing progress",
+    "How to stretch usage limits by picking the right model"
+  ],
+  "sections": [
+    {
+      "id": "what-is-a-token",
+      "heading": "What's a token?",
+      "body": "A **token** is a small chunk of text, about the size of a word or part of a word. It's how AI companies measure how much you use.\n\nEvery action costs tokens. Even typing \"hello\" and getting \"Hi, how are you?\" back uses a few. Bigger models and longer jobs use more. In VS Code, GitHub turns token use into **credits**, one way to count usage across many models.\n\nType something below and watch it split into colored tokens. Long or unusual words often break into several pieces.",
+      "animation": "tokenizer",
+      "callout": {
+        "type": "analogy",
+        "title": "Coins in a pay phone",
+        "body": "A colleague offered an analogy Dominique liked: tokens are like coins you drop into a pay phone to keep the call going. You pay by the amount of text, not by the minute."
+      }
+    },
+    {
+      "id": "context-window",
+      "heading": "The context window: the AI's short-term memory",
+      "body": "The **context window** is how many tokens an AI can keep in mind at once: your instructions, any files, and the whole conversation so far. Context windows have grown from around 100,000 to 200,000 tokens to about 1 million on some models. For scale, 200,000 tokens is roughly a 500-page book.\n\nWithin one chat, the AI remembers everything said so far. Across chats, many tools remember nothing. (Some remember more, but team members found it inconsistent, so don't count on it.)\n\nIn the animation, watch messages fill the box. When it's full, the oldest ones fall out.",
+      "animation": "context-window",
+      "callout": {
+        "type": "tip",
+        "title": "Don't say \"remember what I said earlier\"",
+        "body": "Details in the middle of a long chat can get lost. Paste the exact text you want the AI to use instead."
+      }
+    },
+    {
+      "id": "why-long-chats-go-bad",
+      "heading": "Why long chats go bad",
+      "body": "Even a big context window fills up eventually. Then many tools **compact** the conversation: the AI keeps only what it thinks matters and carries on from a shorter version. Details get lost, and it can feel like the AI is getting \"dumber.\" Dominique describes answers starting to go \"sideways.\"\n\nIn VS Code you can watch this coming. A small circle near the chat box fills up as the conversation grows.\n\nDominique's habit: give each chat **one goal**. Once you reach it, or the chat starts to drift, ask the AI to summarize, copy the summary, and start a fresh chat. Don't wait for bad answers. If a chat feels long, switch.",
+      "image": {
+        "src": "/media/engine/slide03.jpg",
+        "alt": "Slide showing new prompts and responses dropping as blocks into a glass box with a strict token limit, while the oldest blocks fall out the bottom."
+      }
+    },
+    {
+      "id": "why-long-chats-cost-more",
+      "heading": "Why long chats cost so much",
+      "body": "Here's what most people don't know. Every time you send a message, the AI re-reads the *entire* conversation from the beginning before it answers.\n\nSo your first question is cheap. Your tenth costs the nine earlier questions, all nine answers, and the new question. As Dominique put it: \"You're better off having short conversations on a topic. Get your answer and then start a new chat.\"\n\nIn one session, Dominique's VS Code context meter showed 74%, about 737,000 tokens. Every new message would resend all of that.\n\nThe animation shows each new question re-reading the whole chat. Compare one long chat with several fresh ones.",
+      "animation": "long-chat-cost"
+    },
+    {
+      "id": "the-chart",
+      "heading": "The chart that says it all",
+      "body": "Dominique shared this chart, made with Claude, when team members started hitting usage limits. It's an illustration of asking the same 20 questions two ways. In one long chat, the total comes to about 210,000 tokens. Starting a fresh chat every five questions uses about 60,000. Same questions, more than three times the cost.\n\nThe lesson fits on a sticky note: **ask, get your answer, start a new chat.**",
+      "image": {
+        "src": "/media/images/token-usage-long-vs-short.jpg",
+        "alt": "Charts titled Why long AI chats burn through your tokens. In one long chat, question 20 costs 20 times as much as question 1, and 20 questions total about 210,000 tokens versus about 60,000 with a new chat every five questions.",
+        "caption": "Dominique's chart: same 20 questions, very different token bills."
+      }
+    },
+    {
+      "id": "start-fresh",
+      "heading": "Start fresh without starting over",
+      "body": "A new chat doesn't mean losing your work. You carry a short summary forward. Here's how the team does it.",
+      "steps": [
+        {
+          "title": "Ask for a summary",
+          "body": "At a good stopping point, ask: `Summarize what we've discussed so far so I can start a new chat. Put it in a code block.` A code block is a box that's easy to copy."
+        },
+        {
+          "title": "Keep a handoff file for bigger projects",
+          "body": "For long projects, Dominique has the AI keep a file called `handoff.md`. At each stopping point: `Update handoff.md with everything we accomplished during this session, so I can pick up where I left off in a new session with a fresh context window.`"
+        },
+        {
+          "title": "Clear and restart",
+          "body": "In VS Code and similar tools, type `/clear` for a fresh chat (\"/clear is your friend,\" Dominique says). Then tell the new chat: `Read the handoff file, get yourself up to speed, and let's get going.`"
+        },
+        {
+          "title": "Use /compact if you must keep going",
+          "body": "If you really need one long chat, type `/compact` now and then. It squeezes the conversation into a shorter summary so each question costs less."
+        }
+      ],
+      "callout": {
+        "type": "tip",
+        "title": "Make it a one-word habit",
+        "body": "Some people turn this routine into a `/handoff` skill. Type the command and the AI wraps everything up for a fresh session."
+      }
+    },
+    {
+      "id": "usage-limits",
+      "heading": "Usage limits are real",
+      "body": "Every AI tool limits how much you can use it. As of late 2026, here's what team members ran into:\n\n- **VA's Claude Desktop** had a rolling five-hour window and a seven-day cap. Some heavy users were locked out for days, one for a full week.\n- **GitHub Copilot in VS Code** runs on a monthly credit allowance. When it was cut sharply in mid-2026, Dominique nicknamed it \"the tokenpocalypse.\"\n- Some tools cut you off abruptly at 100%, with no warning.\n\nThe causes were usually the same: one giant chat kept going for weeks (one person used a single chat for a whole month), always choosing the most powerful model, or using an outdated model.",
+      "callout": {
+        "type": "va",
+        "title": "Limits change often",
+        "body": "These numbers were a late-2026 snapshot. Check your tool's usage page (in Claude, `Settings > Usage` shows a percentage) and current VA guidance. Save a summary *before* you hit 100%."
+      }
+    },
+    {
+      "id": "right-size-model",
+      "heading": "Pick the right-size model",
+      "body": "Not every job needs the most powerful AI. Claude's model family shows the idea:\n\n- **Opus** for hard, complex work that needs lots of thinking. Uses your allowance fastest.\n- **Sonnet** for everyday drafting, summarizing, and most building.\n- **Haiku** for quick, simple jobs. (Team members found it can ignore instructions when building apps.)\n\nDominique's strategy: use Opus to plan something important the first time, then switch to Sonnet for tweaks. As of fall 2026, Sonnet 5.5 used about half the tokens of Opus 5.5, so try Sonnet first and step up only if it gets stuck.\n\nMore token savers from the team:\n\n- Turn off extended thinking when you don't need it.\n- If a job repeats, have the AI write a script once. Running a script later uses no tokens.\n- Write in short, clipped phrases. One test found it saved only about 8.5% on coding, but as Dominique said, \"8.5% isn't nothing.\"",
+      "animation": "model-tiers"
+    }
+  ],
+  "tryIt": [
+    {
+      "title": "Count some tokens",
+      "body": "Paste a paragraph from a public web page into the tokenizer above. Compare the token count to the word count. They're close, but not the same."
+    },
+    {
+      "title": "Practice a handoff",
+      "body": "In your next long chat, ask: `Summarize what we've covered, the decisions we made, and the next steps, in a code block I can copy.` Start a new chat, paste it in, and keep going."
+    },
+    {
+      "title": "Find your usage meter",
+      "body": "Look for your tool's usage page or meter, like `Settings > Usage` in Claude or the Copilot usage indicator in VS Code. Check it before and after a task to see what it cost."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Why do long chats burn through tokens so fast?",
+      "a": "Every new message makes the AI re-read the whole conversation first, so each question costs more than the last."
+    },
+    {
+      "q": "What is compacting?",
+      "a": "When the context window fills up, the AI squeezes older parts of the chat into a shorter summary. Details can get lost."
+    },
+    {
+      "q": "What's a handoff file?",
+      "a": "A short file the AI writes summarizing your progress, so a fresh chat can read it and pick up where you left off."
+    },
+    {
+      "q": "Which Claude model should you try first for an everyday task?",
+      "a": "Sonnet. Save Opus for hard planning or problems a cheaper model can't solve."
+    }
+  ],
+  "keyTerms": [
+    "token",
+    "context-window",
+    "compacting",
+    "handoff",
+    "slash-command",
+    "usage-limit",
+    "premium-requests",
+    "opus-sonnet-haiku",
+    "thinking"
+  ],
+  "relatedSessions": [
+    "2026-04-23-ai-basics-and-homemade-tools",
+    "2026-05-07-claude-101",
+    "2026-07-23-spreadsheets-into-web-apps",
+    "2026-10-01-show-and-tell-tokens-and-design",
+    "2026-06-04-what-your-audience-wants",
+    "2026-09-10-building-a-second-brain"
+  ],
+  "links": [
+    {
+      "label": "Next lesson: Trust, but verify",
+      "url": "/learn/checking-ai-work",
+      "note": "How to catch AI mistakes before they cost you."
+    },
+    {
+      "label": "Handoff document (glossary)",
+      "url": "/glossary#handoff",
+      "note": "A quick definition to share with teammates."
+    }
+  ]
+}

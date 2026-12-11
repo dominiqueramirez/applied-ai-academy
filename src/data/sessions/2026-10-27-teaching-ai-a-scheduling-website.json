@@ -1,0 +1,245 @@
+{
+ "slug": "2026-10-27-teaching-ai-a-scheduling-website",
+ "date": "2026-10-27",
+ "title": "Teaching AI to update a work scheduling website, then saving the steps as a skill",
+ "oneLiner": "A colleague's VS Code sign-in problem turned out to be already fixed, so Dominique spent the session showing them how to pick AI models, let GitHub Copilot drive a web-based shift-scheduling site through VS Code's built-in browser, and turn the whole process into a reusable skill.",
+ "type": "build-session",
+ "durationMin": 49,
+ "topics": [
+  "browser",
+  "skills"
+ ],
+ "summary": "This one-on-one build session was booked to fix a problem: after moving to a new computer, a colleague's VS Code said the AI model was 'not available' and asked them to sign in again. By the time the call started, it was already working, so Dominique confirmed the connection and moved on to what the colleague really wanted: help with a time-consuming job of updating staff shift schedules in a web-based scheduling system. First, Dominique explained how to choose a model instead of leaving it on Auto, and how 'effort level' trades speed for deeper thinking. Then came the main event. The colleague opened the scheduling website inside VS Code's built-in browser, signed in with their PIV card, and asked GitHub Copilot to make schedule changes they had planned earlier. The AI used a tool called Playwright to look at the page, click, scroll, and drag shifts like a person would. It struggled at first. It could not find the right month and it stopped rather than edit cells it could not see. Switching to the stronger Opus model and telling it how the scroll bar worked got it unstuck. Its first test change worked using drag and drop. Dominique then coached the colleague to ask the AI to write everything it learned, including the problems and workarounds, into a skill. A skill is a saved instruction file the AI can reuse with a short slash command. They named it, tested it, and watched it make more changes on its own, checking each one with a screenshot. The session closed with smart advice for the next idea: use a simple request form and an exported spreadsheet so the AI analyzes data instead of clicking around a website, and always stay the 'human in the loop.'",
+ "chapters": [
+  {
+   "time": "00:04",
+   "title": "The sign-in problem that fixed itself",
+   "explanation": "The colleague had VS Code and GitHub Copilot working on an old computer. After moving to a new one, VS Code complained that the selected model, 'Copilot Auto,' was not available, and asked them to sign in again. They reinstalled VS Code and could not sign in at first, but by the time the call started everything was working. Dominique checked the quickest way to confirm the connection: hover over the GitHub icon at the bottom-right of VS Code, next to the bell. It showed Copilot Enterprise, and a test question worked. Sometimes sign-in problems clear up on their own, and that little icon is the fastest way to check whether you are connected."
+  },
+  {
+   "time": "02:14",
+   "title": "Choosing your own model, and setting effort",
+   "explanation": "The error had said 'select a different model,' so Dominique showed where: click 'Auto,' next to 'Agent,' below the chat box. Auto picks a model for you and gives a small discount, but after about a month the colleague had used only 7 percent of their credits, so they had room to choose stronger models. Pricing details are now hidden behind a small arrow in that menu. Dominique always picks their own model: Opus for complicated work, Sonnet 5.5 for general tasks. You can also set the effort level, meaning how long the AI thinks. For a huge task, set Opus to Max and walk away. For quick back-and-forth, use lower effort, because waiting 10 minutes for an answer to a simple question is frustrating. 'Choose your own adventure.'"
+  },
+  {
+   "time": "07:03",
+   "title": "Opening a work website inside VS Code and letting the AI drive",
+   "explanation": "The colleague's real goal was their schedule, kept in a web-based scheduling service that requires a PIV card login. Dominique showed them how to open View, then Browser, in VS Code, type the site's address, and sign in normally. Dominique admitted being shocked the first time logging in this way actually worked. Next, they asked the AI, 'Do you have access to Playwright?' Playwright is the tool the AI uses to click and type on web pages, and it was already built in. They copied the page address from the address bar into the chat, approved a prompt to share the page, and the AI went to the right place by itself. The approval pop-ups appear because of 'Default permissions.' As Dominique put it, 'as you use it more, you may trust it more.'"
+  },
+  {
+   "time": "10:50",
+   "title": "Asking the AI to make real schedule changes",
+   "explanation": "Once the AI could see the page, Dominique listed options: it could pull everything into a CSV file (a simple spreadsheet file), use the site's export button, or type information in for you. You can even give it a screenshot or a spreadsheet to work from. The colleague had already planned some schedule changes with the AI in an earlier chat, so they simply typed, 'Please make those changes we just talked about.' The AI noted it would be working in the live system, which is a good reminder that changes there are real. Dominique also shared a layout tip: drag the divider by the 'Sessions' panel to hide it, then narrow the chat so you can see more of the web page while the AI works."
+  },
+  {
+   "time": "13:59",
+   "title": "What a skill is and where it lives",
+   "explanation": "Dominique explained the method for building skills. Walk the AI through the whole task from start to finish, making it do the work. Once it succeeds, tell it to look back at everything you discussed and write itself a skill, including any problems it hit and how it got around them. Give it a name, and next time just say 'run my scheduling skill.' The colleague asked whether a skill only works for one exact change. No, you can make it broader, or build a small version and a bigger version. Where does it go? Into your project folder on your computer, usually a hidden folder like '.github/skills,' as a file named SKILL.md. The .md ending means it is a plain text 'Markdown' file you can open and read."
+  },
+  {
+   "time": "17:00",
+   "title": "When the AI gets stuck: scroll bars and stronger models",
+   "explanation": "The AI paused and said it had stopped before editing because it could not see the grid for the right month, and it did not want to change live shifts without checking each cell. That is actually good, careful behavior. The colleague explained that you have to use a scroll bar to move across the calendar. Dominique's advice: tell the AI that, and tell it you were the one who scrolled, because it seemed to think it had gotten there itself. The colleague asked whether they need to mention Playwright for every website. No, that question was only to confirm the tool existed. If the AI keeps struggling, you can switch from Sonnet to Opus mid-task. Typos are fine too. 'It figures it out.'"
+  },
+  {
+   "time": "21:58",
+   "title": "Exploring the site together: why files beat clicking",
+   "explanation": "To help the AI, Dominique and the colleague explored the website's menus: arrows that jump a whole month, a 'bulk' menu (publish, save, delete, notify), and an 'import' option. Dominique's thinking: if the site can import a file, the AI could figure out the required format and write that file for you. Then nobody, not even the AI, has to click through the screens. The colleague said importing was not an option for them. Today they download a big Excel file, have the AI adjust it, and then enter shifts by hand, which takes a lot of time. The lesson: before automating clicks, look for import and export features, because working with files is faster and more reliable."
+  },
+  {
+   "time": "25:32",
+   "title": "The breakthrough: drag and drop",
+   "explanation": "After switching to Opus ('a little smarter than Sonnet'), the AI learned to use the scroll bar and reached the right week. Dominique warned: do not click anything in the browser while the AI is working, or you will throw it off. The AI's built-in 'switch' option did not work, so it tried dragging a shift from one person's row to another, and its first test change saved correctly. Dominique pointed out that these discoveries (dates were tricky, switching failed, drag and drop worked) are exactly what belongs in the skill. Dominique also shared that they use the same approach to enter leave requests, with a skill that knows not to submit anything until Dominique has reviewed it."
+  },
+  {
+   "time": "30:08",
+   "title": "Writing the 'turn this into a skill' prompt",
+   "explanation": "While the AI kept working, Dominique suggested drafting the next prompt in Notepad so sending it would not interrupt the AI mid-task. The prompt Dominique dictated asked the AI to review the whole process for changing the schedule, include the difficulties it overcame and how, and save it as a skill to use after a new schedule is built. Dominique added an important design idea: a skill needs inputs. If the AI does not already have the new schedule from the conversation, the skill should tell it to ask, 'What changes do you want made?' Otherwise you are saying 'change the calendar' without saying how. Once it is saved, the AI tells you the skill's name, and you run it by typing a forward slash and that name."
+  },
+  {
+   "time": "34:47",
+   "title": "Finding, renaming, and testing the skill",
+   "explanation": "The AI saved the skill in the project's '.github/skills' folder as SKILL.md. The colleague asked whether it lives in an online repository. No, it is on your computer. When unsure of the command, just ask the AI what name to type, or type a forward slash in the chat box to see a list of available commands. The first name was long, so they asked for a shorter one, and the AI renamed it. If a new skill does not show up, reload VS Code: press Ctrl+Shift+P and choose 'Reload Window.' During the test run, the AI asked a multiple-choice question, and you can type your own answer. Dominique noted that in Autopilot mode, the AI just tells itself to 'make a good decision,' so leave Autopilot off when you want to be asked."
+  },
+  {
+   "time": "41:38",
+   "title": "Parallel tabs and self-checking screenshots",
+   "explanation": "Since each change took a while, Dominique shared a speed-up trick: the AI can open several copies of the same web page in separate tabs and work on different people's schedules at the same time. As the test run continued, they watched how the AI works. It has to click and drag cells just like a human would. After each change, it takes a screenshot of the page to make sure the change actually landed before moving on. The colleague was thrilled, joking that the AI would soon know the system better than they do. Dominique called it 'a superpower.'"
+  },
+  {
+   "time": "43:46",
+   "title": "Next idea: a request form plus an export, with a human in the loop",
+   "explanation": "The colleague wants a website where staff can request shift swaps, which they now handle by hand. Dominique explained that other people cannot easily talk directly to your AI. Instead, use a simple Microsoft Form (current dates, requested dates), then feed the responses to your AI along with a skill that holds your decision rules: Can it be done? Who could swap? Is there enough coverage? Better still, export the whole schedule as a CSV, because 'AIs love CSV,' and have the AI analyze the data instead of clicking around the site. Dominique closed with advice on trust: at first, watch everything and be the 'human in the loop'; later you may 'let it cook.' Once the AI knows a site, you can just tell it to open a browser and go there."
+  }
+ ],
+ "keyTakeaways": [
+  "To check whether VS Code is connected to GitHub Copilot, hover over the GitHub icon at the bottom-right, next to the bell.",
+  "You do not have to leave the model on Auto. Click 'Auto' under the chat box to pick a model, using Opus for complicated work and Sonnet for everyday tasks.",
+  "Effort level matters: high effort for long tasks you can walk away from, lower effort for quick back-and-forth.",
+  "VS Code's built-in browser (View, then Browser) lets you sign in to a website yourself and then have the AI click, scroll, and type there using Playwright.",
+  "If the AI gets stuck on a website, describe how a human would do it (for example 'use the scroll bar') or switch to a stronger model.",
+  "Build a skill by having the AI complete the task once, then asking it to write down every step, including the problems and how it solved them.",
+  "Skills are saved as SKILL.md files in your project folder, and you run them by typing a forward slash and the skill's name.",
+  "Design skills to ask for missing inputs, such as 'What changes do you want made?'",
+  "Before automating clicks, look for import or export features. Working with files like CSV is faster and more reliable than navigating screens.",
+  "Stay the human in the loop, especially in live systems. Watch closely at first and do not click in the browser while the AI is working."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free Microsoft program for working with files and code that can host an AI assistant.",
+   "howItWasUsed": "The colleague's main workspace, including its built-in browser for opening the scheduling website."
+  },
+  {
+   "name": "GitHub Copilot (Enterprise)",
+   "whatItIs": "GitHub's AI assistant that runs inside VS Code and can use different AI models.",
+   "howItWasUsed": "It navigated the scheduling site, made shift changes, and wrote and ran a skill."
+  },
+  {
+   "name": "Claude Sonnet 5.5 and Claude Opus 5.5",
+   "whatItIs": "Two AI models: Sonnet is fast and capable, and Opus is stronger but costs more.",
+   "howItWasUsed": "They started with Sonnet, then switched to Opus when the AI struggled to navigate the calendar, and Opus figured it out."
+  },
+  {
+   "name": "Gemini 4 Argon",
+   "whatItIs": "Google's latest AI model, available in the model picker.",
+   "howItWasUsed": "Mentioned as costing about the same as Sonnet 5.5 at the time, possibly at an introductory price."
+  },
+  {
+   "name": "Playwright",
+   "whatItIs": "A free tool that lets a program control a web browser by clicking, typing, scrolling, and dragging.",
+   "howItWasUsed": "They confirmed the AI had it built in, and it used it to work in the scheduling site."
+  },
+  {
+   "name": "VS Code built-in browser",
+   "whatItIs": "A web browser inside VS Code that the AI can see and control.",
+   "howItWasUsed": "Opened with View, then Browser. The colleague signed in with their PIV card, then the AI took over."
+  },
+  {
+   "name": "Skills (SKILL.md files)",
+   "whatItIs": "Saved instruction files that teach the AI how to repeat a task.",
+   "howItWasUsed": "A schedule-editing skill was created, given a short name, and tested with a slash command."
+  },
+  {
+   "name": "Microsoft Forms",
+   "whatItIs": "Microsoft's tool for building simple online forms and surveys.",
+   "howItWasUsed": "Suggested as the way for staff to submit shift-swap requests that the AI could then evaluate."
+  },
+  {
+   "name": "CSV / Excel exports",
+   "whatItIs": "Spreadsheet files you can download from many websites.",
+   "howItWasUsed": "Recommended as a faster way for the AI to analyze the whole schedule than clicking through the website."
+  },
+  {
+   "name": "Notepad",
+   "whatItIs": "The basic text editor that comes with Windows.",
+   "howItWasUsed": "Used to draft the next prompt without interrupting the AI while it was working."
+  }
+ ],
+ "tips": [
+  "Hover over the GitHub icon at the bottom-right of VS Code to confirm you are signed in to Copilot and to see how many credits you have used.",
+  "Click 'Auto' next to 'Agent' under the chat box to choose a specific model and effort level.",
+  "For a long, complicated job, choose Opus at Max effort and let it run. For quick conversations, use Sonnet or Opus at Medium.",
+  "Open a website for the AI with View, then Browser, sign in yourself, then copy the page address into the chat so the AI knows which page to use.",
+  "Ask 'Do you have access to Playwright?' to check that the AI can control the browser. If not, you may need a plugin.",
+  "Drag the divider by the Sessions panel to hide it and narrow the chat so you can see more of the web page.",
+  "If the AI is confused about how to move around a page, tell it exactly what you do (for example 'use the scroll bar at the bottom'), and mention when you moved the page yourself.",
+  "Switch to a stronger model mid-task if the current one keeps failing.",
+  "Do not click in the browser while the AI is working in it.",
+  "Draft your next prompt in Notepad while the AI is busy so you do not interrupt it.",
+  "When the task succeeds, ask the AI to turn the whole process, including problems and workarounds, into a skill.",
+  "Make your skill ask for missing inputs instead of guessing.",
+  "Type a forward slash in the chat box to see available skills and commands. Ask the AI for a shorter skill name if the first one is hard to remember.",
+  "If a new skill does not appear, press Ctrl+Shift+P and choose 'Reload Window.'",
+  "Turn Autopilot off when you want the AI to ask you questions, because in Autopilot it decides for itself.",
+  "Ask the AI to open several tabs of the same page to work on separate items in parallel.",
+  "Once the AI knows a site, you can simply say 'open a browser and go to [site]' instead of opening it yourself.",
+  "Prefer exported CSV files over screen-clicking when the AI only needs to analyze data."
+ ],
+ "examplePrompts": [
+  "Do you have access to Playwright?",
+  "Please make those changes we just talked about.",
+  "Please review the process for changing the schedule in the scheduling app, including any difficulties you had to overcome and how you overcame them. I want to save this as a skill for future use, so that after we build out a new schedule, we can add it to the app.",
+  "If you don't already have the new schedule from our conversation when this skill runs, ask me what changes I want made.",
+  "What name should I use to invoke this skill?",
+  "Can you make the skill name shorter?",
+  "Go back and look at everything we discussed and how we accomplished this task, and make yourself a skill so that when we do this again you know exactly how to do it. Include any issues we had along the way and how you got around them."
+ ],
+ "cautions": [
+  "When the AI works in a live system, its changes are real. Start with one test change, check it, and watch closely.",
+  "Do not click or scroll in the browser while the AI is working, or you can throw off what it is doing.",
+  "Autopilot lets the AI make decisions without you, so turn it off for tasks where you need to answer questions or approve each step.",
+  "Be the human in the loop. If the AI goes off track, stop it and correct it.",
+  "Stronger models and higher effort levels use more of your monthly credits.",
+  "For tasks like leave requests, have your skill stop before submitting so you can review everything first.",
+  "Other people cannot safely interact directly with your personal AI setup. Collect their requests through a form instead.",
+  "Automating required training, especially ethics training, is possible but not appropriate."
+ ],
+ "qa": [
+  {
+   "question": "VS Code said my selected model wasn't available and told me to choose a different one. How do I do that?",
+   "answer": "Click 'Auto' next to 'Agent' below the chat box. That menu lists the models (for example Sonnet 5.5, Opus 5.5, and Gemini 4 Argon) and lets you set the effort level."
+  },
+  {
+   "question": "Do you trust Auto?",
+   "answer": "Dominique always picks the model manually: Opus for complicated work and Sonnet 5.5 for general tasks. It is a personal choice."
+  },
+  {
+   "question": "Is there a way to connect VS Code to web pages, like the online system we use for scheduling?",
+   "answer": "Yes. Open View, then Browser, in VS Code, go to the site, and sign in (PIV login works). The AI can then navigate and act on the page."
+  },
+  {
+   "question": "Does the skill have to be just for this one change, or can it handle any shift change?",
+   "answer": "You can make it as broad as you like, or build a limited version and a more expansive one. You can also build separate skills for other tasks."
+  },
+  {
+   "question": "Where does the skill get saved?",
+   "answer": "On your computer, in the project folder you are working from, usually in a '.github/skills/<skill-name>' folder as a SKILL.md file."
+  },
+  {
+   "question": "Do I need to ask about Playwright for every website?",
+   "answer": "No. That question only checked that the AI had the browser tool. Since it does, you do not need to ask again."
+  },
+  {
+   "question": "Will the skill be in a repository somewhere, and do I need to give it a URL?",
+   "answer": "No. It is on your computer. Just type a forward slash and the skill's name in the chat box."
+  },
+  {
+   "question": "Could we build a website where staff request shift changes and the AI handles them?",
+   "answer": "Partly. Letting others talk directly to your AI is tricky. Instead, collect requests with a simple form, export the schedule as a CSV, and use a skill with your decision rules to help you decide."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Having GitHub Copilot update a web-based shift schedule through VS Code's built-in browser",
+   "steps": [
+    "In VS Code, open View, then Browser, go to the scheduling website, and sign in with a PIV card.",
+    "Set the model to at least Sonnet 5.5 and ask, 'Do you have access to Playwright?'",
+    "Copy the page address from the browser's address bar and paste it into the chat.",
+    "Approve the AI's request to share and control the page (or switch to Autopilot).",
+    "Ask it to make the schedule changes planned earlier in the chat.",
+    "When it gets stuck, explain how the scroll bar works and switch to Opus.",
+    "Let it make one test change and confirm the result on screen.",
+    "Let it continue while it checks each change with a screenshot."
+   ],
+   "outcome": "After some trial and error, the AI found that dragging and dropping shifts worked when the 'switch' option did not, and it successfully made the planned changes."
+  },
+  {
+   "what": "Turning the scheduling process into a reusable skill",
+   "steps": [
+    "Draft a prompt asking the AI to review the whole process, including difficulties and workarounds, and save it as a skill.",
+    "Add an instruction that the skill should ask for the schedule changes if they are not already in the conversation.",
+    "Send the prompt and let the AI create a SKILL.md file in the project's .github/skills folder.",
+    "Ask the AI what name to type to run the skill, and ask it to shorten the name.",
+    "Reload VS Code if needed (Ctrl+Shift+P, then Reload Window).",
+    "Run the skill with a forward slash and its name, and answer its questions."
+   ],
+   "outcome": "A working skill that can be run with a short slash command to apply future schedule changes."
+  }
+ ],
+ "publicLinks": [],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FVibeCoding%2FShared%20Documents%2FGeneral%2FRecordings",
+  "inFolder": true
+ }
+}

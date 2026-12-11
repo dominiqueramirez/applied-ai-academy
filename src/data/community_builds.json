@@ -1,0 +1,163 @@
+[
+  {
+    "title": "Daily priorities brief",
+    "date": "2026-05-04",
+    "session": "",
+    "tool": "Claude project with Microsoft 365 connectors",
+    "description": "A member wrote project instructions that tell Claude to search every Outlook folder, the day's calendar, and recent chat messages, then produce a prioritized brief that flags deadlines, conflicts, and what needs action today. Typing \"Give me my daily brief\" runs it, and the member shared the template with the group."
+  },
+  {
+    "title": "Finding links for 1,600 journal articles",
+    "date": "2026-06-11",
+    "session": "2026-06-11-show-and-tell-first-builds",
+    "tool": "GitHub Copilot in VS Code",
+    "description": "Faced with about 1,600 older journal articles, a member had the AI search a public web archive for each article's PDF link and verify the matches. Testing on small random samples first, then running the full job, turned an endless stream of manual lookups into an afternoon's work."
+  },
+  {
+    "title": "Request-tracking app for a supervisor",
+    "date": "2026-06-11",
+    "session": "2026-06-11-show-and-tell-first-builds",
+    "tool": "Claude + Microsoft Power Apps",
+    "description": "Through a long back-and-forth with Claude, a member built a request-tracking app on Microsoft Power Apps and a Microsoft 365 list for their supervisor. Dominique said the builder \"undersold this thing,\" and others asked whether it could be shared with other locations."
+  },
+  {
+    "title": "Setup walkthrough videos",
+    "date": "2026-06-29",
+    "session": "",
+    "tool": "Screen recording",
+    "description": "A member volunteered to be recorded while getting VS Code and GitHub Copilot working on a VA computer, so newcomers could follow every click. A second part covered signing in and connecting an analytics tool to the AI."
+  },
+  {
+    "title": "VA directives connection map",
+    "date": "2026-07-16",
+    "session": "",
+    "tool": "VS Code with AI-written PowerShell and Python scripts",
+    "description": "A member had the AI write scripts that downloaded VA directives, organized the files, and drew a map of how the directives reference each other. The goal was a knowledge base for a policy-guidance assistant, and it sparked a group discussion about Markdown \"wikis\" that AI can read."
+  },
+  {
+    "title": "Personal app store with three work tools",
+    "date": "2026-07-23",
+    "session": "2026-07-23-spreadsheets-into-web-apps",
+    "tool": "GitHub Copilot in VS Code + GitHub Pages",
+    "description": "A former art major, about two months into building apps, showed one web page linking to all of their tools: a filterable browser for a huge spreadsheet of research studies, a searchable media inquiry tracker with export, and a report that compares two spreadsheets and instantly shows red and green percentage changes. That last tool replaced hours of manual work."
+  },
+  {
+    "title": "Website link and typo check",
+    "date": "2026-08-06",
+    "session": "2026-08-06-letting-ai-drive-a-browser",
+    "tool": "Playwright browser control",
+    "description": "Following a browser-control demo, members had the AI open their own team websites using their own permissions, list what it could edit, and check pages for outdated or broken links and typos."
+  },
+  {
+    "title": "\"My work life\" whiteboard sketch",
+    "date": "2026-09-17",
+    "session": "2026-09-17-mining-your-year-with-m365-copilot",
+    "tool": "Microsoft 365 Copilot",
+    "description": "A member had Microsoft 365 Copilot create an information-rich, whiteboard-style picture of their role, collaborators, and values, using a headshot and their work information. The prompt told it to use generic icons rather than guess at other people's faces."
+  },
+  {
+    "title": "Photo collage maker",
+    "date": "2026-09-22",
+    "session": "2026-09-24-classification-ai-and-form-filling",
+    "tool": "GitHub Copilot in VS Code",
+    "description": "Colleagues needed about two dozen photos arranged into a large print collage. Working with Dominique, they had GitHub Copilot write a small program that cropped and arranged the photos to match a sample layout in about five minutes, then produce a second size on request."
+  },
+  {
+    "title": "Social media comment-sorting app",
+    "date": "2026-10-01",
+    "session": "2026-10-01-show-and-tell-tokens-and-design",
+    "tool": "GitHub Copilot in VS Code (skill + MCP connection)",
+    "description": "A member who had never built a website created a skill that reads a shared inbox of social media comments, filters out spam and arguments, and lists the comments that need attention in priority order. With Dominique's coaching, it became a working web app, complete with dark mode, in about a day."
+  },
+  {
+    "title": "Faster weekly audit with AI-written macros",
+    "date": "2026-10-01",
+    "session": "2026-10-01-show-and-tell-tokens-and-design",
+    "tool": "Claude",
+    "description": "A participant used Claude to write Excel macros that cut a weekly audit from three or four hours to about 45 minutes. Switching to the more capable Opus model solved a bug that even IT couldn't crack."
+  },
+  {
+    "title": "Dental plan comparison page",
+    "date": "2026-10-22",
+    "session": "2026-10-22-first-look-at-claude-desktop",
+    "tool": "VS Code with GitHub Copilot and Python",
+    "description": "During open season, a participant built a one-page dashboard showing every dental plan option and its costs side by side, so coworkers no longer had to click through multiple pages to compare. It was shared with colleagues as a quick reference."
+  },
+  {
+    "title": "Shift-scheduling skill",
+    "date": "2026-10-27",
+    "session": "2026-10-27-teaching-ai-a-scheduling-website",
+    "tool": "GitHub Copilot in VS Code (built-in browser)",
+    "description": "With Dominique's help, a colleague had the AI update a web-based shift schedule through VS Code's built-in browser. After discovering that dragging and dropping shifts worked better than the site's \"switch\" option, the AI saved the whole process as a skill that applies future schedule changes with a short slash command."
+  },
+  {
+    "title": "Health plan comparison app in Power Apps",
+    "date": "2026-10-29",
+    "session": "2026-10-29-show-and-tell-utm-codes-first-skill",
+    "tool": "Copilot + Microsoft Power Apps",
+    "description": "A member demoed an app, built with Copilot and Microsoft Power Apps, that compares health insurance plans and premiums. Dominique joked, \"the student becomes the master,\" and a member asked to make show-and-tell a regular part of office hours."
+  },
+  {
+    "title": "Resume-to-job matching app",
+    "date": "2026-10-29",
+    "session": "2026-10-29-show-and-tell-utm-codes-first-skill",
+    "tool": "Python web app on free hosting",
+    "description": "A participant built a web app that compares a pasted resume to federal job postings, without keeping anyone's data, to help newcomers make sense of federal job searches. The participant had studied IT but called it the first app they took all the way to completion."
+  },
+  {
+    "title": "Website and email analytics dashboards",
+    "date": "2026-10-29",
+    "session": "2026-10-29-show-and-tell-utm-codes-first-skill",
+    "tool": "Claude",
+    "description": "A web manager with no programming background had Claude walk them through connecting to the Google Analytics API step by step. The result: automatic weekly dashboards for a public website, an internal site (saving usage data weekly before it expires), and email campaigns, giving real evidence for communication decisions."
+  },
+  {
+    "title": "Project \"second brain\" for leadership",
+    "date": "2026-10-29",
+    "session": "2026-10-29-show-and-tell-utm-codes-first-skill",
+    "tool": "VS Code with GitHub Copilot",
+    "description": "A participant drops meeting notes into a VS Code project, and the AI keeps a continuously updated project tracker and leadership dashboard, even building Power Automate flows and Power BI reports. It took a few days to set up, with modest token use."
+  },
+  {
+    "title": "Contract document project and training tracker",
+    "date": "2026-11-05",
+    "session": "2026-11-05-skills-projects-and-analytics",
+    "tool": "Claude desktop app",
+    "description": "A participant who works on contracts used a Claude project to answer questions across a whole folder of contract documents, and built an artifact that counts completed training from uploaded certificates. Both were practical, no-code uses of AI for everyday office work."
+  },
+  {
+    "title": "VA writing style-guide skill",
+    "date": "2026-11-05",
+    "session": "2026-11-05-skills-projects-and-analytics",
+    "tool": "Claude skill",
+    "description": "Members built and swapped skills that apply VA writing style, including one based on VA's executive correspondence style guide, so drafts follow the official rules with a single slash command. The skill files were shared right in the meeting chat."
+  },
+  {
+    "title": "Automatic research-publication tracker",
+    "date": "2026-11-19",
+    "session": "2026-11-19-setup-guide-accessibility-3d",
+    "tool": "AI-built tools using free, open-access data sources",
+    "description": "When the coworker who tracked newly published research retired, a participant built tools that check open-access research sources every morning and flag findings likely to make news. It replaced a slow manual monthly process at no cost."
+  },
+  {
+    "title": "Section 508 accessibility skill",
+    "date": "2026-11-19",
+    "session": "2026-11-19-setup-guide-accessibility-3d",
+    "tool": "Claude skill",
+    "description": "A member shared a skill based on WCAG accessibility guidelines to help check and produce accessible documents. Testing an AI accessibility skill on a slide deck also taught the group a key lesson: the AI said everything was fixed, but text size and color contrast still needed manual fixes."
+  },
+  {
+    "title": "Policy-to-SOP formatter skill",
+    "date": "2026-12-03",
+    "session": "2026-12-03-policy-skills-and-artifacts",
+    "tool": "Claude skill",
+    "description": "A participant built a skill that converts medical center policies into standard operating procedures. It asks a few questions, reformats the document, renumbers attachments, and marks anything uncertain in red for a person to check, saving hours of formatting."
+  },
+  {
+    "title": "Apps on free web hosting",
+    "date": "2026-12-03",
+    "session": "2026-12-03-policy-skills-and-artifacts",
+    "tool": "AI coding assistant + Cloudflare",
+    "description": "A participant described building a report tool and a small booking app that run on free Cloudflare services. It led to a group discussion of free ways to put a simple website online, like Cloudflare Pages and GitHub Pages."
+  }
+]

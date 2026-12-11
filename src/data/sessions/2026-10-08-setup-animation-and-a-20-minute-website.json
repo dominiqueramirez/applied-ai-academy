@@ -1,0 +1,325 @@
+{
+ "slug": "2026-10-08-setup-animation-and-a-20-minute-website",
+ "date": "2026-10-08",
+ "title": "Getting set up, animating with AI, and building a website in 20 minutes",
+ "oneLiner": "Dominique walks a participant through VA's AI access steps, tours a personal 'second brain' and a social-graphics skill, plays VA seal animations made entirely with AI-written code, and builds and publishes a demo website with Astro, GitHub, and Cloudflare in about 20 minutes.",
+ "type": "office-hours",
+ "durationMin": 66,
+ "topics": [
+  "setup",
+  "media",
+  "apps"
+ ],
+ "summary": "This office hours covered a lot of ground. Dominique opened by reading a new executive order directing federal agencies to say 'superintelligence (SI)' instead of 'artificial intelligence,' joking that the group might go from 'Applied AI' to 'Applied SI.' Next, a participant volunteered as the 'guinea pig' while Dominique walked through getting AI tools at VA: join VA's GitHub organization (and do not create a personal GitHub account), request GitHub Copilot access, and submit one software request for VS Code, Git, GitHub CLI, Node.js, and Python. By the end of the call, the participant's GitHub access had gone through. Dominique then toured several projects: an Obsidian 'second brain' that organizes a year of work messages and documents so the AI can search them; a skill that turns a news story link into social media carousel slides in a saved visual style; and a set of VA seal animations that Claude Opus 5.5 created using only web code (HTML, CSS, and JavaScript) from a vector file, complete with intros, outros, timed sound effects, and a showcase web page it built without being asked. In the second half, a participant suggested a website topic, and Dominique asked the AI to build an Astro website using design.va.gov styles, keep the files in GitHub, and publish through Cloudflare. A Cloudflare MCP connection was blocked by the VA network, so the AI used its built-in browser instead. The demo went from idea to a live (temporary, unofficial) site in about 20 minutes. Key lessons for beginners: let the AI ask you questions before it starts, turn off Autopilot when you want to answer them yourself, and remember that official VA websites still need governance and IT approval.",
+ "chapters": [
+  {
+   "time": "00:10",
+   "title": "A new name for AI, and today's plan",
+   "explanation": "Dominique began by reading aloud a new executive order that tells federal agencies to use the term 'superintelligence,' or 'SI,' in place of 'artificial intelligence' in official communications. The joke: this group has gone from VibeCoding to Applied AI, and might now become Applied SI. Then came the plan for the day: walk someone through getting VS Code and AI access, show off animations made by Claude Opus 5.5, and show how to build a website without a content management system (a program like WordPress or Drupal where you log in to edit pages). Instead, the files live in GitHub, and every update automatically republishes the site through a service called Cloudflare."
+  },
+  {
+   "time": "07:12",
+   "title": "Setup step 1: join VA's GitHub (don't make your own)",
+   "explanation": "After a screen-sharing hiccup, a participant opened Dominique's setup guide. Dominique warned about a mistake made earlier while helping people: telling them to create their own personal GitHub account. That is wrong; you should not do that. Instead, click 'join VA's GitHub' in the guide, copy the bold text that says 'access required for source control,' go to myapps.microsoft.com, click Add apps, then Request new apps, find the GitHub Enterprise user app, click Add, and paste the copied text as your reason. The request was approved automatically within moments."
+  },
+  {
+   "time": "11:33",
+   "title": "Setup step 2: Copilot access has to wait",
+   "explanation": "Step 2 in the guide is requesting GitHub Copilot access. When the participant clicked Continue, it showed an error, which is normal: your GitHub account has to be created behind the scenes first, and you'll probably get an email when it's ready. Later in the call (around 52:18) the participant tried again and it worked: Continue showed 'Success,' then Acknowledge, then Create (not 'Create more'). After about 20 seconds the account was validated. Dominique admitted to not being a GitHub expert, just someone who knows it takes a short time and then it's done."
+  },
+  {
+   "time": "12:08",
+   "title": "Requesting the software",
+   "explanation": "Next stop was VA's IT service portal to submit a software request for yourself as an employee. The confusing part: typing 'Visual Studio' in the main box finds nothing. Instead, click out of that box and check the option for additional approved software. There, add Visual Studio Code, Git (from the Software Freedom Conservancy), GitHub CLI, Node.js (from the Node.js Foundation), and Python (from the Python Software Foundation). For a reason, the participant wrote web management and automation. Click Next, see an error, tick the checkbox that appears, click Next again, then Order now. Obsidian is optional and needs its own request. The payoff: the participant could stop editing their website by hand and let AI do it."
+  },
+  {
+   "time": "18:01",
+   "title": "The last connection, and everyday automations",
+   "explanation": "Once your software is installed and your GitHub account is ready, there's one final step: connecting the two inside VS Code. Dominique offered to help everyone with it because the right place to click is a small text link, not the big icons that pop up, and it's easy to get wrong. It only takes a few minutes. Dominique also mentioned connecting VS Code to WordPress earlier that day, and using the AI to enter leave requests and then log into Outlook on the web to add the leave to a team calendar."
+  },
+  {
+   "time": "20:59",
+   "title": "The 'second brain' in Obsidian",
+   "explanation": "People in the chat asked about Obsidian, so Dominique showed a 'second brain': Dominique had the AI gather information from personal work Slack and Teams messages, emails, SharePoint sites, and OneDrive, and organize it into linked notes grouped by accomplishments, decisions, meetings, people, processes, projects, systems, timelines, and topics. Do you need Obsidian? Not really. It's a nice app that displays the notes as a web of connections and can even animate how they were built. The real value is the structure, which makes it easy for the AI to find its way through everything you've added."
+  },
+  {
+   "time": "22:33",
+   "title": "A skill that turns a news story into social graphics",
+   "explanation": "Dominique pasted a link to a VA News story into the AI and ran a saved skill that builds a social media carousel (a set of swipeable slides) and a story graphic. Dominique had given it a screenshot of a design as a style reference, so the results matched that look. To fix one slide, Dominique dragged it into the chat and asked the AI to zoom out the photo; when the change looked worse, Dominique told it to put it back. Dominique also noted the model picker sometimes slips back to 'Auto,' so it's worth checking. Dominique prefers Claude Sonnet 5.5 on Autopilot for daily work because it uses fewer credits, and Opus 5.5 for bigger jobs."
+  },
+  {
+   "time": "29:43",
+   "title": "VA seal animations made by AI",
+   "explanation": "Someone asked if Dominique used an animation add-on called HyperFrames. No. Claude Opus 5.5 is known for animating with nothing but basic web code: HTML, CSS, and JavaScript. Dominique exported the VA seal as an SVG, a vector image that stays sharp at any size, and gave it to Opus 5.5 at maximum effort on the last day of the month to use leftover credits. The ask was simple: animate this and wow me. It made intros and outros, timed sound effects, an 'exploded' view that took the seal apart, a challenge coin with 'I CARE' added on the back on its own, and a showcase web page nobody asked for. Starting from a vector file was key."
+  },
+  {
+   "time": "38:21",
+   "title": "Can it turn my slide deck into a video?",
+   "explanation": "A participant asked whether the AI could turn a PowerPoint with full speaker notes into a video, instead of recording it themselves. Dominique's answer: absolutely, animating slide decks is one of the main ways people use this, and offered to work on one together and show it the next week. Dominique also shared the seal animations as video files. Asked about following VA style rules, Dominique explained a habit: whenever making anything official, such as a PDF or a report, tell the AI to follow the requirements on design.va.gov, VA's public design system site, and it checks the specs there."
+  },
+  {
+   "time": "41:55",
+   "title": "Website plan: GitHub holds the files, Cloudflare publishes them",
+   "explanation": "A participant suggested a website for orienting medical providers to clinical documentation. Before starting, Dominique made a clear disclaimer: this is not permission to build official VA websites this way; you'd need to work with VA's web governance board and IT. This demo used Dominique's own GitHub account and a free Cloudflare account. The simple picture: GitHub is where the website's files live, and Cloudflare is the service that publishes them to the internet. Both were open in the browser built into VS Code so the AI could use them."
+  },
+  {
+   "time": "43:59",
+   "title": "What MCP is, and what happens when the network says no",
+   "explanation": "Dominique explained MCP (Model Context Protocol), a standard way for an AI to talk directly to online services. Without MCP, the AI has to use the website like a person, moving its own mouse and clicking buttons. That works and is nice to watch, but it's slower. With MCP, it calls the service's functions directly behind the scenes. The AI created a small settings file named mcp.json pointing to Cloudflare's MCP server, and Dominique clicked Start. It failed. Dominique took a screenshot, told the AI, and learned the VA network blocked it. So the AI removed the MCP and used the browser instead. Dominique's point: even experienced users hit errors all the time."
+  },
+  {
+   "time": "47:52",
+   "title": "Prompting the build: let it ask questions first",
+   "explanation": "Dominique asked the AI to create an Astro website using design.va.gov branding, with files on GitHub and publishing on Cloudflare, gave the topic, told it to use placeholder content, and ended with 'ask me any questions you have before you start.' Pro tip: when you ask the AI to question you, turn Autopilot off, or it will answer its own questions. Dominique had been burned by this many times. It asked nine questions: site name, audience, sections, search, design components, whether to show the official VA website banner (no), and hosting choices. Then Autopilot went back on. On Dominique's Mac, the AI had to work in a temporary folder because some actions were blocked."
+  },
+  {
+   "time": "54:56",
+   "title": "Watching it build, and why Astro",
+   "explanation": "Dominique asked the AI to show the site on localhost (a private preview running only on your computer) in the built-in browser, and the pages filled in live. Typing a message while it works is called steering. Why Astro instead of WordPress? There's no database behind the scenes, so pages load very fast, 'like having an app installed on your phone,' and score well on Google's PageSpeed Insights. It still gives shared headers, footers, and a blog. Dominique doesn't know Astro personally but heard AIs are great with it. Tricky settings like DNS records can be handed to the AI by opening your domain and hosting accounts in the built-in browser."
+  },
+  {
+   "time": "1:02:06",
+   "title": "Live in about 20 minutes, with no CMS",
+   "explanation": "Cloudflare copied the files from GitHub, built the site, and it went live. That's idea to published website in about 20 minutes. Dominique removed the official VA website banner to avoid confusion and planned to take the site down after the call. The big idea: to update a site like this, you just tell the AI, 'add a blog post about this topic,' give it the text and an image, and it wires everything up. 'All you need is an AI with access to GitHub.' It looked official because the AI pulled colors, patterns, and templates from design.va.gov. The same approach works with other AI tools, like ChatGPT, outside of work."
+  }
+ ],
+ "keyTakeaways": [
+  "To get GitHub Copilot at VA, join VA's GitHub organization through the official steps. Do not create a personal GitHub account for this.",
+  "Request all the needed software in one request, using the 'additional approved software' option: VS Code, Git, GitHub CLI, Node.js, and Python.",
+  "The Copilot access step only works after your GitHub account has been created behind the scenes. If you see an error, wait and try again later.",
+  "A 'second brain' is your own work information organized so AI can search it. Obsidian is a nice viewer but not required.",
+  "Give the AI a screenshot of a design you like as a style reference, and drag a result back into the chat to ask for specific fixes.",
+  "Claude Opus 5.5 can create impressive animations using only web code. Starting from a vector (SVG) file gives the best results.",
+  "When you ask the AI to ask you questions before it starts, turn off Autopilot so it doesn't answer them itself.",
+  "MCP lets the AI talk directly to online services. If it's blocked, the AI can usually still do the job through a browser, just more slowly.",
+  "Point the AI at design.va.gov whenever you want something to follow VA's look and feel.",
+  "A static website (Astro) with files on GitHub and publishing through Cloudflare needs no content management system; you update it by asking the AI. Official VA sites still require governance and IT approval."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free Microsoft program for working with files that has an AI assistant and a web browser built in.",
+   "howItWasUsed": "It was where Dominique ran every demo, from the carousel skill to building the website."
+  },
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "The AI assistant service VA provides to approved employees, which runs inside VS Code.",
+   "howItWasUsed": "A participant completed the steps to request it, and Dominique used it to run Claude models."
+  },
+  {
+   "name": "Claude Sonnet 5.5 and Claude Opus 5.5",
+   "whatItIs": "AI models from Anthropic; Opus is the most powerful, while Sonnet costs less and handles most everyday work.",
+   "howItWasUsed": "Sonnet built the carousel and the website; Opus at maximum effort created the VA seal animations."
+  },
+  {
+   "name": "GitHub",
+   "whatItIs": "A website that stores project files and keeps a history of every change.",
+   "howItWasUsed": "It held the demo website's files; VA's GitHub organization is also how employees get Copilot."
+  },
+  {
+   "name": "Cloudflare",
+   "whatItIs": "A company whose services can publish a website to the internet straight from files stored in GitHub.",
+   "howItWasUsed": "It built and published the demo website within about a minute of getting the files."
+  },
+  {
+   "name": "Astro",
+   "whatItIs": "A free framework (a ready-made toolkit) for building fast websites without a database.",
+   "howItWasUsed": "The AI built the demo website with it; Dominique also uses it for personal projects outside of work."
+  },
+  {
+   "name": "Obsidian",
+   "whatItIs": "A note-taking app that shows linked notes as a visual web of connections.",
+   "howItWasUsed": "Dominique used it to display a 'second brain' of organized work information."
+  },
+  {
+   "name": "MCP (Model Context Protocol)",
+   "whatItIs": "A standard way for an AI to connect directly to online services and use their features.",
+   "howItWasUsed": "Dominique tried to connect the AI to Cloudflare through MCP, but the VA network blocked it, so it was removed."
+  },
+  {
+   "name": "VS Code built-in browser",
+   "whatItIs": "A web browser inside VS Code that the AI can see and control.",
+   "howItWasUsed": "The AI used it to work in GitHub and Cloudflare and to preview the website as it was built."
+  },
+  {
+   "name": "design.va.gov (VA Design System)",
+   "whatItIs": "VA's public website of official colors, fonts, page patterns, templates, and forms.",
+   "howItWasUsed": "Dominique pointed the AI at it so the website, and reports and PDFs in general, follow VA's look."
+  },
+  {
+   "name": "SVG (vector graphic)",
+   "whatItIs": "An image file made of shapes and lines instead of pixels, so it stays sharp at any size.",
+   "howItWasUsed": "Dominique gave the AI an SVG of the VA seal to animate."
+  },
+  {
+   "name": "HTML, CSS, and JavaScript",
+   "whatItIs": "The three basic languages of web pages: structure, styling, and behavior.",
+   "howItWasUsed": "The AI wrote the seal animations using only these, with no special animation software."
+  },
+  {
+   "name": "HyperFrames",
+   "whatItIs": "An add-on tool some people use to help AI make video animations.",
+   "howItWasUsed": "Someone asked if it was used; Dominique said no and specifically told the AI not to use it."
+  },
+  {
+   "name": "Git, GitHub CLI, Node.js, and Python",
+   "whatItIs": "Supporting programs: Git tracks versions, GitHub CLI connects to GitHub, Node.js runs web tools locally, and Python runs scripts.",
+   "howItWasUsed": "A participant requested all of them with VS Code in one software request."
+  },
+  {
+   "name": "WordPress and Drupal",
+   "whatItIs": "Popular content management systems, programs where you log in to edit website pages.",
+   "howItWasUsed": "Dominique compared them with the Astro approach and mentioned connecting the AI to WordPress."
+  },
+  {
+   "name": "Google PageSpeed Insights",
+   "whatItIs": "A free Google tool that scores how fast a web page loads.",
+   "howItWasUsed": "Dominique noted Astro sites scored much better on it than past WordPress sites."
+  },
+  {
+   "name": "Base44",
+   "whatItIs": "An online service for building apps and websites with AI.",
+   "howItWasUsed": "Dominique told how the AI fixed a friend's Base44 site that wouldn't go online by changing a DNS setting."
+  },
+  {
+   "name": "ChatGPT",
+   "whatItIs": "OpenAI's AI chatbot.",
+   "howItWasUsed": "Mentioned as another AI that could build sites like this outside of work."
+  }
+ ],
+ "tips": [
+  "Before going to My Apps, copy the bold 'access required for source control' text from the setup guide; you'll paste it as your reason.",
+  "In VA's software request form, if typing the software name finds nothing, click out of the box and use the additional approved software option instead.",
+  "If you get an error after clicking Next on the software form, tick the checkbox that appears and click Next again.",
+  "Check the model picker before you start; it can switch back to 'Auto' on its own.",
+  "Use a cheaper model like Sonnet for everyday work and save Opus for big or creative jobs, such as animation.",
+  "Give the AI a screenshot of a design you like and ask it to match that style.",
+  "To fix one image, drag it into the chat and describe the change. If you don't like the result, just say 'put it back.'",
+  "For animation, start from a vector (SVG) version of the image.",
+  "Near the end of the month, use leftover credits for ambitious experiments.",
+  "When something errors, take a screenshot, paste it into the chat, and tell the AI what happened.",
+  "Ask the AI to show your website on localhost in the built-in browser so you can watch it come together.",
+  "End a build prompt with 'Ask me any questions you have before you start,' and turn off Autopilot while you answer.",
+  "Let the AI handle tricky DNS settings by opening your domain account and hosting account in the built-in browser.",
+  "Remove official VA branding from unofficial demo sites, and take test sites down when you're done.",
+  "Point the AI at design.va.gov whenever you make reports, PDFs, or pages that should look like VA."
+ ],
+ "examplePrompts": [
+  "Use my carousel skill with this URL: [link to news story]",
+  "This slide has the image zoomed in so far you can't really see the officers. Please zoom out a bit.",
+  "I liked it better before. Put it back.",
+  "I want you to animate this SVG. Make it the most amazing animation you're capable of. I want to be impressed. Wow me.",
+  "Open the seal animations page on localhost.",
+  "It returned an error when I hit Start. [screenshot attached]",
+  "Remove the MCP. We'll just use the integrated browser.",
+  "I want to create an Astro-based website using the design.va.gov branding, with files on GitHub and deployed on Cloudflare. Please help me.",
+  "Clinical documentation for providers is going to be the topic of the website. Feel free to build it out as you see fit with any pages or sections you think are necessary. Use template data; we'll touch it up later. Ask me any questions you have before you start.",
+  "Can you display the site as you're building it, maybe on localhost in the integrated browser?",
+  "Add a blog post about [topic]. Here's the text and an image."
+ ],
+ "cautions": [
+  "Do not create a personal GitHub account to get Copilot at VA. Join VA's GitHub organization through the official steps.",
+  "Building official VA websites this way requires approval from VA's web governance board and IT. The demo showed what's possible, not what you should do for your job.",
+  "The VA network may block MCP connections to outside services.",
+  "Take the official VA website banner off any unofficial site so nobody mistakes it for a real VA site, and take test sites down afterward.",
+  "If Autopilot is on when you ask the AI to ask you questions, it may answer them itself.",
+  "Before using official VA seals or logos in anything you share, check VA's branding rules and follow design.va.gov.",
+  "Using the most powerful model at maximum effort uses a lot of credits. Do it on purpose, for example with leftover credits at month's end.",
+  "Review AI-made media closely. The sound on the animations didn't always play the first time.",
+  "IT may ask why you need the software you requested. These tools are on VA's approved list, but expect some back-and-forth."
+ ],
+ "qa": [
+  {
+   "question": "Do I need Obsidian to build a second brain?",
+   "answer": "Not technically. Obsidian is a nice way to view and animate your notes, but the real value is organizing your information so the AI can find its way through it. If you want it, request it separately."
+  },
+  {
+   "question": "Are you using HyperFrames for the animations?",
+   "answer": "No. Dominique specifically told the AI not to. Opus 5.5 made everything with plain web code: HTML, CSS, and JavaScript."
+  },
+  {
+   "question": "If I have a PowerPoint with all my speaker notes, can the AI make a video so I don't have to record myself?",
+   "answer": "Yes. Animating slide decks is one of the most common uses. Dominique offered to work on one together and show it the following week."
+  },
+  {
+   "question": "Can you share the seal animation clips as video files?",
+   "answer": "Yes. Dominique posted the video renders in the meeting chat."
+  },
+  {
+   "question": "Did you ask it to build a website to show off the animations?",
+   "answer": "No. The AI built the showcase page on its own."
+  },
+  {
+   "question": "Do the animations meet VA style guidelines?",
+   "answer": "Dominique told the AI to follow the requirements on design.va.gov while building, which is a habit for anything official, but isn't an expert on how fully it followed them."
+  },
+  {
+   "question": "Do I install all four programs listed?",
+   "answer": "Yes: VS Code, Git, Node.js, and Python, plus GitHub CLI if possible."
+  },
+  {
+   "question": "The guide lists VS Code, Visual Studio, JetBrains, and Neovim. Do I need all of those?",
+   "answer": "No, just VS Code. The others are examples of similar programs; Dominique only uses VS Code and planned to update the guide."
+  },
+  {
+   "question": "Can VS Code build websites the 'blocks' way, like some site builders?",
+   "answer": "Dominique wasn't sure what was meant by blocks and didn't have an answer."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Walking a participant through VA's GitHub Copilot setup",
+   "steps": [
+    "Open Dominique's setup guide and go to Step 1.",
+    "Copy the bold 'access required for source control' text.",
+    "Go to myapps.microsoft.com, click Add apps, then Request new apps, choose the GitHub Enterprise user app, click Add, and paste the copied text.",
+    "Try Step 2; expect an error until your account is created.",
+    "In VA's IT service portal, submit a software request for VS Code, Git, GitHub CLI, Node.js, and Python using the additional approved software option, then order it.",
+    "Later, retry Step 2: Continue, Acknowledge, then Create, and wait about 20 seconds."
+   ],
+   "outcome": "The participant's GitHub access was approved and validated during the call. The software was ordered, with the final VS Code connection to come after installation."
+  },
+  {
+   "what": "Turning a news story link into social media carousel slides",
+   "steps": [
+    "Copy the link to a VA News story that has photos.",
+    "Paste it into the AI chat and ask it to use the carousel skill.",
+    "Review the slides, which follow the style of a reference screenshot.",
+    "Drag a slide into the chat to request a fix, such as zooming the photo out."
+   ],
+   "outcome": "The AI produced carousel slides and a story graphic in the saved style, and showed how to request and undo edits."
+  },
+  {
+   "what": "Playing VA seal animations made entirely by AI code",
+   "steps": [
+    "Export the VA seal as an SVG vector file.",
+    "Give it to Claude Opus 5.5 at maximum effort and ask for the most impressive animation it can make.",
+    "Let it run (overnight in this case).",
+    "Ask the AI to open the animations page on localhost and play each one."
+   ],
+   "outcome": "Several animations with intros, outros, and timed sound, including an exploded view and a challenge coin, plus a showcase website the AI built on its own."
+  },
+  {
+   "what": "Building and publishing a demo website with Astro, GitHub, and Cloudflare",
+   "steps": [
+    "Open GitHub and Cloudflare in VS Code's built-in browser.",
+    "Try connecting the AI to Cloudflare through MCP; when the VA network blocks it, have the AI remove it and use the browser instead.",
+    "Ask for an Astro site using design.va.gov branding, files on GitHub, published on Cloudflare, and give the topic.",
+    "Turn Autopilot off and answer the AI's nine questions.",
+    "Turn Autopilot back on and watch the site build on localhost.",
+    "Let the AI connect the GitHub files to Cloudflare and publish."
+   ],
+   "outcome": "A working, good-looking demo website went live in about 20 minutes. It was marked unofficial and was to be taken down after the call."
+  }
+ ],
+ "publicLinks": [
+  "https://design.va.gov",
+  "https://news.va.gov",
+  "https://myapps.microsoft.com",
+  "https://mcp.cloudflare.com/mcp"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20261008_130303-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

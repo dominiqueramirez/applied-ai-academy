@@ -1,0 +1,283 @@
+{
+ "slug": "2026-10-22-first-look-at-claude-desktop",
+ "date": "2026-10-22",
+ "title": "First look at Claude desktop, plus a live VS Code + GitHub Copilot setup",
+ "oneLiner": "Dominique tours the newly available Claude desktop app (and its missing features), then walks a brand-new participant through connecting VS Code to GitHub Copilot and explains how VS Code, Python, Node, and GitHub fit together.",
+ "type": "office-hours",
+ "durationMin": 64,
+ "topics": [
+  "tools",
+  "setup"
+ ],
+ "summary": "This office hours started with a laptop that kicked Dominique off the network, so the whole session ran from a backup Windows computer. The main topic was the Claude desktop app, which had just become available to many participants. Dominique explained its three areas: Chat (a normal chatbot), Cowork (like the 'Projects' feature on the web, tied to folders on your computer), and Code (which, despite the name, Dominique uses for almost all kinds of work because it can reach more tools). Participants quickly discovered that updating the app made Cowork and Code disappear, leaving mostly a chatbot, although the update did add Microsoft 365 connectors and skills still worked. Dominique's advice: be patient, features seem to be rolling out slowly. Since Claude was limited, Dominique switched to something that does work today: a live, click-by-click setup of VS Code with GitHub Copilot for a participant who called themselves 'a complete noob.' That included signing in to the VA's GitHub Enterprise account, checking the monthly credit meter, pinning AI models and comparing their costs, creating a project folder, trusting it, and asking the AI whether Python, Node, and Git were installed. Along the way Dominique explained skills (saved instructions the AI can reuse), VS Code's built-in web browser for automating websites, and a simple mental model: VS Code is where you talk to the AI, Python and Node are tools the AI uses, and GitHub is a backup for your work. The session also covered data rules (no PII or PHI in VS Code), using more than one AI tool when you run low on credits, and a joking question about letting AI take required training (could you? probably. Should you? No). It ended with a participant showing a one-page dashboard they built to compare dental plans during open season.",
+ "chapters": [
+  {
+   "time": "00:13",
+   "title": "Tech trouble, a welcome, and who has Claude desktop working",
+   "explanation": "The session opened with real-life tech trouble: Dominique's laptop dropped off the network, so Dominique switched to a backup Windows computer. For newcomers, Dominique explained that running these AI sessions is not an official job duty. It started because getting these tools set up was hard, and Dominique wanted to save others that pain. Then came a quick poll: who has installed the Claude desktop app? Several people had, but one install kept spinning. Those who got it running found that two main areas, Cowork and Code, were turned off. A participant noted it still offered connectors to Microsoft Office (so it could read email and Teams messages) and let you install skills. A connector is like a plug that lets the AI reach another app's information."
+  },
+  {
+   "time": "07:40",
+   "title": "Tour of Claude desktop: Chat, Cowork, and Code",
+   "explanation": "Dominique, who uses Claude desktop every day for personal projects, explained its three tabs. Chat is a plain chatbot, like the early days of ChatGPT: you ask, it answers. Cowork is like 'Projects' on the web version. You start a project from scratch or point it at a folder on your computer, and that folder decides what Claude can see and what the project is about. That is why Dominique tells everyone to make a separate folder for each area of work. Code sounds like it is only for programmers, but Dominique does general work there too and finds it more powerful, because Cowork runs in a 'sandbox' (a walled-off space) that sometimes blocks tools Dominique needs. Dominique also showed Settings: usage (not visible yet), trusted folders, importing conversations from claude.ai, global instructions, and connectors such as web search."
+  },
+  {
+   "time": "13:03",
+   "title": "The update surprise: features vanish, connectors appear",
+   "explanation": "Participants compared notes. One could not get any plugins or connectors working, only a skill. Another explained the fix and the catch: the copy installed from the software store needs to be updated through the menu (Help, then Check for updates). After updating, the Microsoft 365 connectors show up, but Cowork and Code disappear completely, and even 'artifacts' (the side panel where Claude shows things it creates) were missing in Chat. Dominique was disappointed but hopeful it was a slow rollout. Practical lessons: restart the app after installing, update it manually because it does not update itself, and consider waiting a week or two for a brand-new app to settle down. One participant who reinstalled found their old project chats had moved into their regular chat list."
+  },
+  {
+   "time": "18:42",
+   "title": "Live setup: connecting VS Code to GitHub Copilot",
+   "explanation": "Because VS Code still works, Dominique walked a participant through connecting it to AI, live. They opened VS Code by typing its name in the Windows search bar. The participant had already set up their GitHub account earlier (which took a couple of hours). Next: click the small icon at the bottom-right, next to the bell, and choose 'Use AI features.' Then pick 'Continue with GHE.com' (GitHub Enterprise), type the VA's company-specific address in the box that appears at the top center, press Enter, sign in, scroll down to authorize, choose 'always allow,' and click Open. The participant clicked ahead once and had to cancel, which Dominique turned into a gentle lesson: go slowly and read each pop-up."
+  },
+  {
+   "time": "22:41",
+   "title": "Two different Copilots, your credit meter, and picking a model",
+   "explanation": "There are several products called Copilot. Microsoft 365 Copilot is built into Office apps. GitHub Copilot is the AI inside VS Code, which is an IDE (a workspace program for building things). Hovering over the GitHub icon at the bottom-right shows how many of your monthly credits you have used. The allowance resets every month, and one credit is not the same as one token. Below the chat box is the model picker, which defaults to Auto. Dominique had the participant pin Claude Opus 5.5 and Gemini 4 Argon, then hover to compare costs: Opus costs about double Sonnet 5.5 or Argon. Argon's low price may be an introductory deal. Dominique uses Opus for hard work and finds Sonnet very capable. Auto gives a small discount and often picks Sonnet anyway."
+  },
+  {
+   "time": "26:23",
+   "title": "Making a project folder and trusting it",
+   "explanation": "Dominique's habit is to create one main folder (called 'VS Code Apps', because building apps was the original goal) and a new folder inside it for each project. The participant created a 'testing' folder and opened it in VS Code with File, then Open Folder. This gives the AI a fresh space with its own context, meaning only the files and background information for that project. A light gray bar then appeared at the top saying VS Code was in 'Restricted Mode.' Click 'Manage,' then 'Trust,' and the bar goes away. Restricted Mode is a safety feature that limits what can run in a folder you have not approved yet."
+  },
+  {
+   "time": "29:30",
+   "title": "First prompt: is Python, Node, and Git installed?",
+   "explanation": "The first real task was to ask the AI (set to Sonnet 5.5) to check whether Python, Node, and Git were installed and working. The AI kept asking permission before each step because 'Default permissions' was on. You can switch to 'Autopilot' so it stops asking, and you can flip back and forth whenever you like. It is a comfort-level choice. The result: Node and Git worked, but Python only ran through the 'py' command. The usual 'python' commands were Windows Store shortcuts that do not run real Python. Dominique's advice was to keep going back and forth with the AI to fix it, or ask IT. Python matters because the AI uses it to make charts and build PDFs."
+  },
+  {
+   "time": "33:03",
+   "title": "Skills: teaching the AI a repeatable routine",
+   "explanation": "The participant writes articles and is allowed to use AI as long as a human checks quality and accuracy. They already use a prompt that tells the AI to avoid things that sound like AI, such as too many em dashes. Dominique suggested putting that in a skill. A skill is a saved set of instructions that helps the AI remember how to do something. Dominique's example is a monthly social media report: the AI opens each analytics website, grabs exactly the numbers Dominique wants, and once it works, Dominique tells it to write every step it took into a skill file. Next month it can repeat the job the same way and get the same set of numbers. Skills can also store preferences, like 'no em dashes.'"
+  },
+  {
+   "time": "35:31",
+   "title": "VS Code's built-in browser and automated testing",
+   "explanation": "How does the AI log in to a website? Go to View, then Browser. VS Code has its own built-in web browser. You can sign in yourself, including two-factor login with your PIV card, and then let the AI do updates or collect data. You should keep an eye on it while it works. For example, you could hand it a finished article and ask it to put it into a WordPress site. An even faster route is a website's API (a direct, behind-the-scenes connection), such as the WordPress REST API, which can publish without using the web page at all. A participant described having Copilot write test scripts for every new software release. Dominique explained that this uses Playwright, a tool that drives a browser and can check links, drop-down menus, and accessibility problems like keyboard traps."
+  },
+  {
+   "time": "40:07",
+   "title": "A simple framework: what VS Code, Python, Node, and GitHub each do",
+   "explanation": "A participant asked the question many beginners have: I installed all these things, so which one do I use? Dominique's answer: they work as a team. VS Code is the place where you talk to the AI. GitHub Copilot is the AI itself. Python is a tool the AI uses to write small scripts that get jobs done, such as a script that builds a PDF. Node is a tool the AI uses to run a little web server on your own computer (called 'localhost'), so you can run your own small web app without installing anything. GitHub is where your files go. Programmers use it for version control (tracking every change), but for everyday users it is basically an online backup of your work."
+  },
+  {
+   "time": "43:47",
+   "title": "Inside Claude Code, and the dream of scheduled tasks",
+   "explanation": "With Claude desktop finally running, Dominique showed that Claude Code looks a lot like VS Code: projects on the left, a chat box, a window showing your work, and a built-in browser. It also has a side panel listing what is available in your current folder: files, skills, and MCP servers (add-ons that connect the AI to other tools). That is another reason to work inside folders. Dominique connected the Microsoft 365 connector and web search. Dominique most missed Cowork's scheduled tasks, which repeat a job every hour or every day. The dream: have the AI regularly scan email and Teams and update Dominique's 'second brain' app with projects, people helped, and new roles. Then at year's end you just say, 'make me a performance appraisal.'"
+  },
+  {
+   "time": "48:20",
+   "title": "Sharing folders between AIs, and switching tools when credits run low",
+   "explanation": "Can Claude desktop and VS Code use the same folder? Yes. That could let Claude gather information through a connector VS Code lacks and drop it in a folder for VS Code to work on. The big caution is data that is not allowed in VS Code. Dominique warned that two AIs, or file-syncing tools like OneDrive and Git, can 'step on each other' when they touch the same file at once. It is rare and only annoying. Dominique also noted that the same AI models are often available in several tools. So if you run low on credits in one, you can switch to another. Dominique even had VS Code drive Microsoft 365 Copilot in the browser, using one AI to control another to save credits."
+  },
+  {
+   "time": "55:20",
+   "title": "Can AI take your required training? (Please don't.)",
+   "explanation": "A participant jokingly asked whether AI could take their required online training for them. Dominique's honest answer: could you? Probably. Should you? No. Imagine doing ethics training with an automated browser. But the question shows how much browser automation can do. Dominique has used it to enter leave requests and a performance appraisal into work systems. It could likely update equipment inventory records or submit help-desk tickets. In personal life, Dominique had it buy family movie tickets the night before. The lesson: look at the repetitive web chores you do every week or month. Many can be automated, but use good judgment about what should be."
+  },
+  {
+   "time": "58:27",
+   "title": "After the call: a one-page benefits comparison dashboard",
+   "explanation": "After most people left, a participant shared a dashboard they built for open season. It puts all the dental plan options on one page, with costs, benefit details, high and standard options side by side, and a countdown to when open season starts and ends. They built it in VS Code using several AI models, wrote a small bit of Python to merge the data, and added a Halloween color scheme with CSS (the code that controls a web page's look). Their reason: the official site had too much to click through. Dominique loved the use case: anytime there are tons of options, you can have AI rank them by what matters to you and what you can afford."
+  }
+ ],
+ "keyTakeaways": [
+  "Claude desktop has three areas: Chat (plain chatbot), Cowork (folder-based projects), and Code (the most capable). In this session Cowork and Code were turned off, and updating removed them while adding Microsoft 365 connectors.",
+  "Brand-new AI apps often launch with features missing. Update them manually (Help, then Check for updates), restart after installing, and be patient for a week or two.",
+  "Make one main folder for your AI work and a new subfolder for each project. Opening a folder tells the AI what it can see and what the project is about.",
+  "There are several 'Copilots': Microsoft 365 Copilot lives in Office apps, while GitHub Copilot lives inside VS Code.",
+  "Check your GitHub Copilot credit meter by hovering over the GitHub icon at the bottom-right of VS Code. The allowance resets every month.",
+  "Pin your favorite models in the model picker and hover over them to compare cost. Opus costs about twice as much as Sonnet or Gemini 4 Argon, so save it for hard tasks.",
+  "A good first prompt in a new setup is to ask the AI whether Python, Node, and Git are installed and working, then let it help you fix anything missing.",
+  "Turn any routine you repeat into a skill: get the AI to do it once successfully, then tell it to write down every step in a skill file.",
+  "Simple mental model: VS Code is where you talk to the AI, Python and Node are tools the AI uses, and GitHub is an online backup of your work.",
+  "Never put PII or PHI into VS Code / GitHub Copilot. Only bring sensitive data into a tool that is approved for it, and only when you truly need it."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Claude desktop",
+   "whatItIs": "Anthropic's Claude AI as an app installed on your computer, with Chat, Cowork, and Code areas.",
+   "howItWasUsed": "Dominique toured it and participants compared which features worked. After updating, only Chat, skills, and connectors (Microsoft 365, web search) were available."
+  },
+  {
+   "name": "Claude Cowork",
+   "whatItIs": "The project area of Claude desktop that works inside a folder on your computer.",
+   "howItWasUsed": "Explained as the desktop version of web 'Projects,' with scheduled recurring tasks. It was disabled for participants."
+  },
+  {
+   "name": "Claude Code",
+   "whatItIs": "The most capable area of Claude desktop, laid out much like VS Code, for building and general work.",
+   "howItWasUsed": "Dominique explained it is their go-to for nearly all work at home and showed its side panel listing files, skills, and MCP servers. It was disabled at work."
+  },
+  {
+   "name": "VS Code",
+   "whatItIs": "A free Microsoft program for working with files and code that can host an AI assistant.",
+   "howItWasUsed": "A participant was connected live to GitHub Copilot inside VS Code, opened a project folder, and ran a first prompt."
+  },
+  {
+   "name": "GitHub Copilot (Enterprise)",
+   "whatItIs": "GitHub's AI assistant that runs inside VS Code and lets you choose among several AI models.",
+   "howItWasUsed": "Signed in through the VA's GitHub Enterprise account. Used to check software installs, and discussed for writing test scripts."
+  },
+  {
+   "name": "Microsoft 365 Copilot",
+   "whatItIs": "Microsoft's AI assistant built into Office apps like Outlook, Word, and Teams.",
+   "howItWasUsed": "Compared with GitHub Copilot to clear up the name confusion. Dominique also had VS Code control it in a browser to save credits."
+  },
+  {
+   "name": "Claude Opus 5.5, Claude Sonnet 5.5, Gemini 4 Argon",
+   "whatItIs": "Different AI models (the 'brains') you can choose in the model picker.",
+   "howItWasUsed": "Pinned and compared on cost: Opus costs about double the other two. Dominique uses Opus for hard work and Sonnet for most other tasks."
+  },
+  {
+   "name": "Python",
+   "whatItIs": "A popular programming language the AI uses to write small helper scripts.",
+   "howItWasUsed": "Checked during setup. Dominique explained the AI uses it to build charts and PDFs."
+  },
+  {
+   "name": "Node (Node.js)",
+   "whatItIs": "A tool that runs JavaScript programs on your computer.",
+   "howItWasUsed": "Checked during setup. Explained as what the AI uses to run small web servers on your own computer."
+  },
+  {
+   "name": "Git and GitHub",
+   "whatItIs": "Git tracks changes to files; GitHub is a website that stores those files online.",
+   "howItWasUsed": "Described as an online backup for everyday users and version control for coders."
+  },
+  {
+   "name": "VS Code built-in browser",
+   "whatItIs": "A web browser inside VS Code that the AI can see and control.",
+   "howItWasUsed": "Shown via View, then Browser, as the way to log in to websites so the AI can pull data or enter updates."
+  },
+  {
+   "name": "Playwright",
+   "whatItIs": "A free tool that lets a program click, type, and navigate in a web browser automatically.",
+   "howItWasUsed": "Explained as what powers browser automation and website testing (broken links, menus, accessibility)."
+  },
+  {
+   "name": "WordPress REST API",
+   "whatItIs": "A behind-the-scenes connection that lets programs add or change content on a WordPress website.",
+   "howItWasUsed": "Suggested as a way for the AI to publish an article straight to a WordPress site without using the web page."
+  },
+  {
+   "name": "MCP servers",
+   "whatItIs": "Add-ons that give an AI new abilities, such as connecting to another app.",
+   "howItWasUsed": "Pointed out in Claude Code's side panel as part of what is available in a project folder."
+  }
+ ],
+ "tips": [
+  "If Claude desktop seems to be missing features, check for updates through the menu (Help, then Check for updates) and restart the app. It does not update itself.",
+  "To turn on AI in VS Code: click the small icon next to the bell at the bottom-right, choose 'Use AI features,' pick 'Continue with GHE.com,' type your organization's GitHub Enterprise address, sign in, authorize, choose 'always allow,' then Open.",
+  "Go slowly during setup and read each pop-up. Clicking ahead often means canceling and starting that step again.",
+  "In the VS Code model picker, open 'other models' and click the pin next to the models you use most so they stay at the top.",
+  "Hover over a model name to see how much it costs before you use it.",
+  "Create one main folder (for example 'VS Code Apps') and a new subfolder for every project, then use File, then Open Folder in VS Code.",
+  "When VS Code shows the light gray 'Restricted Mode' bar, click Manage, then Trust, for folders you created yourself.",
+  "If the constant permission pop-ups bother you, switch from Default permissions to Autopilot, and switch back anytime.",
+  "If Windows says Python is not found but the 'py' command works, the 'python' command may be a Windows Store shortcut. Ask the AI or IT to help fix your setup.",
+  "To build a skill: log in to the site yourself, tell the AI exactly what to collect, and once it succeeds, ask it to record all the steps it took into a skill file.",
+  "Put your writing preferences (for example 'avoid em dashes and phrases that sound like AI') into a skill so you never have to repeat them.",
+  "Use View, then Browser in VS Code to open a website, sign in yourself (including PIV two-factor), and then let the AI work in that logged-in page while you watch.",
+  "If you run low on credits in one AI tool, the same models may be available in another tool you have access to.",
+  "Look for repetitive web chores you do every week or month. They are often great candidates for browser automation.",
+  "If you cannot post in a Teams meeting chat, you may not be a member of that team yet. Ask the organizer to add you."
+ ],
+ "examplePrompts": [
+  "Are Python, Node, and Git installed and running?",
+  "Record all the steps you just took to get these metrics into a skill file so you can do it the same way every time.",
+  "Here is my article. Put it into WordPress for me.",
+  "Make me a performance appraisal (from the information collected in my second-brain app)."
+ ],
+ "cautions": [
+  "Do not put PII or PHI into VS Code / GitHub Copilot. It is not allowed.",
+  "In this session the Claude desktop app showed a notice saying it was approved for PII and PHI, but participants raised questions about compliance. Only use sensitive data when truly needed, and confirm current policy before you do.",
+  "If you share a folder between Claude desktop and VS Code, do not let data that is not allowed in VS Code end up in that folder.",
+  "Two AIs, or syncing tools like OneDrive and Git, working on the same file at once can 'step on each other' and cause conflicts.",
+  "Keep an eye on the AI when it is working in a logged-in website, especially one where it can publish or change things.",
+  "Writing with AI is allowed for some roles only with human quality review and fact-checking before anything is published.",
+  "Just because AI can automate something (like required training) does not mean you should. Automating ethics or compliance training would defeat its purpose.",
+  "GitHub Copilot credits are limited each month, and stronger models like Opus use them about twice as fast.",
+  "Brand-new desktop AI apps may change or lose features after updates, so do not depend on a feature until it is officially available."
+ ],
+ "qa": [
+  {
+   "question": "Has anybody gotten Cowork or Code to work in Claude desktop?",
+   "answer": "No. For participants, Cowork and Code were disabled, and updating the app removed them entirely. The update did add Microsoft 365 connectors, and skills still worked."
+  },
+  {
+   "question": "Can you switch back and forth between Default permissions and Autopilot?",
+   "answer": "Yes. Dominique does it often. Default asks before each step; Autopilot lets the AI proceed without asking."
+  },
+  {
+   "question": "If I use Google Analytics or another website, how does the AI log in?",
+   "answer": "Open VS Code's built-in browser (View, then Browser), sign in yourself, including PIV two-factor, and then the AI can work in that logged-in session while you watch."
+  },
+  {
+   "question": "Can you use PHI and PII in VS Code?",
+   "answer": "No, you are not allowed to put PII or PHI into VS Code."
+  },
+  {
+   "question": "With VS Code, Python, GitHub, and Node all installed, what is a simple way to think about which one does what?",
+   "answer": "They work together. VS Code is where you access the AI, GitHub Copilot is the AI, Python is a tool the AI uses to write helper scripts (like building a PDF), Node lets the AI run a small web server on your computer, and GitHub is like an online backup for your files."
+  },
+  {
+   "question": "Can you use the same folder from Claude desktop in VS Code?",
+   "answer": "Yes. It can be a way to give VS Code information that Claude gathered through a connector, but do not move data into VS Code that is not allowed there. Also watch for the two tools stepping on each other's files."
+  },
+  {
+   "question": "Is there a Claude support group to ask about enabling Cowork?",
+   "answer": "Yes. There is an internal community channel for the Claude rollout where people share news and issues. Dominique joined it and shared the link with the group."
+  },
+  {
+   "question": "Can we use AI to take our required online training? (asked as a joke)",
+   "answer": "Could you? Probably. Should you? No. It would defeat the purpose, especially for ethics training. But browser automation can handle many legitimate repetitive chores, like entering leave requests."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Tour of the Claude desktop app",
+   "steps": [
+    "Open Claude desktop and look at the three areas: Chat, Cowork, and Code.",
+    "In Cowork, start a new project and choose either to start from scratch or to use an existing folder on your computer.",
+    "Open Settings to see usage, trusted folders, the option to import conversations from claude.ai, global instructions, and connectors.",
+    "Update the app through Help, then Check for updates, and restart it.",
+    "After updating, connect the Microsoft 365 connector and turn on web search."
+   ],
+   "outcome": "Chat, skills, and connectors worked, but Cowork, Code, and artifacts were unavailable, so the app was mostly a chatbot for now."
+  },
+  {
+   "what": "Connecting a beginner's VS Code to GitHub Copilot and running a first prompt",
+   "steps": [
+    "Open VS Code from the Windows search bar.",
+    "Click the icon next to the bell at the bottom-right and choose 'Use AI features.'",
+    "Choose 'Continue with GHE.com,' type the organization's GitHub Enterprise address at the top center, and press Enter.",
+    "Sign in, scroll down, click Authorize, choose 'always allow,' and click Open.",
+    "Hover over the GitHub icon to see the monthly Copilot credit meter.",
+    "In the chat box, open the model picker, pin Opus 5.5 and Gemini 4 Argon, and hover to compare costs.",
+    "Create a 'VS Code Apps' folder with a 'testing' folder inside, then open it with File, then Open Folder.",
+    "Click Manage, then Trust, on the 'Restricted Mode' bar.",
+    "Switch the model to Sonnet 5.5 and ask: 'Are Python, Node, and Git installed and running?'",
+    "Approve each permission request, or switch to Autopilot."
+   ],
+   "outcome": "The participant was connected to GitHub Copilot. Node and Git worked, but Python only ran through the 'py' launcher, so the next step was to fix that with the AI's help or IT's."
+  },
+  {
+   "what": "A participant's one-page dental plan comparison dashboard for open season",
+   "steps": [
+    "Gather the plan information that was spread across many web pages.",
+    "Use VS Code with several AI models to build a single web page.",
+    "Write a small bit of Python to merge the data together.",
+    "Add a countdown to open season and a Halloween color theme with CSS."
+   ],
+   "outcome": "A quick-reference page that shows all plan options and costs side by side, shared with colleagues through a Teams channel."
+  }
+ ],
+ "publicLinks": [
+  "https://claude.ai"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20261022_130212-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

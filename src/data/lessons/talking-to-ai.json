@@ -1,0 +1,189 @@
+{
+  "slug": "talking-to-ai",
+  "order": 2,
+  "module": "Foundations",
+  "level": "Beginner",
+  "title": "Talking to AI: prompts that work",
+  "subtitle": "Simple habits that turn so-so AI answers into great ones.",
+  "minutes": 12,
+  "icon": "MessageSquareText",
+  "summary": "A prompt is just what you type to the AI. This lesson gives you Dominique's go-to recipe (Role, Goal, Context, Format, Constraints) plus habits that make a big difference: show examples, ask the AI to ask you questions, change one thing at a time, and save the prompts that worked.",
+  "youWillLearn": [
+    "A simple five-part recipe for strong prompts",
+    "How to use examples, files, and screenshots to show what you mean",
+    "Why asking the AI to ask *you* questions works so well",
+    "How to let AI improve your prompt for you",
+    "The difference between system instructions and your own message"
+  ],
+  "sections": [
+    {
+      "id": "what-is-a-prompt",
+      "heading": "A prompt is instructions for a smart new coworker",
+      "body": "A **prompt** is anything you type to an AI. Better prompts get better answers.\n\nDominique suggests thinking of it like instructions for a smart new colleague. They're capable, but they don't know your audience or what \"good\" looks like to you. Share that, and the work gets better.\n\nHere's an example from Dominique's Claude training site:",
+      "compare": {
+        "left": {
+          "title": "Weak prompt",
+          "items": [
+            "Write an email about the meeting."
+          ]
+        },
+        "right": {
+          "title": "Strong prompt",
+          "items": [
+            "Write a professional email to my team (about 10 people in the benefits division) summarizing our Q3 planning meeting.",
+            "Key decisions were: [list the decisions]."
+          ]
+        }
+      },
+      "callout": {
+        "type": "tip",
+        "title": "Plain English works",
+        "body": "Dominique has noticed that fancy \"prompt engineering\" matters less than it used to. You don't need magic words, just clear details."
+      }
+    },
+    {
+      "id": "the-recipe",
+      "heading": "The recipe: Role, Goal, Context, Format, Constraints",
+      "body": "Dominique's go-to structure has five parts:\n\n- **Role:** who the AI should act as (\"You are a social media analyst\").\n- **Goal:** what you're trying to get done.\n- **Context:** what it needs to know, like who you are and who the audience is.\n- **Format:** what the result should look like (an email, a table, five bullets).\n- **Constraints:** what to avoid (\"no long paragraphs,\" \"under 280 characters,\" \"no jargon\").\n\nYou may also hear of CRAFT (Context, Role, Action, Format, Tone). Same idea. Dominique always adds constraints, like \"no em dashes,\" a giveaway of AI writing.\n\nTry it below: switch on each part and watch the quality meter rise.",
+      "animation": "prompt-builder",
+      "callout": {
+        "type": "tip",
+        "title": "You don't need all five every time",
+        "body": "Start simple and add more only if the answer misses. Your preferred tone can often be saved once in your tool's settings."
+      }
+    },
+    {
+      "id": "show-dont-tell",
+      "heading": "Show, don't just tell",
+      "body": "Often the fastest way to explain is to show.\n\n- **Give one to three examples.** Paste a sample of the format you want, and the AI copies the pattern.\n- **Attach files, and say what to do with them.** Don't just drop in a report. Add \"Summarize this in five bullet points.\"\n- **Point with screenshots.** Dominique circled two dashboard sections in red on a screenshot, and the AI knew exactly what to change.\n- **Paste a picture of what you like.** When an AI-drawn alert icon looked like a candle, Dominique pasted an example and said \"make it look more like this.\"",
+      "callout": {
+        "type": "warning",
+        "title": "Check before you attach",
+        "body": "Only share files and screenshots in tools approved for that kind of information. When in doubt, leave it out."
+      }
+    },
+    {
+      "id": "ask-me-questions",
+      "heading": "Ask the AI to ask *you* questions",
+      "body": "This may be the single most useful habit. Before a complex request, end your prompt with:\n\n> Ask me clarifying questions before you start.\n\nIts questions confirm it understands, and often reveal details you forgot. Ask for a website without saying how it should be built, Dominique notes, and the AI might pick the wrong technology. One question catches that early.\n\nA team member with an art degree, building apps for about two months, used this approach: describe the problem in plain \"caveman speak\" (\"I have two spreadsheets that I need to talk to each other\"), let the AI ask questions, then say \"create a web app.\"",
+      "callout": {
+        "type": "tip",
+        "title": "Avoid the endless interview",
+        "body": "If the AI asks too many questions, try \"Ask clarifying questions *when needed*.\""
+      }
+    },
+    {
+      "id": "one-change-at-a-time",
+      "heading": "One change at a time",
+      "body": "When polishing something, don't list ten fixes at once. In a dashboard session, Dominique said, \"Let's try not to overload it. We'll do a little bit at a time.\" Small requests are easier for the AI to get right and easier for you to check.\n\nQuestions work the same way. When Dominique analyzed a year of Facebook posts, the chat started simple (\"What were the top pieces of content?\") and went deeper one follow-up at a time: leave out paid posts, add links, then find the themes the audience wants more of.\n\nYou can also ask the AI to work **step by step**. It's more accurate, and you can catch it heading the wrong way.",
+      "callout": {
+        "type": "dominique",
+        "title": "Dominique's tip: get options first",
+        "body": "In VS Code, use *Ask* mode to get a list of options, then switch to *Agent* mode to apply your pick. Don't let the AI make every choice."
+      }
+    },
+    {
+      "id": "talk-dont-type",
+      "heading": "Talk instead of type",
+      "body": "Detailed prompts get better results, but typing them is tiring. So many people just talk.\n\n- **Voice dictation tools** like Wispr Flow turn rambling speech into clean sentences.\n- **Claude Desktop and VS Code chat** both had voice input by late 2026. In VS Code, the text may look like gibberish while you talk. Click the microphone again before sending and it tidies up your words.\n- **Windows key + H** turns on Windows' built-in dictation.\n\nIn one build session, Dominique described a whole app idea out loud, had ChatGPT turn it into a written plan, then handed that plan to Claude to build.",
+      "callout": {
+        "type": "tip",
+        "title": "Shift+Enter is your friend",
+        "body": "In most chat boxes, Enter sends your message right away. Press `Shift+Enter` to start a new line so you can write several paragraphs first."
+      }
+    },
+    {
+      "id": "let-ai-improve-it",
+      "heading": "Let the AI improve your prompt",
+      "body": "Here's a trick that feels like cheating: have the AI write the prompt for you. A prompt about prompts is sometimes called a **meta-prompt**.\n\nDominique keeps a \"prompt improver\" project. Its instructions tell the AI to act as an expert prompt engineer: figure out what you really want, then rewrite your rough request with a role, goals, context, rules, and an output format.\n\nDominique tested it with \"Improve this prompt: Write me an email about the GI Bill\" and got back a much richer prompt. Another time, an improved prompt turned a one-line analytics request into a far more thorough analysis.\n\nTo build your own, ask: `Write me a prompt for a project that rewrites all my prompts using Role, Goal, Context, Format, and Constraints.` Paste the result into a new project's instructions.",
+      "image": {
+        "src": "/media/engine/slide05.jpg",
+        "alt": "Slide showing a sample prompt labeled with four parts: define role, provide context, specify format, and set constraints."
+      }
+    },
+    {
+      "id": "system-vs-user",
+      "heading": "Behind the scenes: system instructions vs. your message",
+      "body": "Every AI chat has two layers of instructions.\n\n- **System instructions** are behind-the-scenes rules that shape every answer. Think of them as the AI's *job description*. The AI company writes some, and you can add your own through a project's instructions or your profile settings.\n- **Your message** is the *daily task*: what you type right now.\n\nThat's why projects are handy. Dominique uses them to get the same behavior every time, like rewriting blog posts in AP style. Project instructions and profile settings work together.",
+      "image": {
+        "src": "/media/engine/slide04.jpg",
+        "alt": "Slide comparing system instructions (highest priority, like a job description) with user instructions (the daily task)."
+      },
+      "callout": {
+        "type": "warning",
+        "title": "Check who can see your project",
+        "body": "Some tools let you share a project with your whole organization, and some people did it by accident. Check the visibility setting."
+      }
+    },
+    {
+      "id": "save-what-worked",
+      "heading": "Save the prompts that worked",
+      "body": "When a conversation goes well, don't lose it. At the end, ask:\n\n> Please give me a list of the prompts that I gave you.\n\nDominique did this live, and the AI listed every prompt. Save the list to repeat the work next month or share it.\n\nIf you repeat the same steps often, turn them into a **skill**, a saved set of instructions. Dominique's shortcut: \"How about we take everything we just did and make a skill out of it?\" Find more ideas in the [Prompt library](/prompts)."
+    }
+  ],
+  "tryIt": [
+    {
+      "title": "Upgrade a weak prompt",
+      "body": "In an approved AI chat, type `Write a post about Veterans Day.` Then try again adding a role, goal, context (your audience), format (three options under 280 characters), and constraints (no hashtags). Compare."
+    },
+    {
+      "title": "Make the AI interview you",
+      "body": "Ask: `I want to plan a 30-minute team training on AI basics. Ask me clarifying questions before you start.` Answer its questions, then see how tailored the plan is."
+    },
+    {
+      "title": "Improve a prompt with a prompt",
+      "body": "Ask: `Act as an expert prompt engineer. Rewrite my rough prompt with a role, goal, context, format, and constraints. My rough prompt: help me write a newsletter intro.` Use the result in a fresh chat."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What are the five parts of Dominique's go-to prompt recipe?",
+      "a": "Role, Goal, Context, Format, and Constraints."
+    },
+    {
+      "q": "Why ask the AI to ask you clarifying questions?",
+      "a": "It confirms the AI understands and uncovers details you forgot, before it builds the wrong thing."
+    },
+    {
+      "q": "Why make one change at a time?",
+      "a": "Small, single requests are easier for the AI to get right and easier for you to check."
+    },
+    {
+      "q": "How can you reuse a conversation that went well?",
+      "a": "Ask the AI for a list of the prompts you gave it, and save that list."
+    }
+  ],
+  "keyTerms": [
+    "prompt",
+    "prompt-engineering",
+    "system-instructions",
+    "ai-project",
+    "wispr-flow",
+    "agent-mode",
+    "skill"
+  ],
+  "relatedSessions": [
+    "2026-04-23-ai-basics-and-homemade-tools",
+    "2026-05-07-claude-101",
+    "2026-06-04-what-your-audience-wants",
+    "2025-12-18-polishing-a-dashboard-with-screenshots",
+    "2026-07-23-spreadsheets-into-web-apps"
+  ],
+  "links": [
+    {
+      "label": "Prompt library",
+      "url": "/prompts",
+      "note": "Real prompts from the team, ready to copy."
+    },
+    {
+      "label": "Next lesson: Tokens and memory",
+      "url": "/learn/tokens-and-memory",
+      "note": "Why long chats go bad, and how to fix it."
+    },
+    {
+      "label": "Claude FedStart 101 training site",
+      "url": "https://dominiqueramirez.github.io/claude-fedstart-101/",
+      "note": "Dominique's interactive Claude training site."
+    }
+  ]
+}

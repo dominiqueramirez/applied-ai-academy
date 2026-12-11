@@ -1,0 +1,192 @@
+{
+ "slug": "2026-11-20-voice-commands-drive-a-browser",
+ "date": "2026-11-20",
+ "title": "Talking to your AI: voice commands that drive a web browser",
+ "oneLiner": "In a short solo screen recording, Dominique uses the microphone in VS Code to speak commands that make the AI open apps, find websites from a personal bookmarks file, and fill out an IT software request in a separate browser.",
+ "type": "demo-video",
+ "durationMin": 14,
+ "topics": [
+  "browser"
+ ],
+ "summary": "This is a short screen recording Dominique made alone while experimenting with voice control. Dominique uses the microphone button in the VS Code chat to talk to the AI instead of typing. A key trick: if you click the microphone, speak, and click it again, the AI cleans up your words into readable text before you send them. The AI is connected to a separate Chrome browser that it controls using a tool called Playwright, and that browser is already signed in to Microsoft 365. Dominique first tells the AI to assume future requests should happen in that browser tab, so there is no need to explain every step. Then, just by speaking, Dominique asks it to open the Microsoft 365 apps list, open Clipchamp, and open an old screen recording, and it does each one. Dominique notes this could be a real accessibility feature for people who have trouble using a mouse or keyboard. Next comes the 'AI bookmarks' idea: a simple text file called bookmarks.md that lists website names, trigger words, and links. Saying 'HR website' or 'Federal Holidays website' makes the AI look up the right link and open it. Saying 'software request Blender' makes it fill out an IT request form for the free 3D program Blender, which Dominique reviews and submits. Dominique explains the bookmarks file was built by pointing the AI at the VA employee intranet and asking it to collect useful links, and that adding more links and trigger words makes it smarter over time. For beginners, it shows how a plain text file plus voice can turn an AI into a hands-free helper for everyday tasks.",
+ "chapters": [
+  {
+   "time": "00:01",
+   "title": "Using the microphone in VS Code",
+   "explanation": "Dominique has been experimenting with speaking to the AI inside VS Code instead of typing. There are two ways to do it. If you just talk and send, the words come out jumbled, with words stuck together. But if you click the microphone, say what you want, and then click the microphone again, the AI tidies up your speech into clean, usable text before you send it. Dominique shows this with an AI that is connected to a separate Chrome browser, controlled by a tool called Playwright, which is already logged in to Microsoft 365."
+  },
+  {
+   "time": "1:27",
+   "title": "Teaching the AI where to work",
+   "explanation": "Before the voice commands, Dominique told the AI: if I ask for something in the future, assume I want you to do it in this browser tab. Earlier, Dominique had to spell out instructions like 'tell Copilot to search for my most important missed email.' The goal now is for the AI to remember the context of the conversation, so a short request is enough. Dominique notices the request was automatically sent to the Claude Sonnet 5.5 model."
+  },
+  {
+   "time": "2:43",
+   "title": "Opening Microsoft 365 apps by voice",
+   "explanation": "Dominique says, 'Open the apps and let me see which apps I have the ability to work with.' After sending it with the arrow button, the AI goes into the browser and opens the apps list on its own. Dominique didn't have to say 'go to Copilot, then click apps.' Dominique comments that, to a certain extent, this could be an accessibility feature, letting someone control their computer with their voice instead of a mouse and keyboard."
+  },
+  {
+   "time": "3:32",
+   "title": "Exploring Clipchamp and old recordings",
+   "explanation": "Dominique spots Clipchamp, Microsoft's video editing app, in the apps list and asks by voice, 'Can you open that so I can see what can be done with it? I'm not really sure what it does.' The microphone first captured some odd words, but the AI cleaned them up. The AI clicked Clipchamp and it opened in a new tab, showing screen recordings Dominique had made in the past. Dominique then said, 'Open the How to get access to VS Code recording for me,' and the AI opened that exact video."
+  },
+  {
+   "time": "5:43",
+   "title": "The bookmarks.md file: bookmarks for your AI",
+   "explanation": "Dominique shows a file called bookmarks.md. The '.md' means it is a Markdown file, which is just simple text. It works like an AI bookmark list: each row has a website name, trigger words, and the link. So if Dominique says 'federal holidays,' the AI checks the file, finds the match, and opens the right page. You don't need to remember web addresses; you just say what you want in normal words."
+  },
+  {
+   "time": "6:27",
+   "title": "Opening the HR site, and remembering the network",
+   "explanation": "Dominique says 'HR website,' admitting to never having memorized its address. The AI found the right link in the bookmarks, but the page didn't load because Dominique had dropped off the VA network. After reconnecting and trying again, the page opened to the employee dashboard. Dominique was careful not to show personal information on the recording. Then 'Federal Holidays website' opened a holidays page, though later Dominique noticed it had saved a different link than expected."
+  },
+  {
+   "time": "8:20",
+   "title": "Filling out a software request by voice",
+   "explanation": "Dominique says 'software request Blender,' because Blender, a free 3D design program, was wanted. The AI opened the IT request form and began filling it out, with Dominique's mouse untouched. It first missed a question about whether the request was for someone else, then corrected itself. The description read that Dominique was requesting installation of Blender, free open-source 3D creation software, please review and install if approved. Dominique read it over, decided it looked right, and submitted it, joking that IT is going to be very busy once people learn how easy this is."
+  },
+  {
+   "time": "10:02",
+   "title": "Other bookmarks, and keeping private pages private",
+   "explanation": "Dominique scrolls through other saved links, such as retirement savings and the electronic personnel file. Dominique could have logged in to the personnel file but chose not to, because it would show private records on the recording. This is a good reminder: when you record your screen or share it in a meeting, be careful which pages you ask the AI to open, since it will happily show whatever it finds."
+  },
+  {
+   "time": "10:36",
+   "title": "How the bookmarks file was built",
+   "explanation": "Dominique explains the trick: the AI was pointed at the VA employee intranet page with the instruction 'scan this page for useful hyperlinks.' It collected links for things like pay and leave, federal holidays, the payroll calendar, the training system, IT help, and how to get a new ID badge. Some links were not exactly what Dominique expected, possibly because Dominique was off the network when it ran. The more useful links you import, the better it gets. Eventually you could say 'open that website about my retirement' and it would know which one you mean."
+  },
+  {
+   "time": "12:55",
+   "title": "Trigger words make it smarter",
+   "explanation": "Each bookmark has trigger words, sometimes called keywords. For example, the leave site can be triggered by its official name or just by saying 'the leave site.' Dominique plans to add more triggers so similar phrases, like 'federal government holidays' instead of 'federal holidays,' still find the right page. Dominique wraps up by saying it's a lot of fun controlling a chat session with voice commands."
+  }
+ ],
+ "keyTakeaways": [
+  "You can talk to the AI in VS Code using the microphone button instead of typing.",
+  "Click the microphone, speak, then click it again so the AI cleans up your words before you send them.",
+  "An AI can control a separate web browser for you, using a tool called Playwright, as long as that browser is signed in.",
+  "Tell the AI once where you want it to work, and it can use that context for later requests.",
+  "A simple text file of website names, trigger words, and links (bookmarks.md) lets you open sites just by saying their name.",
+  "You can build that bookmarks file quickly by asking the AI to scan a page full of links and save the useful ones.",
+  "Adding more trigger words helps the AI understand different ways of asking for the same thing.",
+  "Voice control could help people who have trouble using a mouse or keyboard.",
+  "Always read over a form the AI fills out before you submit it."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free Microsoft program for creating and editing code and files, with a built-in AI chat.",
+   "howItWasUsed": "Dominique spoke into its chat microphone to give the AI commands."
+  },
+  {
+   "name": "GitHub Copilot chat with voice input",
+   "whatItIs": "The AI chat panel in VS Code, which can take spoken input through a microphone.",
+   "howItWasUsed": "Dominique used it to turn speech into clean text commands for the AI."
+  },
+  {
+   "name": "Playwright",
+   "whatItIs": "A free tool that lets a program control a web browser, clicking and typing like a person would.",
+   "howItWasUsed": "It let the AI drive a separate Chrome browser that was logged in to Microsoft 365."
+  },
+  {
+   "name": "Google Chrome",
+   "whatItIs": "A web browser.",
+   "howItWasUsed": "The separate browser window the AI controlled."
+  },
+  {
+   "name": "Microsoft 365 Copilot",
+   "whatItIs": "Microsoft's AI assistant built into its work apps like Outlook, Word, and Teams.",
+   "howItWasUsed": "The AI navigated its apps list to find and open other Microsoft apps."
+  },
+  {
+   "name": "Clipchamp",
+   "whatItIs": "Microsoft's simple video editing app.",
+   "howItWasUsed": "The AI opened it by voice request and then opened one of Dominique's past screen recordings."
+  },
+  {
+   "name": "bookmarks.md",
+   "whatItIs": "A plain text file Dominique made that lists website names, trigger words, and links for the AI to use.",
+   "howItWasUsed": "The AI checked it to know which page to open when Dominique said things like 'HR website.'"
+  },
+  {
+   "name": "Blender",
+   "whatItIs": "Free, open-source software for making 3D models and animations.",
+   "howItWasUsed": "Dominique had the AI fill out an IT software request for it by voice."
+  },
+  {
+   "name": "Claude Sonnet 5.5",
+   "whatItIs": "One of Anthropic's Claude AI models, good for everyday tasks.",
+   "howItWasUsed": "The request was automatically routed to this model."
+  }
+ ],
+ "tips": [
+  "To get clean text from your voice, click the microphone, speak, and click the microphone again before sending.",
+  "Tell the AI once, 'If I submit a request in the future, assume I want you to do it in this tab,' so you don't have to repeat directions.",
+  "Create a bookmarks.md file with three columns: the site name, trigger words, and the link.",
+  "Fill your bookmarks file quickly by pointing the AI at a page full of links and saying, 'Scan this page for useful hyperlinks.'",
+  "Add several trigger words for each site, such as an official name and a casual nickname, so different phrasings still work.",
+  "Make sure you are connected to the VA network before asking the AI to open internal VA pages.",
+  "Check that each link the AI saved really goes where you expect; it sometimes grabs a different page.",
+  "If you're recording or sharing your screen, steer the AI away from pages that show your personal records."
+ ],
+ "examplePrompts": [
+  "If I submit a request in the future, just assume I want you to do it in this tab.",
+  "Open the apps and let me see which apps I have the ability to work with.",
+  "I see Clipchamp in the apps section at the top. Can you open that so I can see what can be done with it? I'm not really sure what it does.",
+  "Open the 'How to get access to VS Code' recording for me.",
+  "HR website",
+  "Federal Holidays website",
+  "Software request Blender",
+  "Scan this page for useful hyperlinks."
+ ],
+ "cautions": [
+  "Read every form the AI fills out before submitting; in this demo it first missed a question and had to correct it.",
+  "Internal VA websites only load when you are on the VA network or VPN.",
+  "AI-collected bookmarks can point to the wrong page, so double-check them.",
+  "Be careful about what the AI opens while you are recording or sharing your screen; personnel files and HR dashboards show private information.",
+  "Watch for pop-up prompts and read them before clicking; Dominique accidentally hit a button that asked to mark something as done.",
+  "Only request software that is approved for use at VA."
+ ],
+ "qa": [],
+ "demos": [
+  {
+   "what": "Controlling Microsoft 365 apps in a browser by voice",
+   "steps": [
+    "Open VS Code with an AI chat connected to a Playwright-controlled Chrome browser signed in to Microsoft 365.",
+    "Tell the AI to assume future requests should happen in that browser tab.",
+    "Click the microphone, speak a request, and click it again to clean up the text.",
+    "Ask it to open the apps list, then Clipchamp, then a specific past recording."
+   ],
+   "outcome": "The AI opened each item in the browser without Dominique clicking anything."
+  },
+  {
+   "what": "Opening websites with an AI bookmarks file",
+   "steps": [
+    "Create a bookmarks.md file listing site names, trigger words, and links.",
+    "Fill it by asking the AI to scan the VA employee intranet page for useful hyperlinks.",
+    "Say a site name, like 'HR website' or 'Federal Holidays website.'",
+    "The AI looks up the match in the file and opens the page."
+   ],
+   "outcome": "Sites opened by name, once Dominique reconnected to the VA network. One saved link was not the page expected."
+  },
+  {
+   "what": "Submitting an IT software request by voice",
+   "steps": [
+    "Say 'software request Blender.'",
+    "The AI opens the IT request form in the browser and fills in the fields.",
+    "It fixes a question it missed about who the request is for.",
+    "Dominique reads the description and submits."
+   ],
+   "outcome": "A request to install Blender was submitted with almost no typing."
+  }
+ ],
+ "publicLinks": [
+  "https://playwright.dev",
+  "https://www.blender.org",
+  "https://clipchamp.com"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Voice%20Control.mov",
+  "inFolder": false
+ }
+}

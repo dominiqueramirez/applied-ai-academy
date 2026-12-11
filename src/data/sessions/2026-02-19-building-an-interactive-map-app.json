@@ -1,0 +1,233 @@
+{
+ "slug": "2026-02-19-building-an-interactive-map-app",
+ "date": "2026-02-19",
+ "title": "Building an interactive clinic map app with AI, start to finish",
+ "oneLiner": "Dominique narrates building an interactive U.S. map app in VS Code with AI, from a blank folder to drag-and-drop labels, restyling from a screenshot, high-resolution export, and an image overlay made with Gemini.",
+ "type": "demo-video",
+ "durationMin": 79,
+ "topics": [
+  "apps"
+ ],
+ "summary": "In this solo recording, Dominique tackles a real design problem. The team uses a U.S. map graphic to announce new clinic openings, but with about 25 clinics the labels nearly cover the whole country, and updating it meant manual work in Photoshop. Dominique had started the project in the Claude chat app but was close to the daily usage limit, so the work moved to VS Code with GitHub Copilot. Dominique walks through each step: make a folder for the app, get a product requirements document (PRD) from Claude rewritten for a React app, paste it into the Copilot chat, pick an AI model, and let the agent build. Along the way there are honest beginner moments, like an agent that seemed stuck but was quietly waiting for an answer in the terminal, and accidentally accepting the wrong project template. The first working version let Dominique filter clinics by date, show only the five or ten most recent, drag labels anywhere, and save settings. Then came refinement through plain-English feedback: paste a screenshot of the old graphic and ask the AI to match its style, switch to a single darker state color, add a high-resolution PNG export, make state borders dark blue so they do not look like label lines, and add an adjustable image overlay. Dominique used Gemini to generate a decorative overlay and also tried pulling one out of an old Photoshop file, with mixed results. The session ends unfinished, and that is the point: building with AI is rarely one-and-done, but steady feedback gets you most of the way.",
+ "chapters": [
+  {
+   "time": "~00:09",
+   "title": "The problem: a map too crowded to read",
+   "explanation": "Dominique explains the goal. The team has used the same U.S. map graphic for a long time to show where new clinics have opened, but with about 25 clinics the labels almost cover the country. Updating it meant pulling everything into Photoshop by hand. The aim is an app that can show fewer labels at once, let you drag labels wherever you want, and make it easy to add new clinic names and locations. This is a great example of a good first AI project: a real, repetitive task that is annoying to do by hand."
+  },
+  {
+   "time": "~02:00",
+   "title": "Out of tokens: moving from Claude to VS Code",
+   "explanation": "Dominique had started the project in the Claude chat app but had used about 90 percent of the daily limit. Chat AI apps measure usage in tokens, which are small chunks of text, and when you hit the limit you have to wait. So Dominique moved the work into VS Code, where GitHub Copilot uses a separate monthly allowance. The lesson is that you are not locked into one tool. You can plan in one AI and build in another."
+  },
+  {
+   "time": "~03:30",
+   "title": "Step one: give your app a home folder",
+   "explanation": "Dominique shows where every project starts: making a folder on your computer. An app ends up with many files, such as data files and code files, so it needs its own place to live. Dominique keeps a 'VS Code apps' folder, which also holds other projects like a QR code generator, and made a new folder inside it called clinic map. Then in VS Code, File, then Open Folder, then select that folder. This opens a fresh workspace, which is VS Code's word for the project you are working in. Dominique skipped an update prompt to deal with later."
+  },
+  {
+   "time": "~07:00",
+   "title": "Getting a PRD written for the right kind of app",
+   "explanation": "Back in Claude, Dominique had already created a product requirements document, or PRD, a written description of what the app should do, including the clinic data. But Claude had planned it as a plain HTML page, which programmers call 'vanilla HTML,' meaning no extra frameworks. Dominique wanted a React app, a popular toolkit for interactive web apps, and said, 'I feel like I've had better luck with React apps.' So Dominique asked Claude to rewrite the PRD for React, clicked copy, and pasted the whole thing into the Copilot chat in VS Code."
+  },
+  {
+   "time": "~10:00",
+   "title": "Choosing an AI model",
+   "explanation": "Copilot lets you pick which AI model does the work. Dominique used Claude Opus 4.6, the newest model at the time, and said it was the best option available. The menu also showed a faster preview version of Opus that costs three times as much, GPT-5.2 Codex and GPT-5.3 Codex from OpenAI, the company behind ChatGPT, and Gemini Pro from Google. Dominique's rule of thumb: Opus 4.6 for the best results, and GPT-5.3 Codex if you want something recent but cheaper. Then comes the slightly boring part, waiting while the agent works."
+  },
+  {
+   "time": "~13:30",
+   "title": "A tour of the earlier version",
+   "explanation": "While the agent worked, Dominique showed the earlier plain-HTML version of the map to explain what the new one should do. It could narrow the list to the five or ten most recent clinic openings, let you drag labels to new spots on the map, click a label to adjust it, and choose whether a clinic name shows on one line or two. Showing the AI, or yourself, a working example of the goal is a powerful way to stay on track. The new React version was meant to recreate these features and make them easier for the team to update."
+  },
+  {
+   "time": "~17:00",
+   "title": "Scaffolding, and an agent waiting for you",
+   "explanation": "The agent began 'scaffolding,' which means setting up the starter folders and files for a new project. For a while it looked stuck. It turned out to be waiting for Dominique to answer a question in the terminal, the text window where commands run, asking for a package name. Opening it with 'Show and focus terminal' revealed the question. Dominique then accidentally accepted a plain JavaScript template even though the PRD said React, and the agent corrected course. The lesson, in Dominique's words: 'You got to pay attention,' and keep an eye on what it is actually asking you."
+  },
+  {
+   "time": "~26:00",
+   "title": "Watching the files appear, and what localhost means",
+   "explanation": "Files started popping up in the Explorer, the file list on the left side of VS Code: settings files, an HTML page, a src folder holding the source code, style files, and a data file listing the clinics with their latitude and longitude. When the app first opened in the browser, the address started with 127.0.0.1, which is your own computer. Dominique pointed out that this means the app is not on the internet yet; it is running privately on the computer. Dominique also showed the minimap, a tiny overview of the code on the right edge that you can drag to scroll."
+  },
+  {
+   "time": "~32:00",
+   "title": "Installing dependencies and the first working version",
+   "explanation": "The agent asked to install dependencies, which are ready-made code packages the app relies on, using a command called npm install. Dominique admitted not knowing exactly what npm install does and just allowed it. Terminal commands briefly ran without showing output, which the agent guessed might be a OneDrive syncing issue. Dominique then asked by voice, 'If you're done, can you please go ahead and open it in localhost?' The app worked: filters for 3, 6 or 12 months, the five or ten most recent openings, draggable labels, a click that highlights each clinic's dot, and settings you can export and import as a CSV file."
+  },
+  {
+   "time": "~40:00",
+   "title": "Restyling the map from a screenshot",
+   "explanation": "The app worked but looked plain. Dominique pasted a screenshot of the original graphic into the chat and asked the AI to improve the map and label styling to match it. The AI studied the image and listed seven differences, such as a dark background, red rectangular labels with bold white capital letters, white leader lines connecting dots to labels, and a title banner, then edited the code. Dominique gave more feedback: use one darker color for every state instead of region colors, and drop the regions key. A tip learned the hard way: do not keep refreshing the page while the agent is mid-edit, or you will see a broken or blank screen."
+  },
+  {
+   "time": "~56:00",
+   "title": "High-resolution export and clearer borders",
+   "explanation": "After arranging labels, including splitting long names onto two lines and zooming out, Dominique noticed there was no way to save the finished map as an image and asked for a high-resolution export. The AI added an 'Export map as PNG' button with 2x, 3x or 4x size options, where 3x is roughly 300 DPI, a common print-quality level. Next, state borders and leader lines looked too similar, so Dominique asked for dark blue state borders. The result was 'way better,' because you could now tell which lines were borders and which pointed to clinics."
+  },
+  {
+   "time": "~1:01:00",
+   "title": "Adding an image overlay, with help from Gemini",
+   "explanation": "To make it look more like the official graphic, Dominique asked for a feature to upload an image that sits on top of the U.S. map but underneath the dots, labels and leader lines, with a slider to adjust transparency. To create the decorative image, Dominique went to Gemini, uploaded a screenshot, and asked for white curved lines, squares and a seal on a transparent background as a PNG. The result looked transparent but actually had the gray checkerboard pattern baked into the picture, a common trap with AI image tools. Dominique loaded it anyway and adjusted the transparency, but the overlay could not be resized."
+  },
+  {
+   "time": "~1:11:00",
+   "title": "A Photoshop detour, and why one try is not enough",
+   "explanation": "Dominique tried another route: opening an existing Photoshop file of the original design, hiding the layers that were not needed, and saving the decorative layer as a PNG. The Windows laptop struggled with Photoshop, and the resulting overlay looked decent in the app, but exporting the map with the overlay failed completely. Dominique called it a day and summed it up honestly: it is not always one shot and perfect; sometimes it takes work to finesse an app into exactly what you want, but a lot of progress was made in one session."
+  }
+ ],
+ "keyTakeaways": [
+  "Pick a real, repetitive task you currently do by hand. Those make the best first AI projects.",
+  "If one AI tool hits its daily limit, you can keep working in another, such as moving from the Claude app to GitHub Copilot in VS Code.",
+  "Always start by creating a folder for your app and opening it in VS Code with File, then Open Folder.",
+  "Have a chat AI write a PRD, and make sure it names the kind of app you want, such as React.",
+  "Watch the agent. If it seems stuck, check the terminal; it may be waiting for your answer.",
+  "Show, do not just tell: pasting a screenshot of the look you want is one of the fastest ways to get better styling.",
+  "Give feedback in small, specific steps, like 'one darker color for all states' or 'dark blue borders.'",
+  "Ask for the features you discover you need, such as a high-resolution export button.",
+  "Check AI-generated images closely. A 'transparent' PNG may have a fake checkerboard background.",
+  "Expect several rounds. An unfinished first session is normal."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Claude (chat app)",
+   "whatItIs": "Anthropic's AI chat assistant.",
+   "howItWasUsed": "Dominique started the project there and had it write and then rewrite the PRD for a React app, until hitting the daily usage limit."
+  },
+  {
+   "name": "VS Code",
+   "whatItIs": "A free code editor from Microsoft that is on VA's approved software list.",
+   "howItWasUsed": "Where the app was built, run, and previewed."
+  },
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "An AI assistant inside VS Code that can write code, run commands, and fix errors.",
+   "howItWasUsed": "Its agent built the React app from the PRD and made every change Dominique asked for."
+  },
+  {
+   "name": "Claude Opus 4.6",
+   "whatItIs": "Anthropic's newest, most capable model at the time.",
+   "howItWasUsed": "Chosen in Copilot's model menu to do the building."
+  },
+  {
+   "name": "GPT-5.2 Codex and GPT-5.3 Codex",
+   "whatItIs": "OpenAI coding models available in Copilot.",
+   "howItWasUsed": "Mentioned as alternatives, with GPT-5.3 Codex suggested as a recent but cheaper option."
+  },
+  {
+   "name": "Gemini",
+   "whatItIs": "Google's AI assistant, which can also generate images.",
+   "howItWasUsed": "Used to generate a white decorative overlay image for the map."
+  },
+  {
+   "name": "React",
+   "whatItIs": "A popular toolkit for building interactive web apps.",
+   "howItWasUsed": "The type of app Dominique asked for, because past React projects went better."
+  },
+  {
+   "name": "npm",
+   "whatItIs": "A tool that downloads the ready-made code packages a JavaScript app needs.",
+   "howItWasUsed": "The agent ran npm install to set up the app's dependencies."
+  },
+  {
+   "name": "Adobe Photoshop",
+   "whatItIs": "Professional image-editing software.",
+   "howItWasUsed": "The old map was updated in it by hand; Dominique also tried extracting an overlay layer from an existing Photoshop file."
+  },
+  {
+   "name": "VS Code built-in browser preview",
+   "whatItIs": "A browser window inside VS Code for viewing your app.",
+   "howItWasUsed": "Dominique discovered the app could be previewed right inside VS Code."
+  },
+  {
+   "name": "Voice typing",
+   "whatItIs": "Dictating text instead of typing it.",
+   "howItWasUsed": "Dominique spoke several longer prompts instead of typing them."
+  },
+  {
+   "name": "GitHub",
+   "whatItIs": "A website that stores code and can host simple websites for free.",
+   "howItWasUsed": "Dominique told the agent the goal was to post the app as a static page on GitHub."
+  }
+ ],
+ "tips": [
+  "Keep all your AI app projects inside one parent folder (Dominique uses 'VS Code apps') with a subfolder per app.",
+  "You can plan in one AI, such as having Claude write the PRD, and build in another, such as Copilot in VS Code.",
+  "Tell the AI the kind of app you want up front (for example, 'build this as a React app').",
+  "If the agent seems frozen, click 'Show and focus terminal' to see whether it is waiting for your input.",
+  "Read the agent's questions before saying yes. Dominique accidentally accepted the wrong template by not reading closely.",
+  "Do not keep refreshing the browser while the agent is in the middle of editing files.",
+  "If the page goes blank after a change, tell the agent; it can find and fix the crash.",
+  "Paste a screenshot of the design you want and ask the AI to match the style.",
+  "Use voice typing for long, detailed prompts.",
+  "Ask for an 'export as PNG' option with size choices if you need print-quality images.",
+  "When an AI image generator gives you a 'transparent' PNG, zoom in and check that the checkerboard is not part of the image."
+ ],
+ "examplePrompts": [
+  "Actually, I want this built as a React app. Can you just give me a PRD tailored to that?",
+  "I want this to be posted on a static page on my GitHub account.",
+  "If you're done, can you please go ahead and open it in localhost?",
+  "The functions of the app are fairly good, but the issue now is that the style of the map of the United States and the font choice are not perfect. I would like you to take a look at the attached screenshot and see if you could do a better job styling the map output and the font for the labels.",
+  "I actually do not like the coloring based on region. I would like you to just pick one color. Also, the lighter colors don't show the state borders very well, so make the state fill color darker. I don't need the regions key.",
+  "It did not hot reload. Please reload it.",
+  "At the moment I don't see a way to export the image once I have everything set the way I want it. I would like to be able to export at a pretty high resolution.",
+  "Can we try using a dark blue as the border color between the states? At the moment it is a little confusing to see the difference between a leader line and a state border.",
+  "I would like you to enable me to upload an image to overlay over the top of the map. It should be on top of the map of the United States but below the dots, the labels and the leader lines. I also want to be able to adjust the transparency of whatever image I load.",
+  "(To Gemini, with a screenshot) This design has a white overlay with its transparency dialed down and swooping lines. Make me something similar with a seal, curved lines and some squares like in this image. Make the lines and seal fully white, with a transparent background, as a PNG I can use."
+ ],
+ "cautions": [
+  "Chat AI apps have daily usage limits. Plan for it, or move heavy building work to a tool with a separate allowance.",
+  "Copilot's premium requests are a monthly allowance; Dominique was not sure exactly what counts as one, so keep an eye on the usage meter.",
+  "Higher-powered or 'fast' model modes can cost several times more of your allowance.",
+  "Do not blindly click yes. Read what the agent is asking, or it may set up the wrong kind of project.",
+  "Refreshing while the agent is mid-edit can show a broken or blank app; wait for it to finish.",
+  "Projects saved in OneDrive-synced folders can occasionally interfere with terminal commands.",
+  "AI image generators may fake transparency by drawing a checkerboard into the image.",
+  "VS Code is approved software, but it still needs to be installed through your IT office."
+ ],
+ "qa": [],
+ "demos": [
+  {
+   "what": "Building an interactive clinic map as a React app in VS Code",
+   "steps": [
+    "Created a clinic map folder inside a 'VS Code apps' folder and opened it in VS Code.",
+    "Asked Claude to rewrite the existing PRD for a React app, then copied and pasted it into the Copilot chat.",
+    "Selected Claude Opus 4.6 as the model and let the agent scaffold the project.",
+    "Answered the agent's terminal questions, including a package name, and let it correct the template to React.",
+    "Allowed the agent to install dependencies with npm install.",
+    "Asked it to open the app on localhost, then tested the date filters, top-five and top-ten views, draggable labels, and settings export and import."
+   ],
+   "outcome": "A working React version of the map rebuilt from scratch with the same core features as the earlier HTML version."
+  },
+  {
+   "what": "Refining the design through feedback",
+   "steps": [
+    "Pasted a screenshot of the original map graphic and asked the AI to match its style and fonts.",
+    "The AI identified seven style differences and updated the code.",
+    "Asked for a single darker state color and removal of the regions key.",
+    "Reported a blank-screen crash and a missed hot reload so the agent could fix them.",
+    "Requested a high-resolution PNG export; the AI added 2x, 3x and 4x options.",
+    "Asked for dark blue state borders to separate them visually from leader lines."
+   ],
+   "outcome": "A cleaner, more readable map that could be exported as a print-quality image."
+  },
+  {
+   "what": "Adding a decorative image overlay",
+   "steps": [
+    "Asked for an overlay upload feature that sits above the map but below dots, labels and lines, with a transparency slider.",
+    "Used Gemini to generate a white decorative graphic on a transparent background.",
+    "Found that the 'transparent' PNG had a fake checkerboard pattern, but loaded it anyway and adjusted transparency.",
+    "Tried extracting a decorative layer from an existing Photoshop file and saving it as a PNG.",
+    "Tested exporting the map with the overlay."
+   ],
+   "outcome": "The overlay displayed reasonably in the app, but it could not be resized and exporting with the overlay failed, so it was left for another day."
+  }
+ ],
+ "publicLinks": [
+  "https://gemini.google.com"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Vibe%20Coding%20an%20Interactive%20Map%20App-20260219_162030-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

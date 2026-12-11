@@ -1,0 +1,314 @@
+{
+ "slug": "2026-01-16-one-click-leadership-report-app",
+ "date": "2026-01-16",
+ "title": "Turning social media exports into a one-click leadership report app",
+ "oneLiner": "Dominique and a colleague turned a social media spreadsheet export and an AI-written plan into a working web app that builds a one-page leadership report, then put it online for free.",
+ "type": "build-session",
+ "durationMin": 108,
+ "topics": [
+  "apps",
+  "data",
+  "github"
+ ],
+ "summary": "A colleague on a social media team needed a quick weekly summary for leadership showing how their posts performed across Facebook, Instagram and X. Before the call, the colleague had an AI chatbot write a product requirements document (a PRD, basically a written wish list for the app) and exported the post data from Hootsuite. Dominique opened VS Code, made a new folder for the project, dragged the data file and the PRD into the GitHub Copilot chat, and let the Claude Opus model build the app on its own. Along the way Dominique explained what a CSV file really is (plain text with commas between columns), why the app cannot remember last week's data without a database and a server, and why apps that run in a web browser are easier to share at VA than programs that must be installed. The AI chose to build a Python app using a tool called Streamlit, which GitHub's free static hosting cannot run, so Dominique signed up for Streamlit Community Cloud, connected it to a new GitHub repository, and the app went live. Then they kept improving it by simply asking: add likes and shares, add a search box to find any post by its words, remove a broken logo, and support Instagram and X files, which have different columns than Facebook. Errors were fixed by pasting screenshots or error text back into the chat. The big lessons for beginners: the AI writes the code, but you still need to give it the right inputs, check its math against Excel, read your own PRD, and expect a few rounds of tweaking.",
+ "chapters": [
+  {
+   "time": "00:46",
+   "title": "Warm-up: cord hoarders and old gadgets",
+   "explanation": "Before the work started, the group joked about keeping drawers full of old cables like FireWire and red-white-yellow RCA cords 'just in case,' and about old devices like an original iPod, a Palm phone and a BlackBerry. It is a light moment, but it sets the tone for these sessions: they are relaxed, and nobody is expected to be an expert. Dominique also explained a silly souvenir T-shirt from a family vacation. Then the colleague arrived with the homework ready, and the build session began."
+  },
+  {
+   "time": "05:40",
+   "title": "The tools you need to build apps yourself",
+   "explanation": "Dominique showed VS Code, a free code editor that is on VA's approved software list and was installed by the IT office. To build apps like this yourself you also want Node.js (a program that lets your computer run JavaScript apps) and access to GitHub Copilot, the AI assistant inside VS Code. GitHub itself is a website where your code is stored and synced, and Dominique uses it to host a collection of finished apps. The AI model used was Claude Opus 4.5. Dominique stressed that you do not need to know how to code: almost all the code in the sidebar was written by the AI, and Dominique does not know what most of it does."
+  },
+  {
+   "time": "09:25",
+   "title": "Reading the AI-written plan (the PRD)",
+   "explanation": "The colleague had asked an AI chatbot to write a PRD, or product requirements document. Think of it as a detailed wish list that tells the builder what the app should do and why. That PRD asked for an app that makes a one-page, leadership-ready slide summarizing social media results over seven days or longer, so an executive could glance at it and answer: How did we do? What changed since last time? What matters? What should we do next? The colleague's real goal was simple: leadership wanted a clean weekly one-pager on how campaign posts did across platforms. The colleague admitted to prompting only once without refining it, which mattered later when the app started making PowerPoint slides that had not been expected."
+  },
+  {
+   "time": "10:33",
+   "title": "Getting the data and setting up a project folder",
+   "explanation": "Dominique's first question was: what file are you exporting? An app that analyzes data has to know exactly what the data looks like. The colleague exported the post results from Hootsuite, a tool for scheduling and measuring social media posts. While the colleague sent it, Dominique made a new folder called Campaign Analyzer inside a 'VS Code apps' folder and opened it in VS Code with File, then Open Folder. Every app gets its own folder because the AI will create many files there."
+  },
+  {
+   "time": "12:51",
+   "title": "What a CSV file really is",
+   "explanation": "Dominique asked for a CSV export instead of an Excel file and explained why. CSV stands for comma-separated values. If you open one in Notepad you see it is just plain text: the first line holds the column names, each comma starts a new column, and each new line is a new row. Excel simply turns those commas into cells. Because it is plain text, it is easy for an app to read and search. Dominique said it is 'not quite a database file, not really a spreadsheet, but it works.' Hootsuite delivered it inside a zip file, which just needed to be extracted first."
+  },
+  {
+   "time": "16:29",
+   "title": "Drag, drop, and let the AI build",
+   "explanation": "Dominique dragged the CSV file and the PRD straight into the Copilot chat and told it to build the application. The colleague was surprised it was literally drag and drop. Dominique said this is the point that keeps getting repeated: it is easy, you let the agent do it, and you usually tweak things afterward. Dominique had not even read the whole PRD and planned to just see what happened, starting over if needed. Dominique expected a React web app, but the AI chose Python instead. While it worked, Dominique admitted that this waiting part can be a little boring."
+  },
+  {
+   "time": "18:44",
+   "title": "Do you still need a tech background?",
+   "explanation": "The colleague asked whether it would help to take a course to learn the basics. Dominique, who studied information systems, said it is not a waste: knowing what is possible helps you judge whether an idea is reasonable and helps you write a better PRD. Dominique used the phrase 'garbage in, garbage out.' For example, if you never tell the AI what kind of file the app will receive, it cannot plan the calculations, and the app will not work. Knowing that an app needs inputs to produce outputs is still valuable, even though most of the actual coding is no longer required."
+  },
+  {
+   "time": "21:40",
+   "title": "Why the app cannot remember last week",
+   "explanation": "The colleague asked about dropping in new data each week and having it update. Dominique explained a real limitation: to remember past reports, an app needs a database, which is long-term storage, and a database needs a server, a computer that is always on, to live on. Dominique did not have one. So instead, you upload your file each time, and to compare two periods you either upload both or export a file that covers both. Dominique also explained why these apps run in a web browser: you are generally not allowed to install software on other people's VA computers, but anyone can open a web page."
+  },
+  {
+   "time": "27:09",
+   "title": "First version runs, and the first errors",
+   "explanation": "The AI built a Streamlit app (Streamlit is a tool that turns Python code into a web page) and it opened in the browser. It had a place to upload the CSV, a choice of 7, 14, 30 days or a custom date range, a metrics dashboard, automatic insights, and a one-click PowerPoint export, because the PRD asked for slides. When uploads failed or a chart broke, Dominique took a screenshot or copied the error text and pasted it into the chat. The AI read it, explained the cause, and fixed it. Dominique called screenshots 'the key,' because the AI can look at a picture and figure out what is wrong."
+  },
+  {
+   "time": "33:12",
+   "title": "Are there limits on how much the AI will do?",
+   "explanation": "A participant asked whether there is a limit on time or data. Dominique showed the Copilot usage meter: GitHub Copilot gives a monthly allowance of 'premium requests' that resets each month, and after building two apps Dominique had used only about 3.6 percent. Different AI models cost different amounts from that allowance. Claude Opus counted three times as much as a standard model, while models like Claude Sonnet or GPT-5 cost less. If Dominique ever hits the limit, the plan is to switch to a cheaper model. Time itself is not the issue; you can let it run as long as it needs."
+  },
+  {
+   "time": "38:31",
+   "title": "The report works: snapshot, top posts and PowerPoint",
+   "explanation": "After a fix, the 30-day report appeared with key numbers, trends, the top-performing post with a link straight to it on Facebook, and suggestions such as noting which post format drove the most engagement. The download button produced a real PowerPoint slide. The colleague said it was exactly what was needed, since post links currently get copied and pasted into slides by hand. Dominique mentioned that if the colleague already had a favorite slide layout, they could give it to the AI as the model to copy, and that any feedback could be used to keep tweaking it."
+  },
+  {
+   "time": "42:19",
+   "title": "Getting it online with GitHub and Streamlit Cloud",
+   "explanation": "Dominique asked the agent, 'Can you put this on my GitHub please?' It prepared the code, but when Dominique asked whether it could run as a free static page on GitHub, the answer was no: GitHub Pages only serves plain HTML, CSS and JavaScript files, and this Python app needs a server. The AI suggested Streamlit Community Cloud, which is free. Dominique signed in with a GitHub account, created a new public repository, pasted screenshots to confirm each step, let the agent push the code, then told Streamlit the repository, the 'main' branch, and the main file, app.py. It deployed, and the app went live on the web."
+  },
+  {
+   "time": "56:57",
+   "title": "Adding features just by asking",
+   "explanation": "Now the fun part: improving the app in plain English. Dominique asked the AI to add likes and shares to the report. Dominique also suggested a search box, an idea from office hours: because the data is just text, you can type a few words you remember from a post and pull up that post with all its numbers. The AI was left to decide where it should go, and it added a Post Search tab. Each change was pushed to GitHub and the live app updated itself about a minute later. A broken image turned out to be a logo loading from a dead web address, so the AI removed it."
+  },
+  {
+   "time": "1:04:48",
+   "title": "Rules for your data file",
+   "explanation": "The colleague asked whether columns in the spreadsheet could be renamed or rearranged. Dominique said no, because the app is built to look for the exact columns in the original export. Date ranges are flexible, but the data must actually be in the file; for 90 days of results, export 90 days. Adding Instagram and X is a different job, because each platform's export has different column names. The fix: send sample files from each platform and tell the AI to analyze the structure of each CSV and update the app so it can read them. Use the same date range for each so the comparison is fair."
+  },
+  {
+   "time": "1:20:59",
+   "title": "Check the math, and why public data is low risk",
+   "explanation": "Once Instagram data loaded, Dominique advised spot-checking: pick a week, add up the same posts in Excel, and compare. Dominique has seen apps count posts on the wrong day because of a time zone mix-up, such as GMT versus Eastern time. If numbers differ, report it and the AI can find the cause. Dominique also explained why it felt safe to put this app online: it uses posts that were already published and reviewed, not personal information, and the live app holds no data at all. You upload your file each time you use it."
+  },
+  {
+   "time": "1:26:33",
+   "title": "Fixing X data and learning to tag posts",
+   "explanation": "The X file caused several errors in a row. Dominique kept pasting them in and joked that at least they were getting different errors each time, until it worked. When the colleague asked to see images of posts in search results, the AI found that the export did not include images, so it only added a photo icon. Dominique noted a downside of letting the agent act without asking: it chose its own path when Dominique might have preferred another. They also found the colleague's X posts had no tags in the export, prompting a decision to start tagging every post to make filtering easier later."
+  },
+  {
+   "time": "1:33:28",
+   "title": "Why build an app instead of just asking AI each time",
+   "explanation": "Dominique asked people to post how much time an app saves them, to show the value of this work and encourage others. Dominique then explained the bigger idea. You can paste data into an AI chatbot and ask for a report, but you have to write a long prompt every time and the answer will not be the same each time. An app built with AI does the exact same thing, in the same format, every time you load the same kind of file. With a server, it could even notice a new monthly file and update automatically."
+  }
+ ],
+ "keyTakeaways": [
+  "Before building, collect two things: a sample of the real data file the app will use, and a written description of what you want (a PRD).",
+  "Export data as CSV whenever you can. It is plain text that any app can read and search easily.",
+  "Make a new folder for every app and open that folder in VS Code before you start chatting with the AI.",
+  "When something breaks, take a screenshot or copy the error message and paste it into the AI chat. It can usually fix the problem itself.",
+  "Read the PRD the AI writes for you. If it says 'make slides,' the app will make slides, so remove what you do not need.",
+  "Without a database and a server, a simple app cannot remember past uploads. You re-upload your file each time.",
+  "Do not rename or rearrange columns in your export. The app expects the exact same layout every time.",
+  "Each platform (Facebook, Instagram, X) exports different columns, so give the AI a sample from each and ask it to analyze the structure.",
+  "Spot-check the app's numbers against Excel, especially dates, which can be thrown off by time zones.",
+  "GitHub Pages can host plain web pages for free, but Python apps need a host that can run code, such as Streamlit Community Cloud."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free code editor from Microsoft that is on VA's approved software list.",
+   "howItWasUsed": "Dominique built the whole app inside it, chatting with the AI agent in the side panel."
+  },
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "An AI assistant built into VS Code that can write and fix code for you.",
+   "howItWasUsed": "It ran the AI agent that built the app, fixed errors, and pushed the code to GitHub."
+  },
+  {
+   "name": "Claude Opus 4.5",
+   "whatItIs": "An AI model made by Anthropic that is very good at writing code.",
+   "howItWasUsed": "Selected inside GitHub Copilot as the model that did the building."
+  },
+  {
+   "name": "Node.js",
+   "whatItIs": "A program that lets your computer run JavaScript apps outside a web browser.",
+   "howItWasUsed": "Recommended as something to install if you want to build apps like this yourself."
+  },
+  {
+   "name": "GitHub",
+   "whatItIs": "A website that stores your code online and keeps every version of it.",
+   "howItWasUsed": "Held the app's code; Streamlit pulled from it to publish the live app."
+  },
+  {
+   "name": "Hootsuite",
+   "whatItIs": "A tool for scheduling social media posts and measuring how they perform.",
+   "howItWasUsed": "The colleague exported the Facebook, Instagram and X post results from it as CSV files."
+  },
+  {
+   "name": "Python",
+   "whatItIs": "A popular programming language, often used for working with data.",
+   "howItWasUsed": "The AI chose to write the app in Python instead of the expected React."
+  },
+  {
+   "name": "Streamlit",
+   "whatItIs": "A tool that turns Python code into an interactive web page.",
+   "howItWasUsed": "The AI used it to create the app's web interface with upload buttons, charts and tabs."
+  },
+  {
+   "name": "Streamlit Community Cloud",
+   "whatItIs": "A free website that hosts Streamlit apps and connects to your GitHub code.",
+   "howItWasUsed": "Dominique signed up and deployed the app there so the colleague could use it from a web link."
+  },
+  {
+   "name": "python-pptx",
+   "whatItIs": "A Python add-on that can create PowerPoint files.",
+   "howItWasUsed": "The app used it to generate a downloadable leadership slide."
+  },
+  {
+   "name": "pandas",
+   "whatItIs": "A Python add-on for working with tables of data.",
+   "howItWasUsed": "It caused a few errors with the X data, which the AI fixed after Dominique pasted the error messages."
+  },
+  {
+   "name": "Notepad",
+   "whatItIs": "The basic Windows text editor.",
+   "howItWasUsed": "Dominique opened a CSV in it to show that a CSV file is just plain text."
+  },
+  {
+   "name": "Microsoft Excel",
+   "whatItIs": "Microsoft's spreadsheet program.",
+   "howItWasUsed": "Suggested for double-checking the app's totals and for looking at which columns the export contains."
+  },
+  {
+   "name": "Windows voice typing (Windows key + H)",
+   "whatItIs": "A built-in Windows feature that types what you say.",
+   "howItWasUsed": "Dominique used it to dictate prompts to the AI while nursing an injured thumb."
+  },
+  {
+   "name": "Password manager",
+   "whatItIs": "An app that safely stores your passwords.",
+   "howItWasUsed": "Dominique used one to log back into GitHub before connecting Streamlit."
+  }
+ ],
+ "tips": [
+  "Start every app by creating a dedicated folder (Dominique keeps them all in a 'VS Code apps' folder), then use File > Open Folder in VS Code.",
+  "Drag your sample data file and your PRD directly into the Copilot chat to kick off the build.",
+  "If you want a web app you can share, say so explicitly in the prompt (for example, 'a web-based React app, not a Python app'). Otherwise the AI may choose something you did not expect.",
+  "When you hit an error, screenshot it and paste it in, or copy the full error text and paste it. Let the agent diagnose it.",
+  "If you get stuck on a website setup step, screenshot the page and ask the agent what to do next.",
+  "Press Windows key + H to dictate prompts with Windows voice typing.",
+  "If a dashboard should look like a report you already make, give the AI a screenshot of that report and ask it to match the layout.",
+  "To support a new platform, give the AI a sample export from that platform and ask it to analyze the data structure and update the app.",
+  "Export the same date range from every platform so comparisons are apples to apples.",
+  "Tag your social posts consistently in your scheduling tool so you can filter by tag later.",
+  "Spot-check a week of results in Excel against the app's totals before trusting it.",
+  "If you are spending a lot of premium requests, switch to a lower-cost model such as Sonnet or GPT-5 for routine work."
+ ],
+ "examplePrompts": [
+  "Build an application based on this PRD using the attached CSV file.",
+  "Can you put this on my GitHub please?",
+  "I actually wanted to host this app on GitHub as a static page. Is that going to be possible? Will it run on GitHub as a static page?",
+  "I created an account and I don't know what to do. Can you please help me proceed from here?",
+  "My client likes the app so far, but would really like to add likes and shares as metrics in the report that is generated. Can you please integrate that?",
+  "My client would also like a feature to search for text contained in a post, have that post surfaced, and see all the specific analytics for that post. This will be a new feature; you might need a new tab or something on the sidebar. You make the determination of where it will fit best.",
+  "What is the broken image in the top right of the app supposed to be?",
+  "I am giving you a copy of the Instagram CSV file. I would like you to analyze the structure of this CSV file and ensure that our app can properly analyze and display the metrics related to it, keeping in mind that the Instagram data is different than the Facebook CSV file I gave you before.",
+  "Here is one last CSV file for the social media platform X. Like the Instagram file, it has different header rows and different data. Please look at the structure of this CSV and update the app so it can display metrics for X appropriately.",
+  "It looks like there was a problem. I'm going to paste the error code below.",
+  "On the search page, is it possible to pull in the image associated with the tweets, if there is an image? It would help me narrow down my search."
+ ],
+ "cautions": [
+  "Use only approved software. VS Code is on VA's approved software list, and access to GitHub Copilot is requested through the proper internal channel.",
+  "You generally cannot install software on other people's VA computers, so build apps that run in a web browser if others need to use them.",
+  "Only put apps online when the data involved is safe to share. Here the app used already-published social media posts, contained no personal information, and stored no data itself.",
+  "AI-built apps can calculate things wrong, such as counting a post on the wrong day because of time zones. Always double-check totals against the source data.",
+  "Changing the column names or layout of your export can break the app, because it expects the exact same structure each time.",
+  "More powerful AI models use up more of your monthly premium-request allowance (Claude Opus counted three times a standard model).",
+  "If you let the agent act without asking permission, it may pick an approach you would not have chosen. Watch what it is doing.",
+  "Free hosting services may have limits; one alternative mentioned puts apps to sleep when nobody is using them.",
+  "Do not read passwords or two-factor codes aloud or show them on screen while recording or sharing your screen."
+ ],
+ "qa": [
+  {
+   "question": "Should I take a course to learn the technical basics, since the AI does the coding?",
+   "answer": "It is not a waste. A technical background helps you judge whether an idea is realistic and helps you write better instructions, like telling the AI what type of file the app will receive. But most of the actual coding is no longer required."
+  },
+  {
+   "question": "Can I drop in new data each week and have the app update?",
+   "answer": "Not automatically. Remembering past uploads needs a database and a server, which were not available. You upload your file each time, and to compare periods you include both periods' data."
+  },
+  {
+   "question": "Is there a limit to how much time or data the AI in VS Code will work on?",
+   "answer": "There is a monthly allowance of premium requests. Building two apps used only about 3.6 percent. Expensive models like Claude Opus use more of it, so you can switch to a cheaper model if you start running low. The time it takes does not matter."
+  },
+  {
+   "question": "Did the earlier app you built for another team start from a PRD?",
+   "answer": "No, they winged it. You can write a full PRD, or you can shoot from the hip and see where it goes."
+  },
+  {
+   "question": "How do Streamlit and GitHub work together?",
+   "answer": "GitHub is where the code lives. Streamlit Community Cloud is a host that has everything needed to run Python code. You connect the two, and Streamlit runs whatever code is in your GitHub repository."
+  },
+  {
+   "question": "Once it is connected, does the live app update when you change the code, like a website content system?",
+   "answer": "Yes. When changes are pushed to GitHub, the live app redeploys automatically in about a minute. The difference from a full website system is that there is no database here; it uses flat CSV files that you upload each time."
+  },
+  {
+   "question": "If I tweak the columns in my spreadsheet, will that affect the results?",
+   "answer": "Yes, you should not do that. The app is built to expect the exact columns from the original export."
+  },
+  {
+   "question": "Can I pick a longer date range, like 90 days?",
+   "answer": "Yes, using the custom range, but only if your exported file actually contains 90 days of data. Export more data to get a longer range."
+  },
+  {
+   "question": "Can it show posts with a specific tag?",
+   "answer": "Only if the tag information is included in the exported CSV. Check the export first; if the tags are there, the app can filter by them."
+  },
+  {
+   "question": "What is a Python float?",
+   "answer": "A number with a decimal point. The error happened because the code was handing back a list of numbers where it expected a single number. Dominique joked about preferring a root beer float."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Campaign Analyzer: a web app that turns Hootsuite CSV exports into a one-page leadership report and PowerPoint slide",
+   "steps": [
+    "The colleague used an AI chatbot to write a PRD and exported the Facebook post data from Hootsuite as a CSV inside a zip file.",
+    "Dominique created a new folder called Campaign Analyzer and opened it in VS Code.",
+    "Dominique dragged the CSV and the PRD into the GitHub Copilot chat, using the Claude Opus 4.5 model, and asked it to build the application.",
+    "The AI built a Python app with a Streamlit web interface and opened it in the browser.",
+    "Upload errors and a broken chart were fixed by pasting screenshots and error text into the chat.",
+    "The working report showed key numbers, trends, top posts with links, recommendations, and a downloadable PowerPoint slide."
+   ],
+   "outcome": "A working report tool the colleague said was exactly what was needed, replacing manual copy-and-paste into slides."
+  },
+  {
+   "what": "Publishing a Python app for free with GitHub and Streamlit Community Cloud",
+   "steps": [
+    "Asked the agent to put the project on GitHub; it prepared and committed the code.",
+    "Asked whether it could run on GitHub Pages; the AI explained Pages only hosts static files and recommended Streamlit Community Cloud.",
+    "Signed in to Streamlit with a GitHub account and set up a profile.",
+    "Created a new public GitHub repository without a README, screenshotted it, and let the agent push the code.",
+    "In Streamlit, chose the repository, the main branch, and app.py as the main file, picked a web address, and clicked Deploy."
+   ],
+   "outcome": "The app went live on the web within a couple of minutes, and later code changes redeployed automatically."
+  },
+  {
+   "what": "Iterating with plain-English requests",
+   "steps": [
+    "Asked the AI to add likes and shares (reactions) to the report.",
+    "Asked for a post search feature and let the AI decide where to put it; it added a Post Search tab.",
+    "Asked what a broken image was; it was a logo loading from a dead link, and the AI removed it.",
+    "Gave the AI sample Instagram and X CSV files and asked it to analyze their structure and support them.",
+    "Pasted several error messages for the X data until it loaded correctly.",
+    "Asked to show post images in search; the export had no images, so the AI added a photo indicator instead."
+   ],
+   "outcome": "The app grew to support three platforms and keyword search, with each change live about a minute after it was pushed."
+  }
+ ],
+ "publicLinks": [
+  "https://streamlit.io"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FVibeCoding%2FShared%20Documents%2FGeneral%2FRecordings",
+  "inFolder": true
+ }
+}

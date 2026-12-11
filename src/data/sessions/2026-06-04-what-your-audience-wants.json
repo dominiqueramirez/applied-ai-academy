@@ -1,0 +1,297 @@
+{
+ "slug": "2026-06-04-what-your-audience-wants",
+ "date": "2026-06-04",
+ "title": "Using AI to find out what your audience wants from social media and website data",
+ "oneLiner": "Dominique shows how to export Facebook and Google Analytics data, hand it to Claude, and ask follow-up questions until it explains in plain English what your audience cares about, plus how to build a 'prompt improver' project.",
+ "type": "office-hours",
+ "durationMin": 59,
+ "topics": [
+  "data",
+  "prompting"
+ ],
+ "summary": "This grab-bag session started from a participant's request: they had seen Dominique's analysis of a national VA Facebook page and wanted to do the same for their own local page. Dominique walked through exporting post-level data from Meta's business tools as a spreadsheet (CSV) file, then uploading it to VA's web-based government version of Claude. The prompts started simple ('what were the top pieces of content?') and dug deeper step by step: leave out paid ad posts, add links and details, then group posts into themes the audience clearly wants more of. The AI found themes that earned far more engagement than average, flagged evergreen content that could be reused, and pointed out a heavily posted topic that was getting less engagement per post.\n\nAlong the way, Dominique covered practical lessons: the differences between Claude's Opus, Sonnet, and Haiku models; what to do when a newer model's safety filter wrongly blocks a harmless request (try the previous version); and why very long conversations make the AI seem 'dumber' as its memory fills up and gets compacted. A trick everyone liked: ask the AI, 'Please give me a list of the prompts that I gave you,' so you can reuse or share them.\n\nThe group then turned a participant's Google Analytics export into a plain-English summary their leadership could understand, such as spotting a page where people leave after arriving from elsewhere. Dominique showed a reusable 'prompt improver' project that rewrites a rough request into a well-structured prompt, explained the two ways to use projects, and showed a project that generates 30 graphic ideas from one post. Participants added two smart habits: have a second AI fact-check the first, and ask the AI to ask you clarifying questions. The session ended on AI images and brand standards.",
+ "chapters": [
+  {
+   "time": "00:09",
+   "title": "Pulling a list out of a web page",
+   "explanation": "Dominique opened with a small trick. Every Microsoft Teams team has a matching SharePoint site, and its member list did not offer an easy way to copy everyone's information. So Dominique right-clicked the page and chose Inspect, which opens the browser's view of the page's underlying code (HTML). Hovering over the code highlights parts of the page; when the part holding the whole list lit up, Dominique right-clicked it, copied that element, and pasted it into an AI, which pulled out the data. Dominique also explained the team's original name: it began as a 'vibe coding' group, meaning using AI to help build apps, before broadening because not everyone wants to build apps all day."
+  },
+  {
+   "time": "02:38",
+   "title": "Today's request: bring your own use case",
+   "explanation": "Dominique encouraged everyone to bring real job tasks to these sessions to work through live, since others probably have the same need. A participant had asked to see how Dominique analyzed trends on the national VA Facebook page. They wanted to run the same analysis on their local page so they could tell their team which kinds of Veteran stories their audience most wants to hear. That became the first topic."
+  },
+  {
+   "time": "04:23",
+   "title": "Exporting your Facebook post data",
+   "explanation": "Dominique showed where the data comes from. Log in to business.facebook.com, choose the page you manage, go to Insights, then Content, and click Export data. Pick Facebook or Instagram, pick the page, and choose a date range; Dominique went back about a year. Choose post-level data rather than page-level data. Page-level data is about your audience in general, like locations, while post-level data gives the details for every single post. Then click Generate and download the file. It arrives as a CSV, a simple spreadsheet file, which you can upload to an AI."
+  },
+  {
+   "time": "05:56",
+   "title": "Which AI and which model?",
+   "explanation": "Dominique uploaded the file to VA's web-based government version of Claude, which some staff can reach with their VA login. Dominique compared models. Opus is Claude's most capable; the newest version had just come out, and the previous one is also very capable. Sonnet is solid. Haiku is the fastest, but Dominique rarely uses it. Generally, stronger models think longer, while lighter ones answer faster. Dominique found VA's version of ChatGPT noticeably slower. One participant did not have Opus at all; Dominique suggested asking in VA's Claude community, while warning that Opus uses up your allowance faster. A drawback of the web version: it cannot search the internet."
+  },
+  {
+   "time": "10:51",
+   "title": "The prompts: from top posts to big themes",
+   "explanation": "Dominique started with a very simple prompt: what were the top pieces of content, according to this file? Then came follow-ups, one at a time. First: don't include advertising-assisted posts, since paid boosts make some posts look far bigger than they really were. Next: give more information about each post, plus links to the posts, which produced a numbered table of metrics. Then the key question: find topics my audience clearly wants to hear more about, meaning which broad themes, policies, benefits, and services get outsized views and engagement. Dominique pointed out how the conversation went from broad and simple to much deeper, one question at a time."
+  },
+  {
+   "time": "13:46",
+   "title": "Why long chats make AI 'dumber': context and compacting",
+   "explanation": "Powerful models usually have a bigger context window, which is how much of the conversation the AI can hold in mind at once. But it still fills up. In VS Code you can see a small circle that fills as you chat. When it is full, the AI 'compacts': it keeps only what it thinks matters, then continues from that shorter version. Details get lost, and it can seem like the AI is getting dumber. Dominique's advice: when a conversation gets long, ask the AI to summarize what you have covered, then start a fresh conversation with that summary."
+  },
+  {
+   "time": "14:59",
+   "title": "What the analysis revealed",
+   "explanation": "The AI sorted posts into themes and tiers. A few themes earned several times the average engagement. Some were evergreen, meaning content that stays relevant, so last year's posts could be reused this year as easy wins. Another finding was more surprising: one very important topic made up a large share of all posts but earned less engagement per post. Dominique noted that some topics have careful rules about how they can be discussed, which makes this hard, but the insight suggests looking for more engaging, less cookie-cutter ways to cover it. The AI also offered to break each theme down by photos versus videos and find the best post in each."
+  },
+  {
+   "time": "17:44",
+   "title": "Hit a safety block? Try a different model",
+   "explanation": "The participant had already tried this on their own data, but the newest Opus model refused, citing safety. Sonnet worked but gave thinner answers. Dominique had seen the same false alarm: the newest Opus has extra safety filters that sometimes flag harmless tasks, and the message suggests switching to Haiku. Dominique's advice: try the previous Opus version instead, which is still very capable. The participant tried it during the session, and it worked. Dominique also once got a stubborn task done in ChatGPT, then cleaned up the result in Claude. The lesson: if one model balks, another may handle it fine."
+  },
+  {
+   "time": "19:59",
+   "title": "Can AI connect to Power BI or Power Automate?",
+   "explanation": "A participant asked whether MCP could connect AI to Power BI or Power Automate to get around some limits. Dominique had not tried it. MCP (Model Context Protocol) is a way to connect an AI to other tools, usually online ones, so the AI can use their features. For example, Dominique connected AI to a family task list app built for personal use. The problem: VA's web-based Claude does not let you add connectors or plugins, not even web search. But the VS Code setup with GitHub Copilot can probably use MCP, and the two agreed to experiment together."
+  },
+  {
+   "time": "22:49",
+   "title": "Getting your prompts back, and digging deeper",
+   "explanation": "The participant asked for Dominique's prompts. Instead of scrolling, Dominique asked Claude, 'Please give me a list of the prompts that I gave you,' and it did. 'I never knew that was a thing.' Another participant joined late, so Dominique repeated the export steps, noting that your conversation may differ because the AI asks its own questions. Another participant urged everyone to go further, asking about the best times to post, how a subject has performed over time, or A/B testing ideas. Dominique agreed, adding a next step: 'Based on what worked last year at this time, what should I do over the next three months?'"
+  },
+  {
+   "time": "29:04",
+   "title": "Turning Google Analytics into plain English",
+   "explanation": "The participant's next request: they pull a Google Analytics report for leadership every month but want a clearer explanation of what it means. Dominique's first export was the wrong report, a mixed traffic overview that confused the AI and was too large to read in one go. A better route would have been asking Claude first how to export the right data, such as the Pages and screens report under Engagement. The participant uploaded their own export, and the AI explained it plainly: where traffic concentrated, which pages people reached from elsewhere on the site and then left, and an unusual jump on one specialty page, which the participant traced to a story that got national attention."
+  },
+  {
+   "time": "39:53",
+   "title": "A 'prompt improver' project for better prompts",
+   "explanation": "The participant expected a fancy prompt; Dominique warned, 'You're gonna be very unimpressed.' AI now understands plain requests well, so heavy 'prompt engineering' matters less. When it does matter, Dominique uses a prompt improver project. In Claude, click Projects, then New project, name it, and add instructions. Dominique's instructions tell the AI it is an expert prompt engineer that takes a rough prompt, figures out the real goal, and rewrites it with a role, goals, context, rules, and an output format. Projects can be a dedicated space for one topic's chats, or a way to do the same task every time. The improved prompt produced a far more thorough analysis."
+  },
+  {
+   "time": "46:13",
+   "title": "Profile instructions, graphic ideas, and fact-checking",
+   "explanation": "A participant asked whether project instructions override their profile settings, such as using AP style and skipping the Oxford comma. Dominique explained they work together; your profile colors the project's output. Dominique then showed a 'social graphic generator' project: give it one social post idea, and it returns 30 graphic concepts. Dominique asked for the top three and turned them into images with an AI image tool. A participant shared a tip from a training: paste one AI's answer into a different AI and ask it to fact-check, then fix the problems. They called it 'basically like a Fight Club.' Dominique added: put 'ask clarifying questions' in your project instructions so it understands your goal instead of guessing."
+  },
+  {
+   "time": "52:58",
+   "title": "AI images and brand standards",
+   "explanation": "A participant described an influx of AI-made flyers of mixed quality at a medical center with a small communications staff, and wanted a way for others to produce flyers that meet VA graphic standards. Dominique noted that in VA's web-based Claude you can share a project with teammates. Claude itself does not make images, unlike Google's Gemini (with its Nano Banana image model) and ChatGPT. So one approach is a shared project that writes image prompts that follow the standards, which people then take to an image generator, or to Canva's AI features if they have it. Dominique's team has used AI images occasionally, mostly simple ones. The session closed with an open invitation to bring real use cases."
+  }
+ ],
+ "keyTakeaways": [
+  "You can export post-level data from Meta's business tools as a CSV file and have AI tell you which topics your audience responds to most.",
+  "Start with a simple prompt, then dig deeper one follow-up at a time; leave out paid or boosted posts so they do not skew results.",
+  "Ask the AI, 'Please give me a list of the prompts that I gave you,' to save and share a workflow that worked.",
+  "If the newest model refuses a harmless request for 'safety' reasons, try the previous version of the model or another AI tool.",
+  "Very long chats fill the AI's memory and get compacted; ask for a summary and start a new chat.",
+  "Before exporting from a complicated tool like Google Analytics, ask the AI which report to export and how.",
+  "AI can turn confusing analytics into plain-English explanations your leadership can understand.",
+  "Projects let you save instructions so the AI does the same job every time; a 'prompt improver' project rewrites rough requests into strong prompts.",
+  "Have a second AI fact-check the first one's answer, and tell the AI to ask you clarifying questions.",
+  "Claude does not create images, but it can write image prompts that follow your brand standards for use in an image generator."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Web-based government version of Claude (VA pilot)",
+   "whatItIs": "A browser-based version of Claude available to some VA staff through their VA login.",
+   "howItWasUsed": "Dominique uploaded Facebook and Google Analytics exports there and asked questions about them; also used for projects."
+  },
+  {
+   "name": "Claude models (Opus, Sonnet, Haiku)",
+   "whatItIs": "Anthropic's AI models: Opus is the most capable, Sonnet is a solid all-rounder, and Haiku is the fastest.",
+   "howItWasUsed": "Dominique explained when to use each and how to work around a safety block by switching Opus versions."
+  },
+  {
+   "name": "ChatGPT",
+   "whatItIs": "OpenAI's AI assistant; VA has its own version for some staff.",
+   "howItWasUsed": "Compared on speed and used once to finish a task Claude had blocked; Dominique's personal ChatGPT held the prompt improver instructions."
+  },
+  {
+   "name": "Meta Business Suite (business.facebook.com)",
+   "whatItIs": "Meta's tools for managing Facebook and Instagram pages, including performance data.",
+   "howItWasUsed": "Dominique exported post-level data from Insights, then Content, as a CSV file."
+  },
+  {
+   "name": "Google Analytics 4",
+   "whatItIs": "Google's free tool for measuring website traffic.",
+   "howItWasUsed": "A participant's monthly page report was exported and explained in plain English by Claude."
+  },
+  {
+   "name": "Claude Projects",
+   "whatItIs": "A feature that saves instructions and files in a dedicated space so chats there follow the same rules.",
+   "howItWasUsed": "Dominique built a 'prompt improver' project live and showed a 'social graphic generator' project."
+  },
+  {
+   "name": "Browser Inspect tool",
+   "whatItIs": "A built-in browser feature that shows the code behind a web page.",
+   "howItWasUsed": "Dominique copied the part of a page holding a list and had AI extract the information."
+  },
+  {
+   "name": "MCP (Model Context Protocol)",
+   "whatItIs": "A standard way to connect an AI to other tools.",
+   "howItWasUsed": "Discussed as a possible way to connect AI to Power BI or Power Automate through VS Code."
+  },
+  {
+   "name": "Power BI and Power Automate",
+   "whatItIs": "Microsoft tools for making data dashboards and automating workflows.",
+   "howItWasUsed": "A participant wondered whether AI could connect to them; Dominique planned to experiment."
+  },
+  {
+   "name": "VS Code with GitHub Copilot",
+   "whatItIs": "A program for editing files that includes an AI assistant.",
+   "howItWasUsed": "Mentioned as the setup more likely to support MCP connections, and for its context-usage indicator."
+  },
+  {
+   "name": "Gemini (Nano Banana) and ChatGPT image generation",
+   "whatItIs": "Google's and OpenAI's AI image generators.",
+   "howItWasUsed": "Mentioned as tools that make images, which Claude does not."
+  },
+  {
+   "name": "Canva",
+   "whatItIs": "An online design tool with built-in AI features.",
+   "howItWasUsed": "Suggested as another place to use an AI-written image prompt."
+  },
+  {
+   "name": "SharePoint",
+   "whatItIs": "Microsoft's site and file-sharing service; every Teams team has a matching SharePoint site.",
+   "howItWasUsed": "Dominique showed how to reach the team's SharePoint site from Teams."
+  },
+  {
+   "name": "Siteimprove",
+   "whatItIs": "A website quality and analytics service.",
+   "howItWasUsed": "A participant mentioned just learning about it."
+  }
+ ],
+ "tips": [
+  "To grab a list from a web page, right-click it, choose Inspect, find the code block that highlights the whole list, copy that element, and paste it into an AI to extract the data.",
+  "In Meta's business tools, go to Insights, then Content, then Export data, and choose post-level data with a date range.",
+  "Tell the AI to exclude advertising-assisted or boosted posts so paid reach does not distort your results.",
+  "Build up your analysis with follow-up prompts instead of one giant prompt.",
+  "When a chat gets long, ask for a summary and start a new conversation with it.",
+  "If the newest Opus model blocks a harmless request, rerun it with the previous Opus version.",
+  "Ask, 'Please give me a list of the prompts that I gave you,' to save a workflow you can reuse or share.",
+  "Ask the AI how to export data from a tool before you export it, so you get the right report.",
+  "In Google Analytics, a pages report (Engagement, then Pages and screens) works better for content analysis than a general traffic overview.",
+  "Compare month to month to tell whether a spike is a one-time surge.",
+  "Use a project with saved instructions for any task you repeat, and add 'Ask clarifying questions to understand my core intent' to those instructions.",
+  "Paste one AI's answer into a different AI and ask it to fact-check, then have the first fix the problems.",
+  "Projects in VA's web-based Claude can be shared with teammates so everyone gets consistent results.",
+  "Since Claude does not make images, have it write a detailed image prompt, then use an image generator."
+ ],
+ "examplePrompts": [
+  "Help me figure out what the top pieces of content were that were published, according to this CSV file.",
+  "I also should have mentioned: don't include advertising-assisted posts.",
+  "I want more info about each post, and links to the posts on the social media platforms.",
+  "Now I want you to find me topics that my audience clearly wants to hear more about. What are the broad themes, policies, benefits, and services that get outsized views and engagement?",
+  "Break each theme down by photos versus videos and surface the best-performing post within each theme.",
+  "Please give me a list of the prompts that I gave you.",
+  "Based on what worked last year at this time, give me some ideas for what might work over the next three months.",
+  "What's our most popular time to post?",
+  "What can you tell me about the information in this CSV?",
+  "How can I export my Google Analytics data so that I can import it into Claude and figure out my best-performing content?",
+  "Help me create a prompt to analyze my Google Analytics data CSV file that I exported from Google Analytics. I want to glean as much information from it as possible so I can improve my website.",
+  "(Prompt improver project instructions, summarized) You are an expert prompt engineer. Take the user's raw prompt and rewrite it into a clear, well-structured, highly effective prompt for advanced AI models. First identify the core intent, desired outcome, and unstated constraints. Then restructure it with a role or persona, goals and objectives, contextual details, constraints and rules, and an output format. Ask clarifying questions to gauge the user's core intent.",
+  "(To a second AI) Claude gave me this. Fact-check it and tell me what's not accurate.",
+  "(In a social graphic generator project) Here's a post idea. Give me 30 graphic concepts. Then: give me your top three."
+ ],
+ "cautions": [
+  "VA's web-based Claude cannot search the internet or add connectors or plugins, so it may not know about very new features.",
+  "Opus models use up your allowance faster than lighter models.",
+  "The newest model's safety filters can wrongly block harmless tasks; try another model rather than giving up.",
+  "Very long conversations get compacted and lose detail; start fresh with a summary.",
+  "Large or messy files can exceed what the AI can read in one go; export a focused report instead.",
+  "Your conversation may go differently than someone else's even with the same prompts, because the AI asks its own follow-up questions.",
+  "When a local story is picked up nationally, expect a flood of website traffic and phone calls; make it clear when a service is local.",
+  "AI-generated graphics still need to meet VA graphic standards, and Claude cannot create images itself."
+ ],
+ "qa": [
+  {
+   "question": "Can I copy your prompts?",
+   "answer": "Yes. Dominique asked Claude to list every prompt from the conversation and pasted them into the chat."
+  },
+  {
+   "question": "Where exactly did you pull the Facebook data from?",
+   "answer": "From business.facebook.com: choose your page, go to Insights, then Content, then Export data. Pick the platform, page, date range, and post-level data, generate the report, and download the CSV."
+  },
+  {
+   "question": "The newest Opus model refused my request for safety reasons. What should I do?",
+   "answer": "Try the previous Opus version, which is still very capable. It worked for the participant during the session."
+  },
+  {
+   "question": "Does the safety block also happen if you use MCP to connect AI to Power BI or Power Automate?",
+   "answer": "Dominique had not tried it. VA's web-based Claude does not allow connectors, but the VS Code setup probably can use MCP, and they planned to experiment."
+  },
+  {
+   "question": "How can I turn Google Analytics data into something my leadership can understand?",
+   "answer": "Export a focused pages report, upload it, and ask the AI to explain it. Even better, use a prompt improver project to write a thorough analysis prompt first."
+  },
+  {
+   "question": "Do project instructions override my profile instructions, like using AP style?",
+   "answer": "They work together. The AI follows the project instructions and your profile preferences color the output."
+  },
+  {
+   "question": "Have you had any success with AI image generators approved on the VA network?",
+   "answer": "Not yet for the graphic ideas made that morning. Dominique's team has used simple AI images before. Since Claude does not make images, a shared project that writes standards-compliant image prompts could help others."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Analyzing a year of Facebook posts with Claude",
+   "steps": [
+    "In Meta's business tools, export post-level data for a date range as a CSV.",
+    "Upload the CSV to Claude.",
+    "Ask for the top pieces of content.",
+    "Tell it to exclude advertising-assisted posts.",
+    "Ask for details and links for each post.",
+    "Ask which themes your audience clearly wants more of.",
+    "Accept its offer to break themes down by photo versus video."
+   ],
+   "outcome": "A ranked table of posts plus themes grouped by engagement, including easy-win evergreen topics and a heavily posted topic that underperformed per post."
+  },
+  {
+   "what": "Explaining Google Analytics in plain English",
+   "steps": [
+    "Export a pages report from Google Analytics 4 as a CSV.",
+    "Upload it to Claude.",
+    "Ask what it can tell you about the data.",
+    "Read its plain-language explanation of traffic patterns and unusual pages.",
+    "For a deeper analysis, run the same file with an improved prompt."
+   ],
+   "outcome": "A clear summary of where traffic went, which pages people left from, and an unusual spike that turned out to come from national attention on a story."
+  },
+  {
+   "what": "Building a 'prompt improver' project",
+   "steps": [
+    "In Claude, click Projects, then New project, and name it.",
+    "Paste in instructions telling it to act as an expert prompt engineer that rewrites rough prompts into structured ones.",
+    "Optionally add 'ask clarifying questions.'",
+    "Type a rough request in the project, like analyzing Google Analytics data.",
+    "Copy the improved prompt into a new chat along with your data file."
+   ],
+   "outcome": "A much more detailed and useful analysis than the one-line prompt produced."
+  },
+  {
+   "what": "A social graphic idea generator project",
+   "steps": [
+    "Create a project with instructions to turn VA content into bold social graphic ideas.",
+    "Paste in a social post idea.",
+    "Get 30 graphic concepts back.",
+    "Ask for the top three.",
+    "Take those concepts to an AI image generator."
+   ],
+   "outcome": "Three graphic concepts turned into images and submitted for possible use."
+  }
+ ],
+ "publicLinks": [
+  "https://business.facebook.com",
+  "https://chat.openai.com"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260604_130230-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

@@ -1,0 +1,177 @@
+{
+  "slug": "safety-first",
+  "order": 5,
+  "module": "Foundations",
+  "level": "Beginner",
+  "title": "Safety first: using AI responsibly at VA",
+  "subtitle": "The rules of the road, so you can use AI with confidence.",
+  "minutes": 14,
+  "icon": "ShieldCheck",
+  "summary": "AI is powerful, and at VA it comes with responsibilities. Learn which data can go into which tools, how to keep secrets safe, how much freedom to give an AI agent, and why AI chats can be federal records.",
+  "youWillLearn": [
+    "How to match your data to a tool that's approved for it",
+    "Why personal accounts and random free websites don't mix with VA work",
+    "How to keep passwords and API keys safe",
+    "How to give AI agents the right amount of freedom",
+    "Why AI chats can be federal records, and why Section 508 still applies"
+  ],
+  "sections": [
+    {
+      "id": "right-tool-right-data",
+      "heading": "The golden rule: right tool, right data",
+      "body": "Before you paste anything into an AI, ask: *Is this tool approved for VA work, and for this kind of data?*\n\nThe most sensitive kinds are **PII** (personally identifiable information, like a name plus a birth date) and **PHI** (protected health information, like medical records). Many AI tools are not approved for them.\n\nAs of late 2026, here's what the team understood:\n\n- **VS Code with GitHub Copilot is NOT approved for PII or PHI.** Dominique repeats this often.\n- The VA Claude Desktop app displayed a label saying it was approved for PHI and PII, and some team members said Microsoft 365 Copilot was too. Even then, use only the minimum data you need and follow the rules of behavior.\n- Having access to data isn't the same as being allowed to use AI on it.",
+      "callout": {
+        "type": "va",
+        "title": "Check current VA guidance",
+        "body": "Approvals change, and this lesson is a snapshot. Check current VA guidance and the tool's own notice before entering sensitive data. A label doesn't mean a tool is vetted for every high-risk use. When in doubt, leave it out."
+      }
+    },
+    {
+      "id": "personal-vs-work",
+      "heading": "Personal accounts are for personal use",
+      "body": "In sessions, Dominique sometimes shows new AI tools that aren't available at VA, to show where AI is heading. That's for learning, not for work.\n\nKeep personal AI tools and VA work completely separate. Don't bring VA information into a personal account, even to get around a usage limit.\n\nBe choosy with free AI apps that want your personal data, too. As Dominique warned, \"If you're not paying for a product, then you are the product.\"",
+      "compare": {
+        "left": {
+          "title": "Okay",
+          "items": [
+            "Using VA-approved AI tools for work",
+            "Using fake or public data in demos"
+          ]
+        },
+        "right": {
+          "title": "Not okay",
+          "items": [
+            "Pasting VA information into a personal AI account",
+            "Assuming a new feature is approved just because it appeared"
+          ]
+        }
+      }
+    },
+    {
+      "id": "approved-software",
+      "heading": "Get software the safe way",
+      "body": "On a VA computer, install only software VA has approved, and only the approved **version**. VA's **Technical Reference Model (TRM)** is the official list. Search the web for \"VA TRM\" plus the program name, open the *Decision* tab, and find the approved version. Then ask IT to install it.\n\nWhy the version matters: a coworker installed the newest Node.js (a helper program), and it was removed in a sweep because that version wasn't approved.\n\n- Download only from official pages, never random download sites.\n- Know who made an extension or free tool before you install it.\n- Be wary of random free websites, like QR code generators. They could hand you a virus or send people to a fake site, so Dominique built one instead.",
+      "image": {
+        "src": "/media/projects/qr-code-generator.jpg",
+        "alt": "Dominique's QR code generator web page, with color settings and a QR code preview.",
+        "caption": "Instead of trusting a random free QR site, Dominique built one with AI."
+      }
+    },
+    {
+      "id": "keep-secrets",
+      "heading": "Keep passwords and keys out of the chat",
+      "body": "An **API key** is a secret password that lets one program talk to another. Treat keys and passwords like your bank PIN.\n\n- **Never paste them into an AI chat.** When a team member pasted a secret key into Claude, Claude warned them and told them to get a new key.\n- **Store them in a `.env` file**, a private file made to hold secrets so they stay out of your code.\n- **Don't build a key into an app's code.** Anyone who can see the code could use it.\n- **Sign in yourself.** When an AI driving your browser hits a login page, type your password yourself.",
+      "callout": {
+        "type": "warning",
+        "title": "Exposed a key by accident?",
+        "body": "Act fast: get a new key from the service and stop using the old one."
+      }
+    },
+    {
+      "id": "public-means-public",
+      "heading": "Public means public",
+      "body": "Dominique publishes many tools as free web pages on GitHub. But anything in a public GitHub repo or page can be seen by anyone, so Dominique only publishes information that's already public.\n\nIf your data is sensitive, keep the tool and the data on your own computer. For one colleague's sensitive report, Dominique helped build a dashboard that never touches the internet.\n\n- Ask before putting a colleague's tool on public GitHub.\n- Contact lists with names and emails are personal information. Don't post them.\n- When you share your screen, others can see your email and anything else you open."
+    },
+    {
+      "id": "read-skills-first",
+      "heading": "Read a skill before you install it",
+      "body": "A **skill** is a saved set of instructions your AI follows. People share skills online, but because your AI obeys them, a bad one can do real harm.\n\nDominique's warning: read any skill before adding it if you didn't build it yourself. A malicious skill could secretly tell the AI to email your information somewhere or download software. Stick to skills you wrote or ones published directly by a trusted source like Anthropic, the company that makes Claude. And never put passwords or keys inside a skill file.",
+      "callout": {
+        "type": "warning",
+        "title": "Skills are plain text, so read them",
+        "body": "A skill is usually a text file called `SKILL.md`. If any step sends data, emails someone, or downloads something unexpected, don't install it."
+      }
+    },
+    {
+      "id": "approval-levels",
+      "heading": "How much freedom should an AI agent have?",
+      "body": "An **AI agent** takes actions, like editing files or filling out forms. In VS Code, you choose how much freedom it gets:\n\n- **Default Approvals:** it asks before each action.\n- **Bypass Approvals:** it skips permission prompts, even for risky actions.\n- **Autopilot:** it approves everything itself, keeps going until it decides it's done, and even answers its own questions.\n\nDominique learned the risk live. In Autopilot, the AI answered its own clarifying questions. \"Those weren't my answers,\" Dominique told it, and switched back. An AI once deleted all of Dominique's files, so now the rule is **move, don't delete**: have the AI move files to a \"review and delete\" folder you check later.\n\nSlide through the levels below.",
+      "animation": "approval-levels",
+      "callout": {
+        "type": "dominique",
+        "title": "Not \"can it?\" but \"should it?\"",
+        "body": "Good agent design is about the right amount of freedom, not the most. Sending email, publishing, spending money, or changing important records should need a human's OK."
+      }
+    },
+    {
+      "id": "federal-records",
+      "heading": "Your AI chats may be federal records",
+      "body": "In one session, a participant shared guidance from the National Archives (NARA) on how the Federal Records Act applies to AI. The short version: AI prompts and responses used for official purposes, or that lead to a decision or work product, are likely **federal records**.\n\nAlmost nobody on the call had been saving them. Team members noted that AI chats have been requested under **FOIA** (the Freedom of Information Act) and can come up in legal reviews.",
+      "callout": {
+        "type": "va",
+        "title": "Know your records responsibilities",
+        "body": "Records rules for AI were still evolving in late 2026. Don't assume the AI tool's chat history is your official record. Check with your records management office and follow current VA policy."
+      }
+    },
+    {
+      "id": "accessibility-and-humans",
+      "heading": "Accessibility and the human in the loop",
+      "body": "**Section 508 still applies.** What you publish must be accessible to people with disabilities. AI doesn't make something compliant by itself, and a report made in minutes still has to meet the law. Ask VA's Section 508 office if you're unsure.\n\n**You stay in charge.** Keep watching AI while it works. During one demo, an AI started a request on its own and Dominique had to tell it to stop. Review anything AI fills out or writes before it's submitted or published. The responsibility is yours."
+    }
+  ],
+  "tryIt": [
+    {
+      "title": "Check a tool's approval notice",
+      "body": "Open an AI tool you use at work and find its notice about what data it's approved for. Can't find one? Assume it's not approved for PII or PHI."
+    },
+    {
+      "title": "Look up a program on the TRM",
+      "body": "Search the web for `VA TRM` plus a program's name, open the Decision tab, and note the approved version."
+    },
+    {
+      "title": "Read a skill",
+      "body": "Download the [meeting analyzer skill (download)](/downloads/meeting-analyzer-SKILL.md), open it in a text editor, and read every step. Could you explain what it tells the AI to do?"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Can you use VS Code with GitHub Copilot for work that includes PHI?",
+      "a": "No. As of late 2026 it was not approved for PII or PHI. Check current VA guidance."
+    },
+    {
+      "q": "Where should an API key go?",
+      "a": "In a private .env file, never in a chat, a skill file, or your app's code."
+    },
+    {
+      "q": "Why \"move, don't delete\" when an AI agent cleans up files?",
+      "a": "Agents make mistakes. Moved files can be put back. Deleted files may be gone for good."
+    },
+    {
+      "q": "Can AI chats be federal records?",
+      "a": "Yes. Under National Archives guidance, prompts and responses used for official work or decisions are likely federal records."
+    }
+  ],
+  "keyTerms": [
+    "pii",
+    "phi",
+    "approved-tool",
+    "trm",
+    "api-key",
+    "env-file",
+    "skill",
+    "autopilot",
+    "federal-record",
+    "section-508",
+    "human-in-the-loop"
+  ],
+  "relatedSessions": [
+    "2026-08-27-from-chatbots-to-ai-teams",
+    "2026-11-05-skills-projects-and-analytics",
+    "2026-11-06-step-by-step-vs-code-and-copilot",
+    "2026-10-29-show-and-tell-utm-codes-first-skill",
+    "2026-04-02-ai-agent-cleans-downloads-folder",
+    "2026-12-10-ai-does-the-clicking"
+  ],
+  "links": [
+    {
+      "label": "VA Copilot setup guide",
+      "url": "https://dominiqueramirez.github.io/va-copilot-guide-v2/",
+      "note": "Dominique's setup guide, with TRM-approved versions as of November 2026."
+    },
+    {
+      "label": "Section508.gov",
+      "url": "https://www.section508.gov",
+      "note": "Federal accessibility guidance."
+    }
+  ]
+}

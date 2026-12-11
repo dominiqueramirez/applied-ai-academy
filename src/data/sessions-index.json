@@ -1,0 +1,626 @@
+[
+ {
+  "slug": "2025-12-15-spreadsheet-to-dashboard",
+  "date": "2025-12-15",
+  "title": "Turning a weekly spreadsheet into a dashboard in minutes",
+  "oneLiner": "Dominique and a colleague use GitHub Copilot in VS Code to turn a hand-built weekly social media report into a working dashboard that runs right on the computer, with no web server and no coding by hand.",
+  "type": "build-session",
+  "durationMin": 32,
+  "topics": [
+   "apps",
+   "data"
+  ]
+ },
+ {
+  "slug": "2025-12-16-moving-an-app-from-claude-to-vs-code",
+  "date": "2025-12-16",
+  "title": "Moving an app from Claude to VS Code and publishing it on GitHub Pages",
+  "oneLiner": "In a solo walkthrough, Dominique rebuilds a small subtitle-conversion app (first made in Claude) inside VS Code, then has the AI help put it on GitHub and publish it as a free web page.",
+  "type": "tutorial",
+  "durationMin": 30,
+  "topics": [
+   "apps",
+   "github"
+  ]
+ },
+ {
+  "slug": "2025-12-17-getting-set-up-for-vibe-coding",
+  "date": "2025-12-17",
+  "title": "Getting set up for vibe coding, plus a tour of time-saving tools",
+  "oneLiner": "In a relaxed one-on-one, Dominique explains what a newcomer needs to install and request to start building with AI, then shows a tour of real AI-built tools that save the team hours of copy-and-paste work.",
+  "type": "office-hours",
+  "durationMin": 47,
+  "topics": [
+   "basics",
+   "setup",
+   "apps"
+  ]
+ },
+ {
+  "slug": "2025-12-18-polishing-a-dashboard-with-screenshots",
+  "date": "2025-12-18",
+  "title": "Polishing a dashboard: swapping icons using screenshots and Ask vs. Agent mode",
+  "oneLiner": "Dominique and a colleague fine-tune the look of an AI-built dashboard, removing broken arrows and swapping icons, by asking for options in Ask mode, making changes in Agent mode, and circling things on screenshots.",
+  "type": "build-session",
+  "durationMin": 30,
+  "topics": [
+   "apps",
+   "agents"
+  ]
+ },
+ {
+  "slug": "2026-01-08-form-that-writes-your-report",
+  "date": "2026-01-08",
+  "title": "Building a fill-in-the-form report generator and fixing a date bug",
+  "oneLiner": "Dominique, a colleague, and a new teammate fine-tune an AI-built form that writes a weekly report for you, using marked-up screenshots and patient back-and-forth with the AI, then hunt down why a dashboard showed the wrong dates.",
+  "type": "build-session",
+  "durationMin": 56,
+  "topics": [
+   "apps",
+   "data"
+  ]
+ },
+ {
+  "slug": "2026-01-16-one-click-leadership-report-app",
+  "date": "2026-01-16",
+  "title": "Turning social media exports into a one-click leadership report app",
+  "oneLiner": "Dominique and a colleague turned a social media spreadsheet export and an AI-written plan into a working web app that builds a one-page leadership report, then put it online for free.",
+  "type": "build-session",
+  "durationMin": 108,
+  "topics": [
+   "apps",
+   "data",
+   "github"
+  ]
+ },
+ {
+  "slug": "2026-01-20-planning-a-quarterly-report-dashboard",
+  "date": "2026-01-20",
+  "title": "Planning a quarterly social media report dashboard",
+  "oneLiner": "Dominique helped a colleague plan a quarterly social media report dashboard by sorting out what to show and, most importantly, what data files could actually be exported to feed it.",
+  "type": "build-session",
+  "durationMin": 36,
+  "topics": [
+   "apps",
+   "data"
+  ]
+ },
+ {
+  "slug": "2026-02-19-building-an-interactive-map-app",
+  "date": "2026-02-19",
+  "title": "Building an interactive clinic map app with AI, start to finish",
+  "oneLiner": "Dominique narrates building an interactive U.S. map app in VS Code with AI, from a blank folder to drag-and-drop labels, restyling from a screenshot, high-resolution export, and an image overlay made with Gemini.",
+  "type": "demo-video",
+  "durationMin": 79,
+  "topics": [
+   "apps"
+  ]
+ },
+ {
+  "slug": "2026-03-06-fiscal-year-facebook-dashboard",
+  "date": "2026-03-06",
+  "title": "Building a fiscal-year Facebook metrics dashboard from Hootsuite exports",
+  "oneLiner": "Dominique and a colleague turned two years of Facebook data exports into an interactive web dashboard with filters, keyword search and click-through links, published free on GitHub Pages in one session.",
+  "type": "build-session",
+  "durationMin": 91,
+  "topics": [
+   "apps",
+   "data"
+  ]
+ },
+ {
+  "slug": "2026-03-20-monthly-averages-app",
+  "date": "2026-03-20",
+  "title": "Turning a social media data export into a monthly averages app",
+  "oneLiner": "Dominique helps a teammate export message data from a social media tool, then uses ChatGPT and Claude in VS Code to build a small web app that works out monthly averages, and learns that checking the raw data matters as much as the code.",
+  "type": "build-session",
+  "durationMin": 37,
+  "topics": [
+   "apps",
+   "data"
+  ]
+ },
+ {
+  "slug": "2026-04-02-ai-agent-cleans-downloads-folder",
+  "date": "2026-04-02",
+  "title": "Letting an AI agent organize a messy Downloads folder",
+  "oneLiner": "Dominique records a walkthrough of using GitHub Copilot in VS Code to plan and carry out a cleanup of hundreds of messy downloaded files, learning along the way how much freedom to give an AI agent.",
+  "type": "demo-video",
+  "durationMin": 47,
+  "topics": [
+   "agents"
+  ]
+ },
+ {
+  "slug": "2026-04-23-ai-basics-and-homemade-tools",
+  "date": "2026-04-23",
+  "title": "AI basics, the week's AI news, and a tour of Dominique's homemade AI tools",
+  "oneLiner": "A broad-overview office hours where Dominique explains core AI vocabulary, rounds up recent AI news, and shows off apps and tools Dominique personally built with AI.",
+  "type": "office-hours",
+  "durationMin": 58,
+  "topics": [
+   "basics",
+   "prompting",
+   "tools"
+  ]
+ },
+ {
+  "slug": "2026-05-07-claude-101",
+  "date": "2026-05-07",
+  "title": "Claude 101: better prompts, fresh chats, projects and artifacts",
+  "oneLiner": "Dominique walks through a homemade Claude training website built with Claude, covering how to prompt well, manage conversations and tokens, use files and screenshots, and build projects and artifacts.",
+  "type": "office-hours",
+  "durationMin": 60,
+  "topics": [
+   "basics",
+   "prompting",
+   "tools"
+  ]
+ },
+ {
+  "slug": "2026-05-11-ai-drives-a-browser-for-metrics",
+  "date": "2026-05-11",
+  "title": "Letting AI drive a web browser to collect social media metrics",
+  "oneLiner": "Dominique uses a Claude skill and Playwright in VS Code to have an AI open a browser on its own, visit a week of Instagram reels, and build a metrics table, then talks through other ways AI can do browser busywork.",
+  "type": "demo-video",
+  "durationMin": 36,
+  "topics": [
+   "browser",
+   "skills"
+  ]
+ },
+ {
+  "slug": "2026-05-14-github-copilot-on-your-va-computer",
+  "date": "2026-05-14",
+  "title": "Getting an AI assistant on your VA computer: GitHub Copilot in VS Code",
+  "oneLiner": "Dominique walks through why and how to get GitHub Copilot running inside VS Code on a VA computer, then shows the AI organizing files, collecting web data on its own, and building a video.",
+  "type": "office-hours",
+  "durationMin": 52,
+  "topics": [
+   "setup",
+   "tools"
+  ]
+ },
+ {
+  "slug": "2026-05-21-ai-skills-explained",
+  "date": "2026-05-21",
+  "title": "AI skills: teaching your AI a task once so it does it the same way every time",
+  "oneLiner": "Dominique explains what AI 'skills' are, shows a real one that finds clip-worthy moments in long interviews, and builds a brand-new meeting-notes skill live from a participant's idea.",
+  "type": "office-hours",
+  "durationMin": 54,
+  "topics": [
+   "skills"
+  ]
+ },
+ {
+  "slug": "2026-05-28-on-brand-graphics-with-claude-design",
+  "date": "2026-05-28",
+  "title": "Making on-brand social media graphics with Claude Design",
+  "oneLiner": "Dominique shows Claude Design, a tool that builds editable, VA-branded graphics from a plain-English request, and makes a research-summary graphic live for a participant.",
+  "type": "office-hours",
+  "durationMin": 32,
+  "topics": [
+   "media"
+  ]
+ },
+ {
+  "slug": "2026-06-04-what-your-audience-wants",
+  "date": "2026-06-04",
+  "title": "Using AI to find out what your audience wants from social media and website data",
+  "oneLiner": "Dominique shows how to export Facebook and Google Analytics data, hand it to Claude, and ask follow-up questions until it explains in plain English what your audience cares about, plus how to build a 'prompt improver' project.",
+  "type": "office-hours",
+  "durationMin": 59,
+  "topics": [
+   "data",
+   "prompting"
+  ]
+ },
+ {
+  "slug": "2026-06-11-show-and-tell-first-builds",
+  "date": "2026-06-11",
+  "title": "Show-and-tell: colleagues' first AI builds and a tour of VA's AI tools",
+  "oneLiner": "Two colleagues showed real tools they built with AI despite not being programmers, and Dominique compared what each VA-provided AI tool can and can't do.",
+  "type": "office-hours",
+  "durationMin": 61,
+  "topics": [
+   "basics",
+   "tools",
+   "apps"
+  ]
+ },
+ {
+  "slug": "2026-06-17-tour-of-google-ai-tools",
+  "date": "2026-06-17",
+  "title": "A tour of Google's AI tools: Gemini, NotebookLM, Stitch and AI Studio",
+  "oneLiner": "In a solo screen recording, Dominique shows Google's AI tools (Gemini, Gems, Pomelli, NotebookLM, Stitch and Google AI Studio) and what each one is good for.",
+  "type": "demo-video",
+  "durationMin": 30,
+  "topics": [
+   "tools",
+   "media"
+  ]
+ },
+ {
+  "slug": "2026-06-25-hootsuite-mcp-and-ai-images",
+  "date": "2026-06-25",
+  "title": "Connecting AI to Hootsuite with MCP, plus making images with Perplexity",
+  "oneLiner": "Dominique explained MCP, showed how an AI in VS Code can pull social media numbers straight from Hootsuite, made a mascot image in Perplexity, and previewed Claude Design.",
+  "type": "office-hours",
+  "durationMin": 57,
+  "topics": [
+   "mcp",
+   "media"
+  ]
+ },
+ {
+  "slug": "2026-07-02-what-mcp-is",
+  "date": "2026-07-02",
+  "title": "What MCP is, and using it to turn Hootsuite data into a dashboard",
+  "oneLiner": "After answering questions about finding old chats and artifacts, Dominique explained MCP in plain terms and used it live to pull social media data from Hootsuite and build a shareable dashboard.",
+  "type": "office-hours",
+  "durationMin": 54,
+  "topics": [
+   "mcp",
+   "data"
+  ]
+ },
+ {
+  "slug": "2026-07-16-browsers-connectors-and-github",
+  "date": "2026-07-16",
+  "title": "AI that can use a web browser, connectors, and GitHub explained",
+  "oneLiner": "Dominique explains new AI apps that come with their own web browser, tries to plug AI tools into other services (with mixed results), and then shows what GitHub is by moving a tiny app from one computer to another and changing it with plain-English requests.",
+  "type": "office-hours",
+  "durationMin": 58,
+  "topics": [
+   "browser",
+   "mcp",
+   "github"
+  ]
+ },
+ {
+  "slug": "2026-07-23-spreadsheets-into-web-apps",
+  "date": "2026-07-23",
+  "title": "Turning spreadsheets into web apps (and what tokens really are)",
+  "oneLiner": "A participant with an art degree showed the web apps they built with GitHub Copilot in about two months, then Dominique showed how to combine data from several sources into a searchable web page and an Excel file, and explained CSV files, GitHub Pages, and tokens.",
+  "type": "office-hours",
+  "durationMin": 51,
+  "topics": [
+   "apps",
+   "data",
+   "basics"
+  ]
+ },
+ {
+  "slug": "2026-08-06-letting-ai-drive-a-browser",
+  "date": "2026-08-06",
+  "title": "Letting AI drive a web browser for you",
+  "oneLiner": "Dominique shows how the browser built into VS Code, plus a plugin called Playwright, lets an AI sign into websites and click, read, tag, and check things for you, and why you must tell it exactly what a good result looks like.",
+  "type": "office-hours",
+  "durationMin": 55,
+  "topics": [
+   "browser"
+  ]
+ },
+ {
+  "slug": "2026-08-13-video-clips-and-videos-with-ai",
+  "date": "2026-08-13",
+  "title": "Cutting video clips and building videos with AI (FFmpeg, HyperFrames, and Codespaces)",
+  "oneLiner": "Dominique has the AI automatically cut a long public video into clips with captions, then tries to combine them into an edited video with HyperFrames, and when the work laptop blocks it, moves the whole job to a computer in the cloud called a GitHub Codespace.",
+  "type": "office-hours",
+  "durationMin": 60,
+  "topics": [
+   "media"
+  ]
+ },
+ {
+  "slug": "2026-08-20-spreadsheet-to-pdf-report",
+  "date": "2026-08-20",
+  "title": "Turning a webinar spreadsheet into a polished PDF report with AI",
+  "oneLiner": "Dominique shows several everyday AI wins, then live-builds a professional PDF report from a participant's webinar spreadsheet and walks a colleague through requesting VS Code and its helper tools.",
+  "type": "office-hours",
+  "durationMin": 61,
+  "topics": [
+   "data",
+   "agents"
+  ]
+ },
+ {
+  "slug": "2026-08-24-ai-collects-google-analytics",
+  "date": "2026-08-24",
+  "title": "Letting AI click through Google Analytics to collect your monthly numbers",
+  "oneLiner": "In a solo screen recording, Dominique lets the AI in VS Code drive a web browser through Google Analytics, collect a website's monthly page views, double-check them against a known month, and write them into a spreadsheet that feeds a dashboard.",
+  "type": "demo-video",
+  "durationMin": 17,
+  "topics": [
+   "browser",
+   "data"
+  ]
+ },
+ {
+  "slug": "2026-08-27-from-chatbots-to-ai-teams",
+  "date": "2026-08-27",
+  "title": "From chatbots to AI teams: managing agents instead of just prompting them",
+  "oneLiner": "Dominique walks through a big trend in AI, moving from chatting with one AI to managing teams of AI agents, and what that means for permissions, oversight, and federal records.",
+  "type": "office-hours",
+  "durationMin": 53,
+  "topics": [
+   "agents",
+   "safety"
+  ]
+ },
+ {
+  "slug": "2026-09-04-interactive-dashboard-then-pdf",
+  "date": "2026-09-04",
+  "title": "Turning a spreadsheet into an interactive dashboard, then a PDF report",
+  "oneLiner": "Dominique shows a homemade metrics dashboard, then live-builds a new interactive dashboard from a participant's spreadsheet and has the AI turn it into a PDF report for leadership.",
+  "type": "office-hours",
+  "durationMin": 59,
+  "topics": [
+   "data",
+   "apps"
+  ]
+ },
+ {
+  "slug": "2026-09-10-building-a-second-brain",
+  "date": "2026-09-10",
+  "title": "Building an AI 'second brain' so you never forget what you did this year",
+  "oneLiner": "Dominique shows how an AI can mine a year of chats and emails into a linked set of notes, a 'second brain', to make performance reviews and finding old information easy, and shares tips for saving tokens between sessions.",
+  "type": "office-hours",
+  "durationMin": 62,
+  "topics": [
+   "second-brain",
+   "m365"
+  ]
+ },
+ {
+  "slug": "2026-09-11-github-copilot-setup-part-2",
+  "date": "2026-09-11",
+  "title": "Finishing GitHub Copilot setup, making a projects folder, and picking the right AI model (Part 2)",
+  "oneLiner": "Dominique helps a colleague finish connecting GitHub Copilot in VS Code, explains what GitHub, repos, and the GitHub CLI are, sets up a home folder for projects, and shows how to choose between powerful and cheap AI models.",
+  "type": "build-session",
+  "durationMin": 40,
+  "topics": [
+   "setup",
+   "github",
+   "tools"
+  ]
+ },
+ {
+  "slug": "2026-09-11-github-copilot-setup-part-1",
+  "date": "2026-09-11",
+  "title": "Setting up your GitHub account so GitHub Copilot works at VA (Part 1)",
+  "oneLiner": "Dominique walks a colleague, step by step, through creating a GitHub account, requesting VA's GitHub Enterprise access, and learning which sign-in button to use in VS Code, until they hit a required waiting period.",
+  "type": "build-session",
+  "durationMin": 21,
+  "topics": [
+   "setup",
+   "github"
+  ]
+ },
+ {
+  "slug": "2026-09-17-mining-your-year-with-m365-copilot",
+  "date": "2026-09-17",
+  "title": "Mining your year with Microsoft 365 Copilot, AI models explained, and making images with AI",
+  "oneLiner": "Dominique shows how to use Microsoft 365 Copilot to gather a year of your own work for performance reviews, explains the different Claude AI models in plain terms, and tests several ways to make images with AI, some of which worked and some of which did not.",
+  "type": "office-hours",
+  "durationMin": 60,
+  "topics": [
+   "m365",
+   "tools",
+   "media"
+  ]
+ },
+ {
+  "slug": "2026-09-24-classification-ai-and-form-filling",
+  "date": "2026-09-24",
+  "title": "Sorting data with a classification AI, a photo-collage program, and letting AI fill out web forms",
+  "oneLiner": "Dominique introduces a classification AI that sorts big piles of data, shows how an AI wrote a small program to build a photo collage, shares prompts for mining your own work history, and lets an AI fill out a real web form in VS Code's built-in browser.",
+  "type": "office-hours",
+  "durationMin": 58,
+  "topics": [
+   "tools",
+   "browser",
+   "m365"
+  ]
+ },
+ {
+  "slug": "2026-10-01-show-and-tell-tokens-and-design",
+  "date": "2026-10-01",
+  "title": "Show and tell: a comment-sorting app, what Claude really is, tokens explained, and AI graphic design",
+  "oneLiner": "Team members show what they built with AI, Dominique explains what Claude and tokens are and fixes a common 'Copilot Free' sign-in mistake, then shows AI copying a graphic style and cutting people out of photos, and previews where 'agentic AI' is heading.",
+  "type": "office-hours",
+  "durationMin": 57,
+  "topics": [
+   "basics",
+   "apps",
+   "media"
+  ]
+ },
+ {
+  "slug": "2026-10-02-ai-collects-monthly-analytics",
+  "date": "2026-10-02",
+  "title": "Letting AI collect your monthly analytics numbers (and getting set up to do it yourself)",
+  "oneLiner": "Dominique shows a colleague how a saved AI 'skill' in VS Code logs into analytics websites, pulls the month's numbers into a spreadsheet and dashboard on its own, and then walks the colleague through requesting the tools to do the same.",
+  "type": "build-session",
+  "durationMin": 58,
+  "topics": [
+   "skills",
+   "browser",
+   "data"
+  ]
+ },
+ {
+  "slug": "2026-10-08-setup-animation-and-a-20-minute-website",
+  "date": "2026-10-08",
+  "title": "Getting set up, animating with AI, and building a website in 20 minutes",
+  "oneLiner": "Dominique walks a participant through VA's AI access steps, tours a personal 'second brain' and a social-graphics skill, plays VA seal animations made entirely with AI-written code, and builds and publishes a demo website with Astro, GitHub, and Cloudflare in about 20 minutes.",
+  "type": "office-hours",
+  "durationMin": 66,
+  "topics": [
+   "setup",
+   "media",
+   "apps"
+  ]
+ },
+ {
+  "slug": "2026-10-15-research-assistant-and-vs-code-tour",
+  "date": "2026-10-15",
+  "title": "AI as your research assistant, plus a beginner's tour of VS Code",
+  "oneLiner": "Dominique shows how an AI with its own browser helped draft a performance appraisal from a personal 'second brain' and parallel Microsoft 365 Copilot searches, then gives beginners a plain-language tour of VS Code: what it is, the software you need, modes, models, effort, credits, and the rules for sensitive data.",
+  "type": "office-hours",
+  "durationMin": 62,
+  "topics": [
+   "m365",
+   "browser",
+   "setup"
+  ]
+ },
+ {
+  "slug": "2026-10-22-first-look-at-claude-desktop",
+  "date": "2026-10-22",
+  "title": "First look at Claude desktop, plus a live VS Code + GitHub Copilot setup",
+  "oneLiner": "Dominique tours the newly available Claude desktop app (and its missing features), then walks a brand-new participant through connecting VS Code to GitHub Copilot and explains how VS Code, Python, Node, and GitHub fit together.",
+  "type": "office-hours",
+  "durationMin": 64,
+  "topics": [
+   "tools",
+   "setup"
+  ]
+ },
+ {
+  "slug": "2026-10-27-teaching-ai-a-scheduling-website",
+  "date": "2026-10-27",
+  "title": "Teaching AI to update a work scheduling website, then saving the steps as a skill",
+  "oneLiner": "A colleague's VS Code sign-in problem turned out to be already fixed, so Dominique spent the session showing them how to pick AI models, let GitHub Copilot drive a web-based shift-scheduling site through VS Code's built-in browser, and turn the whole process into a reusable skill.",
+  "type": "build-session",
+  "durationMin": 49,
+  "topics": [
+   "browser",
+   "skills"
+  ]
+ },
+ {
+  "slug": "2026-10-27-one-ai-driving-another",
+  "date": "2026-10-27",
+  "title": "Using one AI to drive another: sorting a huge Outlook inbox with Microsoft 365 Copilot and VS Code",
+  "oneLiner": "Dominique helps a colleague with tens of thousands of emails by pairing Microsoft 365 Copilot (which can search Outlook but cannot move mail) with GitHub Copilot in VS Code (which can click around Outlook on the web), then shows how to label emails with Outlook categories.",
+  "type": "build-session",
+  "durationMin": 46,
+  "topics": [
+   "m365",
+   "browser"
+  ]
+ },
+ {
+  "slug": "2026-10-29-show-and-tell-utm-codes-first-skill",
+  "date": "2026-10-29",
+  "title": "Show-and-tell: colleagues' AI-built tools, tracking links with UTM codes, and making your first Claude skill",
+  "oneLiner": "Participants showed off tools they built with AI (a benefits comparison page, a resume-to-job matcher, analytics dashboards, and a project 'second brain'), Dominique explained UTM tracking codes and the VA design system, and then built and tested a writing-style skill in Claude desktop.",
+  "type": "office-hours",
+  "durationMin": 63,
+  "topics": [
+   "apps",
+   "skills",
+   "data",
+   "safety"
+  ]
+ },
+ {
+  "slug": "2026-11-05-skills-projects-and-analytics",
+  "date": "2026-11-05",
+  "title": "Skills, projects, and letting AI fix a website and pull Google Analytics numbers",
+  "oneLiner": "Participants showed off Claude Desktop skills, projects, and artifacts, and Dominique showed how VS Code plus browser control fixed a broken website redirect and pulled Google Analytics numbers through an API.",
+  "type": "office-hours",
+  "durationMin": 59,
+  "topics": [
+   "skills",
+   "data",
+   "safety"
+  ]
+ },
+ {
+  "slug": "2026-11-06-step-by-step-vs-code-and-copilot",
+  "date": "2026-11-06",
+  "title": "Step by step: getting VS Code and GitHub Copilot at VA",
+  "oneLiner": "Dominique walks a colleague through every step of getting VA access to GitHub Copilot, checking which software versions are approved, requesting the software install, and signing in to Copilot from VS Code.",
+  "type": "tutorial",
+  "durationMin": 55,
+  "topics": [
+   "setup",
+   "safety"
+  ]
+ },
+ {
+  "slug": "2026-11-10-signing-in-to-github-copilot",
+  "date": "2026-11-10",
+  "title": "Signing in to GitHub Copilot inside VS Code (and what to do when it fails)",
+  "oneLiner": "Dominique helps two colleagues do the final step of the VA setup, signing in to GitHub Copilot from VS Code, then shows how to pick a model, set permissions, organize project folders, and have the AI check your installed software.",
+  "type": "tutorial",
+  "durationMin": 21,
+  "topics": [
+   "setup"
+  ]
+ },
+ {
+  "slug": "2026-11-12-building-and-sharing-skills",
+  "date": "2026-11-12",
+  "title": "Building and sharing skills, pulling logos out of a PDF, and a one-prompt website",
+  "oneLiner": "Dominique showed how to create, use, share, and safely install AI skills, then demonstrated AI pulling logos out of a PDF for a web page and publishing a simple website with GitHub Pages.",
+  "type": "office-hours",
+  "durationMin": 63,
+  "topics": [
+   "skills",
+   "media"
+  ]
+ },
+ {
+  "slug": "2026-11-19-setup-guide-accessibility-3d",
+  "date": "2026-11-19",
+  "title": "Turning help-session videos into a setup guide, AI and accessibility, and a 3D virtual cemetery",
+  "oneLiner": "Dominique showed a new step-by-step guide for getting GitHub Copilot at VA that AI built from recorded help sessions, participants showed why AI can't be trusted to make files accessible on its own and how one person automated a research-tracking job, and Dominique showed a 3D virtual cemetery built in an afternoon.",
+  "type": "office-hours",
+  "durationMin": 58,
+  "topics": [
+   "setup",
+   "safety",
+   "media"
+  ]
+ },
+ {
+  "slug": "2026-11-20-voice-commands-drive-a-browser",
+  "date": "2026-11-20",
+  "title": "Talking to your AI: voice commands that drive a web browser",
+  "oneLiner": "In a short solo screen recording, Dominique uses the microphone in VS Code to speak commands that make the AI open apps, find websites from a personal bookmarks file, and fill out an IT software request in a separate browser.",
+  "type": "demo-video",
+  "durationMin": 14,
+  "topics": [
+   "browser"
+  ]
+ },
+ {
+  "slug": "2026-12-03-policy-skills-and-artifacts",
+  "date": "2026-12-03",
+  "title": "Skills that reformat policies, a benefits memory game, Claude artifacts, and a live VS Code setup",
+  "oneLiner": "Participants showed a Claude skill that converts medical center policies into a new format and a self-built booking app, Dominique showed a Veterans benefits memory game and explained Claude artifacts, and the session ended with a hands-on VS Code setup for a beginner.",
+  "type": "office-hours",
+  "durationMin": 96,
+  "topics": [
+   "skills",
+   "apps",
+   "setup"
+  ]
+ },
+ {
+  "slug": "2026-12-10-ai-does-the-clicking",
+  "date": "2026-12-10",
+  "title": "Letting AI do the clicking: browser control, form-filling skills, and a 3D animation in Blender",
+  "oneLiner": "Dominique showed how an AI in VS Code can browse and research for you, fill out forms from a short phrase, publish a web page from an email, and build a 3D animation in Blender, then showed how Copilot in Excel lets you 'chat with your data.'",
+  "type": "office-hours",
+  "durationMin": 74,
+  "topics": [
+   "browser",
+   "skills",
+   "media"
+  ]
+ }
+]

@@ -1,0 +1,179 @@
+{
+ "slug": "2026-03-20-monthly-averages-app",
+ "date": "2026-03-20",
+ "title": "Turning a social media data export into a monthly averages app",
+ "oneLiner": "Dominique helps a teammate export message data from a social media tool, then uses ChatGPT and Claude in VS Code to build a small web app that works out monthly averages, and learns that checking the raw data matters as much as the code.",
+ "type": "build-session",
+ "durationMin": 37,
+ "topics": [
+  "apps",
+  "data"
+ ],
+ "summary": "This was a one-on-one build session. A teammate had a report due by noon and needed a simple answer: on average, how many messages (mostly comments) come in to the department's social media accounts each month, and how many go out? Dominique started the same way as every project: making a brand-new, empty folder for the app and opening it in VS Code, so the AI had one tidy place to keep all its files. Before building anything, the two of them stopped to clarify the question, because Dominique first thought the goal was counting posts, not incoming comments. They dug through Hootsuite's analytics, built a custom report with only 'inbound messages by channel' and 'outbound messages by channel,' deleted every chart they didn't need, and exported the data as CSV files inside a zip file saved in the project folder. Next, Dominique dictated the request out loud into ChatGPT (Dominique's favorite for voice transcription) and had it write a product requirements document, or PRD. That PRD went into Claude (Opus 4.6) in VS Code, which wrote a React web app designed to run as a free static page on GitHub. The first try failed with an error about a missing date column; Claude rewrote the part that reads the files, and the app worked. But the monthly numbers looked strange. When Dominique opened the exported files directly, it turned out the export had stamped every row with a single date, so the problem was the data, not the AI. A quick cross-check, giving ChatGPT a screenshot of the chart, produced almost the same totals. The lessons for beginners: be clear about the question, look at the raw data, double-check the math, and remember that sometimes a screenshot and a chatbot is all you need.",
+ "chapters": [
+  {
+   "time": "00:04",
+   "title": "Start with a new, empty project folder",
+   "explanation": "Dominique keeps one main folder for all VS Code apps, and every new app gets its own sub-folder inside it. The reason is simple: when an AI builds an app, it creates lots of files (code, settings, data), and it needs one tidy place to put them. You create the folder, give it a name, then use 'Open Folder' in VS Code, which opens a fresh window focused only on that project. Dominique joked that naming the folder is 'the hardest part of the build.' The teammate picked a plain name that described the goal, and they were ready to go."
+  },
+  {
+   "time": "01:56",
+   "title": "Get clear on the question before you build",
+   "explanation": "The teammate wanted weekly or monthly averages across about 11 accounts on platforms like Instagram, Facebook and LinkedIn. Dominique assumed that meant how many posts the team publishes. It turned out the real question was how many comments and messages come in, compared with how many the team actually reviews. That is a completely different set of numbers. This is a great beginner lesson: an AI (or a human helper) can build the wrong thing perfectly if the question is fuzzy, so spend a minute saying exactly what you want to count and why."
+  },
+  {
+   "time": "03:19",
+   "title": "Hunting for the right data in Hootsuite",
+   "explanation": "Hootsuite, a tool many teams use to manage social media, already had a chart showing inbound (incoming) and outbound (outgoing) messages for every day. The teammate asked a sharp question: does 'messages' include comments on posts, or only something else? Dominique checked the tool's built-in 'more info' note, which said it was the combined total of inbound and outbound messages. Dominique believed inbound included comments but admitted being unable to say for certain, and suggested asking the person who manages the account settings. There was also a warning that comparing these numbers with what the team scrolls through in a different view might be like comparing apples and oranges."
+  },
+  {
+   "time": "07:28",
+   "title": "Build a custom report, strip it down, export it",
+   "explanation": "Hootsuite wouldn't let Dominique create a report with just the two charts that were needed, so Dominique started from a ready-made report template and deleted everything else, one chart at a time. The reasoning: get the report down to only the data you plan to export, then let a custom app show it exactly how you want. Dominique hoped the tool could show monthly totals, but it only grouped data by day. A limit on how far back the data could go seemed likely, but setting the start date to July 2025 worked fine. Dominique exported the report as CSV files bundled into a zip file and saved it right inside the project folder, using drag-and-drop (and Ctrl+Z to undo a wrong move) to keep the newest file."
+  },
+  {
+   "time": "15:44",
+   "title": "Dictating a PRD in ChatGPT",
+   "explanation": "Unable to remember VS Code's voice dictation shortcut, Dominique switched to ChatGPT, whose voice transcription is a personal favorite. Dominique attached the zip file and spoke the request: write a product requirements document (PRD) to hand to Claude Opus 4.6, for an app that opens the zip file, reads the CSV files inside, and calculates the average inbound and outbound messages for each month and across the whole date range. The request added that it should be a React web app that can load as a static page on Dominique's GitHub. Before sending, Dominique copied the dictated text, because ChatGPT sometimes gets stuck and you don't want to lose everything you just said."
+  },
+  {
+   "time": "19:23",
+   "title": "Why use two different AIs?",
+   "explanation": "The teammate asked what the advantage is of using one AI and then another. Dominique's honest answer: 'There isn't one, really. I just like to do it that way.' Then came the practical reason: ChatGPT has Dominique's favorite voice dictation, and Claude is the favorite for writing code. So one AI turns a spoken, rambling idea into a structured plan (the PRD), and the other AI uses that plan to build the app. Dominique mentioned having reusable 'PRD generator' and 'prompt improver' setups for bigger jobs, but for this quick one simply copied ChatGPT's whole answer into Claude without even reading it."
+  },
+  {
+   "time": "20:55",
+   "title": "Why build an app at all?",
+   "explanation": "The teammate asked whether making an app was required to get a report out of Hootsuite. Dominique explained that Hootsuite has lots of data but doesn't always combine or display it the way you need. For example, Dominique could see a count per day but couldn't switch it to a count per month. The solution is to export the raw data and let the AI build the exact report needed. Dominique described this as the reason behind most of the apps built so far: 'we have data in one format but need it in another.' Examples: converting one caption file format (VTT) into another (SRT), and building a homemade QR code generator to avoid downloading images from 'shady' free websites Dominique doesn't trust."
+  },
+  {
+   "time": "23:30",
+   "title": "Claude builds the app, hits an error, and fixes it",
+   "explanation": "Dominique used Opus 4.6, calling it the best model available at the time, though a little slower because it 'thinks' more. Claude wrote a lot of code, ran a 'build,' and started a 'dev server,' which is a private preview of the app running on Dominique's own computer. Dominique dragged the zip file onto the app and got an error saying it 'could not identify date column.' Claude looked at the real column names in the files, updated the part of the code that reads the CSVs (the parser), rebuilt and restarted. Dominique joked, 'Come on AI, you should have seen it the first time,' and said knowing what it changed doesn't matter; it just needs to work."
+  },
+  {
+   "time": "26:56",
+   "title": "Checking the answer instead of trusting it",
+   "explanation": "The app reported nine months of data, with an average per month and grand totals. Dominique didn't just accept it. Dominique added up the numbers on the original chart by hand, then gave ChatGPT a screenshot of the chart and asked for the totals. ChatGPT's totals were off from the app's by just one, which is close enough when you're reporting an average. Dominique also pointed out that these numbers covered the whole organization, not just the accounts the teammate monitors, and that a report can be filtered to specific accounts if needed."
+  },
+  {
+   "time": "29:36",
+   "title": "Finding the real problem: the exported data",
+   "explanation": "Most months looked wrong; only March showed real numbers. Dominique asked Claude why, then decided to open the exported files directly. Windows refused to unzip the file at first because the file name was too long, so Dominique made a copy with a shorter name. Inside, it became clear that the export had put every row of data on a single date in March. In other words, the data coming out of the tool was the problem, not the AI's math. Dominique said the AI seemed to be 'beating its head against the wall' and that it was time to stop it rather than let it keep guessing."
+  },
+  {
+   "time": "33:26",
+   "title": "A practical finish: sometimes a screenshot is enough",
+   "explanation": "With a noon deadline, Dominique suggested the simplest path: screenshot the chart and give it to an AI, since ChatGPT got nearly the same numbers as the app. 'Technically you might not even have to use an app.' Dominique gave the saved custom report a clear name and shared it with the teammate, with edit rights, so they could reuse it. Next steps on the list: try exporting a different chart that keeps daily data points, to get true per-month numbers, and use the app's ability to accept multiple zip files so new months can be added later."
+  }
+ ],
+ "keyTakeaways": [
+  "Start every AI-built app in its own new, empty folder, and open that folder in VS Code so the AI works only inside it.",
+  "Pin down exactly what you want to measure before you build; 'posts we publish' and 'comments we receive' are completely different questions.",
+  "Trim a report in your analytics tool down to only the data you need before exporting it.",
+  "Save your data file inside the project folder so you can simply tell the AI where it is.",
+  "You can let one AI write the plan (a PRD) and another AI build from it; use whichever tool you like best for each step.",
+  "Tell the AI what kind of app you want and where it will live, for example a React app that runs as a static page on GitHub.",
+  "When the app shows an error, let the AI read it and fix it; you don't have to understand the fix to keep going.",
+  "Always double-check the AI's numbers against the source, and open the raw data yourself when something looks off.",
+  "If the AI keeps failing at the same thing, stop it and look for the real cause instead of letting it guess.",
+  "Sometimes a screenshot handed to a chatbot answers the question faster than building an app."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free program for writing and organizing code, where an AI assistant can build apps inside a project folder.",
+   "howItWasUsed": "Dominique created a new project folder, opened it in VS Code, and had Claude build the app there."
+  },
+  {
+   "name": "Hootsuite",
+   "whatItIs": "A tool teams use to schedule social media posts, manage messages and view analytics.",
+   "howItWasUsed": "It was the source of the inbound and outbound message data; Dominique built a custom report and exported it as CSV files in a zip file."
+  },
+  {
+   "name": "ChatGPT",
+   "whatItIs": "OpenAI's AI chat assistant.",
+   "howItWasUsed": "Dominique used its voice dictation to create a PRD for the app, and later gave it a screenshot of the chart to double-check the totals."
+  },
+  {
+   "name": "Claude (Opus 4.6)",
+   "whatItIs": "An AI model made by Anthropic; Opus was its most powerful model at the time.",
+   "howItWasUsed": "Inside VS Code, Claude turned the PRD into a working React app and fixed the file-reading error."
+  },
+  {
+   "name": "React",
+   "whatItIs": "A popular toolkit for building interactive web pages.",
+   "howItWasUsed": "Dominique asked for the app to be built as a React web app because Dominique likes working with them."
+  },
+  {
+   "name": "GitHub and GitHub Pages",
+   "whatItIs": "GitHub is a website for storing code; GitHub Pages can host simple websites for free.",
+   "howItWasUsed": "The app was planned to live on Dominique's GitHub as a static page anyone with the link could open."
+  }
+ ],
+ "tips": [
+  "Create a dedicated folder for each new app, then use File > Open Folder in VS Code so the AI only works inside that project.",
+  "Before exporting from an analytics tool, delete extra charts so you only export the data you actually need.",
+  "Describe your app out loud with voice dictation; it's faster than typing, and the AI can clean up the grammar.",
+  "Copy a long dictated prompt before you send it, so you don't lose it if the chat freezes.",
+  "Use one AI to turn your idea into a PRD, then paste the PRD into your coding AI to build the app.",
+  "Give the AI the data file and say exactly where it lives, for example 'the zip file is in the project folder.'",
+  "If the app throws an error, let the AI read the error and fix it, then test again.",
+  "To double-check numbers, give a different AI a screenshot of the original chart and ask it for the totals.",
+  "If Windows won't unzip a file because the file name is too long, make a copy with a shorter name and try again.",
+  "Give a custom report in your analytics tool a clear name and share it so teammates can reuse it."
+ ],
+ "examplePrompts": [
+  "I need you to create a PRD (product requirements document) to pass over to Claude Opus 4.6. I'm giving you a zip file that has at least one CSV file inside it with social media inbound and outbound message data. I want the average number of inbound messages per month and the average number of outbound messages per month over the time period covered by the data. The zip file is in the project folder. The app should open the zip file, analyze the CSV files inside it, and give me the averages for each month and across the entire range. It will live on my GitHub, so it needs to load as a static page on GitHub. Build it as a React web app.",
+  "Why is it that the inbound and outbound numbers for all the months except March look incorrect?",
+  "What are the total inbound and outbound messages given this image? (sent with a screenshot of the chart)"
+ ],
+ "cautions": [
+  "Check the source data. Here the export put every row on a single date, so the app's monthly numbers were wrong even though its code worked.",
+  "Don't assume you know what a metric means. Confirm definitions, such as what counts as a 'message,' with the tool's help notes or the account administrator.",
+  "Verify AI math against the original numbers before you report them.",
+  "Know when to stop the AI. If it keeps retrying the same thing, it may be stuck on a problem it can't solve.",
+  "Be careful with free online tools from websites you don't trust, especially ones that make you download files; building a simple tool yourself can be safer.",
+  "The most powerful models, like Opus, are slower and use more of your AI allowance.",
+  "Organization performance numbers are internal work data; only put work data into AI tools your organization has approved for that kind of information."
+ ],
+ "qa": [
+  {
+   "question": "Does 'messages' in the analytics tool include posts and comments that mention us, or something else?",
+   "answer": "The tool's info note said it's the combined total of inbound and outbound messages. Dominique believed inbound included comments but wasn't certain, and suggested confirming with the person who manages the account settings."
+  },
+  {
+   "question": "How far back can the report go?",
+   "answer": "Dominique wasn't sure and expected a limit, but setting the start date to July 2025 exported everything, which was even better than assumed."
+  },
+  {
+   "question": "What's the advantage of using one AI and then going to another?",
+   "answer": "'There isn't one, really.' Dominique just prefers ChatGPT's voice dictation for describing the idea and Claude for writing the code."
+  },
+  {
+   "question": "Do you have to make an app in order to build a report in Hootsuite, or is this for another purpose?",
+   "answer": "Hootsuite has lots of data, but it doesn't always combine or present it the way you need (for example, it showed counts per day but not per month). So Dominique exports the raw data and has AI build the exact report needed."
+  }
+ ],
+ "demos": [
+  {
+   "what": "A React web app that reads a zip file of social media message data and calculates monthly and overall averages for inbound and outbound messages",
+   "steps": [
+    "Created a new, empty project folder and opened it in VS Code.",
+    "Built a custom Hootsuite report with only 'inbound messages by channel' and 'outbound messages by channel.'",
+    "Exported the report, starting from July 2025, as CSV files in a zip file saved into the project folder.",
+    "Dictated a request into ChatGPT asking it to write a PRD for Claude.",
+    "Pasted the PRD into Claude Opus 4.6 in VS Code, which wrote the app, built it and started a dev server.",
+    "Dragged the zip file onto the app and got a 'could not identify date column' error; Claude fixed the parser and restarted.",
+    "Reviewed the results and cross-checked the totals by giving ChatGPT a screenshot of the original chart.",
+    "Opened the raw exported files and found every row had been stamped with the same date."
+   ],
+   "outcome": "The app worked and its overall totals matched a separate check, but the per-month averages weren't reliable because of how the data was exported. For the immediate deadline the teammate used a screenshot of the chart, with a plan to re-export daily data later."
+  }
+ ],
+ "publicLinks": [],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Vibe%20Coding%20a%20Social%20Media%20Analytics%20App-20260320_110235-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

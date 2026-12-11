@@ -1,0 +1,250 @@
+{
+ "slug": "2026-09-04-interactive-dashboard-then-pdf",
+ "date": "2026-09-04",
+ "title": "Turning a spreadsheet into an interactive dashboard, then a PDF report",
+ "oneLiner": "Dominique shows a homemade metrics dashboard, then live-builds a new interactive dashboard from a participant's spreadsheet and has the AI turn it into a PDF report for leadership.",
+ "type": "office-hours",
+ "durationMin": 59,
+ "topics": [
+  "data",
+  "apps"
+ ],
+ "summary": "Dominique opened with news about AI agent teams, describing a personal side business run with a set of AI 'employees': a chief of staff bot that hands tasks to a social media bot, a web developer bot, a graphic designer bot, and an archivist bot. Some of these bots use their own web browser to post or create images, instead of needing special connections. Then Dominique showed a metrics dashboard built with AI after a tracking tool the team relied on went away. The data lives in simple CSV files, the AI gathers new numbers by driving websites like Meta Business Suite and Google Analytics, and you update the dashboard by dragging a CSV file onto it. Dominique explained one clever fix: a logarithmic scale so one giant month does not squash the rest of the chart. Next, a participant shared a workforce data spreadsheet. Dominique made a fresh folder, asked the AI for a React dashboard that runs on localhost, can be published on GitHub as a static page, and updates by drag-and-drop of a CSV. The lighter Sonnet model got stuck, so Dominique switched to Opus, which finished. In about 20 minutes and roughly 1% of a month's AI credits, it produced a VA-styled interactive dashboard of something normally shared as a four-to-five-page PDF. Dominique then asked the AI to make a matching PDF for senior leadership and showed how to request tweaks. Along the way: what JSON is, JSON-style prompts for image generation, why lighter models can struggle, how to request VS Code and its tools, a team member who cut report time in half, and how to double-check AI dashboards by checking the source CSV.",
+ "chapters": [
+  {
+   "time": "00:10",
+   "title": "A side business run by AI 'employees'",
+   "explanation": "Dominique mentioned that a new GPT model had been announced but was not available yet, then shared an update on Grokbot. For a personal side business, a chief of staff bot hands tasks to other bots: social media, web developer, graphic designer, and an archivist for a 'second brain' of notes. The social media bot needs no special connection; it opens its own browser, writes the post, and clicks publish. The web developer bot writes blog posts as Markdown files and uses GitHub to publish them. Normally one AI calling another uses an API, which is billed separately, so the graphic designer bot simply opens Dominique's existing ChatGPT subscription in a browser to make featured images. Downsides: you cannot pick the AI version, and it burned through tokens fast, so some tasks moved to other tools."
+  },
+  {
+   "time": "06:55",
+   "title": "Dominique's homemade metrics dashboard",
+   "explanation": "With no one bringing data at first, Dominique showed a dashboard built with AI. The team used to track monthly engagement numbers in a separate tool, but lost access to it, so Dominique asked AI to build a replacement, and it worked. The data is stored as simple CSV text spreadsheets, one row per month, with a column for each website and social channel. You can drag a new CSV onto the dashboard or just tell the AI to add it. The last six months of numbers were collected by the AI itself: it drove a browser through Meta Business Suite, Google Analytics, YouTube Studio, and X, found the right reports, exported the data, and wrote it into the CSV files. Dominique offered to walk through that browser-control process in a future session."
+  },
+  {
+   "time": "12:00",
+   "title": "Many views of the same data, and a chart fix",
+   "explanation": "Dominique simply told the AI, 'give me every report you can think of that might be useful.' The result included progress toward the yearly goal, monthly results compared to a baseline, trends over several fiscal years, and breakdowns by platform. One problem: an unusually huge month in a past year made the chart so tall that everything else looked flat. The fix was a logarithmic scale at the top end, which squeezes the very big numbers so you can see what is happening with the smaller ones."
+  },
+  {
+   "time": "17:07",
+   "title": "A participant's spreadsheet and a fresh folder",
+   "explanation": "A participant shared a workforce data spreadsheet. After a few download hiccups, Dominique followed the usual routine: make a new folder named with the date and purpose, drag the file in, then in VS Code use File > New Window and File > Open Folder. Dominique suggested keeping a main 'office hours' folder with dated subfolders. You can drag files into the chat to give the AI extra context, or just tell it to look in the project folder."
+  },
+  {
+   "time": "20:50",
+   "title": "Asking for a dashboard, and picking a model",
+   "explanation": "Dominique asked for a React app that runs on localhost, can be published to GitHub as a static web page, and updates when someone drags in a CSV file, adding 'please ask me questions for clarification.' The model picker had defaulted to 'Auto,' so Dominique chose Sonnet to save tokens. But permissions were set to Autopilot, so when the AI had questions, it answered them itself. Dominique also mentioned that on this particular Mac, coding inside a synced folder sometimes causes permission errors, which most people will not run into."
+  },
+  {
+   "time": "22:40",
+   "title": "Why the lightest model can fall short",
+   "explanation": "Dominique shared an experiment: a small tool that converts VTT caption files into SRT caption files, built for a colleague using Haiku, the lightest Claude model. It worked on the computer, but broke when published to GitHub, apparently because it used an outdated version of something. Haiku also struggled with the VA Design System and basically invented its own. Dominique rebuilt it so it works: drag in a VTT file, click convert, and download the SRT."
+  },
+  {
+   "time": "25:55",
+   "title": "Style guides: visuals versus writing",
+   "explanation": "A participant asked whether the AI could follow VA graphic standards or the executive writing style guide, including grammar and punctuation. Dominique explained that this project was a data dashboard, a small web app, so it is mostly charts, not written paragraphs. A writing style guide matters more for narrative reports. For the visual look, Dominique told the AI to use the VA Design System's colors, borders, and background shades, which it turned into official design tokens."
+  },
+  {
+   "time": "29:30",
+   "title": "Switching to a stronger model when stuck",
+   "explanation": "Sonnet kept getting stuck on a step that wanted an answer typed in. Dominique switched to Opus, which said it would avoid the problem by creating the project files directly instead. It moved faster. Watching it create files with unfamiliar names, Dominique said: 'I don't know what a vite.config.ts file is... but the cool thing is I don't need to know.' The lesson: if a lighter model keeps stalling, try a stronger one."
+  },
+  {
+   "time": "31:40",
+   "title": "What JSON is, and JSON prompts for images",
+   "explanation": "JSON is a text format for storing data as labeled pieces, like 'name: value,' that programs easily share. Dominique mentioned that some people write image-generation prompts in JSON, listing each detail separately: subject (a red fox), pose (sitting, alert), shot (medium close-up), angle (eye level), lighting (soft diffused sunlight), setting (mossy forest floor), and style (35mm film photo). A participant compared it to very detailed alt text. Dominique said it is popular with tools like ChatGPT Images, Nano Banana, and Midjourney, though Dominique does not need it."
+  },
+  {
+   "time": "37:09",
+   "title": "The finished interactive dashboard",
+   "explanation": "The AI produced a dashboard with the official VA website banner, tabs, a drag-and-drop area for CSV files, and charts for the different parts of the data. Dominique pointed out a few cells showing spreadsheet errors that would need cleaning up. The participant said this information is normally shared as a four-to-five-page PDF, and this was built in about 20 minutes. Dominique explained the bigger idea: publish the dashboard on GitHub, then send people the link plus a CSV file. They drop the file in and get an interactive dashboard instead of a static PDF."
+  },
+  {
+   "time": "42:25",
+   "title": "From dashboard to PDF for leadership",
+   "explanation": "The dashboard used about 1% of Dominique's monthly AI credits. Dominique then asked the AI to use the same layout and metrics to create a PDF report for senior leadership. The AI wrote a small Python program that reads the CSV, draws the charts, and builds a VA-styled PDF, and saved it in the project so it can be rerun later. Dominique also explained that the team's channel used to be about 'vibe coding' and offering to build apps, and was renamed to cover AI in general."
+  },
+  {
+   "time": "45:40",
+   "title": "Will AI take jobs?",
+   "explanation": "Dominique reminded everyone that VS Code is free to request, though installing all the pieces is a hassle, and pointed to a step-by-step guide Dominique made. Someone wrote in the chat that people could lose jobs. Dominique's view: as a solo business owner, AI bots let one person do far more. In government, many people feel overworked, so a new tool does not mean firing people; it may mean finally meeting the goals already set. A team member who recently got VS Code said it cut the time for a monthly metrics report roughly in half."
+  },
+  {
+   "time": "50:30",
+   "title": "Reviewing the PDF, and saving steps as a skill",
+   "explanation": "Dominique opened the PDF and pointed out what to ask the AI to change: replace long labels with acronyms and a footnote key, switch some pages to landscape, give crowded sections their own page, and remove a list of metrics that is not needed. Each is a quick follow-up request. Dominique also floated a future show-and-tell where participants bring things they built. Then Dominique explained that the instructions for pulling monthly numbers from Google Analytics are saved as a skill. Now Dominique types the skill's slash command and a date range, and the AI knows exactly where to go and what to collect, without being re-explained each time."
+  },
+  {
+   "time": "54:30",
+   "title": "Getting the software, and checking the numbers",
+   "explanation": "A participant asked for the list of apps to install. Dominique pointed to the shared guide and explained the tricky part of the VA software request form: there are two places to type software names, and the AI tools are behind a hidden 'additional software' checkbox. There you can find Python, Visual Studio Code, Git, GitHub CLI, and Node.js, all approved. Another participant asked how to double-check so many numbers. Dominique said the dashboard does not invent numbers; it charts what is in the CSV, so check the CSV and spot-check a month or two on the chart."
+  }
+ ],
+ "keyTakeaways": [
+  "You can build your own interactive dashboard by describing it to the AI; it does not require knowing how to code.",
+  "Keep dashboard data in a simple CSV file so you can update it by dragging in a new file each month.",
+  "Publishing a dashboard on GitHub and sharing a CSV can replace sending static PDFs.",
+  "Start each project in a new dated folder and open that folder in VS Code.",
+  "If a lighter model (like Sonnet or Haiku) gets stuck or produces broken results, switch to a stronger model like Opus.",
+  "Add 'please ask me questions for clarification' to your prompt, and avoid Autopilot if you want to answer them yourself.",
+  "Once a dashboard exists, the AI can reuse the same layout and numbers to produce a PDF report.",
+  "Save repeat tasks, like collecting monthly numbers from a website, as a skill so the AI remembers the steps.",
+  "To verify an AI-built dashboard, check the source CSV and spot-check a few values on the charts.",
+  "On the VA software request form, VS Code, Git, GitHub CLI, Python, and Node.js are behind a hidden 'additional software' checkbox."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free code editor from Microsoft with an AI chat built in.",
+   "howItWasUsed": "Dominique built the dashboard and PDF entirely by chatting with the AI inside VS Code."
+  },
+  {
+   "name": "Claude Opus, Sonnet, and Haiku",
+   "whatItIs": "Three Claude AI models, from most powerful (Opus) to lightest (Haiku).",
+   "howItWasUsed": "Sonnet was tried first to save tokens but got stuck; Opus finished the job; Haiku had earlier built a converter that broke when published."
+  },
+  {
+   "name": "React",
+   "whatItIs": "A popular toolkit for building interactive web pages and apps.",
+   "howItWasUsed": "The AI built the new dashboard as a React app."
+  },
+  {
+   "name": "GitHub",
+   "whatItIs": "A website for storing and sharing code that can also host simple websites.",
+   "howItWasUsed": "Suggested for publishing the dashboard as a static page; also used by Dominique's web developer bot to publish blog posts."
+  },
+  {
+   "name": "Grokbot",
+   "whatItIs": "An AI agent platform where a manager bot hands tasks to specialist bots, each with its own browser.",
+   "howItWasUsed": "Dominique uses it for a personal side business; it was not used at VA."
+  },
+  {
+   "name": "ChatGPT",
+   "whatItIs": "An AI chatbot from OpenAI that can also make images.",
+   "howItWasUsed": "Dominique's graphic designer bot opens ChatGPT in a browser to generate featured images instead of paying for separate API access."
+  },
+  {
+   "name": "Meta Business Suite, Google Analytics, YouTube Studio, X",
+   "whatItIs": "Websites that show how social media posts and web pages are performing.",
+   "howItWasUsed": "The AI drove a browser through them to collect monthly numbers for Dominique's dashboard."
+  },
+  {
+   "name": "VA Design System",
+   "whatItIs": "VA's public guide to colors, fonts, and page building blocks.",
+   "howItWasUsed": "Dominique told the AI to use its colors and shades, which gave the dashboard an official VA look."
+  },
+  {
+   "name": "Python and Matplotlib",
+   "whatItIs": "Python is a programming language; Matplotlib is a Python add-on for drawing charts.",
+   "howItWasUsed": "The AI wrote a Python program using Matplotlib to turn the dashboard data into a PDF report."
+  },
+  {
+   "name": "VTT-to-SRT converter",
+   "whatItIs": "A small tool Dominique built that changes one caption file format into another.",
+   "howItWasUsed": "Shown as an example of a tool first built with Haiku that needed to be redone."
+  },
+  {
+   "name": "Image generators (ChatGPT Images, Nano Banana, Midjourney)",
+   "whatItIs": "AI tools that create pictures from text descriptions.",
+   "howItWasUsed": "Mentioned in the discussion of writing image prompts in JSON format."
+  }
+ ],
+ "tips": [
+  "Ask the AI for 'every report you can think of that might be useful' to get many chart ideas at once, then keep the ones you like.",
+  "If one huge value flattens a chart, ask the AI to use a logarithmic scale.",
+  "Keep a main folder for a recurring meeting or project, with a new dated subfolder each time.",
+  "Drag files into the chat to make sure the AI focuses on them.",
+  "Ask for a dashboard that updates by drag-and-drop of a CSV, so others can load new data without touching code.",
+  "If a model keeps stalling on a step, switch to a stronger model; it may find a workaround.",
+  "Tell the AI to use the VA Design System so your dashboards and reports look official.",
+  "After building a dashboard, ask the AI to create a PDF with the same layout and metrics, and to save the script so it can rerun it.",
+  "When reviewing a PDF, ask for specific fixes: acronyms with a footnote key, landscape pages, or moving a section to its own page.",
+  "Turn repeated data-gathering steps into a skill and run it with a date range.",
+  "Check your token usage before and after a task to learn what things cost; this dashboard used about 1% of a month's credits."
+ ],
+ "examplePrompts": [
+  "Please add my most recent CSV data to the dashboard.",
+  "Give me every report you can think of that might be useful.",
+  "I have attached a spreadsheet file. I would like to turn this into a dashboard. Make it a React app that I can run on localhost, but that I can also push to my GitHub as a static page, and that I can update by dragging and dropping a CSV file. You may need to convert this spreadsheet to a CSV to make it work. Please ask me questions for clarification.",
+  "Please use the VA Design System's primary blues, text colors, border and background shades as a foundation palette.",
+  "Please use the layout and metrics in this dashboard and create for me a PDF report with the exact same metrics that I can send to my senior leadership.",
+  "This is a little verbose. Come up with an acronym, add a footnote key explaining it, and turn these pages to landscape.",
+  "In Google Analytics, go find me the page views for [site] for the following date range: [dates].",
+  "Example JSON image prompt: { \"subject\": \"a red fox\", \"pose\": \"sitting, alert\", \"composition\": \"medium close-up\", \"angle\": \"eye level\", \"lighting\": \"soft diffused sunlight\", \"environment\": \"mossy forest floor\", \"style\": \"35mm film photography\" }"
+ ],
+ "cautions": [
+  "Autopilot permissions let the AI answer its own clarifying questions; turn it off if you want to answer them yourself.",
+  "The lightest models may produce tools that break later or ignore design rules; use a stronger model for important builds.",
+  "Some AI agent platforms burn through tokens quickly; watch your usage.",
+  "Spreadsheet errors (like broken formula cells) will show up in the dashboard; clean the data or ask the AI to fix them.",
+  "Always double-check numbers against the source data before sharing a report.",
+  "Many new AI tools discussed (such as Grokbot or other consumer AI apps) are not available or approved at VA; use only approved tools for work.",
+  "Do not show logins or passwords during screen sharing or recordings."
+ ],
+ "qa": [
+  {
+   "question": "Can you run a document through the VA style template so it is formatted automatically?",
+   "answer": "Dominique offered to look at it, but since a participant had data, the session focused on building a dashboard instead."
+  },
+  {
+   "question": "Can the AI follow VA graphic standards or the executive writing style guide, including grammar and punctuation?",
+   "answer": "For looks, yes: Dominique told the AI to use the VA Design System. But a dashboard is mostly charts, so a writing style guide applies more to narrative reports than to a data web app."
+  },
+  {
+   "question": "Are people turning image prompts into JSON to shrink very large files?",
+   "answer": "No. JSON prompting is about precision: each detail, like subject, lighting, and camera angle, is listed separately so the image generator follows it exactly."
+  },
+  {
+   "question": "Can I get the tool that lists all the apps I need to download?",
+   "answer": "Yes, the guide was shared in the chat, and Dominique offered one-on-one help. The key trick on the software request form is checking the hidden 'additional software' box, then adding Python, Visual Studio Code, Git, GitHub CLI, and Node.js, which are all approved."
+  },
+  {
+   "question": "When the AI pulls so much data, is there an efficient way to double-check that the numbers are correct?",
+   "answer": "The dashboard does not invent numbers; it only charts what is already in your CSV file. So check the CSV itself, and spot-check a month or two on the charts to confirm they match."
+  },
+  {
+   "question": "Won't people lose their jobs because of work like this?",
+   "answer": "Dominique's view is that AI lets one person do much more, and since many government workers are overworked, a new tool more likely helps teams meet existing goals than replaces people."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Dominique's AI-built engagement metrics dashboard",
+   "steps": [
+    "Stored monthly numbers for each website and social channel in CSV files.",
+    "Had the AI gather new numbers by driving a browser through Meta Business Suite, Google Analytics, YouTube Studio, and X.",
+    "Asked the AI to add the latest CSV data to the dashboard.",
+    "Asked for every useful report, producing goal tracking, baselines, yearly trends, and platform breakdowns.",
+    "Added a logarithmic scale so one outlier month did not flatten the chart."
+   ],
+   "outcome": "A working replacement for a tracking tool the team had lost, updated by dragging in a CSV file."
+  },
+  {
+   "what": "Interactive dashboard built live from a participant's workforce spreadsheet",
+   "steps": [
+    "Created a new dated folder, added the spreadsheet, and opened the folder in a new VS Code window.",
+    "Asked for a React dashboard that runs on localhost, can be published on GitHub as a static page, and updates by CSV drag-and-drop.",
+    "Tried Sonnet, which got stuck; switched to Opus, which created the project files directly.",
+    "Told the AI to use the VA Design System colors.",
+    "Opened the finished dashboard on localhost and reviewed the charts."
+   ],
+   "outcome": "A VA-styled interactive dashboard built in about 20 minutes using about 1% of monthly credits, replacing what is usually a multi-page PDF."
+  },
+  {
+   "what": "Converting the dashboard into a PDF report for leadership",
+   "steps": [
+    "Asked the AI to use the dashboard's layout and metrics to make a PDF for senior leadership.",
+    "The AI wrote a Python script with Matplotlib charts and saved it in the project so it can be rerun.",
+    "Opened the PDF and listed follow-up fixes: acronyms with a key, landscape pages, and moving crowded sections to their own pages."
+   ],
+   "outcome": "A matching PDF report, with clear next steps for polishing it through quick follow-up prompts."
+  }
+ ],
+ "publicLinks": [],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260904_130228-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

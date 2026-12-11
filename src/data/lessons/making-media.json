@@ -1,0 +1,190 @@
+{
+  "slug": "making-media",
+  "order": 13,
+  "module": "Building",
+  "level": "Next steps",
+  "title": "Making images, designs, and video with AI",
+  "subtitle": "From a single picture to an on-brand carousel to an animated video, here's what AI can make and how to keep it good.",
+  "minutes": 15,
+  "icon": "Palette",
+  "summary": "AI can make pictures, editable designs, slides, animations, video clips, and even 3D scenes. Tour the tools the Applied AI team tried, with Dominique's real examples, and learn to keep results on-brand, accessible, and far from generic \"AI slop.\"",
+  "youWillLearn": [
+    "Which tools make images, and how structured (JSON) prompts work",
+    "What design systems and Claude Design are, and why editable beats flat",
+    "How the AI can drive video tools like HyperFrames, Remotion, FFmpeg, and Blender",
+    "How to check accessibility and avoid generic AI slop"
+  ],
+  "sections": [
+    {
+      "id": "more-than-words",
+      "heading": "AI can make more than words",
+      "body": "By spring 2026, Dominique was using AI for far more than apps. The team's media experiments fall into three families:\n\n- **Images:** pictures made from a description.\n- **Designs:** editable layouts like flyers, carousels, and slides.\n- **Video:** clips, captions, animations, even 3D.\n\nTools differ in strengths, and VA's approved list keeps changing. Treat this as a late-2026 snapshot.",
+      "callout": {
+        "type": "va",
+        "title": "Check what's approved",
+        "body": "During 2026, Google's AI tools generally weren't reachable on the VA network, and some AI features inside other apps (like Photoshop's) were blocked. Use approved tools, and never put PII, PHI, or Veteran data into a tool not approved for it."
+      }
+    },
+    {
+      "id": "pictures",
+      "heading": "Making pictures with AI",
+      "body": "Several tools can draw: **ChatGPT**, **Gemini** (with Google's Nano Banana model), and **Perplexity**, where you pick an image model under `Settings > Preferences`. In mid-2026, Perplexity was the VA-provided option, since VA's ChatGPT and Claude pilots couldn't make images. Claude can't draw at all, but it can write a detailed image prompt that follows your brand standards.\n\n- **Paste a reference image.** A team's cartoon mascot came out spot-on when Dominique pasted the original and described a new scene.\n- **Ask for 3 or 4 variations** and pick the best.\n- **Get text as a separate transparent image** to lay over your own photo. Then zoom in: one \"transparent\" PNG had a fake checkerboard drawn into it.\n\nSome people write image prompts in **JSON**, a format of labeled pieces, so the generator follows each detail exactly:\n\n- `\"subject\": \"a red fox\"`\n- `\"pose\": \"sitting, alert\"`\n- `\"angle\": \"eye level\"`\n- `\"lighting\": \"soft diffused sunlight\"`\n- `\"style\": \"35mm film photography\"`\n\nIt's about precision, not file size. A colleague compared it to very detailed alt text."
+    },
+    {
+      "id": "claude-design",
+      "heading": "Design systems and Claude Design",
+      "image": {
+        "src": "/media/carousel/slide-01.jpg",
+        "alt": "Navy-and-gold Instagram slide with the VA logo and the headline 'Veteran care just got better.'",
+        "caption": "Slide 1 of a carousel Dominique made with Claude Design."
+      },
+      "body": "A **design system** is a brand kit: official colors, fonts, logos, and page parts. VA publishes its design system at [design.va.gov](https://design.va.gov). Point any AI at it and your work comes out looking like VA.\n\n**Claude Design** is Anthropic's tool for making graphics, web pages, and short animations from a plain-English request. The big difference from an AI picture: everything is built like a small web page, so every word, shape, and color stays editable. Dominique used it to turn a news article into a swipeable Instagram carousel.\n\n- Ask for **tweaks**: sliders and switches, like swapping brand colors, so you can adjust without starting over.\n- Sketch a cheap **wireframe** first, then go high fidelity.\n- Export to Canva, PNG, PDF, or MP4.\n\nClaude Design reached VA's Claude Desktop app around November 2026. Dominique packaged VA's design system for it, then made a fictional flyer and turned it into animated videos.",
+      "callout": {
+        "type": "dominique",
+        "title": "Talk to it like a web developer",
+        "body": "Give exact, plain instructions: *\"On slides 2 through 7, increase the size of the logos. On slide 1, lower the logo a little bit, maybe 50 pixels lower.\"* Long design chats use lots of tokens, so start a new chat when it suggests one."
+      }
+    },
+    {
+      "id": "slides",
+      "heading": "Slides and presentations",
+      "image": {
+        "src": "/media/engine/slide01.jpg",
+        "alt": "Title slide reading 'Unboxing the AI Engine' with a see-through cube diagram.",
+        "caption": "Title slide from a NotebookLM-made deck Dominique shared with the team."
+      },
+      "body": "A few ways the team made decks with AI:\n\n- **NotebookLM** (Google) answers only from documents you load, with citations, and can turn them into study guides, quizzes, audio overviews, and slides.\n- **Marp** is a VS Code add-on that builds slides from a plain text (Markdown) file. Dominique heard it's especially good at turning CSV data into visuals.\n- **Claude** built Dominique a fully editable PowerPoint after looking up VA's colors, fonts, and logos on design.va.gov. One catch: it filled the slides with believable made-up numbers on its own. Always use, and check, real data.\n\nTurning a slide deck into an animated video is also one of the most common requests."
+    },
+    {
+      "id": "animation-as-code",
+      "heading": "Animations written as code",
+      "video": {
+        "src": "/media/videos/intro-constellation.mp4",
+        "poster": "/media/posters/intro-constellation.jpg",
+        "caption": "One of six animated video intros Dominique made with Claude Opus, written entirely as web code."
+      },
+      "body": "Surprise: an AI model can *animate* without video software. Dominique exported the VA seal as an **SVG** (a vector file that stays sharp at any size), gave it to Claude Opus 5.5 (a top model as of late 2026) at maximum effort, and asked:\n\n> I want you to animate this SVG. Make it the most amazing animation you're capable of. I want to be impressed. Wow me.\n\nIt ran overnight and returned intros, outros, timed sound effects, and a showcase page it built unasked, all in plain web code.\n\nTips: start from an SVG, ask for several variations, and add \"follow design.va.gov\" to your prompt. Big creative jobs burn credits, so they're a good use for leftovers at month's end."
+    },
+    {
+      "id": "video-tools",
+      "heading": "Video tools the AI can drive",
+      "video": {
+        "src": "/media/videos/cms-quality-ratings.mp4",
+        "poster": "/media/posters/cms-quality-ratings.jpg",
+        "caption": "A news-style video Dominique made with Claude Code and HyperFrames, rendered in 4K in the cloud."
+      },
+      "body": "For real videos, the AI in VS Code can run free tools for you:\n\n- **Remotion** builds videos from code. Given links to blog posts, the AI pulled the text and photos, added titles, and chose pans and zooms. (Free for small teams; check the license.)\n- **HyperFrames** (from HeyGen) builds a video like an animated web page and opens an editor in your browser. Click text to change it, or tell the AI: *\"At 37 seconds, the bullet point says Hootsuite Analytics, but the data came from X Analytics.\"* It does motion graphics and captions, not avatars.\n- **FFmpeg** cuts and converts video. Given a long public panel video plus its **SRT** caption file, the AI found every part where one speaker talked, cut nine clips, and made captions and a draft social post for each.\n\nComputer too slow? A **GitHub Codespace**, a computer in the cloud, can do the heavy rendering.",
+      "callout": {
+        "type": "tip",
+        "title": "Requirements up front, review at the end",
+        "body": "Say what you need before it starts, like *\"captions no more than 200 characters.\"* Use licensed music. Then watch every clip yourself before publishing."
+      }
+    },
+    {
+      "id": "blender-3d",
+      "heading": "3D with Blender, through MCP",
+      "video": {
+        "src": "/media/videos/uss-arizona-85th.mp4",
+        "poster": "/media/posters/uss-arizona-85th.jpg",
+        "caption": "Dominique's USS Arizona Memorial animation for Pearl Harbor's 85th anniversary, built in Blender by an AI."
+      },
+      "body": "**Blender** is a free 3D program on VA's approved software list (check the version, and let IT install it). Dominique had never used it. With **MCP**, a standard plug that lets an AI drive another app, the AI in VS Code took the controls.\n\nDominique asked *\"I have Blender open. Can you access it?\"* and followed the AI's steps to connect. Then came one short request for a 3D render of the Pearl Harbor memorial. The AI built the scene, flag, lighting, and cameras, and added an animated VA seal end card after seeing example videos. First try.\n\nIn the browser, Dominique also built **Legacy Trail**, a walkable 3D virtual cemetery, with Claude Opus and a free 3D library called Three.js in about two hours. [Walk it yourself](https://dominiqueramirez.github.io/legacy-trail-mvp/)."
+    },
+    {
+      "id": "accessible-not-slop",
+      "heading": "Make it accessible, and avoid AI slop",
+      "body": "**Section 508** is the law, and AI-made graphics must meet it too. Don't take the AI's word for it. A colleague ran Claude's accessibility skill on a slide deck. Claude said it fixed everything, but the text was only 12 points where the standard called for 18, and some colors still failed a contrast check. Check sizes and contrast yourself, write **alt text** (a description for screen readers) for images, and ask VA's Section 508 office when unsure.\n\n**AI slop** is slang for AI-made content that looks generic and same-y. To avoid it:\n\n- Add your own judgment, design touches, and real photos.\n- Check where assets came from. One tool grabbed official logos from the web on its own.\n- Follow VA's branding rules for seals and logos.",
+      "callout": {
+        "type": "warning",
+        "title": "Fast isn't finished",
+        "body": "Making something in minutes doesn't mean it was done right. Proofread text in images, check accessibility, and confirm facts and numbers before anything is published."
+      }
+    }
+  ],
+  "tryIt": [
+    {
+      "title": "Write a JSON image prompt",
+      "body": "In an approved image tool, describe a simple, non-sensitive scene (like a coffee mug on a desk) as labeled details: subject, angle, lighting, setting, style. Ask for 3 variations. Then change one detail, like the lighting, and compare."
+    },
+    {
+      "title": "Talk to a design like a web developer",
+      "body": "In Claude Design (if you have it) or any AI that builds web pages, ask for a square graphic announcing a made-up event using design.va.gov styles. Ask for a color tweak, then an exact change like *\"move the headline down 50 pixels.\"* Use only fictional details."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How is a Claude Design graphic different from a regular AI image?",
+      "a": "It's built like a small web page, so every word, shape, and color stays editable."
+    },
+    {
+      "q": "What is a design system, and where is VA's?",
+      "a": "A brand kit of official colors, fonts, logos, and components. VA's is public at design.va.gov."
+    },
+    {
+      "q": "Why give the AI a video's SRT caption file?",
+      "a": "The time-stamped text lets the AI find exact moments, like when one speaker talks, and cut clips there."
+    },
+    {
+      "q": "The AI says it made your slides accessible. Are you done?",
+      "a": "No. Check font sizes and color contrast yourself, and ask the Section 508 office if unsure."
+    },
+    {
+      "q": "What did MCP do in the Blender demo?",
+      "a": "It connected the AI to Blender so the AI could build and animate the 3D scene itself."
+    }
+  ],
+  "keyTerms": [
+    "design-system",
+    "claude-desktop",
+    "json",
+    "hyperframes",
+    "vtt-srt",
+    "blender",
+    "mcp",
+    "section-508",
+    "ai-slop",
+    "notebooklm",
+    "perplexity",
+    "gemini"
+  ],
+  "relatedSessions": [
+    "2026-05-28-on-brand-graphics-with-claude-design",
+    "2026-06-25-hootsuite-mcp-and-ai-images",
+    "2026-08-13-video-clips-and-videos-with-ai",
+    "2026-10-08-setup-animation-and-a-20-minute-website",
+    "2026-11-19-setup-guide-accessibility-3d",
+    "2026-12-10-ai-does-the-clicking"
+  ],
+  "links": [
+    {
+      "label": "VA Design System",
+      "url": "https://design.va.gov",
+      "note": "Official VA colors, fonts, and components to point your AI at."
+    },
+    {
+      "label": "HyperFrames",
+      "url": "https://hyperframes.heygen.com",
+      "note": "Videos built like web pages that an AI can edit."
+    },
+    {
+      "label": "Blender",
+      "url": "https://www.blender.org",
+      "note": "Free 3D software; check the VA TRM for the approved version."
+    },
+    {
+      "label": "MCP and connectors",
+      "url": "/learn/mcp-connectors",
+      "note": "How AI plugs into apps like Blender."
+    },
+    {
+      "label": "Legacy Trail",
+      "url": "https://dominiqueramirez.github.io/legacy-trail-mvp/",
+      "note": "Dominique's walkable 3D virtual cemetery."
+    },
+    {
+      "label": "Section508.gov",
+      "url": "https://www.section508.gov",
+      "note": "Federal accessibility guidance."
+    }
+  ]
+}

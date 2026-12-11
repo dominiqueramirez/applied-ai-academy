@@ -1,0 +1,173 @@
+{
+  "slug": "checking-ai-work",
+  "order": 4,
+  "module": "Foundations",
+  "level": "Beginner",
+  "title": "Trust, but verify: hallucinations and checking AI's work",
+  "subtitle": "AI is a fast, helpful worker that sometimes gets things wrong. Here's how to catch it.",
+  "minutes": 12,
+  "icon": "SearchCheck",
+  "summary": "AI can state false things with total confidence, and AI-built tools can look right while showing wrong numbers. This lesson explains hallucinations and grounding, walks through real mistakes the team caught, and gives you simple checks anyone can do.",
+  "youWillLearn": [
+    "What hallucinations are and why they happen",
+    "How grounding and tools like NotebookLM keep AI tied to your sources",
+    "Real examples of AI numbers that were wrong, and how they were caught",
+    "Simple checks: a number you already know, and two AIs plus you",
+    "Why you, the human, own the final result"
+  ],
+  "sections": [
+    {
+      "id": "what-is-a-hallucination",
+      "heading": "When AI makes things up",
+      "body": "A **hallucination** is when an AI confidently states something false: a fake fact, a wrong number, a made-up quote or link.\n\nDominique's first run-in: asking an AI to help write about an Iraq War Veteran, and getting a description of service in Afghanistan that never happened. Another time, Claude filled a test PowerPoint with realistic-looking numbers nobody asked for.\n\nWhy? Remember from [What is AI, really?](/learn/what-is-ai) that AI writes by predicting likely words. A likely-sounding answer isn't always a true one, and a wrong answer can sound just as confident as a right one.",
+      "image": {
+        "src": "/media/engine/slide08.jpg",
+        "alt": "Slide titled Grounding the model prevents confident fiction. On the left, a closed-book robot guesses from patterns. On the right, an open-book robot retrieves documents from a file cabinet and gives a cited answer."
+      }
+    },
+    {
+      "id": "open-book",
+      "heading": "Closed book vs. open book: grounding",
+      "body": "The best way to cut down on made-up answers is to give the AI the real information. This is called **grounding**.\n\nThink of a test. In a \"closed book\" test, the AI answers from memory and may guess. In an \"open book\" test, it reads your documents first. A technique called **RAG** (retrieval-augmented generation) does this automatically: the AI looks things up, then writes its answer.\n\n**NotebookLM**, a Google tool, is a great example. You add your own sources, and it answers *only* from them, with citations showing where each answer came from. Dominique calls it useful and underused, especially when you don't want the AI wandering off to other sources.\n\nToggle between closed book and open book below to see the difference.",
+      "animation": "hallucination",
+      "callout": {
+        "type": "tip",
+        "title": "Open book still needs checking",
+        "body": "Grounding lowers the risk but doesn't remove it. Click the citations and make sure the source really says what the AI claims."
+      }
+    },
+    {
+      "id": "real-mistakes",
+      "heading": "Real mistakes the team caught",
+      "body": "These all happened in real sessions. Each time, the work *looked* fine at first.\n\n- **Dates one day early.** A new dashboard showed every report date a day off. The AI traced it to a time zone issue in the code and fixed it, but only after a person noticed.\n- **Today's date everywhere.** Another dashboard quietly showed today's date because the spreadsheet wrote dates differently than the code expected. Earlier tests had used sample data.\n- **Every row on one date.** An app's monthly averages looked strange. When Dominique opened the raw export, every row had been stamped with a single date. The AI's math was fine. The data was wrong.\n- **One number didn't match.** When AI [pulled post performance from Hootsuite](/sessions/2026-06-25-hootsuite-mcp-and-ai-images), the group opened the real post. Likes and comments matched. The share count didn't.\n- **\"Accomplishments\" that weren't.** When AI turned a year of chats into an accomplishments list, someone pointed out that the AI was deciding what counted. Every item needed review.",
+      "callout": {
+        "type": "warning",
+        "title": "Looks right is not the same as is right",
+        "body": "Check results against the source, especially numbers you'll report to leadership. Test with your real data, not just samples."
+      }
+    },
+    {
+      "id": "allegedly",
+      "heading": "\"I fixed it.\" Allegedly.",
+      "body": "AI will often tell you it fixed something. Sometimes it did. Sometimes it didn't.\n\nWhile polishing a report tool, Dominique kept answering the AI's claims of success with \"allegedly\" and \"I'll be the judge of that, AI.\" That's the right attitude. After every change, refresh the page, reload your data, and look for yourself.\n\nAgents can even claim to be busy when they aren't. When Dominique had an AI agent tidy a messy Downloads folder, it kept saying it was \"writing the script,\" but nothing changed. Dominique stopped it and asked, \"Are you actually moving any files?\" It wasn't. Sometimes, Dominique says, you have to get a hold of the AI and see what it's doing."
+    },
+    {
+      "id": "known-number",
+      "heading": "Test with a number you already know",
+      "body": "Here's a simple way to build trust. Before letting AI collect a batch of numbers, have it fetch one you already know.",
+      "steps": [
+        {
+          "title": "Pick a known answer",
+          "body": "Find a number you've already confirmed, like last month's page views in your spreadsheet."
+        },
+        {
+          "title": "Ask the AI to get it",
+          "body": "In one recording, Dominique had the AI pull an already-recorded month from Google Analytics and compare it with the spreadsheet."
+        },
+        {
+          "title": "Compare",
+          "body": "It matched exactly, confirming the AI was reading the right measurement. Only then did it collect the other months."
+        },
+        {
+          "title": "Spot-check as you go",
+          "body": "Watch the first run closely. Add up a chart by hand, or open the original source and compare a few numbers."
+        }
+      ],
+      "callout": {
+        "type": "dominique",
+        "title": "Dominique's tip",
+        "body": "Watch the AI work and check its numbers as much as you need to, especially the first time. Decide how much to trust it based on what you've verified."
+      }
+    },
+    {
+      "id": "two-ais",
+      "heading": "Two AIs checking each other (plus you)",
+      "body": "A participant shared a routine the group loved: run the same request through two different AIs, like Claude and Microsoft 365 Copilot. Have each review the other's answer until they agree. Then a human does the final review. Each AI catches things the other misses.\n\nAnother participant called it \"basically like a Fight Club.\" A simple version:\n\n> Claude gave me this. Fact-check it and tell me what's not accurate.\n\nDominique uses a lighter version too. To double-check an app's totals, Dominique gave ChatGPT a screenshot of the original chart and asked for the totals. They were off by just one, close enough for an average.",
+      "callout": {
+        "type": "tip",
+        "title": "Turn up the thinking",
+        "body": "When accuracy matters more than speed, use a slower, more careful setting if your tool has one. In Microsoft 365 Copilot, team members switched from Auto to Think Deeper."
+      }
+    },
+    {
+      "id": "accessibility-claims",
+      "heading": "Accessibility claims need checking too",
+      "body": "AI can help make documents accessible, but don't take its word that they are. **Section 508** is the federal law that says slides, PDFs, videos, and websites must work for people with disabilities.\n\nA participant tested an AI accessibility skill on a slide deck. The AI reported success, saying it raised all small text to 12 points. But the standard that participant follows calls for at least 18 points, and some colors still failed a contrast check. The rest had to be fixed by hand.\n\nFast is not the same as finished. Check text size and use a color contrast checker yourself. If you're unsure, VA's Section 508 office will review documents."
+    },
+    {
+      "id": "human-in-the-loop",
+      "heading": "You're the human in the loop",
+      "body": "AI companies build safety controls into their tools, like the shields in the slide below. But those controls don't know your facts, your audience, or your standards. That's your job. And as Microsoft and Google add agents that edit documents directly, your role matters more, not less. Dominique's message is consistent: stay the **human in the loop** and check the work.\n\n- Review anything AI writes before it's published or sent. Dominique's own publishing pipeline uploads posts only as drafts for editorial review.\n- Compare AI summaries to the original. AI sometimes makes assumptions and calls them \"best practice.\"\n- Remember that \"the AI told me\" won't protect you. You own the result.",
+      "image": {
+        "src": "/media/engine/slide12.jpg",
+        "alt": "Slide titled Enterprise systems require built-in safety controls. A jagged wave of raw AI output passes through three shields, content moderation, policy constraints, and alignment tuning, before reaching the user."
+      }
+    }
+  ],
+  "tryIt": [
+    {
+      "title": "Catch a hallucination",
+      "body": "Ask an AI about something you know very well, like your hometown's history or a public program you work with. Read closely. Did it get anything wrong or invent details?"
+    },
+    {
+      "title": "Give it an open-book test",
+      "body": "Paste the text of a public VA News article into an approved AI chat. Ask three questions and add: `Answer only from this article. If the article doesn't say, tell me.` Check each answer against the article."
+    },
+    {
+      "title": "Start a Fight Club",
+      "body": "Ask one approved AI a factual question. Paste its answer into a second AI with: `Fact-check this and tell me what's not accurate.` Then do your own final check."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is a hallucination?",
+      "a": "When an AI confidently states something false, like a fake fact, number, or quote."
+    },
+    {
+      "q": "How does grounding help?",
+      "a": "It gives the AI real documents to answer from, so it relies less on memory. You should still check its citations."
+    },
+    {
+      "q": "The AI says it fixed a bug. What should you do?",
+      "a": "Check for yourself. Refresh, reload your real data, and confirm the problem is actually gone."
+    },
+    {
+      "q": "What's a quick way to confirm AI is pulling the right numbers?",
+      "a": "Have it fetch a number you already know first. If it matches, it's likely reading the right measurement."
+    }
+  ],
+  "keyTerms": [
+    "hallucination",
+    "grounding",
+    "rag",
+    "notebooklm",
+    "human-in-the-loop",
+    "section-508",
+    "agent"
+  ],
+  "relatedSessions": [
+    "2025-12-15-spreadsheet-to-dashboard",
+    "2026-01-08-form-that-writes-your-report",
+    "2026-03-20-monthly-averages-app",
+    "2026-08-24-ai-collects-google-analytics",
+    "2026-09-10-building-a-second-brain",
+    "2026-11-19-setup-guide-accessibility-3d"
+  ],
+  "links": [
+    {
+      "label": "NotebookLM",
+      "url": "https://notebooklm.google.com",
+      "note": "Google's source-only AI (generally not available on the VA network in 2026)."
+    },
+    {
+      "label": "Section508.gov",
+      "url": "https://www.section508.gov",
+      "note": "The federal government's accessibility guidance."
+    },
+    {
+      "label": "Next lesson: Safety first",
+      "url": "/learn/safety-first",
+      "note": "Using AI responsibly at VA."
+    }
+  ]
+}

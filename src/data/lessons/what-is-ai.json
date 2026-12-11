@@ -1,0 +1,175 @@
+{
+  "slug": "what-is-ai",
+  "order": 1,
+  "module": "Foundations",
+  "level": "Beginner",
+  "title": "What is AI, really?",
+  "subtitle": "A plain-English look at what's happening when you chat with an AI, and what it can and can't do.",
+  "minutes": 10,
+  "icon": "Sparkles",
+  "summary": "AI chat tools like ChatGPT and Claude run on large language models: programs that write by predicting the next word, over and over. This lesson explains that idea, the words you'll hear everywhere, how a chatbot differs from a search engine, and why the easiest way to learn AI is to ask it.",
+  "youWillLearn": [
+    "How an AI chatbot actually writes its answers (one predicted word at a time)",
+    "What \"generative AI,\" \"model,\" and \"LLM\" mean in plain English",
+    "Why a chatbot is not a search engine, and why that matters",
+    "How to use screenshots, files, and your voice with AI",
+    "Why a tool built *with* AI usually has no AI *inside* it"
+  ],
+  "sections": [
+    {
+      "id": "a-very-good-guesser",
+      "heading": "AI is a very good word-guesser",
+      "body": "You've probably seen your phone suggest the next word while you text. Type \"See you\" and it offers \"soon\" or \"tomorrow.\" The AI chat tools everyone talks about work on a similar idea, just at a giant scale.\n\nThe \"brain\" inside tools like ChatGPT, Claude, and Gemini is called a **large language model**, or LLM. It was trained on a huge amount of text, so it learned which words tend to follow which. When you ask it something, it writes the answer by predicting the next word, then the next, then the next, very fast.\n\nIn the animation below, watch the AI build a sentence one word at a time. The bars show how likely each possible next word is. The AI usually picks a likely word, but not always the same one. That's why asking the same question twice can give you two different answers.",
+      "animation": "next-word",
+      "callout": {
+        "type": "analogy",
+        "title": "Autocomplete with a college education",
+        "body": "Your phone's autocomplete guesses one word. An LLM has \"read\" so much that its guesses add up to whole emails, summaries, and even working code. It's still guessing, though. It isn't pulling facts out of a filing cabinet."
+      }
+    },
+    {
+      "id": "words-youll-hear",
+      "heading": "The words you'll hear: generative AI, models, and brand names",
+      "body": "A few terms come up constantly:\n\n- **Generative AI** is AI that *creates* something new, like text, images, code, or video.\n- A **model** is one specific AI \"brain.\" Claude Opus, Claude Sonnet, GPT, and Gemini are all models.\n- A **chatbot** is the chat window you type into. It's the front door to a model.\n\nHere's the part that confuses almost everyone. When someone on a call asked Dominique, \"What is Claude?\" the answer was that Claude is a *family* of AI models, like ChatGPT. The same Claude can show up in many places: a website, a desktop app, Microsoft 365 Copilot, or VS Code. Dominique calls these places \"harnesses.\" It's the same AI wearing different outfits.",
+      "image": {
+        "src": "/media/engine/slide01.jpg",
+        "alt": "Title slide reading Unboxing the AI Engine: a practical, structural guide to how large language models operate, with a drawing of a see-through cube full of machinery.",
+        "caption": "Dominique made a whole AI-basics slide deck just by pasting notes into NotebookLM, an AI tool."
+      },
+      "callout": {
+        "type": "va",
+        "title": "Model names change fast",
+        "body": "As of late 2026, the team often used Claude Opus 5.5, Claude Sonnet 5.5, and Google's Gemini 4 Carbon. Newer models may exist by now. The ideas stay the same."
+      }
+    },
+    {
+      "id": "not-a-search-engine",
+      "heading": "A chatbot is not a search engine",
+      "body": "It's easy to treat an AI chat like Google, but they work differently. A search engine finds pages that already exist and points you to them. A chatbot *writes* a brand-new answer from what it learned.\n\nIn a Claude 101 session, Dominique was clear about what Claude is not: not a search engine, not perfect, and no feelings. (Dominique is polite to it anyway, just in case.) The work version used at the time couldn't even look up today's weather.\n\nSo an AI can sound sure of itself and still be wrong or out of date. Dominique once flagged a news story about AI tools serving old web information as if it were current, a real worry when Veterans ask AI about benefits.",
+      "compare": {
+        "left": {
+          "title": "Search engine",
+          "items": [
+            "Finds pages that already exist",
+            "Usually shows current information",
+            "Doesn't write anything new"
+          ]
+        },
+        "right": {
+          "title": "AI chatbot",
+          "items": [
+            "Writes a new answer for you",
+            "May not know recent news unless it can search or you give it the facts",
+            "Can confidently make things up (a hallucination)"
+          ]
+        }
+      },
+      "callout": {
+        "type": "warning",
+        "title": "Always check important answers",
+        "body": "Treat AI like a smart helper, not the final word. You stay the human in the loop. Learn how in [Trust, but verify](/learn/checking-ai-work)."
+      }
+    },
+    {
+      "id": "more-than-words",
+      "heading": "It can see, read, and listen: multimodal AI",
+      "body": "Modern AI is **multimodal**. That means it understands more than typed words. Depending on the tool, you can give it screenshots, photos, PDFs, spreadsheets, and even your voice.\n\nDominique's favorite trick: when you're stuck on a web page, a form, or an app, take a screenshot, paste it in, and ask, \"I want to do this. How do I proceed?\" Dominique isn't a video editor, but uses this to find exactly which menu to click in video software.\n\nOther real examples:\n\n- A homemade tool reads view counts from Instagram screenshots and adds them up.\n- Dominique had an AI search a 600-page PDF and pull the 60 pages that mattered into a new PDF.\n- Many people talk to AI instead of typing, using voice dictation.",
+      "image": {
+        "src": "/media/engine/slide07.jpg",
+        "alt": "Slide titled Multimodal capabilities give the system multiple senses. Arrows labeled text, images, audio, and video flow into one AI processor, which produces a unified insight."
+      },
+      "callout": {
+        "type": "warning",
+        "title": "Look before you paste",
+        "body": "Check screenshots for names, health details, or other personal information before you share them. See [Safety first](/learn/safety-first)."
+      }
+    },
+    {
+      "id": "built-with-vs-inside",
+      "heading": "Built *with* AI is not the same as AI *inside*",
+      "body": "This one surprises a lot of beginners. When AI builds you a tool, the finished tool usually doesn't contain any AI.\n\nIn one session, a colleague wanted a dashboard for a weekly social media report. Dominique explained right away that the dashboard wouldn't have ChatGPT or Gemini built in. The AI just writes the code. Then the finished tool runs on its own, like any other web page. The finished folder zipped down to about 7 KB, small enough to email.\n\nSo it won't magically \"analyze trends\" unless that was built in. On the bright side, it uses no AI allowance when you open it.\n\nA few tools *do* need AI to keep working. Dominique's Instagram tracker reads numbers out of screenshots, and only an AI can do that, so it has to stay inside an AI tool.",
+      "callout": {
+        "type": "analogy",
+        "title": "Like hiring a contractor",
+        "body": "A contractor builds your new kitchen and then goes home. You can cook in that kitchen every day without the contractor standing there. A tool built with AI works the same way."
+      }
+    },
+    {
+      "id": "ai-teaches-itself",
+      "heading": "The software that teaches you how to use it",
+      "body": "Here's the best news: Dominique likes to point out that AI is the only software that will tell you how to use itself. You don't need a manual. Describe what you're trying to do, and ask.\n\nDominique learned this way, by experimenting and asking, not from a class. Even setting up complicated tools like VS Code got easier by having AI explain each step. As Dominique put it in one session: \"There's nothing I don't know how to do, because I know that I can ask an AI.\"\n\nSome people fear AI as a threat to their job. Dominique sees it the other way: learning AI can make you a much bigger asset at work.",
+      "callout": {
+        "type": "dominique",
+        "title": "Dominique's tip",
+        "body": "Stuck? Ask the AI how to get unstuck. It's fine to admit you're new. Dominique's go-to approach for anything unfamiliar is basically: \"I don't know what I'm doing. Can you help me?\""
+      }
+    }
+  ],
+  "tryIt": [
+    {
+      "title": "Watch the word-guesser at work",
+      "body": "In an AI chat tool you're allowed to use, type: `Finish this sentence three different ways: The best part of a Monday morning is...` Then click retry, if your tool has it. The answers change. That's prediction, not a lookup."
+    },
+    {
+      "title": "Try the screenshot superpower",
+      "body": "Screenshot a public website or app menu that confuses you (nothing personal or sensitive). Paste it in and ask: `I want to [do this thing]. How do I proceed?`"
+    },
+    {
+      "title": "Make AI teach you AI",
+      "body": "Ask: `Explain what a large language model is to someone brand new to AI. Use a kitchen analogy and keep it under 150 words.` Then ask a follow-up about anything that's still fuzzy."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How does an AI chatbot write its answers?",
+      "a": "It predicts the next word over and over, based on patterns learned from huge amounts of text. It isn't looking facts up."
+    },
+    {
+      "q": "What's the difference between \"Claude\" and \"Claude Sonnet\"?",
+      "a": "Claude is a family of AI models. Claude Sonnet is one specific model in that family."
+    },
+    {
+      "q": "If AI builds you a dashboard, does the dashboard have AI inside it?",
+      "a": "Usually not. The AI writes the code, and the finished dashboard runs on its own."
+    },
+    {
+      "q": "What does \"multimodal\" mean?",
+      "a": "The AI can understand more than typed text, such as screenshots, photos, PDFs, and voice."
+    }
+  ],
+  "keyTerms": [
+    "ai",
+    "llm",
+    "generative-ai",
+    "model",
+    "chatbot",
+    "claude",
+    "multimodal",
+    "hallucination",
+    "human-in-the-loop"
+  ],
+  "relatedSessions": [
+    "2026-04-23-ai-basics-and-homemade-tools",
+    "2026-05-07-claude-101",
+    "2026-10-01-show-and-tell-tokens-and-design",
+    "2025-12-17-getting-set-up-for-vibe-coding",
+    "2025-12-15-spreadsheet-to-dashboard"
+  ],
+  "links": [
+    {
+      "label": "Next lesson: Talking to AI",
+      "url": "/learn/talking-to-ai",
+      "note": "Learn the prompt habits that get great results."
+    },
+    {
+      "label": "Claude FedStart 101 training site",
+      "url": "https://dominiqueramirez.github.io/claude-fedstart-101/",
+      "note": "Dominique's interactive Claude training website, built with Claude."
+    },
+    {
+      "label": "NotebookLM",
+      "url": "https://notebooklm.google.com",
+      "note": "The Google tool behind the AI-basics slide deck (generally not available on the VA network in 2026)."
+    }
+  ]
+}

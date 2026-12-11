@@ -1,0 +1,182 @@
+{
+ "slug": "2025-12-16-moving-an-app-from-claude-to-vs-code",
+ "date": "2025-12-16",
+ "title": "Moving an app from Claude to VS Code and publishing it on GitHub Pages",
+ "oneLiner": "In a solo walkthrough, Dominique rebuilds a small subtitle-conversion app (first made in Claude) inside VS Code, then has the AI help put it on GitHub and publish it as a free web page.",
+ "type": "tutorial",
+ "durationMin": 30,
+ "topics": [
+  "apps",
+  "github"
+ ],
+ "summary": "Dominique keeps an \"App Store\" page listing a dozen small tools built for the team. Before getting VS Code, Dominique built many of them in Claude using a feature called artifacts, which shows a working mini app right in the chat. Now VS Code does most of that job. The only apps that still need to stay in Claude are ones that use AI to work, like a tracker that reads numbers out of screenshots.\n\nThis recording moves one app over: a Timecode to SRT Converter. It takes video timecodes written as hours:minutes:seconds:frames, plus a frame rate, and turns them into SRT, a standard subtitle file used for closed captions. The plan was to ask Claude for a download of the code and reuse it. But Claude was very slow and also switched back to the older model the app was first built with. So Dominique rebuilt the app from scratch instead.\n\nDominique made a new project folder, opened it in VS Code, and gave GitHub Copilot (in Agent mode) a screenshot of the old app, the original request, and all the follow-up feedback from the Claude chat. The AI built a working app in plain HTML, CSS, and JavaScript. Next, Dominique wanted it online, so the AI created the right files and walked through making a new public repository on GitHub. When it listed steps for Dominique to do, Dominique asked it to do them, and it pushed the code itself. Then Dominique turned on GitHub Pages (Settings > Pages > deploy from the main branch), waited a few minutes, and the app was live. Last, the AI updated the App Store listing. Dominique admits to not being a GitHub expert. Having the AI walk through each step is the point.",
+ "chapters": [
+  {
+   "time": "00:05",
+   "title": "Why move apps out of Claude?",
+   "explanation": "Dominique showed the team App Store, which can filter apps by the platform they were built on. Several were \"Claude artifacts,\" made back when Claude was the easiest place to build a small app. An artifact is a mini app Claude builds and runs right inside the chat. Now VS Code fills that role, so those apps can be moved. The exception is any app that needs AI to work. For example, an Instagram Reels tracker uses AI to read numbers from screenshots, and regular code can't easily do that, so it stays in Claude."
+  },
+  {
+   "time": "03:20",
+   "title": "The app being moved: a timecode-to-subtitle converter",
+   "explanation": "The app to convert takes timecodes in the format hour:minute:second:frame (videos are made of many still pictures called frames). You pick the video's frame rate, and the app converts everything into SRT format, a common subtitle file. SRT uses milliseconds instead of frames and a little arrow between start and end times. This kind of \"convert one format into another\" job is a perfect first project for AI-built tools."
+  },
+  {
+   "time": "04:00",
+   "title": "Asking Claude for the code",
+   "explanation": "Dominique found the app in the list of Claude artifacts and asked Claude for a downloadable copy of the code, explaining the goal: recreate it in VS Code and host it as a static page on GitHub. In the past this worked well. One annoyance: when you go back to an old artifact chat, Claude switches back to the older model that originally built it, instead of the newest one. This time Claude also got stuck and took far too long."
+  },
+  {
+   "time": "07:10",
+   "title": "Making a home for the app in VS Code",
+   "explanation": "To build in VS Code, every app needs its own folder. Dominique has a main \"VS Code apps\" folder and created a subfolder inside it named after the new app. Then, in VS Code, File > Open Folder opens that folder as a new workspace. From then on, everything the AI creates gets saved there. Think of the folder as the app's own room. Keeping each app in its own room means files from different projects never get mixed up, and you can switch projects just by opening a different folder."
+  },
+  {
+   "time": "09:00",
+   "title": "When one tool is too slow, start fresh",
+   "explanation": "Claude was still spinning, which Dominique said was unusual. While waiting, Dominique looked at how the old app worked and noticed that recent apps from Claude were usually built with React, a more complex style of web app. Dominique joked that viewers watching later should just fast-forward, and admitted the prep should have been done beforehand. Eventually Dominique decided to stop waiting and rebuild the app from scratch in VS Code."
+  },
+  {
+   "time": "12:30",
+   "title": "Rebuilding with a screenshot and the old conversation",
+   "explanation": "Instead of copying code, Dominique gave the AI everything needed to recreate the app: a screenshot of the old app (\"Please see attached image to see what I want it to look like\"), the original request that was first given to Claude, and all the back-and-forth feedback from that chat. That chat history included extra features like an upload button with drag and drop and a copy-to-clipboard button. Dominique double-checked that the chat was set to Agent mode, not Ask mode, so the AI would actually create files instead of just answering."
+  },
+  {
+   "time": "16:45",
+   "title": "It works, but only on this computer",
+   "explanation": "The AI quickly wrote the files: an index page, a styles file, and a JavaScript file. Dominique opened the page, pasted in sample text, and it converted correctly. Dominique was surprised it was plain HTML, CSS, and JavaScript. But the goal was to have it live on GitHub, not just on this computer. So Dominique told the AI it had made a great version, but it actually needed to live on a static page on GitHub. Dominique also noted having given the AI a lot of access, \"probably more than I should have.\""
+  },
+  {
+   "time": "18:50",
+   "title": "Getting the code onto GitHub with the AI as a guide",
+   "explanation": "The AI created a .gitignore file and gave instructions. On GitHub.com: click the plus icon, choose New repository, name it, keep it public, and don't add a README since the project already had one. Dominique pasted a screenshot to show the AI the repository existed. When the AI listed more steps, Dominique said, in effect, \"I don't want to go do these things, I want you to do them.\" The AI then ran the commands to push the code, asking permission along the way. Dominique said having an AI walk you through GitHub is great for someone who doesn't know the first thing about it."
+  },
+  {
+   "time": "22:45",
+   "title": "Turning on GitHub Pages",
+   "explanation": "GitHub Pages turns a repository into a free public website. The steps: open the repository, click Settings (gear icon), choose Pages, set the source to \"Deploy from a branch,\" pick the main branch and the root folder, and save. Dominique expected to need GitHub Actions and felt the AI was \"leading me astray\" for a moment, but the simple branch setting worked. It takes a few minutes before the page appears. Then it said it was live, and Dominique tested it by pasting text and converting."
+  },
+  {
+   "time": "27:20",
+   "title": "Updating the App Store listing (and a caching hiccup)",
+   "explanation": "Back in the App Store project, Dominique told the AI that the converter had been rebuilt in VS Code, now lived on GitHub, and gave it the new link. The AI changed the listing's platform from \"Claude artifact\" to \"VS Code / GitHub\" and pushed the update. At first the change didn't show in VS Code's built-in browser view. Dominique asked why, and it turned out to be a caching issue: the browser was showing an old saved copy. A proper refresh fixed it."
+  }
+ ],
+ "keyTakeaways": [
+  "Apps that only need regular code (like file converters) can move from Claude artifacts to VS Code. Apps that need AI to work (like reading images) may have to stay where the AI is.",
+  "You can move an app by asking Claude for a download of its code. If that fails, rebuild from scratch.",
+  "To rebuild, give the AI a screenshot of the old app, your original request, and all your follow-up feedback. That's the recipe for the app.",
+  "Check that Copilot chat is in Agent mode when you want it to actually create or change files.",
+  "Tell the AI where the app should live (\"a static page on my GitHub\") at the start, or it may build something that only runs on your computer.",
+  "If the AI gives you a list of steps it could do itself, you can ask it to do them for you.",
+  "GitHub Pages setup: repository > Settings > Pages > Deploy from a branch > main > root > Save. Then wait a few minutes.",
+  "If a change doesn't show up, it may be a caching issue. Do a full refresh."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Claude (artifacts)",
+   "whatItIs": "Anthropic's AI chatbot. Its artifacts feature builds and runs small apps right inside the chat.",
+   "howItWasUsed": "Where Dominique originally built the converter. Dominique tried to export its code from there, but Claude was too slow."
+  },
+  {
+   "name": "VS Code",
+   "whatItIs": "A free Microsoft program for creating and editing code.",
+   "howItWasUsed": "Dominique opened a new project folder in it and rebuilt the app there."
+  },
+  {
+   "name": "GitHub Copilot (Agent mode)",
+   "whatItIs": "The AI assistant inside VS Code that can create files, run commands, and explain steps.",
+   "howItWasUsed": "It rebuilt the app, created a .gitignore, pushed the code to GitHub, and updated the App Store listing."
+  },
+  {
+   "name": "Claude Opus 4.5",
+   "whatItIs": "A recent AI model from Anthropic, available inside GitHub Copilot.",
+   "howItWasUsed": "The model Dominique was using in VS Code. It was newer than the older Claude model the original artifact was built with."
+  },
+  {
+   "name": "GitHub",
+   "whatItIs": "A website for storing and sharing code in \"repositories.\"",
+   "howItWasUsed": "Dominique created a new public repository for the converter and the AI pushed the code into it."
+  },
+  {
+   "name": "GitHub Pages",
+   "whatItIs": "A free GitHub feature that turns a repository into a public website.",
+   "howItWasUsed": "Dominique turned it on so the converter runs as a web page anyone can open."
+  },
+  {
+   "name": "VS Code Simple Browser",
+   "whatItIs": "A small web browser built into VS Code for previewing pages.",
+   "howItWasUsed": "Dominique used it to view the App Store and hit a caching issue where the update didn't show right away."
+  }
+ ],
+ "tips": [
+  "Do slow prep work (like exporting code from Claude) before a live demo or meeting.",
+  "Keep a single \"apps\" folder with one subfolder per project, and open the subfolder in VS Code with File > Open Folder.",
+  "Save your original prompts and feedback. They can be reused to rebuild an app in a different tool.",
+  "Paste a screenshot of the existing app so the AI can match its look.",
+  "When the AI explains steps it could do itself, ask it to do them instead.",
+  "Paste a screenshot of what you see on GitHub so the AI knows what you've already done.",
+  "When creating a GitHub repository for a project that already has files, don't add a README on GitHub.",
+  "GitHub Pages can take a few minutes to go live. Wait before assuming something is broken.",
+  "Ignore pop-ups you didn't ask for (like \"restart to update\" or \"open the GitHub release\") until you've finished your task."
+ ],
+ "examplePrompts": [
+  "I want to recreate this app using VS Code and host it on a static page on GitHub. Can you please give me a download for this code?",
+  "Please see the attached image to see what I want it to look like. (Followed by the original prompt and all the follow-up feedback from the earlier Claude chat.)",
+  "It looks like you made a great rendition of this app, but I actually wanted it to live on a static page on my GitHub.",
+  "I can see you've created the repository. I don't want to go do these steps myself. I want you to do them.",
+  "The Timecode to SRT Converter app, which was previously a Claude artifact, was recreated using VS Code and is now on my GitHub. Can you please update that listing in the App Store, indicating that it is updated, and list the latest version, which can be found here: [link]",
+  "Why is the change not showing in the Simple Browser?"
+ ],
+ "cautions": [
+  "Dominique admitted to giving the AI a lot of access, \"probably more than I should have.\" Beginners should read what the agent wants to do before allowing it.",
+  "The repository was made public, so anyone on the internet can see it and the GitHub Pages site. Only publish tools that contain no sensitive or internal information.",
+  "Apps that rely on AI to work (for example, reading numbers from images) can't simply be moved to a plain web page.",
+  "Reopening an old Claude artifact chat may switch you back to the older model it was built with.",
+  "AI instructions can be a little off. Dominique felt it was \"leading me astray\" about GitHub Pages settings, so check against what you actually see on screen.",
+  "If you forget to say where the app should live, the AI may build something that only runs on your computer."
+ ],
+ "qa": [],
+ "demos": [
+  {
+   "what": "Rebuilding a Claude artifact app in VS Code",
+   "steps": [
+    "Find the app in your list of Claude artifacts and ask Claude for a code download (optional; it was too slow this time).",
+    "Create a new subfolder for the app and open it in VS Code with File > Open Folder.",
+    "Switch Copilot chat to Agent mode.",
+    "Paste a screenshot of the old app, the original prompt, and all follow-up feedback.",
+    "Let the AI create the HTML, CSS, and JavaScript files.",
+    "Open the page and test it with sample timecodes."
+   ],
+   "outcome": "A working Timecode to SRT Converter built in plain HTML, CSS, and JavaScript."
+  },
+  {
+   "what": "Publishing the app on GitHub Pages",
+   "steps": [
+    "Tell the AI the app should live on a static GitHub page.",
+    "Let the AI create a .gitignore file.",
+    "On GitHub.com, click + > New repository, name it, keep it public, and don't add a README.",
+    "Ask the AI to push the code (approve its actions when asked).",
+    "On GitHub, go to the repository > Settings > Pages.",
+    "Choose \"Deploy from a branch,\" select main and root, and save.",
+    "Wait a few minutes, then open the live page and test it."
+   ],
+   "outcome": "The converter went live as a free public web page on Dominique's GitHub."
+  },
+  {
+   "what": "Updating the App Store listing",
+   "steps": [
+    "Open the App Store project in VS Code.",
+    "Tell the AI the app was rebuilt and give it the new link.",
+    "Let the AI update the listing and push the change.",
+    "Refresh the page. If it looks unchanged, ask the AI why (it was caching)."
+   ],
+   "outcome": "The listing now shows the app as a VS Code / GitHub app with the new link."
+  }
+ ],
+ "publicLinks": [],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Converting%20Apps%20from%20Claude%20to%20VS%20Code%20%20GitHub-20251216_170628-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

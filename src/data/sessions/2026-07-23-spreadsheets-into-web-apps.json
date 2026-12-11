@@ -1,0 +1,264 @@
+{
+ "slug": "2026-07-23-spreadsheets-into-web-apps",
+ "date": "2026-07-23",
+ "title": "Turning spreadsheets into web apps (and what tokens really are)",
+ "oneLiner": "A participant with an art degree showed the web apps they built with GitHub Copilot in about two months, then Dominique showed how to combine data from several sources into a searchable web page and an Excel file, and explained CSV files, GitHub Pages, and tokens.",
+ "type": "office-hours",
+ "durationMin": 51,
+ "topics": [
+  "apps",
+  "data",
+  "basics"
+ ],
+ "summary": "This session started with show-and-tell. A participant shared a personal 'app store': one web page that links to all the apps they've built, an idea Dominique suggested. The apps included a filterable browser for a huge spreadsheet of research studies, a media inquiry tracker that looks like a familiar planning tool but adds search, filters, and export, and a report tool that compares two spreadsheets and instantly produces a red/green percentage report, replacing hours of manual work. The surprise: the participant was an art major who had only been building apps for about two months. Their recipe was simple: follow Dominique's setup steps (GitHub Copilot, Python, a few programs), use Plan mode, describe the problem in 'caveman speak,' let the AI ask questions, then say 'create a web app' and publish it to GitHub. Dominique explained that GitHub Pages works like a free web host for simple apps, and that without a database, a CSV file (a text-only spreadsheet) can hold your data. One clever trick, storing a GitHub access token inside an app so it can save data, raised a security caution. Dominique then showed a real work project: one list of social media accounts, built by combining a Hootsuite export (through its MCP connection), a public directory web page, and spreadsheets from colleagues. Live in VS Code, Dominique dragged a colleague's spreadsheet into the project folder, added a screenshot, and asked the AI to reorganize the data to one row per facility; it then produced an Excel file and a zip of web pages. Along the way, Dominique explained tokens (roughly, words the AI processes), why Opus models use more of them, and why trying Sonnet first can save your monthly allowance. The session ended with troubleshooting a participant's Hootsuite MCP setup.",
+ "chapters": [
+  {
+   "time": "00:04",
+   "title": "Show and tell: a personal 'app store'",
+   "explanation": "A participant shared their screen to show an 'app store,' a single web page that lists all the little apps they've built. Dominique had suggested it: instead of sending coworkers a bunch of separate links, give them one page. A couple of the six apps didn't fully work. One social media post generator needed to call an AI service through an API key, which the participant couldn't get working. Another only runs on their own computer, so it couldn't easily be shared with the team. That's a useful lesson: some apps need outside services or must be hosted online before others can use them."
+  },
+  {
+   "time": "00:47",
+   "title": "App 1: making a giant spreadsheet easy to browse",
+   "explanation": "The participant had a very large spreadsheet of active research studies, and leadership wanted something easier than scrolling a giant Excel file. The participant chatted with Claude, asking 'What are some different ways I could organize this? Can you recommend some stuff?' The AI suggested an interface, and the result is a web page you can filter, which shows whether a study is active or ending soon and links out to the official public record for each one. The data comes from a CSV file the team already has to publish. Now people can quickly look up studies by state or location before a meeting, without opening Excel and fiddling with filters."
+  },
+  {
+   "time": "01:29",
+   "title": "App 2: a media inquiry tracker you can actually search",
+   "explanation": "A teammate had been tracking media questions in a planning tool that couldn't search or filter old entries. So the participant asked the AI to make a look-alike of that tool's layout, but with search, an entry form, a checklist, and the ability to export everything as a CSV or Markdown file, so it can be handed to another AI to ask questions about it. Dominique wanted to know where the data is saved. The answer: the app saves a spreadsheet file to the participant's GitHub using an access token (a kind of digital key) built into the app. Dominique said it was clever but not very secure, since anyone who sees the code could use the key."
+  },
+  {
+   "time": "04:20",
+   "title": "App 3: turning hours of data cleanup into an instant report",
+   "explanation": "The third app tackles a tedious job: comparing two different databases to see how well records match up. The hard part was that people typed the same place's name in many different ways, so someone had to clean up the data by hand before comparing. Now you just upload the two documents, pick a quarter or fiscal year, and the app produces a report with a percentage colored red or green. The team then uses that to follow up. A task that took someone several hours every couple of weeks now happens almost instantly. This is a great example of AI helping with a boring, repetitive comparison job."
+  },
+  {
+   "time": "06:20",
+   "title": "No coding degree required",
+   "explanation": "Dominique jokingly asked where the participant got their software engineering degree. The answer: 'from GitHub Copilot a couple weeks ago.' They were an art major with only basic web experience from long ago. A colleague asked if some special breakthrough was needed, like installing a server. No: the participant followed Dominique's setup directions to get GitHub Copilot and Python installed, then used Plan mode and described the problem in very basic terms, like 'I have two spreadsheets that I need to talk to each other.' The AI asked questions about the goal, and after some back and forth, the participant said 'create a web app,' told it to save to GitHub, and got a link."
+  },
+  {
+   "time": "10:52",
+   "title": "GitHub Pages: free hosting for simple web apps",
+   "explanation": "Dominique explained that GitHub can serve your project files as a live website, called a static page. It acts like a web host: you put your files in a GitHub repo, turn on Pages, and anyone with the link can use the app. It works best for the 'front end,' the part of an app you see and click. The limitation Dominique had always hit was saving data, because there was no database available. The participant's token trick let the app write back to its own repo, which Dominique found interesting, while repeating that it may not be secure for anything sensitive."
+  },
+  {
+   "time": "12:34",
+   "title": "CSV files as a stand-in database",
+   "explanation": "A colleague remembered building web pages by hand and opening them from their own hard drive, and asked if GitHub could act like a server for testing. Dominique said sort of, especially for front-end apps. For data, since most people don't have a database, Dominique and the participant both use CSV files. CSV stands for comma separated values: a text-only spreadsheet where commas separate the columns. Web pages can read them easily. A colleague added, 'if you ask me, a CSV is a database.' Bonus tip: Hootsuite exports data as CSV files, so you can hand those to the AI and ask for exactly the dashboard, PDF, or Excel file you want. Whether SharePoint could store the data instead was still an open question."
+  },
+  {
+   "time": "16:41",
+   "title": "Dominique's project: one list of every social media account",
+   "explanation": "Dominique was asked to compile a list of social media accounts across the organization, with links and contacts, and no one had all the information. Using the Hootsuite MCP connection, the AI pulled every account by platform into a CSV file, but many names in Hootsuite were short codes instead of full names. So the AI also read a public social media directory web page and combined it with spreadsheets from colleagues. The result was a CSV with a web page 'front end' to browse it. To show how easy changes are, Dominique asked for a black and yellow color scheme, couldn't read the text ('this might be a 508 nightmare'), and changed it back."
+  },
+  {
+   "time": "22:30",
+   "title": "Getting set up, and the Hootsuite MCP workaround",
+   "explanation": "Dominique pointed to a two-part recorded walkthrough in the Applied AI team's General channel that shows installing the software, creating a GitHub account, and connecting VS Code to the organization's GitHub enterprise account, which needed a settings trick. Expect to wait on IT to install software. The same walkthrough covers connecting Hootsuite's MCP server. Hootsuite's normal sign-in setup didn't finish in VS Code, so the workaround uses a 'bearer token,' which Dominique admitted not fully understanding but knew was required. One more wrinkle: when they tried it with Sonnet 5, the AI declined, calling it not secure, so they switched to Opus 4.8, which went ahead."
+  },
+  {
+   "time": "27:42",
+   "title": "Working with a spreadsheet in VS Code",
+   "explanation": "A colleague sent a spreadsheet laid out differently: one row per facility, with a column for each social media platform. To work with it, Dominique dragged the file into the project folder using Finder (File Explorer on Windows). Creating a folder gives the AI a 'scope': it can see everything in that folder. Start every project by making a new folder, then in VS Code choose File > Open Folder. Dominique attached the spreadsheet and a screenshot of the tab, since the AI can read screenshots, and described the layout wanted. The AI used Python to read the Excel file, noticed the data had no shared grouping label, and worked out how to group the accounts anyway."
+  },
+  {
+   "time": "32:31",
+   "title": "What are tokens, and how to save them",
+   "explanation": "A participant had asked what tokens are. Dominique's simple explanation: a token is roughly like a word. It's not exactly a word, but you can think of it that way. Your allowance is based on how many tokens the AI processes. Opus models use more than Sonnet, and Sonnet uses more than Haiku, partly because the bigger models 'think' more, and they also cost more. Dominique was happy with Opus models from months ago, and newer Sonnet models are now faster and cheaper than those older Opus models. So if you're running low near the end of the month, try Sonnet even for trickier tasks. That reorganizing job used just 0.1 percent of Dominique's allowance."
+  },
+  {
+   "time": "36:44",
+   "title": "Packaging the results: an Excel file and zipped web pages",
+   "explanation": "The reorganized web page looked great, with filters and links that open in new tabs. To give the colleague options, Dominique asked for a spreadsheet version as an Excel file and a zip file containing both the new wide layout and the old layout as web pages. The AI wrote a small Python program to build the Excel file and packaged everything up. When Dominique unzipped and opened a web page, it worked perfectly, because the AI had 'baked' the data right into the page instead of loading a separate file. Some groupings would need updating later, which is just another request to the AI."
+  },
+  {
+   "time": "39:42",
+   "title": "ChatGPT Sites: turning a chat into a website",
+   "explanation": "Dominique described a new ChatGPT feature (not available at work) that's OpenAI's answer to Claude artifacts. It turns a chat into a real website hosted on OpenAI's servers. You can keep it private or make it public, and reportedly even point your own domain name at it. It uses Git behind the scenes, which gives version control: if an update breaks something, you can roll back to an earlier version. Dominique believed it needs a paid account and the ChatGPT desktop work app. It's similar to what the group does with GitHub, only built into ChatGPT. The demo was blocked on the work network."
+  },
+  {
+   "time": "44:28",
+   "title": "Troubleshooting a participant's Hootsuite MCP setup",
+   "explanation": "A participant had connected to GitHub enterprise but got stuck connecting the Hootsuite MCP, puzzled by what URL to enter. Dominique spotted the problem: the setup text contained a placeholder like 'your-hootsuite-mcp-endpoint,' which was only an example the AI had written, not a real address. The fix: tell the AI to undo what it did, then ask it to go online, find the Hootsuite MCP, figure out how to connect, and follow the workaround prompt. Dominique added that the Hootsuite MCP can also upload drafts to your calendar and work with your inbox. Some people still see Hootsuite's older layout because the newer one hasn't been switched on for everyone yet."
+  }
+ ],
+ "keyTakeaways": [
+  "You don't need a coding background. Describe your problem plainly, use Plan mode, and let the AI ask you questions before it builds.",
+  "Make one 'app store' page that links to all your apps instead of sending people separate links.",
+  "GitHub Pages can host simple web apps for free; it's best for the part of an app people see and click.",
+  "No database? A CSV file (a text-only spreadsheet) can hold the data your web app displays.",
+  "Start every project by creating a new folder and opening it in VS Code; the folder sets what the AI can see.",
+  "Screenshots help: the AI can read a screenshot to understand the layout you want.",
+  "Ask for results in the formats people actually need, such as an Excel file, a PDF, or a zip of web pages.",
+  "Tokens are roughly words. Bigger models like Opus use more; try Sonnet first to stretch your monthly allowance.",
+  "If AI-written setup steps contain example text like 'your-endpoint,' don't paste it literally. Ask the AI to undo and find the real value.",
+  "Check color changes for accessibility (Section 508); a fun color scheme can make text unreadable."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "GitHub's AI assistant inside VS Code, offering models like Claude Opus and Sonnet.",
+   "howItWasUsed": "The participant built all their apps with it; Dominique used it to reorganize data and make files."
+  },
+  {
+   "name": "Claude",
+   "whatItIs": "Anthropic's AI assistant, available inside GitHub Copilot.",
+   "howItWasUsed": "The participant brainstormed ways to organize data with it; Dominique used Opus 4.8 and discussed Sonnet 5 and Haiku."
+  },
+  {
+   "name": "VS Code",
+   "whatItIs": "A free program for working with code and files, with an AI chat built in.",
+   "howItWasUsed": "Where Dominique worked with the spreadsheet, CSV, and web pages."
+  },
+  {
+   "name": "GitHub and GitHub Pages",
+   "whatItIs": "GitHub stores code projects; GitHub Pages publishes them as live web pages.",
+   "howItWasUsed": "The participant's apps are hosted as static pages; one saves data back to GitHub."
+  },
+  {
+   "name": "Python",
+   "whatItIs": "A popular programming language the AI uses behind the scenes for tasks like reading Excel files.",
+   "howItWasUsed": "The AI used it to read the colleague's spreadsheet and build the new Excel file."
+  },
+  {
+   "name": "Hootsuite and its MCP server",
+   "whatItIs": "A social media management tool, plus a connection that lets AI read and post Hootsuite content.",
+   "howItWasUsed": "Dominique pulled a list of all accounts through it; a participant was setting it up."
+  },
+  {
+   "name": "Microsoft Excel / CSV files",
+   "whatItIs": "Spreadsheet formats; CSV is a plain-text version with commas between columns.",
+   "howItWasUsed": "Used as the data source for web apps and as a deliverable for a colleague."
+  },
+  {
+   "name": "Microsoft Planner",
+   "whatItIs": "A Microsoft tool for tracking tasks on boards.",
+   "howItWasUsed": "The participant's media tracker copied its look but added search, filters, and export."
+  },
+  {
+   "name": "ChatGPT Sites",
+   "whatItIs": "A ChatGPT feature that turns a chat into a hosted website with version history.",
+   "howItWasUsed": "Described by Dominique; it couldn't be shown because it was blocked on the work network."
+  },
+  {
+   "name": "Claude artifacts",
+   "whatItIs": "A Claude feature that turns chat output into a small interactive page or app.",
+   "howItWasUsed": "Mentioned as the thing ChatGPT Sites competes with."
+  }
+ ],
+ "tips": [
+  "Talk to the AI in plain 'caveman speak,' for example: 'I have two spreadsheets that I need to talk to each other.'",
+  "Turn on Plan mode first and let the AI ask you questions about what you want before it builds anything.",
+  "When the plan is ready, say 'create a web app' and tell it to put the app on your GitHub; it can send you the link.",
+  "Start a project by creating a new folder in Finder (Mac) or File Explorer (Windows), then in VS Code choose File > Open Folder.",
+  "Drag the files you want to work with into your project folder so the AI can see them.",
+  "Paste a screenshot to show the AI a layout or format you want it to copy.",
+  "Export CSV files from Hootsuite and ask the AI to show only the numbers you care about, in a dashboard, PDF, or Excel file.",
+  "If you're running low on tokens near the end of the month, switch to a Sonnet model even for trickier tasks.",
+  "To connect the Hootsuite MCP, ask the AI to go online, find the MCP, and figure out how to connect, then give it the workaround prompt.",
+  "If the AI installed or configured something wrong, just tell it to undo what it did.",
+  "Watch the recorded setup walkthrough videos in the Applied AI team's General channel before asking for help; they cover common stumbling blocks.",
+  "Bring topics to office hours ahead of time by sending Dominique an email or chat message."
+ ],
+ "examplePrompts": [
+  "What are some different ways I could organize this? Can you recommend some stuff?",
+  "I have two spreadsheets that I need to talk to each other.",
+  "Create a web app.",
+  "Get me all the accounts in Hootsuite.",
+  "Can you make it black and yellow?",
+  "Actually, I don't like that. Change it back.",
+  "A client sent me this spreadsheet. They want my document to be organized the way theirs is. [screenshot attached] Notice in the social media tab of the attached spreadsheet, each facility has a cell in a column for each specific social media platform. A facility name is on the left and each of its social media platforms is to the right of it in associated columns, so each facility only takes up one row. Please make a new version of my document/web page that displays the data in this format.",
+  "Can you make me a spreadsheet version of this that I can send as an Excel file to the client? Also, can you package up the HTML version in a zip file that includes both the wide format and the old format?",
+  "I would like to connect to the Hootsuite MCP. Go online, find the MCP, and figure out how to connect to it.",
+  "Are you still connected to the Hootsuite MCP?"
+ ],
+ "cautions": [
+  "Building a GitHub access token into an app's code means anyone who can see the code could use that key to change your repo. Dominique called it clever but not very secure; only consider it for non-sensitive, public information.",
+  "Anything on a public GitHub page can be seen by anyone. Dominique only publishes information that's already public.",
+  "Contact lists with names and email addresses are personal information; handle them carefully and don't post them publicly.",
+  "When trying the Hootsuite MCP workaround, one model (Sonnet 5) refused, saying it wasn't secure; Dominique switched to Opus 4.8 to proceed. It's worth understanding why a model pushes back before overriding it.",
+  "AI-written instructions can contain placeholder text or mistakes. Don't copy example values like 'your-endpoint' as if they were real.",
+  "Opus models burn through your token allowance faster than Sonnet or Haiku.",
+  "Changing colors can create accessibility (Section 508) problems if text becomes hard to read.",
+  "ChatGPT Sites and the ChatGPT desktop work app were blocked on the work network and aren't available for work use.",
+  "Apps that call an outside AI service need an API key, and apps that only run on your own computer can't easily be shared.",
+  "Getting software installed depends on IT, so expect some waiting during setup."
+ ],
+ "qa": [
+  {
+   "question": "How is the media inquiry tracker saving new entries? Do you have a database?",
+   "answer": "The participant's app saves a spreadsheet file to their GitHub repo using a GitHub access token built into the app, shared only with the one teammate who uses it. Dominique found it clever but noted it may not be very secure."
+  },
+  {
+   "question": "Where did you get your software engineering degree?",
+   "answer": "The participant joked, 'From GitHub Copilot a couple weeks ago.' They were an art major with only basic web experience from years earlier."
+  },
+  {
+   "question": "How long have you been building AI apps?",
+   "answer": "Before these sessions, the participant only did general prompting with chat assistants. Actual app building started after these office hours began, about two months earlier."
+  },
+  {
+   "question": "Did you need some breakthrough, like installing a server or a virtual server?",
+   "answer": "No. The participant followed Dominique's setup directions to install GitHub Copilot, Python, and a couple of other programs, used Plan mode to talk through the problem, had the AI create a web app, and saved it to GitHub, which hosts it."
+  },
+  {
+   "question": "Can GitHub act like a server so I can test web pages?",
+   "answer": "Sort of. Dominique said it works best for front-end apps where you don't need to save lots of data. Since there's no database, use a CSV file to hold your data."
+  },
+  {
+   "question": "Could you save the data to SharePoint instead?",
+   "answer": "Dominique didn't know yet and said it would be great to find out."
+  },
+  {
+   "question": "I'm stuck on what URL to enter for the Hootsuite MCP. What do I put?",
+   "answer": "That URL was an example placeholder the AI wrote, not a real address. Tell the AI to undo what it set up, then ask it to find the Hootsuite MCP online, figure out how to connect, and follow the workaround prompt."
+  },
+  {
+   "question": "Why does my Hootsuite still show the old names for its tools?",
+   "answer": "Hootsuite has a newer layout, but it hasn't been switched on for everyone yet. Dominique was already using the new version, which is why some names sounded unfamiliar."
+  }
+ ],
+ "demos": [
+  {
+   "what": "A participant's personal 'app store' and three work apps",
+   "steps": [
+    "Build each app by describing the problem to GitHub Copilot in Plan mode.",
+    "Publish each app as a static page on GitHub.",
+    "Create one web page that links to all the apps.",
+    "Share that single page with the team."
+   ],
+   "outcome": "A filterable research study browser, a searchable media inquiry tracker with export, and an instant red/green comparison report, all built by someone with no coding degree."
+  },
+  {
+   "what": "One combined list of social media accounts with a web page to browse it",
+   "steps": [
+    "Use the Hootsuite MCP connection to export every account by platform into a CSV file.",
+    "Have the AI read a public social media directory web page to get full account names.",
+    "Add spreadsheets from colleagues with extra details.",
+    "Ask the AI to combine everything into one CSV and build a web page to display it."
+   ],
+   "outcome": "A browsable, filterable web page of accounts; a quick color change showed how easy updates are (and how colors can hurt readability)."
+  },
+  {
+   "what": "Reorganizing data to match a colleague's spreadsheet layout",
+   "steps": [
+    "Drag the colleague's Excel file into the project folder.",
+    "Attach the file and a screenshot of the layout in the chat.",
+    "Describe the target layout: one row per facility, one column per platform.",
+    "Let the AI use Python to read the file and work out how to group the accounts.",
+    "Open the new web page in a browser to check it.",
+    "Ask for an Excel version and a zip of both web page layouts."
+   ],
+   "outcome": "A wide-format web page with clickable links, an Excel file styled like the colleague's sheet, and a zip of both web pages with the data built in, using about 0.1 percent of the monthly token allowance."
+  }
+ ],
+ "publicLinks": [
+  "https://department.va.gov (Dominique noted the VA social media directory is linked at the bottom of the page)",
+  "https://chatgpt.com"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260723_130525-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

@@ -1,0 +1,520 @@
+[
+ {
+  "slug": "what-is-ai",
+  "order": 1,
+  "module": "Foundations",
+  "level": "Beginner",
+  "title": "What is AI, really?",
+  "subtitle": "A plain-English look at what's happening when you chat with an AI, and what it can and can't do.",
+  "minutes": 10,
+  "icon": "Sparkles",
+  "summary": "AI chat tools like ChatGPT and Claude run on large language models: programs that write by predicting the next word, over and over. This lesson explains that idea, the words you'll hear everywhere, how a chatbot differs from a search engine, and why the easiest way to learn AI is to ask it.",
+  "relatedSessions": [
+   "2026-04-23-ai-basics-and-homemade-tools",
+   "2026-05-07-claude-101",
+   "2026-10-01-show-and-tell-tokens-and-design",
+   "2025-12-17-getting-set-up-for-vibe-coding",
+   "2025-12-15-spreadsheet-to-dashboard"
+  ],
+  "headings": [
+   "AI is a very good word-guesser",
+   "The words you'll hear: generative AI, models, and brand names",
+   "A chatbot is not a search engine",
+   "It can see, read, and listen: multimodal AI",
+   "Built *with* AI is not the same as AI *inside*",
+   "The software that teaches you how to use it"
+  ]
+ },
+ {
+  "slug": "talking-to-ai",
+  "order": 2,
+  "module": "Foundations",
+  "level": "Beginner",
+  "title": "Talking to AI: prompts that work",
+  "subtitle": "Simple habits that turn so-so AI answers into great ones.",
+  "minutes": 12,
+  "icon": "MessageSquareText",
+  "summary": "A prompt is just what you type to the AI. This lesson gives you Dominique's go-to recipe (Role, Goal, Context, Format, Constraints) plus habits that make a big difference: show examples, ask the AI to ask you questions, change one thing at a time, and save the prompts that worked.",
+  "relatedSessions": [
+   "2026-04-23-ai-basics-and-homemade-tools",
+   "2026-05-07-claude-101",
+   "2026-06-04-what-your-audience-wants",
+   "2025-12-18-polishing-a-dashboard-with-screenshots",
+   "2026-07-23-spreadsheets-into-web-apps"
+  ],
+  "headings": [
+   "A prompt is instructions for a smart new coworker",
+   "The recipe: Role, Goal, Context, Format, Constraints",
+   "Show, don't just tell",
+   "Ask the AI to ask *you* questions",
+   "One change at a time",
+   "Talk instead of type",
+   "Let the AI improve your prompt",
+   "Behind the scenes: system instructions vs. your message",
+   "Save the prompts that worked"
+  ]
+ },
+ {
+  "slug": "tokens-and-memory",
+  "order": 3,
+  "module": "Foundations",
+  "level": "Beginner",
+  "title": "Tokens, context windows, and why long chats go bad",
+  "subtitle": "Why your AI gets forgetful and expensive in long chats, and the simple fix.",
+  "minutes": 12,
+  "icon": "Coins",
+  "summary": "AI tools count everything in tokens, and they can only hold so many in mind at once. Because the AI re-reads the whole chat with every message, long conversations get worse and burn through your allowance. Learn the fix: fresh chats, handoff files, and the right-size model.",
+  "relatedSessions": [
+   "2026-04-23-ai-basics-and-homemade-tools",
+   "2026-05-07-claude-101",
+   "2026-07-23-spreadsheets-into-web-apps",
+   "2026-10-01-show-and-tell-tokens-and-design",
+   "2026-06-04-what-your-audience-wants",
+   "2026-09-10-building-a-second-brain"
+  ],
+  "headings": [
+   "What's a token?",
+   "The context window: the AI's short-term memory",
+   "Why long chats go bad",
+   "Why long chats cost so much",
+   "The chart that says it all",
+   "Start fresh without starting over",
+   "Usage limits are real",
+   "Pick the right-size model"
+  ]
+ },
+ {
+  "slug": "checking-ai-work",
+  "order": 4,
+  "module": "Foundations",
+  "level": "Beginner",
+  "title": "Trust, but verify: hallucinations and checking AI's work",
+  "subtitle": "AI is a fast, helpful worker that sometimes gets things wrong. Here's how to catch it.",
+  "minutes": 12,
+  "icon": "SearchCheck",
+  "summary": "AI can state false things with total confidence, and AI-built tools can look right while showing wrong numbers. This lesson explains hallucinations and grounding, walks through real mistakes the team caught, and gives you simple checks anyone can do.",
+  "relatedSessions": [
+   "2025-12-15-spreadsheet-to-dashboard",
+   "2026-01-08-form-that-writes-your-report",
+   "2026-03-20-monthly-averages-app",
+   "2026-08-24-ai-collects-google-analytics",
+   "2026-09-10-building-a-second-brain",
+   "2026-11-19-setup-guide-accessibility-3d"
+  ],
+  "headings": [
+   "When AI makes things up",
+   "Closed book vs. open book: grounding",
+   "Real mistakes the team caught",
+   "\"I fixed it.\" Allegedly.",
+   "Test with a number you already know",
+   "Two AIs checking each other (plus you)",
+   "Accessibility claims need checking too",
+   "You're the human in the loop"
+  ]
+ },
+ {
+  "slug": "safety-first",
+  "order": 5,
+  "module": "Foundations",
+  "level": "Beginner",
+  "title": "Safety first: using AI responsibly at VA",
+  "subtitle": "The rules of the road, so you can use AI with confidence.",
+  "minutes": 14,
+  "icon": "ShieldCheck",
+  "summary": "AI is powerful, and at VA it comes with responsibilities. Learn which data can go into which tools, how to keep secrets safe, how much freedom to give an AI agent, and why AI chats can be federal records.",
+  "relatedSessions": [
+   "2026-08-27-from-chatbots-to-ai-teams",
+   "2026-11-05-skills-projects-and-analytics",
+   "2026-11-06-step-by-step-vs-code-and-copilot",
+   "2026-10-29-show-and-tell-utm-codes-first-skill",
+   "2026-04-02-ai-agent-cleans-downloads-folder",
+   "2026-12-10-ai-does-the-clicking"
+  ],
+  "headings": [
+   "The golden rule: right tool, right data",
+   "Personal accounts are for personal use",
+   "Get software the safe way",
+   "Keep passwords and keys out of the chat",
+   "Public means public",
+   "Read a skill before you install it",
+   "How much freedom should an AI agent have?",
+   "Your AI chats may be federal records",
+   "Accessibility and the human in the loop"
+  ]
+ },
+ {
+  "slug": "which-ai-tool",
+  "order": 6,
+  "module": "Tools & setup",
+  "level": "Beginner",
+  "title": "The AI tool lineup: which AI is which?",
+  "subtitle": "Copilot, Claude, ChatGPT, Gemini, Perplexity: a friendly field guide to all the names.",
+  "minutes": 11,
+  "icon": "LayoutGrid",
+  "summary": "There are a lot of AI tools, and several of them are called Copilot. This lesson sorts out who's who, explains why the same AI \"brain\" shows up inside many different apps, and shows you how to pick the right model size so you don't burn through your allowance.",
+  "relatedSessions": [
+   "2026-10-01-show-and-tell-tokens-and-design",
+   "2026-10-22-first-look-at-claude-desktop",
+   "2026-06-17-tour-of-google-ai-tools",
+   "2026-09-17-mining-your-year-with-m365-copilot",
+   "2026-06-11-show-and-tell-first-builds",
+   "2026-05-07-claude-101"
+  ],
+  "headings": [
+   "Brains and bodies: models vs. tools",
+   "The two Copilots",
+   "Claude: one name, many doors",
+   "ChatGPT, Google's tools, and Perplexity",
+   "So which one should I use?",
+   "Big brain or small brain? Opus, Sonnet, and Haiku",
+   "The model picker, Auto, and \"What model are you?\"",
+   "AI is moving fast"
+  ]
+ },
+ {
+  "slug": "computer-basics",
+  "order": 7,
+  "module": "Tools & setup",
+  "level": "Beginner",
+  "title": "Computer basics for AI: files, folders, the terminal, and VS Code",
+  "subtitle": "The handful of computer ideas that make working with AI click.",
+  "minutes": 11,
+  "icon": "Monitor",
+  "summary": "AI that works on your computer saves files, opens folders, and runs commands. This lesson explains files, folders, paths, and extensions in plain English, shows why every AI project gets its own empty folder, and tours the terminal and the VS Code window so nothing on screen feels scary.",
+  "relatedSessions": [
+   "2026-10-15-research-assistant-and-vs-code-tour",
+   "2026-09-11-github-copilot-setup-part-2",
+   "2026-06-11-show-and-tell-first-builds",
+   "2025-12-15-spreadsheet-to-dashboard",
+   "2026-08-20-spreadsheet-to-pdf-report",
+   "2026-11-05-skills-projects-and-analytics"
+  ],
+  "headings": [
+   "Why a few computer basics matter",
+   "Files, folders, paths, and extensions",
+   "Every AI project gets its own new, empty folder",
+   "Keep code projects off OneDrive",
+   "The terminal: a text window you can mostly ignore",
+   "A tour of the VS Code window",
+   "Three things you'll meet early: CSV, zip, and localhost"
+  ]
+ },
+ {
+  "slug": "getting-set-up",
+  "order": 8,
+  "module": "Tools & setup",
+  "level": "Next steps",
+  "title": "Getting AI on your VA computer (VS Code + GitHub Copilot)",
+  "subtitle": "The five-step journey from \"I want AI that works with my files\" to your first prompt.",
+  "minutes": 13,
+  "icon": "Wrench",
+  "summary": "Getting an AI that works with your own files onto a VA computer takes a few requests and some patience. This lesson walks through the five-part journey (join VA's GitHub, request Copilot, check approved versions, ask IT for the software, and sign in), the mistakes that trip people up, and how to tell it worked.",
+  "relatedSessions": [
+   "2026-11-06-step-by-step-vs-code-and-copilot",
+   "2026-11-10-signing-in-to-github-copilot",
+   "2026-09-11-github-copilot-setup-part-1",
+   "2026-09-11-github-copilot-setup-part-2",
+   "2026-05-14-github-copilot-on-your-va-computer",
+   "2026-11-19-setup-guide-accessibility-3d"
+  ],
+  "headings": [
+   "Why bother? AI that works with your files",
+   "Before you start",
+   "The five-step journey",
+   "Approved version, not newest (the Node.js trap)",
+   "How to tell it worked (and your first five minutes)",
+   "When something goes wrong",
+   "Let the AI help you set up the AI",
+   "The other road: Claude Desktop"
+  ]
+ },
+ {
+  "slug": "m365-copilot-second-brain",
+  "order": 9,
+  "module": "Tools & setup",
+  "level": "Next steps",
+  "title": "Microsoft 365 Copilot and your AI \"second brain\"",
+  "subtitle": "Let AI remember what you did all year, and keep it organized.",
+  "minutes": 12,
+  "icon": "Brain",
+  "summary": "Microsoft 365 Copilot can already see your work email, chats, meetings, and files. This lesson shows how to use it to rebuild a month of accomplishments with sources, how a \"second brain\" of linked notes keeps that knowledge searchable, and how two AIs can check each other or even work together, with you reviewing everything.",
+  "relatedSessions": [
+   "2026-09-10-building-a-second-brain",
+   "2026-09-17-mining-your-year-with-m365-copilot",
+   "2026-09-24-classification-ai-and-form-filling",
+   "2026-10-15-research-assistant-and-vs-code-tour",
+   "2026-10-27-one-ai-driving-another"
+  ],
+  "headings": [
+   "The AI that already knows your work",
+   "Rebuild your year, one month at a time",
+   "A beginner-safe monthly evidence prompt",
+   "What's a \"second brain\"?",
+   "Building and viewing your second brain",
+   "Two AIs checking each other (plus you)",
+   "One AI driving another",
+   "Check before you mine"
+  ]
+ },
+ {
+  "slug": "vibe-coding-first-app",
+  "order": 10,
+  "module": "Building",
+  "level": "Next steps",
+  "title": "Vibe coding: build your first app (no coding required)",
+  "subtitle": "Describe the tool you wish you had, and let AI write the code while you steer.",
+  "minutes": 14,
+  "icon": "Hammer",
+  "summary": "Vibe coding means building a small app by describing it to an AI in plain English. You steer; the AI writes the code. This lesson covers what makes a great first project and the recipe the Applied AI team used again and again, from a sample file to a tool you can share.",
+  "relatedSessions": [
+   "2025-12-15-spreadsheet-to-dashboard",
+   "2026-01-08-form-that-writes-your-report",
+   "2026-01-16-one-click-leadership-report-app",
+   "2026-02-19-building-an-interactive-map-app",
+   "2026-03-20-monthly-averages-app",
+   "2026-07-23-spreadsheets-into-web-apps"
+  ],
+  "headings": [
+   "What is vibe coding?",
+   "Built with AI is not the same as AI inside",
+   "Pick a great first project",
+   "The recipe, step by step",
+   "Tell the AI where your app will live",
+   "Test, give feedback, repeat",
+   "Sample data, edge cases, and checking the math",
+   "See it in action"
+  ]
+ },
+ {
+  "slug": "data-to-dashboards",
+  "order": 11,
+  "module": "Building",
+  "level": "Next steps",
+  "title": "From spreadsheet to insight: data, dashboards, and reports",
+  "subtitle": "Get the right data out, let AI find the story, and turn it into something leadership can read.",
+  "minutes": 14,
+  "icon": "BarChart3",
+  "summary": "Most work data already lives in spreadsheets and exports. Learn to pull the right data, ask AI what it means, build a dashboard you update by dragging in a new file, and turn it into a polished PDF, while keeping data private and the math honest.",
+  "relatedSessions": [
+   "2026-06-04-what-your-audience-wants",
+   "2026-03-06-fiscal-year-facebook-dashboard",
+   "2026-08-20-spreadsheet-to-pdf-report",
+   "2026-09-04-interactive-dashboard-then-pdf",
+   "2026-10-29-show-and-tell-utm-codes-first-skill",
+   "2026-01-20-planning-a-quarterly-report-dashboard"
+  ],
+  "headings": [
+   "Start with the right file: CSV beats PDF",
+   "Export the right data, and only what you need",
+   "Ask AI what your audience wants",
+   "Dashboards that update when you drag in a new file",
+   "Privacy by design: nothing gets uploaded",
+   "From data to a polished, on-brand PDF",
+   "Track your links and keep your history",
+   "Check the math before you share"
+  ]
+ },
+ {
+  "slug": "git-and-github",
+  "order": 12,
+  "module": "Building",
+  "level": "Next steps",
+  "title": "Git, GitHub, and publishing your work",
+  "subtitle": "Save points for your projects, an online home for them, and a free way to turn them into websites.",
+  "minutes": 13,
+  "icon": "GitBranch",
+  "summary": "Git keeps save points for your projects, GitHub gives them a home online, and GitHub Pages turns them into free websites. The best part: you can ask the AI to do the Git work for you. This lesson explains the words, the publishing steps, and what should never go public.",
+  "relatedSessions": [
+   "2025-12-16-moving-an-app-from-claude-to-vs-code",
+   "2026-07-16-browsers-connectors-and-github",
+   "2026-09-11-github-copilot-setup-part-2",
+   "2026-11-06-step-by-step-vs-code-and-copilot",
+   "2026-11-12-building-and-sharing-skills",
+   "2026-01-16-one-click-leadership-report-app"
+  ],
+  "headings": [
+   "Why should a non-coder care?",
+   "Git: save points for your project",
+   "GitHub, in plain words",
+   "Let the AI do the Git work",
+   "GitHub Pages: a free website from a repo",
+   "Public vs. private: think before you publish",
+   "After you publish: caching and an App Store page",
+   "VA's GitHub Enterprise vs. a personal GitHub"
+  ]
+ },
+ {
+  "slug": "making-media",
+  "order": 13,
+  "module": "Building",
+  "level": "Next steps",
+  "title": "Making images, designs, and video with AI",
+  "subtitle": "From a single picture to an on-brand carousel to an animated video, here's what AI can make and how to keep it good.",
+  "minutes": 15,
+  "icon": "Palette",
+  "summary": "AI can make pictures, editable designs, slides, animations, video clips, and even 3D scenes. Tour the tools the Applied AI team tried, with Dominique's real examples, and learn to keep results on-brand, accessible, and far from generic \"AI slop.\"",
+  "relatedSessions": [
+   "2026-05-28-on-brand-graphics-with-claude-design",
+   "2026-06-25-hootsuite-mcp-and-ai-images",
+   "2026-08-13-video-clips-and-videos-with-ai",
+   "2026-10-08-setup-animation-and-a-20-minute-website",
+   "2026-11-19-setup-guide-accessibility-3d",
+   "2026-12-10-ai-does-the-clicking"
+  ],
+  "headings": [
+   "AI can make more than words",
+   "Making pictures with AI",
+   "Design systems and Claude Design",
+   "Slides and presentations",
+   "Animations written as code",
+   "Video tools the AI can drive",
+   "3D with Blender, through MCP",
+   "Make it accessible, and avoid AI slop"
+  ]
+ },
+ {
+  "slug": "agents",
+  "order": 14,
+  "module": "Automation",
+  "level": "Next steps",
+  "title": "Agents: AI that does the work, not just the talking",
+  "subtitle": "Meet the kind of AI that can open your files, make a plan, and finish the job while you supervise.",
+  "minutes": 14,
+  "icon": "Bot",
+  "summary": "A chatbot tells you how to do something. An agent actually does it: it reads your files, makes a plan, and carries it out. This lesson shows how to work with an agent safely in VS Code, from picking the right mode to deciding how much freedom to give it.",
+  "relatedSessions": [
+   "2026-04-02-ai-agent-cleans-downloads-folder",
+   "2025-12-18-polishing-a-dashboard-with-screenshots",
+   "2026-08-20-spreadsheet-to-pdf-report",
+   "2026-06-11-show-and-tell-first-builds",
+   "2026-10-27-teaching-ai-a-scheduling-website",
+   "2026-09-04-interactive-dashboard-then-pdf"
+  ],
+  "headings": [
+   "Chatbots talk. Agents do.",
+   "Ask, Plan, Agent: pick the right mode",
+   "How much freedom? Approval levels",
+   "Real example: cleaning up a messy Downloads folder",
+   "Safety habit: move, don't delete",
+   "Watch what it actually does",
+   "Picking a model and an effort level",
+   "Leave instructions for next time"
+  ]
+ },
+ {
+  "slug": "skills",
+  "order": 15,
+  "module": "Automation",
+  "level": "Next steps",
+  "title": "Skills: teach your AI a task once",
+  "subtitle": "Write the recipe once, and your AI follows it the same way every time.",
+  "minutes": 14,
+  "icon": "BookMarked",
+  "summary": "A skill is a saved instruction file, called SKILL.md, that teaches your AI how to do one job your way. Think of it as a standard operating procedure for your AI. This lesson shows when to make one, the easiest way to build it (let the AI write it), and how to run, improve, share and safely install skills.",
+  "relatedSessions": [
+   "2026-05-21-ai-skills-explained",
+   "2026-11-12-building-and-sharing-skills",
+   "2026-12-03-policy-skills-and-artifacts",
+   "2026-10-02-ai-collects-monthly-analytics",
+   "2026-10-27-teaching-ai-a-scheduling-website",
+   "2026-11-05-skills-projects-and-analytics"
+  ],
+  "headings": [
+   "What a skill is",
+   "What's inside a SKILL.md",
+   "When to make a skill",
+   "The easiest way: do it once, then save it",
+   "The other way: describe the job",
+   "Running and improving a skill",
+   "Saving, sharing, and installing safely",
+   "Real skills from the community"
+  ]
+ },
+ {
+  "slug": "mcp-connectors",
+  "order": 16,
+  "module": "Automation",
+  "level": "Power user",
+  "title": "MCP and connectors: plugging AI into your tools",
+  "subtitle": "Give your AI a cord to the apps you already use, so it fetches the data instead of you.",
+  "minutes": 13,
+  "icon": "Plug",
+  "summary": "On its own, an AI is stuck inside its chat box. MCP is an open standard, like a USB-C port for AI, that lets it connect to other apps, learn what it can do there, and do it with your permission. This lesson explains MCP and connectors in plain English, walks through a real Hootsuite example, and helps you choose between MCP, an API, and browser control.",
+  "relatedSessions": [
+   "2026-07-02-what-mcp-is",
+   "2026-06-25-hootsuite-mcp-and-ai-images",
+   "2026-07-16-browsers-connectors-and-github",
+   "2026-08-13-video-clips-and-videos-with-ai",
+   "2026-09-24-classification-ai-and-form-filling",
+   "2026-10-29-show-and-tell-utm-codes-first-skill"
+  ],
+  "headings": [
+   "Without connections, AI is stuck in its chat box",
+   "MCP: a USB-C port for AI",
+   "Connectors in Claude and other apps",
+   "From data exporter to data director",
+   "Real example: the Hootsuite MCP",
+   "API, MCP, or browser control: which one?",
+   "Setting it up: you don't need to understand the plumbing",
+   "More examples: 3D, analytics, and beyond"
+  ]
+ },
+ {
+  "slug": "browser-automation",
+  "order": 17,
+  "module": "Automation",
+  "level": "Power user",
+  "title": "AI that clicks for you: browser automation",
+  "subtitle": "Let your AI open websites, click, type and fill in forms while you watch and approve.",
+  "minutes": 15,
+  "icon": "MousePointerClick",
+  "summary": "With a free tool called Playwright, an AI agent can use websites the way you do: open pages, click buttons, read numbers and fill in forms. You log in, the AI does the clicking, and you review before anything is submitted. This lesson covers how it works, how to set the AI up for success, and real examples from the community.",
+  "relatedSessions": [
+   "2026-05-11-ai-drives-a-browser-for-metrics",
+   "2026-08-06-letting-ai-drive-a-browser",
+   "2026-08-24-ai-collects-google-analytics",
+   "2026-10-27-teaching-ai-a-scheduling-website",
+   "2026-11-20-voice-commands-drive-a-browser",
+   "2026-12-10-ai-does-the-clicking"
+  ],
+  "headings": [
+   "What browser automation is",
+   "Two ways to give your AI a browser",
+   "You log in. Always.",
+   "Set the AI up for success",
+   "Bookmarks and voice: open sites by name",
+   "Browser control vs. MCP and APIs",
+   "Real things colleagues automated",
+   "Safety rules for AI that clicks"
+  ]
+ },
+ {
+  "slug": "ai-teams",
+  "order": 18,
+  "module": "Automation",
+  "level": "Power user",
+  "title": "What's next: from chatbots to AI teams",
+  "subtitle": "AI is moving from one helper you chat with to a team of helpers you manage.",
+  "minutes": 12,
+  "icon": "Users",
+  "summary": "The next shift in AI is from giving one chatbot a task to giving a team of AI agents a job. A manager agent hands pieces of work to specialists and brings the result back to you for review. This lesson explains that shift, the skills you'll need to manage it well, and how to keep learning as AI keeps changing.",
+  "relatedSessions": [
+   "2026-08-27-from-chatbots-to-ai-teams",
+   "2026-04-23-ai-basics-and-homemade-tools",
+   "2026-10-29-show-and-tell-utm-codes-first-skill",
+   "2026-09-04-interactive-dashboard-then-pdf",
+   "2026-11-12-building-and-sharing-skills",
+   "2026-10-15-research-assistant-and-vs-code-tour"
+  ],
+  "headings": [
+   "The big shift: from chatting to managing",
+   "From tasks to jobs, and from waiting to walking away",
+   "A \"chief of staff\" and its specialists",
+   "Context engineering: set your agents up to succeed",
+   "Not \"can it?\" but \"should it?\"",
+   "Humans in the loop, and federal records",
+   "AI is moving fast: how to keep up",
+   "Your next step"
+  ]
+ }
+]

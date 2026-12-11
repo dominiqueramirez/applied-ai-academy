@@ -1,0 +1,243 @@
+{
+ "slug": "2026-01-08-form-that-writes-your-report",
+ "date": "2026-01-08",
+ "title": "Building a fill-in-the-form report generator and fixing a date bug",
+ "oneLiner": "Dominique, a colleague, and a new teammate fine-tune an AI-built form that writes a weekly report for you, using marked-up screenshots and patient back-and-forth with the AI, then hunt down why a dashboard showed the wrong dates.",
+ "type": "build-session",
+ "durationMin": 56,
+ "topics": [
+  "apps",
+  "data"
+ ],
+ "summary": "Dominique had built a second tool for a colleague's weekly report: a form where you type into fields on the left and a neatly formatted report appears on the right. It replaces hand-building the page in design software. Dominique filled it with sample data so every code change shows up immediately.\n\nThe colleague asked for a few tweaks: a little space between the numbered circles and the box borders, and an optional notes section for one-off items. Dominique suggested moving each heading up beside its number to save space. Then Dominique wrote one detailed request covering all of it. The AI reread the code, made the changes, and explained what it did, including a checkbox that turns the notes box on and off.\n\nGetting the alignment exactly right took several rounds. Dominique drew on screenshots with the Windows Snipping Tool's ruler to show what was wrong, and stayed patient and specific. A new teammate who joined the call suggested setting rules for headings that run one, two, or three lines. The AI added a minimum height so the text always clears the number. They tested all three cases, and it worked.\n\nThey also covered sharing. Opening the tool inside Teams doesn't work because its styling and code files don't load. Instead, share a zip file that people download and open, or bookmark it in their browser. Finally, they fixed a bug: the weekly dashboard showed today's date instead of the real report dates. The AI found the code expected a different date format than the spreadsheet used, so it was quietly falling back to today's date. The teammate then spotted that \"Dec 31 – 6\" was confusing, so the AI changed it to \"Dec 31 – Jan 6\" everywhere. Dominique's big point: you don't need to know how to code.",
+ "chapters": [
+  {
+   "time": "00:16",
+   "title": "A form that writes the report for you",
+   "explanation": "Dominique showed the new tool. On the left are boxes you fill in field by field. On the right, the full report builds itself in the right layout. It even fills in today's date, which you can change. Dominique explained why it starts with sample data: when you ask the AI to change the design, you want to see the effect immediately with every field filled in. That sample data was typed in or pulled from a screenshot of an old report. Now the colleague has two tools: the dashboard for the top numbers and this form for the written part."
+  },
+  {
+   "time": "02:23",
+   "title": "Small design requests and an optional notes box",
+   "explanation": "The colleague asked for a bit of white space between each numbered circle and the blue line of its box. The colleague also asked for an optional notes section for the occasional item that doesn't fit the usual boxes. Ideally there'd be a checkbox on the left to turn it on, with the note appearing across the page above the divider line. Dominique joked that the colleague was looking a gift horse in the mouth, but this is exactly how these tools get better: you use them, notice what's missing, and ask."
+  },
+  {
+   "time": "04:57",
+   "title": "Planning the layout on a screenshot",
+   "explanation": "Dominique took a screenshot and drew on it to plan the changes. The colleague asked about the ruler on screen. Dominique explained it's part of the Windows Snipping Tool: press Ctrl+R to bring up a ruler, scroll your mouse wheel to change its angle, and draw straight, professional-looking lines instead of wobbly ones. Dominique pointed out wasted space under each number and suggested moving the heading up next to the number. That frees room for text and for the new notes box, so the page doesn't feel cramped."
+  },
+  {
+   "time": "11:58",
+   "title": "One clear prompt with several changes",
+   "explanation": "Back in VS Code, Dominique explained that VS Code is technically just a coding program, but it gives access to AI coding agents. They were using Claude Opus 4.5. Dominique pasted the marked-up screenshot and wrote one request covering three things: add a toggle in the sidebar for a new notes section, move the numbers down so they don't touch the blue lines, and bring the headings in line with the numbers to save white space. Each item described the problem and the result wanted, not how to code it."
+  },
+  {
+   "time": "14:28",
+   "title": "You don't need to know how to code",
+   "explanation": "As the AI worked, Dominique said this is why they like showing people the process: you don't need to know how to code. The AI first reread the project's files to refamiliarize itself, since it had been a while. Then it made the changes and wrote a summary in plain words. It added an optional notes section with a checkbox, a heading field, and a text editor. It moved the number circles down a few pixels and reduced the space above the headings. It even updated the Clear Form button to reset the new fields. The note box worked better than Dominique expected."
+  },
+  {
+   "time": "18:13",
+   "title": "Multimodal AI: show, don't just tell",
+   "explanation": "Dominique explained that these AI tools are \"multimodal,\" meaning they accept different kinds of input. You can type, but you can also share screenshots. So Dominique drew arrows on a screenshot: this should go there, this should move up. Then Dominique pasted it with a polite note: \"This is almost exactly what I needed. Thanks.\" Dominique added, \"You should be kind to the AI,\" and the colleague joked that when the machines take over, they'll remember who was kind."
+  },
+  {
+   "time": "21:21",
+   "title": "Should you still learn HTML and CSS?",
+   "explanation": "The colleague loved that you don't have to know HTML anymore. Dominique, who learned JavaScript, HTML, and CSS in college, said that knowledge is handy mainly for recognizing terms. For example, line-height is spacing between lines of text, a pixel is a tiny dot on the screen, and margin is space around something. But you don't need to know how to code a web page anymore. You can just say \"it's too far to the left, move it to the right\" and wait for the AI to do it."
+  },
+  {
+   "time": "23:05",
+   "title": "When the AI keeps missing: be patient and specific",
+   "explanation": "Some fixes took several tries. Dominique admitted going back and forth \"can be a little bit tedious\" and kept restating the problem: the number is still higher than the header, see the screenshot. On one try, the AI explained its reasoning. The box had 16 pixels of padding (inner space), but the number circle sat 8 pixels from the top, so the heading started lower than the number. It pulled the heading up to match. Dominique's response: \"I'll be the judge of that, AI.\" Always check the result yourself."
+  },
+  {
+   "time": "26:23",
+   "title": "Tightening the spacing",
+   "explanation": "With headings centered on their numbers, long headings wrapped onto a second line, so they reduced the spacing between heading lines. Then the paragraph text in one box was touching the number. Dominique asked the AI to push the paragraph text down, but it only looked right in the boxes with two-line headings. Dominique tested a theory by typing longer text into box 1 and confirmed it: headings with only one line left the paragraph sitting too close to the number circle. Testing a theory with different content is a simple, powerful way to find the real cause."
+  },
+  {
+   "time": "32:19",
+   "title": "A teammate's idea: rules for different heading lengths",
+   "explanation": "The new teammate pointed out that AI works best with clear rules, spelled out step by step. The colleague's idea: always leave a set amount of space below the number circle, and handle one-line and two-line headings differently. The AI agreed and added a minimum height to headings so the paragraph always clears the number. Dominique said the teammate's approach was better than the original plan. Then they tested the edge cases, headings of one, two, and three lines. The result was, in Dominique's words, \"good enough for government.\""
+  },
+  {
+   "time": "38:49",
+   "title": "Sharing a tool that lives on your computer",
+   "explanation": "Dominique sent the latest version as a zip file in the chat. It's \"your own personal little web page\" that doesn't exist anywhere else. The colleague asked about sharing it on a Teams channel. Dominique tried, but opening the page inside Teams didn't work. Teams loaded the HTML without the CSS (look) and JavaScript (behavior) files. The answer: upload the zip, have people download and extract it, and open index.html. The teammate found it could be bookmarked in the browser. Dominique offered to host it on GitHub, and the colleague preferred to keep it off the internet for now."
+  },
+  {
+   "time": "43:30",
+   "title": "Bug hunt: why the dashboard showed today's date",
+   "explanation": "The colleague's weekly dashboard had started showing the wrong dates after new data was loaded. The teammate noticed it showed today's date as both start and end. Dominique shared screenshots and the correct date ranges with the AI. The AI found the cause: the code expected dates written one way (separated by dashes), but the spreadsheet used month/day/year. When it couldn't read a date, it quietly used today's date instead. Dominique suspected earlier tests passed because they used sample data. Lesson: test with your real data, not just samples."
+  },
+  {
+   "time": "51:18",
+   "title": "A fresh pair of eyes: dates that cross months",
+   "explanation": "After the fix, the teammate spotted something confusing. A week shown as \"December 31 – 6\" doesn't make it obvious the 6 is in January. Dominique asked the AI to include the other month's abbreviation whenever a range crosses months, for example \"Dec 31 – Jan 6\". The AI found three places to fix, and they hunted for the third until they found it in a gray summary box. The lesson: having someone else look at your tool catches problems you've stopped noticing."
+  }
+ ],
+ "keyTakeaways": [
+  "Build sample data into your tool so you can see every design change immediately.",
+  "You can bundle several changes into one clear prompt. Describe each problem and the result you want, not the code.",
+  "Draw on screenshots (arrows, lines, circles) to show the AI exactly what you mean. The Windows Snipping Tool's ruler (Ctrl+R) helps you draw straight lines.",
+  "Expect some back-and-forth on fine layout details. Restate the problem clearly and attach a fresh screenshot each time.",
+  "Give the AI rules for different situations (one-line vs. two-line headings) instead of fixing one example at a time.",
+  "Test edge cases, like short, long, and very long text, before calling it done.",
+  "Test with your real data, not only sample data. Some bugs (like date formats) only show up with real files.",
+  "A local HTML tool won't run inside Teams' file viewer. Share it as a zip that people download and open, or bookmark it.",
+  "Have someone else review your tool. A fresh pair of eyes caught the confusing cross-month dates.",
+  "You don't need to know how to code, but knowing a few words like padding, margin, and pixel helps you describe what you want."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free Microsoft program for writing and editing code that also gives access to AI coding agents.",
+   "howItWasUsed": "Dominique opened the report tool and the dashboard projects in it and made all changes through the AI chat."
+  },
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "The AI assistant inside VS Code that edits code from plain-English requests.",
+   "howItWasUsed": "It added the notes toggle, adjusted spacing, fixed the date bug, and updated the date formatting."
+  },
+  {
+   "name": "Claude Opus 4.5",
+   "whatItIs": "An AI model from Anthropic, selectable inside GitHub Copilot.",
+   "howItWasUsed": "The model used for this session. Dominique said, \"I like Opus. Opus is pretty good.\""
+  },
+  {
+   "name": "Windows Snipping Tool",
+   "whatItIs": "The built-in Windows screenshot tool, which lets you draw on screenshots.",
+   "howItWasUsed": "Dominique used it to capture and mark up screenshots, including its ruler (Ctrl+R) to draw straight lines."
+  },
+  {
+   "name": "Microsoft Teams",
+   "whatItIs": "Microsoft's chat, meeting, and file-sharing app.",
+   "howItWasUsed": "Used to add a teammate to the team, share the zipped tool in chat, and test whether the tool could run from a channel's Files tab (it couldn't)."
+  },
+  {
+   "name": "Web browser bookmarks",
+   "whatItIs": "Saved shortcuts to pages in your browser.",
+   "howItWasUsed": "The teammate opened the local tool in a browser and saved it as a favorite to reopen it easily."
+  },
+  {
+   "name": "Adobe InDesign",
+   "whatItIs": "A page-layout program for designing reports.",
+   "howItWasUsed": "The old way of building this report. The new form tool means teammates don't need it."
+  },
+  {
+   "name": "Adobe Acrobat",
+   "whatItIs": "Adobe's program for viewing and editing PDF files.",
+   "howItWasUsed": "Mentioned as a possible next step: print the report to PDF and bring it into Acrobat."
+  },
+  {
+   "name": "GitHub",
+   "whatItIs": "A website for storing code and hosting web pages.",
+   "howItWasUsed": "Dominique offered to host the tool there, and the colleague chose to keep it off the internet for now."
+  }
+ ],
+ "tips": [
+  "Put realistic sample data in any tool you're designing so you can judge changes instantly.",
+  "In the Windows Snipping Tool, press Ctrl+R for a ruler and scroll to change its angle so you can draw straight lines on screenshots.",
+  "Group related changes into one prompt, written as a numbered or ordered list of problems and desired results.",
+  "Start a correction by saying what's working (\"This is almost exactly what I needed\"), then list the remaining issues as first, second, and so on.",
+  "When a fix only works in some cases, test a theory by changing the content (for example, longer text) to find the real cause.",
+  "Ask the AI to handle variations with rules (\"if the heading has one line... if it has two...\") so it works every week, not just today.",
+  "When reporting a bug, give the AI screenshots plus what the correct values should be.",
+  "Share local tools as a zip file. Tell people to extract it and open index.html, and they can bookmark it in their browser.",
+  "Announce at the start of a call that it's being recorded and transcribed."
+ ],
+ "examplePrompts": [
+  "I pasted an image showing a red box at the bottom of the screen. I want to add a toggle on the sidebar that would allow us to create a section for a new note, in case we have something to report that doesn't belong in the other boxes. Additionally, the numbers on the sections are touching the blue box lines. I want them moved downward a bit so they don't touch. Also, the headings in those boxes should be brought in line with the numbers to save white space, allowing the text below to move upward. This will create more room if necessary for the new note box.",
+  "This is almost exactly what I needed, thanks. A few issues though. First, as you can see in the screenshot, the header and numbers are not aligned with one another. The header is below the number. I want them to be in perfect alignment. Second, the paragraph text has been indented to be in line with the header, but I don't want that. I want it to be left-justified.",
+  "You're still not aligning the header with the number. See the screenshot. The number is still higher than the header. The header needs to move upward.",
+  "Please reduce the spacing between the lines of the headers.",
+  "The headers are looking perfect, but I need you to move the paragraph text in the boxes down a bit. It's too close to the headers and numbers.",
+  "Looks good, but one minor issue. When there is only one line of header text, the paragraph text is still too close to the number. See box 1 in the screenshot. However, when the header has two lines, like boxes 2 and 3, it looks perfect.",
+  "I loaded the two attached CSV files into the dashboard, and unfortunately the dates across the top of the chart are all showing today's date. They should read [list of correct date ranges]. It appears the dashboard is just listing today's date through today's date, because yesterday it showed yesterday's date.",
+  "Just showing \"December 31 – 6\" is a little confusing because it isn't obvious that you mean January 6. In situations where a reporting range crosses from one month to another, please include the abbreviation for the other month as well, for example \"Dec 31 – Jan 6\"."
+ ],
+ "cautions": [
+  "The AI will say it fixed something. Check it yourself. Dominique repeatedly said things like \"allegedly\" and \"I'll be the judge of that.\"",
+  "Testing only with sample data can hide bugs. The date problem showed up only with real files on a different day.",
+  "A tool made of HTML, CSS, and JavaScript files won't work when opened directly inside Teams' file viewer, because the styling and code files don't load.",
+  "Ask before putting a colleague's tool on public GitHub. In this case they chose to keep it off the internet.",
+  "Fine layout work can take many rounds. Budget time and stay specific rather than frustrated.",
+  "Tell everyone when a call is being recorded and transcribed, especially people joining partway through."
+ ],
+ "qa": [
+  {
+   "question": "Could there be an optional box where I can type a one-off note that doesn't fit the usual sections?",
+   "answer": "Yes. Dominique asked the AI for a checkbox (toggle) in the sidebar that adds a notes section to the report only when you turn it on."
+  },
+  {
+   "question": "What was that ruler on your screen?",
+   "answer": "It's part of the Windows Snipping Tool. After taking a screenshot, press Ctrl+R to show a ruler, scroll to change its angle, and draw straight lines."
+  },
+  {
+   "question": "Is what you're setting up specific to the content on the page right now? Will we have to redo it every week?",
+   "answer": "No. The spacing rules are set once. Each week you just type new content in the left column, and the layout adjusts automatically."
+  },
+  {
+   "question": "Can we make it shareable on a Teams channel so people don't need the spreadsheets?",
+   "answer": "Opening it directly inside Teams doesn't work because the styling and code files don't load. Upload the zip so people can download it and open index.html, or share screenshots. It could also go on GitHub, but the team preferred not to for now."
+  },
+  {
+   "question": "Can you press Enter for a new line in that text box?",
+   "answer": "Not yet, but Dominique said it could be set up properly."
+  },
+  {
+   "question": "Why were the dashboard dates wrong when they worked before?",
+   "answer": "The code expected dates in a different format than the spreadsheet used. When it couldn't read them, it fell back to today's date. Earlier tests probably used the built-in sample data."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Adding an optional notes section and fixing spacing with one prompt",
+   "steps": [
+    "Take a screenshot of the report and mark the problem areas.",
+    "Open the project in VS Code with Claude Opus 4.5 selected.",
+    "Paste the screenshot and describe all three changes in one message.",
+    "Read the AI's summary of what it changed.",
+    "Refresh the page, load sample data, and turn the new notes toggle on and off."
+   ],
+   "outcome": "A working optional notes section and improved spacing, with a few alignment issues left to polish."
+  },
+  {
+   "what": "Aligning headings with numbers through iteration",
+   "steps": [
+    "Draw arrows and straight lines on a screenshot (Snipping Tool ruler) showing where things should move.",
+    "Tell the AI what's right and list the remaining issues.",
+    "Refresh and check, then restate what's still wrong with a new screenshot.",
+    "Test a theory by changing the content length.",
+    "Ask for a rule-based fix (minimum heading height) and test one-, two-, and three-line headings."
+   ],
+   "outcome": "Headings line up with their numbers and paragraph text clears the number circle for all heading lengths."
+  },
+  {
+   "what": "Fixing a date bug in the weekly dashboard",
+   "steps": [
+    "Load the real weekly and cumulative CSV files and notice the dates show today's date.",
+    "Screenshot the dashboard and the wrong dates.",
+    "Tell the AI the correct date ranges and what you observed.",
+    "Let the AI find the cause (unexpected date format) and fix it.",
+    "Reload the CSV files to confirm."
+   ],
+   "outcome": "The dashboard shows the correct weekly date ranges."
+  },
+  {
+   "what": "Showing both months when a date range crosses months",
+   "steps": [
+    "Notice that \"December 31 – 6\" is unclear.",
+    "Ask the AI to add the other month's abbreviation in cross-month ranges.",
+    "Reload and find all three places it changed, including a gray summary box."
+   ],
+   "outcome": "Ranges now read like \"Dec 31 – Jan 6\" everywhere on the dashboard."
+  }
+ ],
+ "publicLinks": [],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FVibeCoding%2FShared%20Documents%2FGeneral%2FRecordings",
+  "inFolder": true
+ }
+}

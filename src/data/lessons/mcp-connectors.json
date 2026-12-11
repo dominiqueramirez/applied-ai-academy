@@ -1,0 +1,166 @@
+{
+  "slug": "mcp-connectors",
+  "order": 16,
+  "module": "Automation",
+  "level": "Power user",
+  "title": "MCP and connectors: plugging AI into your tools",
+  "subtitle": "Give your AI a cord to the apps you already use, so it fetches the data instead of you.",
+  "minutes": 13,
+  "icon": "Plug",
+  "summary": "On its own, an AI is stuck inside its chat box. MCP is an open standard, like a USB-C port for AI, that lets it connect to other apps, learn what it can do there, and do it with your permission. This lesson explains MCP and connectors in plain English, walks through a real Hootsuite example, and helps you choose between MCP, an API, and browser control.",
+  "youWillLearn": [
+    "Why AI needs connections to do real work",
+    "What MCP, an MCP server, and a connector are",
+    "How Dominique used the Hootsuite MCP to pull analytics without exporting files",
+    "When to use MCP, an API, or browser control",
+    "How to keep API keys safe and connect only what you need"
+  ],
+  "sections": [
+    {
+      "id": "stuck-in-the-chat-box",
+      "heading": "Without connections, AI is stuck in its chat box",
+      "body": "An {{llm|AI model}} like Claude is great at answering questions. But on its own, it can't reach your other tools. So you do the carrying: export a spreadsheet, paste it into the chat, copy the answer back out. Every report starts from scratch.\n\nConnections change that. Once your AI is plugged into a service, you can say \"pull last month's numbers and make a chart,\" and it goes and gets the data itself.",
+      "image": {
+        "src": "/media/engine/slide10.jpg",
+        "alt": "Slide from the 'Unboxing the AI Engine' deck showing an AI model connected through MCP and connectors to outside tools and data.",
+        "caption": "From the NotebookLM \"Unboxing the AI Engine\" deck Dominique shared: connectors let an AI reach beyond the chat."
+      }
+    },
+    {
+      "id": "usb-c-for-ai",
+      "heading": "MCP: a USB-C port for AI",
+      "body": "**MCP** stands for Model Context Protocol. It's an open standard created by Anthropic, the company that makes Claude.\n\nDominique explains it with a plug. Before USB-C, every device needed its own special cord. USB-C made one shape that fits everything. MCP does the same for AI: a company builds a connector once, and any AI tool that speaks MCP can use it.\n\nWhy something new? An AI decides what to do on the fly, so it needs a way to ask a service, \"What can you do?\" The **MCP server** (the connector) answers with a list of **tools**, meaning actions it offers, and the AI picks what it needs. The **host** is the AI app you use, like VS Code with GitHub Copilot.\n\nDominique opened that talk with \"I'm not a computer scientist.\" You don't need to be one either.",
+      "animation": "mcp-hub",
+      "callout": {
+        "type": "analogy",
+        "title": "Dominique's kitchen",
+        "body": "VS Code is the **kitchen**. GitHub Copilot is the **chef**. Claude is the **chef's training**. And the Hootsuite MCP server is the **pantry**, stocked with fresh ingredients: your data."
+      }
+    },
+    {
+      "id": "connectors-in-apps",
+      "heading": "Connectors in Claude and other apps",
+      "body": "In chat apps, **connectors** are the click-to-add version. In Claude, look under `Settings > Connectors`. On a personal account, you click \"connect,\" sign in, and often set each action to \"always allow\" or \"needs approval.\"\n\nWork versions are different. As of 2026, VA's versions of Claude and ChatGPT had most connectors turned off. The main exception was a Microsoft 365 connector that could search your own email, calendar and chats, read-only. That's why Dominique did most connection work in VS Code with GitHub Copilot instead.\n\nStill, Dominique says asking whether a tool can connect is never a stupid question: new connectors get switched on without notice.",
+      "callout": {
+        "type": "va",
+        "title": "Limits are on purpose",
+        "body": "If a work tool has a connector turned off, don't look for a way around it. Use approved tools and settings, and check current VA guidance, since what's allowed keeps changing."
+      }
+    },
+    {
+      "id": "data-director",
+      "heading": "From data exporter to data director",
+      "body": "Communications teams have plenty of data. It's just locked behind manual exports. Before MCP, Dominique's dashboards meant building a report in Hootsuite, exporting a file, and dragging it into the dashboard.\n\nWith MCP, you just say what you want. As Dominique put it: \"You stop being a data exporter and become a data director.\"\n\nThere's a bigger idea here too. Websites are designed for human eyes: load a page, hunt for a button, click, wait. An AI doesn't need any of that. It already knows what it can do, and it just does it."
+    },
+    {
+      "id": "hootsuite-mcp",
+      "heading": "Real example: the Hootsuite MCP",
+      "body": "When Hootsuite, a social media management tool, launched MCP servers in 2026, Dominique connected one to VS Code. Of its three servers (Perch for publishing and analytics, Nest for the inbox, Parliament for employee advocacy), Dominique connected only Perch, since sending messages isn't part of the job.\n\n- **Pull analytics:** the AI fetched Instagram numbers in seconds. Dominique's reaction: \"I never have to build a report in Hootsuite again.\"\n- **Compare and publish:** live, the AI compared three locations' Facebook results, built a dashboard and PDF, and published the dashboard to GitHub.\n- **Search captions:** it can search every published post's caption, finding old content nobody tagged. One campaign report took about 45 minutes total.\n- **Drafts:** it can save draft posts. Nothing publishes without your approval.\n\nThere were limits. X (Twitter) data wasn't available, so Dominique exported a CSV for the AI to combine. In one demo, the share count didn't match the real post, a reminder to check. And when sign-in looped because of a bug on Hootsuite's side, Dominique used a temporary workaround the AI built, **reported the bug to Hootsuite**, and documented the steps for teammates.",
+      "image": {
+        "src": "/media/projects/mcp-hootsuite.jpg",
+        "alt": "Screenshot of Dominique's 'MCP + Hootsuite: Connect AI to Your Tools in VS Code' guide website.",
+        "caption": "Dominique's public guide: [MCP + Hootsuite](https://dominiqueramirez.github.io/mcp-hootsuite/)."
+      }
+    },
+    {
+      "id": "api-mcp-or-browser",
+      "heading": "API, MCP, or browser control: which one?",
+      "body": "There are three main ways to connect AI to a service:\n\n- **API:** a direct, behind-the-scenes connection between programs. Fast and reliable. A web manager in the community had Claude walk them through connecting the Google Analytics API and built weekly dashboards.\n- **MCP:** a connection built for AI, where the AI asks what it can do. Also fast. Examples: Hootsuite and Blender.\n- **Browser control:** the AI uses the website like a person, clicking and typing. It works when there's no API or MCP, but it's the slowest.\n\nDominique had been having the AI click through live web pages. After seeing the web manager's API setup, Dominique said: \"Why did I limit myself?\" More in [AI that clicks for you](/learn/browser-automation).",
+      "callout": {
+        "type": "tip",
+        "title": "Check for a direct line first",
+        "body": "Before automating clicks, ask: \"Does this service have an API or an MCP server?\" That's usually faster and more reliable."
+      }
+    },
+    {
+      "id": "setting-it-up",
+      "heading": "Setting it up: you don't need to understand the plumbing",
+      "body": "Dominique skips the technical menus. In VS Code, switch to **Agent mode** (MCP tools only work there) and say: \"I want to connect an MCP for [service]. Can you help me?\" For an API, point the AI at the service's official API documentation.\n\nThe AI walks you through it. Connecting Blender, it told Dominique to open the MCP tab and click \"Start MCP server.\" Dominique, who knew nothing about ports: \"The thing told me to do it, I did it, and it worked.\"\n\n- **Connect only what you need.** Each MCP adds to the conversation and uses more tokens.\n- **Think twice about send or publish powers.** Dominique sticks to analytics.\n- **Keep personal accounts out** of work tools.",
+      "callout": {
+        "type": "warning",
+        "title": "API keys go in a .env file, never in the chat",
+        "body": "An **API key** is like a password for your account. Save it in a protected `.env` file and tell the AI where it is. Never paste it into a chat. When one participant slipped, Claude itself told them to get a new key."
+      }
+    },
+    {
+      "id": "more-examples",
+      "heading": "More examples: 3D, analytics, and beyond",
+      "body": "- **Blender for 3D:** Blender, a free 3D program, was on VA's approved software list as of late 2026 (check the TRM for the approved version). With no 3D experience, Dominique used a Blender MCP connection to make the animation below. The AI built the scene, lighting, cameras and end card from a short, plain prompt.\n- **Image editing:** GIMP, a free image editor, appears to have an MCP server too.\n- **Google Analytics:** once connected, you can ask questions like \"For the Veterans Day post, what is the view count for the past five days?\"\n- **Comment sorting:** a team member built a skill that reads a shared inbox of social media comments through MCP and pulls out the ones that need attention, in priority order.",
+      "video": {
+        "src": "/media/videos/uss-arizona-85th.mp4",
+        "poster": "/media/posters/uss-arizona-85th.jpg",
+        "caption": "A USS Arizona Memorial 85th anniversary animation Dominique made in Blender, with the AI driving Blender through MCP."
+      }
+    }
+  ],
+  "tryIt": [
+    {
+      "title": "Find out what your AI can already reach",
+      "body": "1. In an approved AI tool, look for its connectors page (in Claude, `Settings > Connectors`) and note what's available.\n2. Pick one service you use every week, like an analytics tool.\n3. Ask your AI: \"Does [service] offer an MCP server or an API? In plain English, what could it let you do for me?\"\n\nYou don't have to connect anything yet. You're just mapping what's possible."
+    },
+    {
+      "title": "Map one report you build by hand",
+      "body": "Pick a report you make by exporting files. List every export or copy-and-paste step. Next to each one, write **API**, **MCP**, **browser**, or **manual CSV**, based on what your AI tells you is available. That list is your automation roadmap."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In plain English, what does MCP let an AI do?",
+      "a": "It lets the AI connect to another app, ask what it can do there, and use those abilities with your permission."
+    },
+    {
+      "q": "Where should an API key go?",
+      "a": "In a protected .env file. Never paste it into a chat, and replace it if it's exposed."
+    },
+    {
+      "q": "When does browser control make more sense than MCP or an API?",
+      "a": "When there's no MCP or API, or they can't reach the data you need. It's slower, so check for a direct connection first."
+    },
+    {
+      "q": "The Hootsuite MCP couldn't reach X (Twitter) data. What did Dominique do?",
+      "a": "Exported the X data as a CSV file and gave it to the AI to combine with everything else."
+    }
+  ],
+  "keyTerms": [
+    "mcp",
+    "mcp-server",
+    "connector",
+    "api",
+    "api-key",
+    "env-file",
+    "hootsuite",
+    "blender",
+    "google-analytics",
+    "agent-mode"
+  ],
+  "relatedSessions": [
+    "2026-07-02-what-mcp-is",
+    "2026-06-25-hootsuite-mcp-and-ai-images",
+    "2026-07-16-browsers-connectors-and-github",
+    "2026-08-13-video-clips-and-videos-with-ai",
+    "2026-09-24-classification-ai-and-form-filling",
+    "2026-10-29-show-and-tell-utm-codes-first-skill"
+  ],
+  "links": [
+    {
+      "label": "MCP + Hootsuite guide",
+      "url": "https://dominiqueramirez.github.io/mcp-hootsuite/",
+      "note": "Dominique's public guide to connecting AI to Hootsuite in VS Code."
+    },
+    {
+      "label": "MCP + Hootsuite code",
+      "url": "https://github.com/dominiqueramirez/mcp-hootsuite",
+      "note": "The source for the guide site."
+    },
+    {
+      "label": "What MCP is (session recording)",
+      "url": "/sessions/2026-07-02-what-mcp-is",
+      "note": "The USB-C explanation and a live dashboard demo."
+    },
+    {
+      "label": "Next lesson: browser automation",
+      "url": "/learn/browser-automation",
+      "note": "What to do when there's no API or MCP."
+    }
+  ]
+}

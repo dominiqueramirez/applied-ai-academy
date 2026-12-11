@@ -1,0 +1,246 @@
+{
+ "slug": "2026-06-17-tour-of-google-ai-tools",
+ "date": "2026-06-17",
+ "title": "A tour of Google's AI tools: Gemini, NotebookLM, Stitch and AI Studio",
+ "oneLiner": "In a solo screen recording, Dominique shows Google's AI tools (Gemini, Gems, Pomelli, NotebookLM, Stitch and Google AI Studio) and what each one is good for.",
+ "type": "demo-video",
+ "durationMin": 30,
+ "topics": [
+  "tools",
+  "media"
+ ],
+ "summary": "Dominique was going to be on leave for the weekly call, so Dominique recorded this solo video to cover something the group rarely discusses: Google's AI tools. VA's AI conversations usually focus on ChatGPT, Claude and Copilot, and Google's tools generally aren't available on the VA network. Dominique thinks they're very good and worth knowing about in case they arrive at VA later. The tour starts with Gemini, Google's chat assistant. It can give you a daily briefing, make images with Google's Nano Banana 2 model, make videos, and run 'Gems,' which are reusable mini-apps that follow the same steps every time. Dominique tried a ready-made Gem that turns any topic into a claymation-style explainer video, using 'veteran benefits' as the topic. Next came Pomelli, a marketing tool that reads a website and gathers brand images to make social media graphics. Then Dominique covered Gemini's Canvas workspace, music making, Google Drive access, an optional 'Personal Intelligence' setting, and Deep Research. A highlight was NotebookLM: you load it with your own documents, and it answers only from those sources and shows where each answer came from. It can also make flashcards, quizzes and podcast-style audio. Dominique then typed one sentence into Stitch, 'build me a website about mental health,' and it produced a full brand kit and several web pages that can be exported to other tools. Last was Google AI Studio, a free playground where Dominique first built many personal apps, including an unusual 'orbital chess' game. For beginners, the lesson is that different AI tools have different strengths, and trying them is how you learn what's possible.",
+ "chapters": [
+  {
+   "time": "00:01",
+   "title": "Why a video about Google's AI tools",
+   "explanation": "Dominique recorded this video alone because Dominique was going to miss the weekly call. Dominique noticed that at VA, people mostly talk about ChatGPT, Claude and Copilot, and Google's tools rarely come up. Dominique thinks Google has some really good tools, uses several of them often, and wanted people to know about them in case VA ever runs a Gemini pilot. Dominique also warned that these Google tools probably won't open on the VA network, and recorded the demo off that network."
+  },
+  {
+   "time": "01:38",
+   "title": "Gemini basics: chats, daily brief and images",
+   "explanation": "Gemini is Google's AI chat assistant, like ChatGPT or Claude. The sidebar lets you start a new chat or search old ones. If you connect it to your Google account, it can send you a 'daily brief' each morning based on your information. It can also make images. Google's image model is called Nano Banana 2, and many people considered it the best image maker before ChatGPT's newest image model came out. Dominique says the two are still roughly on par."
+  },
+  {
+   "time": "03:23",
+   "title": "Making videos with AI",
+   "explanation": "Gemini can also create short videos from a text description. Dominique said Google's video tools are 'really, really good.' Before, Google's video model was Veo 3, and at its recent Google I/O conference Google announced a newer one. Dominique hadn't tried the new model yet but suggested Google's video tools for anyone who wants to experiment with AI-made video. Like image tools, you simply describe the scene you want in words."
+  },
+  {
+   "time": "04:10",
+   "title": "Gems: reusable mini-apps inside Gemini",
+   "explanation": "A Gem is like a custom GPT in ChatGPT. You give it a list of steps once, and it follows those same steps every time, so you don't have to keep re-typing the same instructions. Google provides ready-made Gems, like a coding partner, a recipe helper that uses your fridge leftovers, and a 'Claymation Explainer' that turns any topic into a clay-animation-style infographic and then a video. Dominique entered 'veteran benefits' as the topic and let it run. You can also 'remix' a Gem to copy it and edit its steps."
+  },
+  {
+   "time": "06:13",
+   "title": "Pomelli: an AI campaign and brand tool",
+   "explanation": "Pomelli is a Google tool for making marketing content. You give it a link to your website, and it goes out and gathers your 'brand assets,' such as logos, icons, colors and photos. Then it can design graphics for social media. Dominique noticed it pulled in official logos and images that Dominique never uploaded, and wasn't sure where it found them. It focuses heavily on product photo shots, so it hasn't fit Dominique's work yet, but Dominique is watching it as it improves."
+  },
+  {
+   "time": "09:19",
+   "title": "Canvas, music and other Gemini options",
+   "explanation": "Clicking the plus button in Gemini shows extra options. Dominique's favorite is Canvas: a side panel where a document, slides or app code appears, while you chat about it on the other side. It's great for writing projects and for building simple apps. From the same menu you can make videos, create images, and even make music, a feature most major AI chat tools don't offer. Dominique noted that dedicated music tools like Suno are still better at music."
+  },
+  {
+   "time": "11:03",
+   "title": "Google Drive and 'Personal Intelligence'",
+   "explanation": "Because it's made by Google, Gemini can work directly with your Google Drive files. Other AI tools can connect to Drive too, but only through add-ons. A setting called Personal Intelligence lets Gemini use what it knows from your other Google services, like Gmail, Drive and Calendar, to give more personal answers. Dominique has used Gmail since it launched and is comfortable with that. Dominique acknowledged that some people don't trust big tech companies with their data, so turning this on is a personal choice."
+  },
+  {
+   "time": "12:28",
+   "title": "Deep Research and Notebooks",
+   "explanation": "Deep Research is a mode for digging very deeply into a topic, where the AI reads many sources and writes up what it finds. Gemini also has 'Notebooks,' similar to 'Projects' in ChatGPT and Claude. A notebook is like a folder you fill with information. The AI then focuses on just that material, almost like a small expert trained on your folder. Dominique used one to help a child with a book report."
+  },
+  {
+   "time": "13:27",
+   "title": "NotebookLM: an AI that sticks to your sources",
+   "explanation": "NotebookLM started as a separate Google study tool. You upload PDFs or add links, and when you ask questions, it answers only from what you gave it. It also cites exactly where each answer came from, so you can check. Dominique showed a featured notebook built on a free online biology textbook. Its 'Studio' can turn your sources into study guides, flashcards, quizzes, video explainers and podcast-style audio overviews. As another example, Dominique once gathered many public policy and law documents on one topic into a notebook to ask questions about them. Dominique called it very useful but underused, especially when you don't want the AI wandering off to other sources."
+  },
+  {
+   "time": "18:50",
+   "title": "Stitch: design a website from one sentence",
+   "explanation": "Stitch is Google's tool for designing websites and apps with AI, sometimes called 'vibe coding' (letting AI handle the design and build). Dominique typed 'build me a website about mental health.' First, Stitch proposed a brand kit: soft-focus photography, clean easy-to-read fonts, and a calm palette of soft blues, sage greens and warm neutrals. It asked if that direction worked. After Dominique approved it, Stitch started building pages while you watch a cursor move around adding items in real time. Dominique compared it to Claude Design, which works similarly, though Stitch came out first."
+  },
+  {
+   "time": "22:12",
+   "title": "Google AI Studio: a free AI playground",
+   "explanation": "Google AI Studio (aistudio.google.com) is a place to play with Google's AI models, and Dominique used it for free. You can build whole apps there just by describing them. Many apps in Dominique's personal app collection started there: a speed-reading app, a workout tracker, a caption-file converter, a family driving-practice dashboard, and a quote image generator. Dominique demoed 'orbital chess,' a chess game on a racetrack-shaped board where pieces can go around in either direction, something no AI could build for Dominique before. AI Studio also offers chatbots, image making, text-to-speech, music, and a live mode where you share your screen and the AI guides you. Dominique used that to learn Adobe Premiere."
+  },
+  {
+   "time": "26:46",
+   "title": "Stitch results and exporting your design",
+   "explanation": "Back in Stitch, the finished design included a brand kit and four pages Dominique never asked for: a landing page, a resource library, a 'find a specialist' page and a self-care toolkit, all from one sentence. To change something, you click on it and describe the change, like a new color or a different site name. When you're happy, you can export the design to Google AI Studio, Figma, an MCP connection, the hosting service Netlify, the AI website builders Lovable or Bolt, or a zip file. You can bring that zip into a tool like Claude Code to build out the rest of the project."
+  }
+ ],
+ "keyTakeaways": [
+  "Different AI companies have different strengths. Google's tools are especially strong at images, video and working with your own documents.",
+  "Use a Gem (Gemini) or a custom GPT (ChatGPT) when you repeat the same steps often, so you write the instructions only once.",
+  "NotebookLM is a good choice when you want answers only from documents you provide, with citations you can check.",
+  "NotebookLM can turn a pile of material into flashcards, quizzes, study guides and audio overviews.",
+  "A design tool like Stitch can turn a single sentence into a brand kit and several web pages that you then refine.",
+  "You can export a design from one tool and continue building it in another, like Claude Code.",
+  "Google AI Studio is a free playground for experimenting and building small apps by describing them.",
+  "Settings that let an AI use your personal data are a trade-off between convenience and privacy. Decide for yourself.",
+  "Google's tools generally aren't available on the VA network or part of VA's current AI pilots."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Gemini",
+   "whatItIs": "Google's AI chat assistant.",
+   "howItWasUsed": "Dominique showed its daily brief, image and video making, Gems, Canvas, music, Drive access, Personal Intelligence, Deep Research and Notebooks."
+  },
+  {
+   "name": "Nano Banana 2",
+   "whatItIs": "Google's AI image-making model.",
+   "howItWasUsed": "Mentioned as one of the best image makers, available in Gemini and AI Studio."
+  },
+  {
+   "name": "Veo 3",
+   "whatItIs": "Google's AI video-making model.",
+   "howItWasUsed": "Mentioned as Google's earlier video model, before a newer one was announced at Google I/O."
+  },
+  {
+   "name": "Gems",
+   "whatItIs": "Reusable mini-apps inside Gemini that follow saved instructions every time.",
+   "howItWasUsed": "Dominique ran the Claymation Explainer Gem on the topic 'veteran benefits.'"
+  },
+  {
+   "name": "Pomelli",
+   "whatItIs": "A Google tool that collects brand assets from your website and designs marketing graphics.",
+   "howItWasUsed": "Dominique showed how it gathered logos and images on its own from a website link."
+  },
+  {
+   "name": "NotebookLM",
+   "whatItIs": "A Google tool that answers questions using only the documents you give it, with citations.",
+   "howItWasUsed": "Dominique showed a notebook built on a free biology textbook and its study tools, like flashcards, quizzes and audio overviews."
+  },
+  {
+   "name": "Stitch",
+   "whatItIs": "Google's AI tool for designing websites and app screens.",
+   "howItWasUsed": "Dominique typed 'build me a website about mental health' and got a brand kit plus four pages."
+  },
+  {
+   "name": "Google AI Studio",
+   "whatItIs": "Google's free online playground for trying AI models and building apps.",
+   "howItWasUsed": "Dominique showed personal apps built there, including an orbital chess game, and its build options."
+  },
+  {
+   "name": "Suno",
+   "whatItIs": "A dedicated AI music-making website.",
+   "howItWasUsed": "Mentioned as better at music than Gemini's built-in music feature."
+  },
+  {
+   "name": "Figma",
+   "whatItIs": "A popular online tool for designing app and website screens.",
+   "howItWasUsed": "Listed as one of Stitch's export options."
+  },
+  {
+   "name": "Netlify",
+   "whatItIs": "A service that puts websites online (hosting).",
+   "howItWasUsed": "Listed as one of Stitch's export options."
+  },
+  {
+   "name": "Lovable and Bolt",
+   "whatItIs": "AI website-building tools.",
+   "howItWasUsed": "Listed as Stitch export options."
+  },
+  {
+   "name": "Claude Code",
+   "whatItIs": "Anthropic's AI coding assistant that works with the files on your computer.",
+   "howItWasUsed": "Suggested as the place to continue building after exporting a Stitch design as a zip file."
+  },
+  {
+   "name": "Claude Design",
+   "whatItIs": "Anthropic's AI design tool for prototypes, slides and animations.",
+   "howItWasUsed": "Compared to Stitch. Dominique had led an earlier training on it."
+  },
+  {
+   "name": "ChatGPT custom GPTs",
+   "whatItIs": "Saved, customized versions of ChatGPT with fixed instructions.",
+   "howItWasUsed": "Used as a comparison to explain what Gems are."
+  }
+ ],
+ "tips": [
+  "Turn a task you repeat into a Gem (or a custom GPT) so you don't have to re-type the same instructions.",
+  "To customize a ready-made Gem, use 'remix' to copy it and edit its steps.",
+  "Use Gemini's Canvas for writing projects: the document sits on one side and the chat on the other.",
+  "Load a NotebookLM notebook with only trusted sources when you don't want the AI pulling information from elsewhere, and check its citations.",
+  "Use NotebookLM's Studio to turn study material into flashcards, quizzes, study guides or an audio overview.",
+  "You can attach a NotebookLM notebook inside Gemini so its answers draw on your collection.",
+  "In Stitch, start with a one-sentence request, approve or adjust the proposed brand kit, then click any element and describe the change you want.",
+  "Export a Stitch design as a zip file and open it in an AI coding tool like Claude Code to keep building.",
+  "Use Google AI Studio as a free place to experiment with models and build small apps.",
+  "Try AI Studio's live screen-sharing mode to get step-by-step guidance in software you're learning, like Adobe Premiere."
+ ],
+ "examplePrompts": [
+  "Veteran benefits (the topic entered into the Claymation Explainer Gem)",
+  "Build me a website about mental health. (in Stitch)",
+  "Change the name of this website to Calm Space instead of Serene Space. (a suggested follow-up edit in Stitch)",
+  "I would like the color to be red. (a suggested follow-up edit on a selected page element)"
+ ],
+ "cautions": [
+  "Google's AI tools generally can't be reached on the VA network and aren't part of VA's current AI pilots. Dominique recorded this off the VA network.",
+  "Personal Intelligence lets Gemini read your Gmail, Drive and Calendar. Decide whether you're comfortable sharing that much.",
+  "Pomelli gathered official logos and images on its own from the web. Check where assets came from and whether you're allowed to use them.",
+  "A tool's built-in music or image features may not be as good as tools made only for that purpose.",
+  "Dominique chose not to show personal notebooks on screen. Be mindful of what personal information appears when you share your screen."
+ ],
+ "qa": [],
+ "demos": [
+  {
+   "what": "Claymation Explainer Gem in Gemini",
+   "steps": [
+    "Open Gems in Gemini's sidebar and pick the Claymation Explainer.",
+    "Enter a topic (Dominique used 'veteran benefits').",
+    "Let it generate an infographic and animate it into a short video while you do other things."
+   ],
+   "outcome": "A short claymation-style explainer video about veteran benefits."
+  },
+  {
+   "what": "Pomelli brand asset gathering",
+   "steps": [
+    "Give Pomelli a link to your website.",
+    "Let it search out logos, icons and images.",
+    "Use the gathered assets to make social media graphics."
+   ],
+   "outcome": "It collected many official images on its own, though its product-photo focus didn't fit Dominique's needs yet."
+  },
+  {
+   "what": "NotebookLM featured notebook",
+   "steps": [
+    "Open a featured notebook built on a free biology textbook.",
+    "Ask questions and get answers drawn only from its sources, with citations.",
+    "Explore Studio outputs like flashcards, quizzes and audio overviews."
+   ],
+   "outcome": "Showed how a notebook works like a focused expert on just the material you provide."
+  },
+  {
+   "what": "Stitch website design from one sentence",
+   "steps": [
+    "Type 'build me a website about mental health.'",
+    "Review the proposed brand kit (imagery, fonts, colors) and approve it.",
+    "Watch it build pages in real time.",
+    "Click elements to request changes.",
+    "Export to AI Studio, Figma, MCP, Netlify, Lovable, Bolt or a zip file."
+   ],
+   "outcome": "A brand kit plus a landing page, resource library, find-a-specialist page and self-care toolkit, all from one sentence."
+  },
+  {
+   "what": "Orbital chess game built in Google AI Studio",
+   "steps": [
+    "Describe the idea: chess on a looping, racetrack-shaped board.",
+    "Add a second set of pawns, and let pieces move twice as far so games don't take forever.",
+    "Play by moving pieces in either direction around the track."
+   ],
+   "outcome": "A working, playable game, the first time an AI managed to build this idea for Dominique."
+  }
+ ],
+ "publicLinks": [
+  "https://aistudio.google.com",
+  "https://suno.com"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Google%20AI%20Tools.mp4",
+  "inFolder": false
+ }
+}

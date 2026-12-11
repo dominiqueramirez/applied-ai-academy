@@ -1,0 +1,256 @@
+{
+ "slug": "2026-09-10-building-a-second-brain",
+ "date": "2026-09-10",
+ "title": "Building an AI 'second brain' so you never forget what you did this year",
+ "oneLiner": "Dominique shows how an AI can mine a year of chats and emails into a linked set of notes, a 'second brain', to make performance reviews and finding old information easy, and shares tips for saving tokens between sessions.",
+ "type": "office-hours",
+ "durationMin": 62,
+ "topics": [
+  "second-brain",
+  "m365"
+ ],
+ "summary": "With performance evaluations coming at the end of the fiscal year, Dominique explained a common problem: trying to remember everything you did all year means hours of digging through chats, emails, and files. The fix is a 'second brain,' based on a well-known AI researcher's 'LLM Wiki' idea. It is a folder of small linked notes on your own computer, about people, projects, processes, and accomplishments, that an AI builds and can search. Dominique showed the AI working by itself in VS Code's built-in browser: opening the team's chat tool, asking its built-in AI to summarize one month at a time, copying the results, and saving them as files in an 'intake' folder. Another AI then sorts everything into notes. Microsoft 365 Copilot Chat can do the same kind of search across Outlook, Teams, calendar, and SharePoint. A participant asked how the AI got access to email, which led to a clear explanation of the two different 'Copilots': Microsoft 365 Copilot, which already sees your Office data, and GitHub Copilot in VS Code, which uses Claude to organize the notes. Dominique showed the notes in Obsidian, an approved note-taking app with a mind-map view, and asked the second brain questions like 'any weekly reports I need to do?' Participants shared smart tips: have two AIs check each other's work, and know that AIs cannot read encrypted emails or attachments. Dominique stressed reviewing what the AI calls an 'accomplishment,' being careful with sensitive data, and pointed people to a public setup guide on GitHub. The session ended with a practical way to save tokens: write a handoff file, clear the chat, and have the new chat read it.",
+ "chapters": [
+  {
+   "time": "00:10",
+   "title": "What a 'second brain' is, and why you want one",
+   "explanation": "Dominique introduced the 'second brain,' an idea first heard from a well-known AI researcher who calls it an 'LLM Wiki.' It organizes information into many small, linked notes so an AI can find things quickly, and so you can find them later by asking the AI. You need an AI installed on your computer that can create and read files; a web-only AI tool will not work. The reason: twice a year, at performance review time, Dominique hits the same wall. You know you did a lot, but cannot remember it all, and writing it down weekly never happens, so you spend hours combing through chats, emails, and files. Since almost everything at work is already recorded somewhere, the second brain gathers it so the AI can help you remember."
+  },
+  {
+   "time": "03:50",
+   "title": "Mining chats one month at a time",
+   "explanation": "Dominique's team talks in Slack, which now has a built-in AI that can search every conversation. Dominique asks it for one month at a time, not the whole year, so the AI is not overwhelmed and gives useful answers. It pulls out accomplishments, people, and projects. Microsoft 365 Copilot Chat can do the same across Outlook email, Teams chats, calendar, and SharePoint files. Dominique's prompt asks for major initiatives and successes, counting anything Dominique owned, led part of, produced a deliverable for, or clearly moved forward. The results get turned into Markdown text files for the AI."
+  },
+  {
+   "time": "08:06",
+   "title": "Wait, which Copilot has my email?",
+   "explanation": "A participant worried that giving an AI email access is personal and risky. Dominique explained there are two Copilots. Microsoft 365 Copilot Chat is tied to your Office account and already sees your email, Teams, and files, so nothing new is connected. GitHub Copilot lives inside VS Code and here uses Claude Sonnet. The flow: Microsoft 365 Copilot finds the information, it is saved as a Markdown file, and GitHub Copilot with Claude organizes it into the second brain. Dominique warned that anyone handling sensitive or personal health information should check whether this is allowed, since Dominique was not sure these tools are cleared for that. The notes live in a 'vault' folder on your own hard drive, not on the internet, so keep that folder backed up."
+  },
+  {
+   "time": "13:40",
+   "title": "The AI uses the browser on its own",
+   "explanation": "Dominique had loaded Slack inside VS Code's built-in browser. The AI went through the entire month of November from start to finish without any help, and then started on December. Dominique pointed out that no one was touching the screen. The AI even found its own workaround: downloading a file would pop up a save window, so instead it copies the text to its clipboard and writes the file itself into an 'intake' folder. Sometimes it still tries to get Dominique to do steps, and Dominique tells it no."
+  },
+  {
+   "time": "14:30",
+   "title": "Two AIs checking each other's work",
+   "explanation": "A participant shared a smart routine: run the same request through both Claude and Copilot, then have them review each other's answers until they agree, and finally do a human review. Each one catches things the other misses. In the web version of Copilot, you can open several tabs to run different tasks at once, and setting it to 'Think Deeper' instead of 'Auto' improves accuracy but takes longer. Known limits: neither AI could read encrypted emails, attachments inside emails, or screenshots inside emails, and they only go back so far in chat history. The workaround is to drag attachments or screenshots directly into the chat."
+  },
+  {
+   "time": "23:20",
+   "title": "Teaching the AI with skills",
+   "explanation": "Dominique liked the 'Think Deeper' tip and the idea of cross-checking. Since the built-in browser can open logged-in sessions, even ones that use single sign-on with a PIV card, the AI could someday mine both Microsoft 365 Copilot and another AI and cross-check them by itself. To make the Slack process work, Dominique had to build a couple of skills, saved instructions that teach the AI exactly what to do: paste the month's prompt into the chat tool's AI, run it, open each result, click copy, and save it to a file. Building those skills took longer than expected."
+  },
+  {
+   "time": "28:50",
+   "title": "Seeing your notes in Obsidian",
+   "explanation": "The notes are displayed in Obsidian, a note-taking app similar in purpose to Microsoft OneNote that is approved on VA's software list for Windows and Mac. Its graph view looks like a mind map: each dot is a note, and lines show how notes connect, such as people to projects to tools. Dominique joked that everything is connected to Kevin Bacon. A practical use: when someone on leave used to run a weekly report and no one remembers which one, you can ask your second brain."
+  },
+  {
+   "time": "31:05",
+   "title": "How the notes are organized",
+   "explanation": "You do not have to design the structure yourself. Once you give the AI the setup instructions, it creates an index and categories such as people, organizations, projects, applications, systems, processes, decisions, meetings, accomplishments, responsibilities, topics, sources, and timelines. Each note has links to related notes, a source, and dates. One accomplishment note described a tool Dominique built after noticing that links copied from emails were carrying hidden Microsoft 'Safe Links' wrappers into website posts; a colleague later built a website plugin to catch them automatically."
+  },
+  {
+   "time": "35:00",
+   "title": "Review what the AI calls an 'accomplishment'",
+   "explanation": "Someone in the chat cautioned that you must verify these really are accomplishments. Dominique agreed, joking 'I feel like you attacked me.' The AI is taking some liberty in deciding what counts. The notes are just text files, so you can edit, rename, or delete anything. Dominique's approach for speed: let the AI process everything first, then review the list at the end and pick the items that matter most for the performance review."
+  },
+  {
+   "time": "38:45",
+   "title": "Asking the second brain questions",
+   "explanation": "Dominique opened a new VS Code window with the AI pointed at the vault and asked, 'Can you tell me about any weekly reports I need to do?' The AI hopped through linked notes and quickly found the recurring reports, who normally runs them, and what happens if no one covers them. A second question about a past project rollout returned who did what, the steps taken, and open risks. Dominique noted this was based on only a few months of data so far."
+  },
+  {
+   "time": "42:20",
+   "title": "How to set up your own",
+   "explanation": "Dominique shared a 'second brain build prompt' as a text file in the chat. It tells the AI in VS Code how to set up a second brain from scratch; it is for setup, not for mining data. You may need to tell the AI where your folders are. Dominique's layout: a 'second brain' folder with a 'vault' folder inside (where Obsidian reads the notes), an 'intake' folder where new raw files land, and an 'ingested' folder inside intake where files go after the AI has processed them. The goal is to capture every project, accomplishment, and person by review time."
+  },
+  {
+   "time": "45:25",
+   "title": "A second brain at home",
+   "explanation": "Dominique also runs a personal second brain at home. An AI reads incoming email, adds new information to the second brain, and updates the calendar and task board, acting like an executive assistant. Dominique also uses Plaud, a small voice recorder that records and transcribes conversations and offers an MCP connection. Each day the AI collects new transcripts and adds them, so it can later answer questions like 'what were we saving money for?' A participant asked if it could solve the Mandela effect, leading to a fun tangent."
+  },
+  {
+   "time": "49:00",
+   "title": "Comfort levels, and getting the software",
+   "explanation": "Dominique acknowledged that people have different comfort levels with giving an AI their information. One participant had just gotten all the required software installed, but had faced pushback from local IT. Dominique shared a public training guide on Dominique's GitHub site for setting up the AI on your computer: VS Code, Git, Node.js, Python, and GitHub CLI. Each item links to VA's approved software list, so you can send the page to IT to show it is approved. The tricky bit remains the hidden 'additional software' checkbox on the request form."
+  },
+  {
+   "time": "53:55",
+   "title": "Rules, tokens, and saving tokens with a handoff file",
+   "explanation": "A participant asked whether all tools comply with recent federal AI rules and records guidance; Dominique did not know and said everyone should read them. Several people wished for more tokens, and Dominique floated having the AI in VS Code hand heavy work to other approved AI tools through the browser. Then Dominique showed the context meter at 74%, about 737,000 tokens: every message resends all of that, which burns tokens fast. Dominique's fix: say 'add anything new we've learned to the handoff file,' clear the chat, then start fresh with 'read the handoff, README, and AGENTS.md files, get yourself up to speed, and let's get going.' A participant asked whether the Claude desktop app can create documents instead of copy-and-paste; Dominique said yes."
+  }
+ ],
+ "keyTakeaways": [
+  "A second brain is a folder of small linked notes on your computer that an AI builds and can search for you.",
+  "Gather information one month at a time so the AI is not overwhelmed and gives useful results.",
+  "Microsoft 365 Copilot Chat already has access to your Office data; GitHub Copilot in VS Code is a separate tool that can organize what it finds into notes.",
+  "Check whether your work involves sensitive or health information before mining your email or chats with AI.",
+  "Always review what the AI labels as an accomplishment; edit or delete notes as needed.",
+  "Having two AIs check each other's work, followed by your own review, catches more mistakes.",
+  "AI tools may not read encrypted emails or attachments inside emails; drag those into the chat directly.",
+  "Obsidian is an approved note-taking app that shows your notes as a connected map.",
+  "Save repeat browser steps as skills so the AI can do them alone next time.",
+  "Before clearing a long chat, have the AI update a handoff file, then start fresh and have it read that file to save tokens."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Microsoft 365 Copilot Chat",
+   "whatItIs": "Microsoft's AI assistant connected to your Office account, including Outlook, Teams, calendar, and SharePoint.",
+   "howItWasUsed": "Used to search Dominique's work data for accomplishments and projects, with results converted into Markdown files."
+  },
+  {
+   "name": "GitHub Copilot in VS Code",
+   "whatItIs": "The AI assistant inside the VS Code editor, which lets you pick models such as Claude.",
+   "howItWasUsed": "Used with Claude Sonnet to drive the browser, save files, and organize everything into the second brain."
+  },
+  {
+   "name": "VS Code built-in browser",
+   "whatItIs": "A web browser inside VS Code that the AI can control, including logged-in sessions.",
+   "howItWasUsed": "The AI opened Slack in it and mined a full month of conversations without help."
+  },
+  {
+   "name": "Slack and Slack AI",
+   "whatItIs": "A team chat app, similar to Microsoft Teams, with a built-in AI that can search conversations.",
+   "howItWasUsed": "Dominique's team uses it; its AI summarized each month's conversations for the second brain."
+  },
+  {
+   "name": "Obsidian",
+   "whatItIs": "A free note-taking app that stores notes as plain text files and shows how they connect in a graph view.",
+   "howItWasUsed": "Used to view and browse the second brain notes; Dominique noted it is on VA's approved software list."
+  },
+  {
+   "name": "Claude (Sonnet, Opus, and Claude Desktop)",
+   "whatItIs": "Anthropic's AI models and its desktop app.",
+   "howItWasUsed": "Sonnet organized notes after Opus built the system; Dominique uses Claude Desktop at home."
+  },
+  {
+   "name": "Copilot 'Think Deeper' setting",
+   "whatItIs": "A Copilot option that makes the AI reason longer for more accurate answers.",
+   "howItWasUsed": "A participant recommended it over 'Auto' for accuracy-sensitive tasks."
+  },
+  {
+   "name": "Plaud",
+   "whatItIs": "A small voice recorder that records and transcribes conversations and offers an MCP connection.",
+   "howItWasUsed": "Dominique's personal AI pulls new transcripts from it daily into a home second brain."
+  },
+  {
+   "name": "Markdown files",
+   "whatItIs": "Plain text files with simple formatting that both people and AI can read easily.",
+   "howItWasUsed": "Every note and every mined summary in the second brain is a Markdown file."
+  },
+  {
+   "name": "VS Code, Git, Node.js, Python, GitHub CLI",
+   "whatItIs": "The free programs you need on your computer to use the AI in VS Code.",
+   "howItWasUsed": "Listed in Dominique's public setup guide, each linked to VA's approved software list."
+  }
+ ],
+ "tips": [
+  "Mine your chats and email one month at a time rather than all at once.",
+  "In your accomplishment prompt, define what counts: something you owned, led part of, produced a deliverable for, or clearly moved forward.",
+  "Have the AI save each month's results as a Markdown file in an intake folder, then process them into notes.",
+  "Let the AI process everything first, then review the accomplishments list and keep only what matters.",
+  "Run important requests through two different AIs and have them check each other, then do a final review yourself.",
+  "Use Copilot's 'Think Deeper' setting when accuracy matters more than speed.",
+  "In the web version of Copilot, open several tabs to run different tasks at the same time.",
+  "If the AI cannot read an email attachment or a screenshot inside an email, drag it straight into the chat.",
+  "Keep your second brain folder backed up in case your computer fails.",
+  "Send IT a page that links each tool to VA's approved software list if they push back on installing it.",
+  "Watch the context meter; when it gets high, ask the AI to update the handoff file, then clear and start fresh.",
+  "Ask your end-of-session handoff to also recreate any important emails or reports made during the chat."
+ ],
+ "examplePrompts": [
+  "Find my major initiatives and successes for [month]. Count something as mine if I owned it, led part of it, produced a deliverable, or clearly moved it forward.",
+  "Convert all of this into a Markdown file so it can be added to my second brain.",
+  "Query the second brain: can you tell me about any weekly reports I need to do?",
+  "Tell me about the [project name] rollout.",
+  "Anything new that we've learned, add it to the handoff file. Then I'm going to clear the chat.",
+  "Check out the handoff, README, and AGENTS.md files. Get yourself up to speed on this project and then let's get going.",
+  "Verify whether this other AI's answer is accurate, and if it is, improve it."
+ ],
+ "cautions": [
+  "If you work with sensitive information or personal health information, check whether AI mining of your email and chats is allowed before trying it.",
+  "The AI decides what counts as an accomplishment and can be wrong; always verify before using it in a performance review.",
+  "AI tools may not read encrypted emails, attachments inside emails, screenshots inside emails, or very old chat history, so results may be incomplete.",
+  "Keep your second brain on your own computer and backed up; do not post it online.",
+  "People have different comfort levels about giving AI their information; respect your own and your team's boundaries.",
+  "Federal records guidance and AI rules are evolving; read them and follow your agency's policies.",
+  "Long chats burn tokens quickly; clear and use a handoff file instead of letting chats grow forever.",
+  "Only install software that is on VA's approved list, and go through the official request process."
+ ],
+ "qa": [
+  {
+   "question": "Email is very personal. How did you give the AI access to it? Is this Microsoft's Copilot?",
+   "answer": "There are two Copilots. Microsoft 365 Copilot Chat is tied to your Office account and already has access to your email and files, so nothing new was connected. Its findings are saved as Markdown files, and then GitHub Copilot in VS Code, using Claude, organizes them into the second brain."
+  },
+  {
+   "question": "Can't you run multiple Copilot tasks at once?",
+   "answer": "A participant explained that in the web version of Copilot you can open several tabs, each running its own task, and set it to 'Think Deeper' for accuracy. Dominique liked the idea."
+  },
+  {
+   "question": "Will Claude still be available next fiscal year?",
+   "answer": "Dominique did not know yet, since the pilot programs were still being evaluated, and promised to share news with the group as soon as possible."
+  },
+  {
+   "question": "Shouldn't we be careful to verify that these are actual accomplishments?",
+   "answer": "Yes. The AI takes some liberty deciding what counts. The notes are editable text files, so review them at the end and keep, change, or delete items before using them."
+  },
+  {
+   "question": "Could automating the peer review between two AIs make it faster?",
+   "answer": "Dominique plans to try having the AI open both tools in the built-in browser and cross-check them on its own, which would require building a skill."
+  },
+  {
+   "question": "Do you have a list of the software we need?",
+   "answer": "Yes, Dominique's public training guide on GitHub lists VS Code, Git, Node.js, Python, and GitHub CLI, each linked to VA's approved software list. There are also two setup videos in the team's Teams channel."
+  },
+  {
+   "question": "Are all these tools compliant with the latest federal AI orders and records guidance?",
+   "answer": "Dominique did not know, said it is an important question, and encouraged everyone to read the guidance."
+  },
+  {
+   "question": "Can the Claude desktop app create documents so I don't have to copy and paste?",
+   "answer": "Yes. Desktop AI apps can create and save files directly, and Dominique uses Claude Desktop at home."
+  }
+ ],
+ "demos": [
+  {
+   "what": "AI mining a month of team chats into files on its own",
+   "steps": [
+    "Opened the team chat tool in VS Code's built-in browser.",
+    "The AI pasted the month's prompt into the chat tool's built-in AI and ran it.",
+    "It opened each result, copied the Markdown, and saved it to the intake folder.",
+    "It repeated this for the next month without any help."
+   ],
+   "outcome": "A full month of work history captured as files, with Dominique not touching the screen."
+  },
+  {
+   "what": "Browsing and querying the second brain in Obsidian and VS Code",
+   "steps": [
+    "Opened the vault folder in Obsidian to see the graph of connected notes.",
+    "Clicked into the index and an accomplishment note to show links, sources, and dates.",
+    "Watched new notes appear as the AI processed more files.",
+    "In a new VS Code window, asked the AI about weekly reports and a past project rollout."
+   ],
+   "outcome": "The AI quickly found the right notes and gave clear summaries, showing how the second brain can answer questions about past work."
+  },
+  {
+   "what": "Using Microsoft 365 Copilot Chat to find accomplishments",
+   "steps": [
+    "Gave Microsoft 365 Copilot Chat a prompt asking for major initiatives and successes.",
+    "It searched email, Teams chats, calendar, and SharePoint files.",
+    "It returned a list of accomplishments with links to the sources.",
+    "The results are converted to Markdown for the second brain."
+   ],
+   "outcome": "A useful starting list of accomplishments pulled from Office data."
+  }
+ ],
+ "publicLinks": [
+  "https://dominiqueramirez.github.io (spoken as 'Dominique Ramirez dot GitHub dot IO'; confirm exact address)",
+  "https://plaud.ai"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260910_130807-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

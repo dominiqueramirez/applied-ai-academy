@@ -1,0 +1,281 @@
+{
+ "slug": "2026-09-17-mining-your-year-with-m365-copilot",
+ "date": "2026-09-17",
+ "title": "Mining your year with Microsoft 365 Copilot, AI models explained, and making images with AI",
+ "oneLiner": "Dominique shows how to use Microsoft 365 Copilot to gather a year of your own work for performance reviews, explains the different Claude AI models in plain terms, and tests several ways to make images with AI, some of which worked and some of which did not.",
+ "type": "office-hours",
+ "durationMin": 60,
+ "topics": [
+  "m365",
+  "tools",
+  "media"
+ ],
+ "summary": "This office hours opened with a use for performance-review season. Dominique showed a 'second brain', a personal knowledge base stored as simple text files in a note app called Obsidian, built by having Microsoft 365 Copilot dig through Dominique's own emails, Teams chats, meetings, and files. Dominique shared the prompt in the meeting chat: paste it into Microsoft 365 Copilot, change the dates, and it returns a list of accomplishments with timelines, impact, and links back to the original emails.\n\nNewcomers asked questions, so Dominique explained what 'Opus' means. Claude, made by the company Anthropic, comes in tiers: Haiku is cheapest and fastest, Sonnet is the middle, and Opus is the most capable and most expensive. Dominique noticed Claude Opus had just appeared in the web version of Microsoft 365 Copilot (asking it 'what model are you?' returned Opus 4.8) and showed the models available in VS Code. Dominique also listed the software to request from IT to get started: VS Code, Git, Node, Python, and the GitHub CLI.\n\nThe second half was about images. Microsoft 365 Copilot's image creator made one decent banner, then kept failing. A participant raised a good point: AI graphics still have to meet accessibility rules. Dominique switched to Perplexity, which made a clean, typo-free event flyer and a headline as a separate transparent image that dropped perfectly into Photoshop.\n\nThe group also poked at the apps inside Microsoft 365 Copilot. Power Pages was blocked, and a request to turn emails into Microsoft To Do tasks produced a spreadsheet in OneDrive instead. Dominique closed by explaining MCP, a way for AI to control other apps, and introduced Copilot Notebooks, which focus the AI on files you choose. Dominique also confirmed that protected health or personal data should not go into VS Code.",
+ "chapters": [
+  {
+   "time": "00:17",
+   "title": "What a 'second brain' is",
+   "explanation": "Dominique showed a 'second brain', a big collection of linked notes about Dominique's work, displayed in a free note app called Obsidian. Dominique was clear this is not an original invention: the idea, sometimes called an LLM Wiki, was made popular by a well-known AI researcher. The notes are just plain text files organized by topic, like projects, decisions, meetings, and timelines. Because they are plain text, an AI can read and search them for you later. To fill it, Dominique had Microsoft 365 Copilot mine Dominique's own work history, which turned out to be a great first use case for everyone."
+  },
+  {
+   "time": "02:11",
+   "title": "A prompt that gathers your year for performance reviews",
+   "explanation": "With performance evaluations coming up, Dominique shared a long prompt in the meeting chat. You paste it into Microsoft 365 Copilot and change the dates. It asks Copilot to look through Teams meetings, chats, OneDrive and SharePoint files, meeting transcripts, and shared mailboxes, then list what you accomplished with timelines, impact, and evidence links that open the original emails. Dominique first wrote a version for Slack's built-in AI, then had Claude adapt it for Microsoft 365 Copilot. A bonus trick: Dominique let the AI in VS Code operate Copilot in a browser, and when Copilot gave only a summary, the VS Code AI asked it for a deeper dive. Saved as text files, the results can later be searched by AI, because 'really it's just a bunch of text files.'"
+  },
+  {
+   "time": "05:56",
+   "title": "Getting approved software installed",
+   "explanation": "A participant asked whether Obsidian requires an IT ticket. Dominique said yes, and that it is on VA's approved technology list, called the TRM, which Dominique checks before recommending anything. Another participant said a ticket was closed after 28 days with no reason, and asked whether a supervisor must approve. Dominique was not sure, but shared a habit that helps: after submitting a ticket, send the ticket number directly to an IT person you work with so they can pick it up quickly. The bigger lesson is to stick to approved software and build a working relationship with your IT support."
+  },
+  {
+   "time": "07:39",
+   "title": "Claude Opus shows up in Microsoft 365 Copilot",
+   "explanation": "Dominique noticed that Microsoft 365 Copilot had recently added Claude Opus as a model choice, alongside its earlier options like Auto, Quick response, and Think deeper. The catch: at that time it only appeared in the web version, not the desktop app, so Dominique posted the web link in the chat. When someone asked which Opus version it was, Dominique simply asked it, 'What model of Opus are you?', and it answered Opus 4.8. Dominique also reminded everyone that if you cannot see the meeting chat, you are not yet a member of the Teams team and just need to be added."
+  },
+  {
+   "time": "10:49",
+   "title": "Claude's models explained: Haiku, Sonnet, Opus",
+   "explanation": "A newcomer asked, 'What is Opus?' Dominique pulled up Anthropic's model comparison. Claude is one of the leading, or 'frontier', AI families. Haiku is the cheapest and fastest, still fairly smart, good if you are watching your token budget. Sonnet is the middle option many people used as a daily driver. Opus is the most capable and was long considered the best. Dominique usually starts projects with Opus, then drops to Sonnet to save tokens, and would use Haiku for simple changes like a background color. Other companies compete with their own top models, and even newer tiers keep arriving."
+  },
+  {
+   "time": "16:05",
+   "title": "Which models are in VS Code, and how to get VS Code",
+   "explanation": "Dominique opened VS Code, a program you can get installed on your work computer that has AI built in and lets you build apps. The model picker showed Claude Opus 5 and GPT 5.6 Sol, which Dominique described as roughly neck and neck in ability and cost, though the very newest top models were not offered there. When a participant asked how to get VS Code, Dominique pointed to a setup website shared in the Teams channel and listed what to request: VS Code, Git, Node, Python, and, if possible, the GitHub CLI. Dominique offered to help anyone through it."
+  },
+  {
+   "time": "18:30",
+   "title": "Trying Microsoft 365 Copilot's image creator",
+   "explanation": "Dominique tested the Create area of Microsoft 365 Copilot, which offers banners, posters, infographics, brand kits, and even presentations. One banner came out with no spelling errors, but other attempts were hit or miss, and then every try returned 'Oops, something went wrong.' Another participant saw the same error, even with the built-in templates, so it seemed to be down. A designer in the group reminded everyone that AI graphics must still meet accessibility requirements, and Dominique agreed. Dominique also explained that Claude cannot create images itself; it can read images and pull text from them, but not draw them."
+  },
+  {
+   "time": "29:26",
+   "title": "Making images with Perplexity",
+   "explanation": "To still show image generation, Dominique switched to Perplexity, signed in with a government account. In Settings, then Preferences, you can choose the image model; options included GPT Image 2.5 (newest, which Dominique preferred) and Nano Banana 2 (decent but a few months older). Dominique pasted a made-up event description from Copilot and asked for a flyer. It listed health screenings, flu shots, and family activities with no typos. Dominique said text inside AI images is now basically solved, though the result still looks AI-made and you could add real photos in Photoshop."
+  },
+  {
+   "time": "33:41",
+   "title": "Transparent text art for designers",
+   "explanation": "Dominique asked Perplexity to make the flyer's headline a separate image with a transparent background, so it could be placed over your own photo. A transparent PNG is a picture with no background, just the shape itself. Dominique pasted it into Photoshop and added a color overlay to check: it was a perfect cutout with nothing bleeding over. A participant who does design said this helps for small jobs on tight timelines. Separately, a participant showed a cartoon Microsoft 365 Copilot had made of them earlier, which it based on their Outlook profile picture, something nobody else realized it could do."
+  },
+  {
+   "time": "39:12",
+   "title": "Apps inside Microsoft 365 Copilot",
+   "explanation": "Dominique asked whether anyone had tried the apps that can be added to Microsoft 365 Copilot. One participant tried connecting Power Automate and it failed, so instead had Copilot write instructions to adjust an existing flow by hand. Dominique tried Power Pages, which can build a website from a description, but hit 'can't create sites in the default environment' and had no permission to make a developer environment. Participants said many features are still locked, and one had heard more agent features were expected later. Dominique planned to test more apps and report back."
+  },
+  {
+   "time": "42:40",
+   "title": "Can AI turn emails into a to-do list?",
+   "explanation": "Dominique often forgets email requests, so the idea was to have AI scan the inbox and add tasks to Microsoft To Do. In personal life, Dominique has Claude scan email daily and add important items to a homemade Kanban task board, built because a popular task app lacked an MCP connection at the time. Dominique called that personal trust in AI 'rose-colored glasses.' At work, the request 'Read my emails for the past seven days, find tasks and add them to my To Do' did not connect to To Do. Instead, Copilot saved a task spreadsheet to OneDrive, which showed it can save files there."
+  },
+  {
+   "time": "45:57",
+   "title": "Why some AI features are missing at work",
+   "explanation": "A participant asked whether a pilot AI tool would continue past its scheduled end date. Dominique had no news yet and promised to share updates when available. Dominique's view was that trial versions of AI platforms often include only part of what the full product can do, for example no connectors to your files or other apps, which makes it hard to judge which tool is best. In one test, a pilot chatbot produced a hilariously lopsided unicorn drawing, which Dominique compared to Perplexity's polished images to show how much results can differ between tools."
+  },
+  {
+   "time": "53:28",
+   "title": "MCP: letting AI drive video, 3D, and design apps",
+   "explanation": "Dominique discovered the Clipchamp video editor in Microsoft 365 apps and wondered if AI could control it. That led to MCP, the Model Context Protocol, which Dominique described as a way for AI tools to interact directly with other apps and online services. Dominique showed that people have built MCP connections for the video editors CapCut and DaVinci Resolve, so AI can do editing chores, and for Blender (3D models), Unreal Engine (games), and SketchUp (architecture), where AI has built whole houses. Dominique noted one DaVinci Resolve connector was made by an independent developer, not the company."
+  },
+  {
+   "time": "57:32",
+   "title": "Copilot Notebooks: focus the AI on your files",
+   "explanation": "Dominique opened Notebooks in Microsoft 365 Copilot. A participant explained that a notebook lets the AI focus only on the information you put in it, instead of everything across your organization. Dominique compared it to Google's NotebookLM and to 'Projects' in Claude and ChatGPT. Dominique's idea: load a social media analytics export into a notebook, then ask questions like 'What was the rate of growth for the past year?' or 'Which month was worst for impressions?' Dominique planned to build one for the next session and wrapped up with apologies that some demos did not work."
+  }
+ ],
+ "keyTakeaways": [
+  "Microsoft 365 Copilot can search your own emails, chats, meetings, and files; use it to gather a year of accomplishments for your performance review.",
+  "Ask for results in markdown so you can save them as text files, store them in a 'second brain', and have AI answer questions about them later.",
+  "Claude models come in tiers: Haiku (cheapest, fastest), Sonnet (middle), Opus (most capable, most expensive). Start big, then switch to cheaper models for small changes.",
+  "If you want to know which AI model you are using, ask it directly: 'What model are you?'",
+  "At the time, Claude Opus in Microsoft 365 Copilot appeared only in the web version, not the desktop app.",
+  "To start building with AI on a VA computer, request VS Code, Git, Node, Python, and the GitHub CLI through IT; check VA's approved software list (TRM) first.",
+  "AI image tools vary a lot; Perplexity produced clean text and true transparent backgrounds when Microsoft 365 Copilot's creator failed.",
+  "AI-made graphics still have to meet accessibility requirements.",
+  "Do not put protected health information or personal information into VS Code.",
+  "Notebooks and Projects keep the AI focused on only the files you give it."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Microsoft 365 Copilot",
+   "whatItIs": "Microsoft's AI assistant that can see your work emails, chats, meetings, and files.",
+   "howItWasUsed": "Used to mine Dominique's work history, test image creation, try add-on apps, and explore Notebooks."
+  },
+  {
+   "name": "Obsidian",
+   "whatItIs": "A note-taking app that displays plain text notes as a linked web of ideas.",
+   "howItWasUsed": "Shown as the viewer for Dominique's work 'second brain'; available at VA by IT request."
+  },
+  {
+   "name": "Claude",
+   "whatItIs": "A family of AI models made by the company Anthropic.",
+   "howItWasUsed": "Dominique used it to rewrite a Slack-mining prompt for Microsoft 365 Copilot, and explained its Haiku, Sonnet, and Opus tiers."
+  },
+  {
+   "name": "Slack AI (Slackbot)",
+   "whatItIs": "An AI assistant built into the Slack chat app that can search your conversations.",
+   "howItWasUsed": "Dominique's original version of the work-history prompt was designed for it."
+  },
+  {
+   "name": "VS Code",
+   "whatItIs": "A free Microsoft program with built-in AI for building apps and working with files.",
+   "howItWasUsed": "Used to check which AI models were available and to control Microsoft 365 Copilot in a browser."
+  },
+  {
+   "name": "GPT models (OpenAI)",
+   "whatItIs": "AI models from OpenAI, the company behind ChatGPT.",
+   "howItWasUsed": "GPT 5.6 Sol was shown in VS Code as roughly equal to Claude Opus 5."
+  },
+  {
+   "name": "Perplexity",
+   "whatItIs": "An AI search and chat service that can also generate images.",
+   "howItWasUsed": "Dominique used it to make an event flyer and a transparent headline image."
+  },
+  {
+   "name": "Photoshop",
+   "whatItIs": "Adobe's image editing program.",
+   "howItWasUsed": "Used to check that the AI-made headline had a truly transparent background."
+  },
+  {
+   "name": "Microsoft To Do",
+   "whatItIs": "Microsoft's task list app that connects to Outlook.",
+   "howItWasUsed": "Dominique tried to have Copilot add tasks from email to it; there was no direct connection."
+  },
+  {
+   "name": "Power Automate and Power Pages",
+   "whatItIs": "Microsoft tools for automating tasks and building websites.",
+   "howItWasUsed": "Participants and Dominique tried connecting them to Copilot but were blocked."
+  },
+  {
+   "name": "Clipchamp",
+   "whatItIs": "Microsoft's video editing app.",
+   "howItWasUsed": "Discovered among the Microsoft 365 apps; led to a discussion of AI-controlled video editing."
+  },
+  {
+   "name": "MCP servers for CapCut, DaVinci Resolve, Blender, Unreal Engine, SketchUp",
+   "whatItIs": "Connectors that let an AI control these video, 3D, game, and design programs.",
+   "howItWasUsed": "Shown as examples of what AI can now operate directly."
+  },
+  {
+   "name": "Microsoft 365 Copilot Notebooks",
+   "whatItIs": "A space where Copilot only uses the files and notes you add.",
+   "howItWasUsed": "Opened for the first time; planned for a future demo with a social media export."
+  }
+ ],
+ "tips": [
+  "Paste Dominique's work-history prompt into Microsoft 365 Copilot and just change the dates to gather your accomplishments.",
+  "Ask Copilot for evidence links so you can click back to the original emails.",
+  "If the first answer is only a summary, ask for a 'deep dive' on a topic, or paste the results into another AI to turn into bullet points.",
+  "Use the web version of Microsoft 365 Copilot if you want to choose the Claude Opus model.",
+  "After submitting an IT ticket, send the ticket number directly to your IT contact.",
+  "In Perplexity, go to Settings, then Preferences, then Image model to pick the newest image generator.",
+  "Ask the image AI to make a headline as a separate transparent image so you can lay it over your own photo; check it in Photoshop with a color overlay.",
+  "If an image tool keeps erroring, try one image at a time or try a different tool.",
+  "If you cannot see the meeting chat, ask to be added to the Teams team."
+ ],
+ "examplePrompts": [
+  "What model of Opus are you?",
+  "Can you give me a short, small amount of data to put into an infographic?",
+  "Can you make me flyer text and a design description prompt for a VA Medical Center event? Make up a fake event.",
+  "Make me an image/flyer from this description: [pasted event details].",
+  "Can you make the headline a separate transparent image so I can place it on top of my own photo?",
+  "Read my emails for the past seven days, find tasks, and add them to my To Do.",
+  "Make me a picture of a unicorn.",
+  "(Notebook idea) What was the rate of growth for the past year? Where did I lose followers? Which month was worst for impressions?"
+ ],
+ "cautions": [
+  "Do not use VS Code or GitHub Copilot with protected health information (PHI) or personal information (PII); only use tools specifically approved for sensitive data.",
+  "Stick to software on VA's approved list and request it through IT; tickets can take a long time.",
+  "AI image tools can fail or give uneven results; always proofread text and check the image before using it.",
+  "AI-generated graphics still need to meet accessibility requirements.",
+  "Microsoft 365 Copilot's image creator can use your profile photo; be aware of what it can see.",
+  "Some apps appear inside Microsoft 365 Copilot but are blocked or not actually connected.",
+  "Pilot and trial AI tools can change or end; do not keep your only copy of important work in them.",
+  "Be careful with unofficial MCP connectors made by unknown developers; check who made a tool before connecting it.",
+  "Dominique's choice to let AI read personal email is a personal one; at work, follow VA policy on what AI can access.",
+  "More capable models burn through tokens faster."
+ ],
+ "qa": [
+  {
+   "question": "Do you need an IT ticket to get Obsidian?",
+   "answer": "Yes. It is on VA's approved technology list (TRM), but it still has to be requested through IT."
+  },
+  {
+   "question": "Does a supervisor need to approve? My ticket was closed after 28 days with no reason.",
+   "answer": "Dominique was not sure, but suggested sending your ticket number directly to an IT contact you work with so they act on it."
+  },
+  {
+   "question": "Which version of Opus is in Microsoft 365 Copilot?",
+   "answer": "Dominique asked the AI directly and it said Opus 4.8."
+  },
+  {
+   "question": "I'm new. What is Opus?",
+   "answer": "Opus is the most capable tier of Anthropic's Claude AI models. Haiku is the cheapest and fastest, and Sonnet is in the middle. More capable models cost more tokens."
+  },
+  {
+   "question": "Do we have Opus 5 in VS Code?",
+   "answer": "Dominique checked live: Claude Opus 5 and GPT 5.6 Sol were both available, roughly equal in ability and cost."
+  },
+  {
+   "question": "How did you get VS Code installed?",
+   "answer": "Through IT. Dominique shared a setup website in the Teams channel and said to request VS Code, Git, Node, Python, and, if possible, the GitHub CLI."
+  },
+  {
+   "question": "Can you use VS Code for protected data like PHI or PII?",
+   "answer": "No, not as far as Dominique knew, and another participant agreed."
+  },
+  {
+   "question": "Will the pilot AI tool continue after its end date?",
+   "answer": "Dominique had no new information yet and promised to share any updates."
+  },
+  {
+   "question": "What are Notebooks in Microsoft 365 Copilot?",
+   "answer": "A participant explained they let Copilot focus only on the information you put in, similar to Google's NotebookLM or Projects in Claude and ChatGPT."
+  }
+ ],
+ "demos": [
+  {
+   "what": "A work 'second brain' built from Microsoft 365 Copilot",
+   "steps": [
+    "Wrote a prompt asking Microsoft 365 Copilot to list accomplishments from emails, chats, meetings, and files for a date range.",
+    "Had results returned in markdown with timelines, impact, and evidence links.",
+    "Let the AI in VS Code ask Copilot follow-up questions for deeper detail.",
+    "Saved everything as text files and viewed them in Obsidian."
+   ],
+   "outcome": "A searchable, linked set of notes about a year of work that an AI can answer questions about."
+  },
+  {
+   "what": "Microsoft 365 Copilot image creation",
+   "steps": [
+    "Opened Create and tried a banner, an infographic, a flyer, and a template.",
+    "Retried after errors and compared with another participant's attempts."
+   ],
+   "outcome": "One banner worked; everything else returned 'Oops, something went wrong.'"
+  },
+  {
+   "what": "Event flyer and transparent headline with Perplexity",
+   "steps": [
+    "Selected the newest image model in Perplexity's settings.",
+    "Pasted a made-up event description and asked for a flyer.",
+    "Asked for the headline as a separate transparent image.",
+    "Pasted the headline into Photoshop and added a color overlay to check the transparency."
+   ],
+   "outcome": "A typo-free flyer and a perfectly cut-out headline graphic."
+  },
+  {
+   "what": "Turning emails into tasks",
+   "steps": [
+    "Asked Microsoft 365 Copilot to read the last seven days of email and add tasks to Microsoft To Do."
+   ],
+   "outcome": "There was no direct To Do connection; Copilot saved a task spreadsheet to OneDrive instead."
+  }
+ ],
+ "publicLinks": [
+  "https://www.perplexity.ai",
+  "https://chat.openai.com"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260917_140123-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

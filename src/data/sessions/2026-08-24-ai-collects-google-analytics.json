@@ -1,0 +1,143 @@
+{
+ "slug": "2026-08-24-ai-collects-google-analytics",
+ "date": "2026-08-24",
+ "title": "Letting AI click through Google Analytics to collect your monthly numbers",
+ "oneLiner": "In a solo screen recording, Dominique lets the AI in VS Code drive a web browser through Google Analytics, collect a website's monthly page views, double-check them against a known month, and write them into a spreadsheet that feeds a dashboard.",
+ "type": "demo-video",
+ "durationMin": 17,
+ "topics": [
+  "browser",
+  "data"
+ ],
+ "summary": "This short video is a screen recording by Dominique, with no audience. Dominique had lost the latest version of a spreadsheet used to track website metrics, so instead of rebuilding it by hand, the AI was asked to rebuild it. The AI, running inside VS Code with its own browser, opened Google Analytics, went to the Engagement > Pages and screens report, set the date for each month, read the total page views, and moved on to the next month. No mouse moves on screen; the AI navigates the page's underlying structure directly. Getting started took some patience: at first the AI did not realize it controlled the browser, and Dominique paused the recording to log in so the password would not be shown. After collecting January through July for one website, the AI wrote the numbers into the CSV file and reloaded a dashboard that reads from it. For the second website, Dominique asked the AI to first pull a month that was already recorded and compare it, to make sure it was using the right measurement. It matched exactly, so the AI pulled the remaining months. Dominique explained that this click-through method is actually slow compared to an MCP connection, which would let the AI read the data directly instead of opening menus. The video ends with a message for beginners: think of any system where you click through screens to gather numbers, and imagine the AI doing that for you, while you watch and check its work as much as you need to. Dominique also plans to turn the process into a reusable skill.",
+ "chapters": [
+  {
+   "time": "00:02",
+   "title": "The AI drives the browser by itself",
+   "explanation": "The video opens with the AI already controlling Google Analytics. Dominique points out that the mouse is not moving at all. Instead of clicking like a person, the AI is most likely reading the page's hidden structure (the DOM, a kind of map of everything on a web page) and jumping straight to the links it needs. It opens the Engagement section, goes to Pages and screens, sets the date, picks the right measurement, and reads the number for each month."
+  },
+  {
+   "time": "01:30",
+   "title": "Getting it started took some coaching",
+   "explanation": "Dominique explains that the start was bumpy. The AI did not understand at first that it had control of the browser and opened a separate tab asking to be logged in. Logging in on the recording would have shown the password, so Dominique stopped recording, logged in privately, then started again. Dominique jokes about telling the AI that for an advanced AI it was not thinking very clearly: it was the AI's own browser, so just use it."
+  },
+  {
+   "time": "03:10",
+   "title": "Why the AI is doing this job",
+   "explanation": "Dominique had misplaced the newest version of the spreadsheet that holds the monthly website numbers. Rather than retyping everything, Dominique decided to see if the AI could rebuild it from scratch. The AI moves through each month without help, opening menus, entering dates, reading exactly what is on screen, and moving to the next one. Dominique simply watches, amazed at how quickly and accurately it selects each month."
+  },
+  {
+   "time": "05:40",
+   "title": "Writing the numbers into the spreadsheet",
+   "explanation": "Once it had January through July, the AI wrote the numbers into the CSV file and reloaded the dashboard that reads from it. At first the dashboard did not change, because re-uploading a file with the same name did not trigger it to re-read the data. After the AI fixed that, it showed the updated months. The AI also gave an honest caveat: it had only filled in one website's numbers, and the other categories were still zero."
+  },
+  {
+   "time": "07:00",
+   "title": "Check the AI against a number you already trust",
+   "explanation": "Before collecting numbers for the second website, Dominique asked the AI to first pull a month that was already recorded in the spreadsheet and compare the two. This makes sure the AI is reading the right measurement. The AI agreed it was a good call, pulled that month, and the number matched exactly. Only then did it collect the rest of the months. This is a simple way to build trust in AI work: test it on something you already know the answer to."
+  },
+  {
+   "time": "09:25",
+   "title": "Planning to turn it into a skill",
+   "explanation": "While the AI worked, Dominique mentioned the next step: once the process works from start to finish, turn it into a skill. A skill is a saved set of instructions. Next time, the AI will already know how to open Google Analytics, find the right report, choose the right measurement, and pull the numbers for the dashboard, without Dominique walking it through every step again. The setup effort only has to happen once."
+  },
+  {
+   "time": "11:00",
+   "title": "Why this is the slow way, and how MCP is faster",
+   "explanation": "Even though it looks fast, Dominique explains this is actually the slow way. The AI is forced to work through a screen designed for people: opening menus, moving between pages, and reading what is displayed. With an MCP connection to Google Analytics, the AI could read the data directly, like reading a table, at its full speed. Dominique had not looked for one yet because it was not needed, but noted one might exist."
+  },
+  {
+   "time": "12:40",
+   "title": "A small file-name mix-up",
+   "explanation": "Dominique noticed the AI mention a file ending in '.csv.csv' and stopped it to ask why. The AI explained it was a typo in its own message, and the real file on the computer had only one '.csv' ending. Dominique had briefly worried about naming the file wrong. It is a good example of asking the AI a quick question when something looks odd."
+  },
+  {
+   "time": "14:10",
+   "title": "Imagine this for any system you click through",
+   "explanation": "Dominique closes by asking viewers to think of any system where they click through screens to gather data, and to imagine the AI doing that for them. You can watch it work if you do not trust it yet; Dominique watched the numbers and saw they were right. Once you show the AI where to go and how to get there, it can collect exactly what you need and save it in a file. Dominique also shared the opinion that having VS Code with a built-in browser for the AI is the best way to use AI at work right now."
+  }
+ ],
+ "keyTakeaways": [
+  "An AI in VS Code with its own browser can navigate websites, read numbers off the screen, and save them to a file for you.",
+  "Log in to sites yourself, and do not show passwords on a screen recording; pause the recording if you need to.",
+  "If the AI does not seem to realize it can use the browser, tell it plainly that it is its browser and it should use it.",
+  "Before trusting a batch of AI-collected numbers, have it pull one number you already know and compare.",
+  "Watch the AI the first few times and check the results; decide how much to trust it based on what you see.",
+  "Clicking through a website is the slow way for an AI; an MCP connection lets it read data directly and much faster.",
+  "When the process works, turn it into a skill so the AI can repeat it next time without coaching.",
+  "If something in the AI's message looks odd, like a strange file name, stop and ask; it will often explain."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code with an AI chat and built-in browser",
+   "whatItIs": "A free code editor from Microsoft that has an AI assistant and can give the AI a browser to control.",
+   "howItWasUsed": "Dominique asked the AI in VS Code to open Google Analytics in its browser and collect monthly numbers."
+  },
+  {
+   "name": "Google Analytics (GA4)",
+   "whatItIs": "A free Google tool that counts visits and page views on websites.",
+   "howItWasUsed": "The AI went to Engagement > Pages and screens, set each month's date, and read the total views."
+  },
+  {
+   "name": "CSV file",
+   "whatItIs": "A simple spreadsheet file with values separated by commas.",
+   "howItWasUsed": "The AI wrote each month's numbers into a CSV that feeds a metrics dashboard."
+  },
+  {
+   "name": "Metrics dashboard",
+   "whatItIs": "A page that turns spreadsheet numbers into charts and totals.",
+   "howItWasUsed": "The AI reloaded it with the updated CSV so the new months appeared."
+  },
+  {
+   "name": "MCP (Model Context Protocol)",
+   "whatItIs": "A standard way to connect an AI directly to another program's data.",
+   "howItWasUsed": "Mentioned as the faster alternative to having the AI click through Google Analytics screens."
+  },
+  {
+   "name": "Claude Code and Codex",
+   "whatItIs": "AI coding tools made by Anthropic and OpenAI that are designed around the AI.",
+   "howItWasUsed": "Dominique said they were not available at work, and would be preferred if they were, but VS Code with AI works well."
+  }
+ ],
+ "tips": [
+  "Show the AI the path once (which menu, which report, which measurement) and it can repeat it for every month.",
+  "Validate first: ask the AI to pull a number you already have recorded and compare before it collects the rest.",
+  "If the AI opens a login page, log in yourself rather than giving it your password, and keep passwords off any recording.",
+  "If a dashboard does not update after a new upload, the program may not notice a file with the same name; ask the AI to make it reload.",
+  "Ask the AI to tell you what it has not filled in yet, so you know what is still missing.",
+  "After a process works, ask the AI to save it as a skill for next time."
+ ],
+ "examplePrompts": [
+  "It's your browser. You have control of it, so go ahead and use it.",
+  "Try to pull the data for a previous month that is already recorded in our CSV and compare it to what you can pull in Google Analytics, to make sure you are using the right metric.",
+  "You just said there was a file ending in .csv.csv. Is that a real file?"
+ ],
+ "cautions": [
+  "Never show passwords on a screen recording or type them where they could be captured.",
+  "Decide how much to trust AI-collected data; watch it and spot-check numbers, especially the first time.",
+  "Check that the AI is using the right measurement before trusting its totals.",
+  "AI working through a web page is slower than a direct data connection; large jobs may take a while.",
+  "Some AI tools (such as Claude Code or Codex) were not available at work; use only approved tools."
+ ],
+ "qa": [],
+ "demos": [
+  {
+   "what": "AI collecting monthly page views from Google Analytics into a spreadsheet",
+   "steps": [
+    "Logged in to Google Analytics privately so the password was not recorded.",
+    "Told the AI it had control of the browser and should use it.",
+    "The AI opened Engagement > Pages and screens and set the date for each month from January through July.",
+    "It read the total page views for each month and wrote them into the CSV file.",
+    "It reloaded the dashboard, fixing the issue where the same file name did not trigger a refresh.",
+    "For a second website, Dominique had it check one already-recorded month first; it matched exactly.",
+    "The AI then pulled the remaining months for the second site."
+   ],
+   "outcome": "The lost spreadsheet was rebuilt with months of data collected by the AI, with a verification check that confirmed it was using the right measurement."
+  }
+ ],
+ "publicLinks": [],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/How%20to%20use%20a%20desktop%20AI%20to%20pull%20data.mp4",
+  "inFolder": false
+ }
+}

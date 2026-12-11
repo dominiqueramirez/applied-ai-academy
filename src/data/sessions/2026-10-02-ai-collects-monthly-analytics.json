@@ -1,0 +1,276 @@
+{
+ "slug": "2026-10-02-ai-collects-monthly-analytics",
+ "date": "2026-10-02",
+ "title": "Letting AI collect your monthly analytics numbers (and getting set up to do it yourself)",
+ "oneLiner": "Dominique shows a colleague how a saved AI 'skill' in VS Code logs into analytics websites, pulls the month's numbers into a spreadsheet and dashboard on its own, and then walks the colleague through requesting the tools to do the same.",
+ "type": "build-session",
+ "durationMin": 58,
+ "topics": [
+  "skills",
+  "browser",
+  "data"
+ ],
+ "summary": "In this one-on-one session, Dominique demonstrates how an AI assistant running inside VS Code can take over a chore many communications staff dread: collecting monthly website and social media numbers. Dominique has built a set of 'skills' (saved, repeatable instructions) for Google Analytics, YouTube Analytics, Hootsuite (for X/Twitter video numbers), and Meta Business Suite (for Facebook and Instagram). After typing a slash and the skill's name, Dominique mostly sits back while the AI uses Playwright, a browser-control tool, to open each site, jump straight to the right report by editing the web address, double-check its numbers against months it already recorded, and write the new figures into a CSV spreadsheet file. The only things Dominique does by hand are the logins and two-factor codes, with screen sharing paused so passwords stay private. That spreadsheet feeds a dashboard the AI built when Dominique simply asked it to add all the useful metrics it could think of, such as seasonality and year-over-year trends. Dominique also explains the best way to create a skill: walk the AI through the task once, fix it when it stumbles, then ask it to save everything, including the stumbling blocks, as a skill. The two brainstorm using AI to read reader comments on blog posts, sort them into themes, and suggest future stories. The last part is a hands-on walkthrough of getting access at VA: joining VA's GitHub organization, requesting GitHub Copilot access, and submitting one software request for VS Code, Git, GitHub CLI, Python, and Node.js. Why it matters for a beginner: it shows a realistic, non-programmer workflow where the AI handles repetitive clicking and copying while a person supervises, logs in, and checks the results.",
+ "chapters": [
+  {
+   "time": "00:04",
+   "title": "VS Code as an AI workspace, and picking a model",
+   "explanation": "Dominique starts by pointing out that VS Code was built as a coding program, but it now has AI built right in, so it doubles as an AI workspace. In the sidebar there is a chat panel where you pick which AI 'model' (brain) to use. Dominique picked Claude Sonnet 5.5, the newest model but not the most powerful one; that is Claude Opus 5.5. Sonnet is getting close to Opus on many tasks but costs about half as much. Dominique's plan: use the cheaper Sonnet early in the month, and if there are leftover credits near the end of the month, switch to Opus and save the most ambitious projects for then, right before the monthly allowance resets."
+  },
+  {
+   "time": "01:44",
+   "title": "Getting AI at work: Copilot Enterprise and credits",
+   "explanation": "The colleague asked whether this was a personal account. It is not: VA has a GitHub Copilot Enterprise account, and employees can apply to be added. Once added, you get a monthly allowance of AI 'credits.' Dominique stressed that a credit is not the same thing as a token (the small chunks of text an AI reads and writes), and nobody on the call knew the exact conversion. What matters for a beginner: the allowance is generous. Dominique had about 40 percent left over at the end of September, and if you ever run out, it refills next month."
+  },
+  {
+   "time": "02:46",
+   "title": "What is a skill?",
+   "explanation": "Dominique has built skills for Google Analytics, Meta Business Suite, YouTube Analytics, and other analytics sites. A skill is a repeatable workflow: you set it up once and can run it over and over. It is basically written instructions telling the AI how to do a specific job the way you want it done. The colleague asked if a skill is like a rule, 'if this happens, do X, Y, and Z.' Dominique said sort of, but the AI is also smart: if it understands the goal, it can usually find its way around a stumbling block. You still keep an eye on it and give it a nudge when needed."
+  },
+  {
+   "time": "05:24",
+   "title": "Starting a skill with a slash",
+   "explanation": "To run a skill, Dominique typed a forward slash (/) in the chat box and started typing. A list of saved skills popped up, including one for Google Analytics metrics and others for X and Instagram video numbers. Picking one tells the AI, 'use this saved recipe.' Dominique also had the AI on Autopilot, a setting that lets it take steps without stopping to ask permission each time. Right away the AI noticed that Google Analytics was already open in the browser and went to work."
+  },
+  {
+   "time": "07:28",
+   "title": "You handle the logins",
+   "explanation": "The AI said it could not see one of the browser tabs; it can only drive the pages that are shared with it. So Dominique had to sign in to Google Analytics personally with a work email and password. Before typing the password, Dominique paused screen sharing and joked about a bad habit of saying passwords out loud while typing. Later, YouTube and Facebook also needed sign-ins and two-factor codes. The lesson: the AI does the repetitive work, but you are the one who proves who you are. Never let a password appear on a shared screen."
+  },
+  {
+   "time": "10:30",
+   "title": "Skipping the clicks: going straight to the right report",
+   "explanation": "Dominique pointed out that the mouse was not moving and nothing was being clicked. Instead, the AI already knew which links to use and what extra information to add to the end of a web address, such as a report ID or date range, to land on exactly the report it needed. The screen showed messages like 'Ran Playwright code.' Playwright is the tool that lets the AI control a web browser. Think of it as the AI typing a precise street address instead of wandering the neighborhood looking for the right house."
+  },
+  {
+   "time": "11:28",
+   "title": "The AI checks its own work",
+   "explanation": "Before pulling new numbers, the AI went back to an older month and compared what it saw with what was already saved in the spreadsheet file. That proved it was in the right account, the right report, and the right time frame. Only then did it pull August and September and write them into the CSV file. It also left the monthly totals at zero on purpose, because Dominique's saved project notes said not to finalize a month until numbers from all four video platforms were collected. In other words, it followed the house rules written down earlier."
+  },
+  {
+   "time": "13:52",
+   "title": "How to teach the AI a new skill",
+   "explanation": "The colleague asked whether you type all those steps in, or whether the AI can watch you do it once. Dominique explained that this setup cannot learn by watching your screen. Instead: first, prompt the AI through the task step by step. Second, when it gets stuck, correct it. Third, once it succeeds, say something like 'everything we just did, including all the stumbling blocks we hit along the way, please turn into a skill we can use for future runs.' You can write a skill ahead of time, but you can't predict where the AI will trip, so doing it once together first works better."
+  },
+  {
+   "time": "16:00",
+   "title": "Gathering video numbers from YouTube and Hootsuite",
+   "explanation": "Dominique asked the AI to load the other metrics skills to collect video numbers. YouTube needed a different account, so Dominique switched accounts and entered a two-factor code. The AI then jumped into an 'advanced mode' report that Dominique didn't even know existed. In Hootsuite, it went straight to the correct saved report because the report ID was already stored in the skill. Dominique admitted to having so many old Hootsuite reports, some years old, that picking the right one by hand would take a hunt. The AI changed the date range to September 1 to 30, applied it, and grabbed the numbers."
+  },
+  {
+   "time": "22:49",
+   "title": "Facebook and Instagram, file downloads, and 'steering'",
+   "explanation": "After Dominique logged into Meta Business Suite, the AI could see both the Facebook and Instagram accounts and knew what to put in the web address to get the video data. One snag: the AI could start a file download but couldn't finish saving it, so Dominique saved the file into the project folder. The AI found it, moved it to the right spot, and renamed it. Dominique also showed 'steering': typing a new message while the AI is still working. It won't drop everything instantly, but it reads your note at its next chance. A surprise 'story published' notice turned out to have nothing to do with the AI."
+  },
+  {
+   "time": "34:01",
+   "title": "From a spreadsheet to a dashboard",
+   "explanation": "With the data collected, the dashboard filled in. Dominique used to keep all of this in a spreadsheet and make charts by hand, which made it hard to do anything new with the data. To build the dashboard, Dominique just told the AI to add all the useful metrics it could come up with. It created views for seasonality (which months are strongest), splits by platform, projections, quarterly performance, and totals by fiscal year. The colleague asked if you could ask the AI why a certain month is strong. Dominique said it could guess, but it only has the numbers, not the story behind them, so it can't really know the cause."
+  },
+  {
+   "time": "37:31",
+   "title": "Reading the comments: getting the 'why' from readers",
+   "explanation": "The colleague wanted qualitative information: what readers actually say, not just how many visited. Dominique mentioned the WordPress REST API, a built-in way for other programs to read and change a WordPress site's content. Then Dominique simply pointed the AI at a public VA News blog post. It read the nine comments and grouped them by theme, with eligibility and access being the most common. Ideas that followed: keep a spreadsheet of published posts, have the AI read and save new comments daily, run a weekly analysis for story ideas, and save each comment's link so that after you publish a requested article, you can reply with the link."
+  },
+  {
+   "time": "43:42",
+   "title": "Setup, part 1: joining VA's GitHub and requesting Copilot",
+   "explanation": "Now it was the colleague's turn. Dominique sent a link to a step-by-step setup guide, and the colleague shared their screen. Step 1 was joining VA's GitHub organization: copy the bold 'access required for source control' text from the guide, go to myapps.microsoft.com, click Add apps, then Request new apps, choose the GitHub managed user app, click Add, and paste that copied text as the reason. Don't change anything else. The request was approved automatically. Step 2, requesting Copilot access, didn't work yet because a new account has to be created behind the scenes first, which can take 20 to 40 minutes."
+  },
+  {
+   "time": "49:00",
+   "title": "Setup, part 2: requesting the software, and what comes next",
+   "explanation": "Next, the colleague submitted a software request through VA's IT service portal: request it for yourself, choose employee, and instead of typing in the main software box, click the link for additional approved software options. There they added VS Code, Git, GitHub CLI, Python, and Node.js, with a short reason like 'for automating analytics work.' After Next, a checkbox appears; tick it, then Next and Order now. IT follows up to install, and all of it is on VA's approved software list (the TRM). Dominique explained that Step 2 creates a GitHub account linked to your VA sign-in (your PIV card). Once the software is installed, Dominique will help connect GitHub to VS Code."
+  }
+ ],
+ "keyTakeaways": [
+  "A skill is a saved recipe for the AI. Set it up once, then start it any time by typing a slash (/) and the skill's name in the chat box.",
+  "The easiest way to build a skill is to do the task with the AI once, correct it when it stumbles, and then ask it to save everything, including the stumbling blocks, as a skill.",
+  "You stay in charge of logins and two-factor codes. Pause screen sharing whenever you type a password.",
+  "Save reference details like report IDs, exact links, past numbers, and project rules in your skill or notes. The AI uses them to go straight to the right place and to check its own work.",
+  "Pick the model to match the job and your budget: a cheaper model like Sonnet for everyday work, a stronger one like Opus for big projects, especially when you have credits left near the end of the month.",
+  "Once your data is in a simple file such as a CSV, you can ask the AI to turn it into a dashboard and suggest useful metrics you hadn't thought of.",
+  "The AI can report what the numbers are, but without outside context it cannot reliably tell you why they changed.",
+  "AI can read and sort reader comments by theme, giving you qualitative feedback to go with page-view counts.",
+  "Getting started at VA takes three requests: join VA's GitHub organization, request GitHub Copilot access, and request the software (VS Code, Git, GitHub CLI, Python, Node.js). Some steps take time to go through, so be patient and retry."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free program from Microsoft for writing and organizing files that now has an AI chat built in.",
+   "howItWasUsed": "It was the workspace where Dominique ran the analytics skills and watched the AI work."
+  },
+  {
+   "name": "GitHub Copilot (Enterprise)",
+   "whatItIs": "The AI assistant service VA provides to approved employees, which works inside VS Code.",
+   "howItWasUsed": "It supplied the AI models Dominique used, and the colleague started the process of requesting access."
+  },
+  {
+   "name": "Claude Sonnet 5.5 and Claude Opus 5.5",
+   "whatItIs": "Two AI models made by Anthropic; Opus is the most powerful, and Sonnet is cheaper but nearly as capable for many tasks.",
+   "howItWasUsed": "Dominique ran the session on Sonnet 5.5 and saves Opus 5.5 for big jobs near the end of the month."
+  },
+  {
+   "name": "Playwright",
+   "whatItIs": "A tool that lets an AI open and control a web browser, visiting pages, reading them, and filling things in.",
+   "howItWasUsed": "The AI used it to open each analytics site, go straight to reports, and pull the numbers."
+  },
+  {
+   "name": "Google Analytics",
+   "whatItIs": "Google's website traffic reporting tool that shows how many people visit pages.",
+   "howItWasUsed": "The AI pulled monthly page-visit numbers for VA websites from it."
+  },
+  {
+   "name": "YouTube Analytics (YouTube Studio)",
+   "whatItIs": "YouTube's built-in reports showing views and other numbers for a channel's videos.",
+   "howItWasUsed": "The AI collected monthly video numbers after Dominique signed in to the right account."
+  },
+  {
+   "name": "Hootsuite",
+   "whatItIs": "A social media management tool used to schedule posts and see reports for many social accounts in one place.",
+   "howItWasUsed": "The AI opened a saved report for X (Twitter) video numbers and changed the date range to get the new month."
+  },
+  {
+   "name": "Meta Business Suite",
+   "whatItIs": "Meta's tool for managing and measuring Facebook and Instagram business pages.",
+   "howItWasUsed": "The AI pulled Facebook and Instagram video numbers after Dominique logged in."
+  },
+  {
+   "name": "CSV file",
+   "whatItIs": "A simple spreadsheet saved as plain text, where commas separate the columns.",
+   "howItWasUsed": "The AI wrote each month's numbers into a CSV file that feeds the dashboard."
+  },
+  {
+   "name": "WordPress REST API",
+   "whatItIs": "A built-in doorway that lets other programs read and change the content of a WordPress website.",
+   "howItWasUsed": "Dominique mentioned it as one way an AI could reach blog content, then simply had the AI read a post's comments in the browser instead."
+  },
+  {
+   "name": "Microsoft My Apps (myapps.microsoft.com)",
+   "whatItIs": "Microsoft's web page where you can see and request access to work apps.",
+   "howItWasUsed": "The colleague used it to request the app that adds them to VA's GitHub organization."
+  },
+  {
+   "name": "Git, GitHub CLI, Python, and Node.js",
+   "whatItIs": "Free supporting programs: Git tracks file versions, GitHub CLI connects to GitHub, Python runs small scripts, and Node.js runs web tools on your computer.",
+   "howItWasUsed": "The colleague requested all of them, along with VS Code, in one software request."
+  },
+  {
+   "name": "Microsoft Teams noise suppression",
+   "whatItIs": "A Teams feature that filters background noise out of your microphone.",
+   "howItWasUsed": "It filtered out Dominique's barking dog so the colleague never heard it."
+  }
+ ],
+ "tips": [
+  "Type a forward slash (/) in the AI chat box to see a list of your saved skills, then pick one to run it.",
+  "Use a cheaper model for everyday tasks early in the month, and save stronger, pricier models for big projects when you know you have credits left.",
+  "Pause screen sharing before typing any password, then turn it back on.",
+  "If the AI hits a login screen, sign in yourself (including any two-factor code) and let it continue.",
+  "When the AI finds the right report or link, ask it to add that report ID or link to the skill so it goes straight there next time.",
+  "Keep a record of numbers you already know are correct. The AI can compare against them to confirm it's in the right account and time frame.",
+  "If the AI starts a download but can't finish it, save the file into your project folder yourself; the AI can then find it, move it, and rename it.",
+  "You can type new instructions while the AI is still working (steering). It will pick them up at its next chance.",
+  "To build a dashboard, give the AI your data file and ask it to come up with the most useful metrics and charts it can.",
+  "To get reader feedback: keep a list of your published posts, have the AI read and save new comments regularly, run a weekly theme analysis, and save each comment's link so you can reply later.",
+  "In VA's software request form, skip the main search box and use the 'additional approved software options' link; add all five tools in one request.",
+  "If a checkbox error appears after clicking Next on the software form, tick the box and click Next again."
+ ],
+ "examplePrompts": [
+  "/ga-metrics (typing a slash and your skill's name starts that saved skill)",
+  "Please load my other metrics skills to get video data.",
+  "Please add this Hootsuite report ID to the skill if it isn't there already. This is the exact report for X video metrics.",
+  "Everything that we just did, including all the stumbling blocks we met along the way to a successful outcome, please codify into a skill that we can use for future runs.",
+  "Just add all the cool metrics that you think you can come up with to make out of this data.",
+  "Read the comments on this blog post and tell me the main themes: [link to post]",
+  "Why are you setting the date to September 2nd?"
+ ],
+ "cautions": [
+  "Never let a password show on a shared screen. Pause sharing while you log in.",
+  "The AI can only control browser pages it has been given. You must log in to accounts yourself, including two-factor codes.",
+  "Watch the AI while it works. It can pick the wrong tab or wrong date, so check its results and correct it.",
+  "Credits are a monthly allowance and reset at the end of the month. Stronger models use them up faster.",
+  "Numbers alone don't explain causes. Don't accept an AI's guess about why a trend happened as fact.",
+  "If you see an unexpected notification on a social account while the AI is working, check it. In this session it turned out not to be the AI, but it's worth confirming.",
+  "Only request software on VA's approved list (TRM), and go through the official request steps. IT may ask questions, so be ready to explain how you'll use it.",
+  "Some setup steps, like getting your GitHub account created, take time. An error on the first try usually just means you need to wait and try again later."
+ ],
+ "qa": [
+  {
+   "question": "Is this covered by work, or are you doing this on a personal account?",
+   "answer": "It's work. VA has a GitHub Copilot Enterprise account, and employees can apply to be added, which comes with a monthly allowance of AI credits."
+  },
+  {
+   "question": "Is a skill basically a rule, like 'if this happens, do X, Y, and Z'?",
+   "answer": "Sort of, but the AI is also smart. If it understands the goal, it can often work around a problem on its own. You still watch it and nudge it when needed."
+  },
+  {
+   "question": "Do you type all the steps in, or can it watch you do the task once and copy you?",
+   "answer": "This setup can't learn by watching. You walk the AI through the task with prompts, fix it when it gets stuck, and then ask it to save the whole process as a skill."
+  },
+  {
+   "question": "Can you ask it why September is such a strong month?",
+   "answer": "You can ask, but it only has the numbers, not the background, so it can't really know the reason."
+  },
+  {
+   "question": "Is there a way to look at the quality of reader comments, not just the counts?",
+   "answer": "Yes. Dominique pointed the AI at a public blog post and it read the comments and grouped them by theme. It could do this regularly, save the comments in a spreadsheet, and suggest story ideas."
+  },
+  {
+   "question": "Does it matter which web browser I use for setup?",
+   "answer": "No, any browser works."
+  },
+  {
+   "question": "What should I write as the justification on the software request?",
+   "answer": "Something short and honest about how you'll use it, for example 'for automating analytics work.'"
+  },
+  {
+   "question": "When are the office hours?",
+   "answer": "Weekly on Thursday afternoons, with a new topic each week, such as show-and-tell of people's projects and news about new AI tools."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Automatically collecting a month of website and social media video numbers",
+   "steps": [
+    "In VS Code, type / in the AI chat and choose the Google Analytics metrics skill.",
+    "Sign in to Google Analytics yourself when asked, with screen sharing paused.",
+    "Watch the AI go straight to the right report by editing the web address, check an older month against the saved spreadsheet, then pull the new months.",
+    "Ask it to load the other metrics skills for video numbers.",
+    "Sign in to YouTube, Hootsuite, and Meta Business Suite when needed; the AI uses saved report IDs and changes date ranges itself.",
+    "Save a downloaded file into the project folder when the AI can't finish the download; the AI moves and renames it.",
+    "Open the dashboard to see the new month's data."
+   ],
+   "outcome": "All the month's numbers were collected and checked, written into the CSV file, and the dashboard updated, with Dominique doing little besides logging in."
+  },
+  {
+   "what": "Sorting reader comments on a blog post by theme",
+   "steps": [
+    "Open a public VA News article that has comments.",
+    "Ask the AI to read the comments on that post.",
+    "Review the AI's summary of themes."
+   ],
+   "outcome": "The AI read all nine comments and grouped them, with eligibility and access as the most common theme, showing how comments could feed future story ideas."
+  },
+  {
+   "what": "Starting VA's setup process for GitHub Copilot in VS Code",
+   "steps": [
+    "Open Dominique's setup guide and go to Step 1.",
+    "Copy the bold 'access required for source control' text.",
+    "Go to myapps.microsoft.com, click Add apps, then Request new apps, choose the GitHub managed user app, click Add, and paste the copied text.",
+    "Try Step 2 (request Copilot access); expect it to fail until your account is created.",
+    "Submit a software request in VA's IT portal for VS Code, Git, GitHub CLI, Python, and Node.js using the additional approved software option, then tick the checkbox and order.",
+    "Join the recommended Microsoft Teams communities and retry Step 2 later."
+   ],
+   "outcome": "The GitHub request was approved automatically and the software was ordered. Copilot access needed more time, and Dominique offered to help connect everything once the software is installed."
+  }
+ ],
+ "publicLinks": [
+  "https://analytics.google.com",
+  "https://myapps.microsoft.com",
+  "https://news.va.gov"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Using%20AI%20for%20Google%20Analytics-20261002_104756-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

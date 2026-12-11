@@ -1,0 +1,296 @@
+{
+ "slug": "2026-08-06-letting-ai-drive-a-browser",
+ "date": "2026-08-06",
+ "title": "Letting AI drive a web browser for you",
+ "oneLiner": "Dominique shows how the browser built into VS Code, plus a plugin called Playwright, lets an AI sign into websites and click, read, tag, and check things for you, and why you must tell it exactly what a good result looks like.",
+ "type": "office-hours",
+ "durationMin": 55,
+ "topics": [
+  "browser"
+ ],
+ "summary": "Dominique opened with a discovery: VS Code has a web browser built in, and it can use your work certificate (your smart card) to sign into websites. Add a plugin called Playwright, and the AI can open pages, click links and buttons, fill in forms, and read a page's underlying structure, without you touching the mouse. Why it matters: outside of work, Dominique had an AI add a mailing list in MailChimp and switch a website's address settings across two services, 'almost like having access to a high-level developer.' At work, think of adding posts to WordPress, updating an intranet SharePoint page, or loading content into Hootsuite. Live, Dominique signed into Hootsuite inside VS Code, switched to the cheaper Sonnet 5 model to save tokens, and had the AI find a post, check its tags, and tag every related post. Asked to suggest tags for every post, it skipped clicking and read the page's hidden HTML instead. A participant asked whether an MCP server is required. No: MCP connects behind the scenes, while browser control works through the screen like a person would. That also helps when an MCP can't reach some data, like X analytics in Hootsuite. The group brainstormed uses, then had the AI check a public list of social media links. It wrote its own script, tested 445 web addresses, and found one truly broken link plus some false alarms from sites that block robots. The big lesson, from a 'man versus robot' race Dominique lost to a colleague: if you don't spell out exactly what counts as success, the AI will finish the job some way, but maybe not the way you needed. Dominique also explained the context window and the /compact command.",
+ "chapters": [
+  {
+   "time": "00:28",
+   "title": "Breakthrough: VS Code's built-in browser can use your smart card",
+   "explanation": "Dominique explained a recent discovery: VS Code, the program used for AI work, has a web browser built in, and that browser can use your work certificate, the digital ID on your smart card. Dominique had assumed sites that need a smart card login were off limits, like older team sites or WordPress sites you must log into, but they're not. That means an AI can work inside the same websites you use every day. To open it, Dominique didn't know the exact command, so simply typed 'please open your integrated browser,' and the AI did it. Before starting, Dominique dropped to the Sonnet 5 model to save tokens."
+  },
+  {
+   "time": "03:51",
+   "title": "Tour: the browser, a folder for every session, and Playwright",
+   "explanation": "The screen had a browser in the middle, the chat on the right, and the File Explorer showing the files in the project folder. Dominique's habit: make a new folder for every session so anything saved has a home you can find later, instead of piling up in Downloads. Then Dominique introduced Playwright, a plugin that lets the AI take actions in the browser: clicking links, navigating, and moving around the page's structure without moving a mouse. That structure is called the DOM, short for document object model, which Dominique found funny since 'Dom' is also Dominique's nickname. If you want to do this, install Playwright."
+  },
+  {
+   "time": "06:26",
+   "title": "Why this matters: real tasks an AI did in a browser",
+   "explanation": "Outside of work, where Claude Desktop is allowed, Dominique tried browser control for real jobs. A newsletter client sent a list of emails for a new mailing list. Dominique logged into MailChimp and asked the AI to do it. It found every setting, added legally required information, added tags, and even chose the option to update existing contacts so nobody got overwritten, asking questions only when needed. In another job, Dominique needed to point an old website address at a new site, which meant changing settings at the domain registrar and at Cloudflare Pages. The AI did all of it, and the new site loaded within about an hour: 'almost like having access to a high-level developer.'"
+  },
+  {
+   "time": "09:19",
+   "title": "Ideas for work: WordPress, SharePoint, and Hootsuite",
+   "explanation": "Dominique connected this to everyday work. Publishing a WordPress post means adding text, images, tags, categories, and author names; each step is simple, but they take time. What if you just handed the AI your new post and said 'put it up'? The same goes for Drupal sites, intranet SharePoint pages, or Hootsuite's content library. You could put a text document of write-ups and the matching images or videos in your project folder and ask the AI to load them all into the library for you."
+  },
+  {
+   "time": "10:29",
+   "title": "Live: signing into Hootsuite and letting the AI navigate",
+   "explanation": "Dominique signed into Hootsuite with a smart card inside VS Code's browser, and it worked. Then came small steps like 'go to the plan, please,' and the AI clicked through with no mouse movement from Dominique. Dominique invited participants to suggest Hootsuite tasks to try. A participant reported following along and logging into their own SharePoint site; later the AI told them it could edit page content, add or remove page sections, create pages, and publish changes, since they had edit permission. Another participant wondered if it could write Power Automate flows in SharePoint. Dominique believed it could, since SharePoint is so well documented online."
+  },
+  {
+   "time": "16:09",
+   "title": "Q&A: Do I need an MCP server for this?",
+   "explanation": "A participant who had trouble connecting an MCP server asked whether that had to happen first. Dominique said no. An MCP server connects behind the scenes and pulls information straight from the service's data, without touching the screen at all. Browser control is the roundabout way: the AI uses the website's normal screens, clicking buttons like a person would, and it can even post for you. So if MCP isn't set up, you can still use the browser approach. In this demo, the AI actually tried the MCP connection first before going back to the page."
+  },
+  {
+   "time": "17:22",
+   "title": "Checking and adding tags automatically",
+   "explanation": "Dominique asked the AI to find a post about caregivers and check whether it had the caregiver tag. The AI scrolls the page, and when it needs to look closely, it takes a screenshot and analyzes it. It reported that no tags were applied. Dominique then had it apply the caregiver tag to every caregiver post on the page, and it found and tagged four, typing in the tag field and clicking Apply on its own. Dominique pointed out this ran on Sonnet, a mid-priced model. In an earlier test, the cheapest model, Haiku, didn't handle the job well, so Dominique moved back up to a stronger model."
+  },
+  {
+   "time": "21:27",
+   "title": "Suggest-then-approve, and reading the page's hidden HTML",
+   "explanation": "Dominique asked the AI to go post by post, recommend a tag for each from the tag list, and apply it only after approval. Dominique noted a catch: in Autopilot mode, the AI might approve its own suggestions. Then something interesting happened. Instead of opening each post, the AI read the page's HTML, the hidden code behind every web page that you can see with Inspect or View Page Source. That let it see all the content at once and produce a full list of suggestions. Next, Dominique had it tag every post on a research topic. When asked about dates, Dominique explained it only worked on the visible week, but could be told to go week by week back to January."
+  },
+  {
+   "time": "27:58",
+   "title": "Asking AI to build a report you don't know how to build",
+   "explanation": "Dominique role-played a common situation: your boss wants an engagement report for your X account and you don't know how to set it up in Hootsuite. The request: set it up in the analytics tab for the past three months and compare it to the three months before. The AI first tried the Hootsuite MCP connection and found no X data there, a known limitation. But with browser access, it can do what a person would: use the analytics screens, set up the report, and export it as a CSV file that the AI then reads and analyzes. You can review what it built afterward."
+  },
+  {
+   "time": "31:50",
+   "title": "Brainstorm: what would you do with unlimited time?",
+   "explanation": "Dominique encouraged people to imagine what they'd do with unlimited time. A past task required listing years of published YouTube videos with titles and links, which was slow because of page after page of results; an AI could now go video by video and record it all in a spreadsheet. You could have it read every comment on a Facebook page to find frequently asked questions and content ideas, or check a list of accounts to see whether each shared a particular post. A participant compared it to web scraping. Dominique said it's more than that: scraping just gathers data, while this interacts with the web and applies intelligence along the way."
+  },
+  {
+   "time": "36:41",
+   "title": "Checking a website for broken links",
+   "explanation": "A participant mentioned manually checking their SharePoint site for outdated or broken links. Dominique loved the idea: who has time to click every link on their own site? Dominique opened a new tab to a public VA news site and asked the AI to check for broken links, and wondered aloud about other tests, like how easy a site is to use or how well it works with only a keyboard for accessibility. The AI ran into a web security rule called CORS, which the group joked about not knowing. A colleague suggested checking the public VA social media directory instead, and even spotted that changing an 'items per page' number in the web address might show every entry at once."
+  },
+  {
+   "time": "39:53",
+   "title": "Context windows and the /compact command",
+   "explanation": "Dominique pointed out a small red indicator showing the conversation's context window was almost full. The context window is how much of the conversation the AI can hold at once. Every time you send a message, the AI is sent the entire conversation again, not just your new line, so long chats use up tokens faster and faster. Typing /compact tells the AI to summarize the conversation, keeping the important points and throwing away repetition. In the demo, it went from about 97 percent full down to 4 percent. Dominique also praised a colleague for looking up a term instead of sitting in confusion."
+  },
+  {
+   "time": "44:24",
+   "title": "curl, 404s, and why exact instructions matter",
+   "explanation": "The AI pulled every link off the directory page and wrote a Python script to test them with curl, a command that asks a web address whether it's working and returns a status code: 200 means OK, 404 means not found. It checked 445 links and found one genuine broken account, while Facebook's 404s were really bot blocking. A colleague raised a sharp point: a deleted account might still load a normal page saying 'this account doesn't exist,' which wouldn't look broken. Dominique explained this is why the colleague had beaten the AI in an earlier race: if you don't tell it exactly what counts as success, like opening each link and screenshotting the result, it will give you an answer that may not be the one you needed."
+  },
+  {
+   "time": "50:15",
+   "title": "Bonus: a video download tool (blocked at work)",
+   "explanation": "With a few minutes left, Dominique showed yt-dlp, a free tool for downloading videos from YouTube. Dominique had once used it at home to quickly download a long public hearing in full resolution, with no ads and no screen recording, which makes clipping a meeting or media appearance easier. On the work network, it failed with permission errors. You don't need a paid YouTube account to use it; you can ask your AI to install it. Dominique offered to cover AI video editing in a future session."
+  }
+ ],
+ "keyTakeaways": [
+  "VS Code has a built-in web browser that the AI can control, and it can even sign in with your smart card certificate.",
+  "Install the Playwright plugin so the AI can click, type, and move around web pages for you.",
+  "MCP connects behind the scenes; browser control uses the website like a person. Use the browser when there's no MCP or the MCP can't reach the data you need.",
+  "You often don't need the most expensive model: Sonnet handled the browser tasks, though Haiku struggled.",
+  "Be specific about what success looks like (for example, 'open each link and confirm the account really exists'), or you may get an answer that isn't what you needed.",
+  "For changes, ask the AI to suggest first and wait for your approval, and be careful with Autopilot, which can approve its own steps.",
+  "The AI can read a page's hidden HTML, which is often faster than clicking through every item.",
+  "When the context indicator shows the conversation is nearly full, type /compact to shrink it and save tokens.",
+  "Make a new folder for every session so files you save are easy to find.",
+  "To find good uses, ask yourself: what would I do online if I had unlimited time?"
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code integrated browser",
+   "whatItIs": "A web browser built into VS Code that the AI can see and control.",
+   "howItWasUsed": "Dominique signed into Hootsuite with a smart card and let the AI work in it."
+  },
+  {
+   "name": "Playwright",
+   "whatItIs": "A free tool (installed as a plugin) that lets an AI or program click, type, and navigate in a web browser.",
+   "howItWasUsed": "It powered the AI's clicking, tagging, and link checking; the AI also ran Playwright code to test links."
+  },
+  {
+   "name": "GitHub Copilot (Sonnet 5, Haiku, Opus)",
+   "whatItIs": "The AI assistant inside VS Code, with a choice of models.",
+   "howItWasUsed": "Dominique ran the demo on Sonnet 5 to save tokens and mentioned Haiku failing an earlier test."
+  },
+  {
+   "name": "Hootsuite and its MCP server",
+   "whatItIs": "A social media management tool and its behind-the-scenes AI connection.",
+   "howItWasUsed": "The AI found and tagged posts in the planner and tried setting up an X engagement report; the MCP lacked X data."
+  },
+  {
+   "name": "Claude Desktop",
+   "whatItIs": "Anthropic's Claude app for your computer, which can control a browser.",
+   "howItWasUsed": "Dominique used it outside of work for MailChimp and website setup tasks; it isn't available at work, which is why Playwright is needed."
+  },
+  {
+   "name": "ChatGPT desktop work app",
+   "whatItIs": "OpenAI's desktop app with a built-in browser.",
+   "howItWasUsed": "Mentioned as another app that could skip the Playwright step if it were available at work."
+  },
+  {
+   "name": "MailChimp",
+   "whatItIs": "An email newsletter service.",
+   "howItWasUsed": "Outside of work, the AI set up a new mailing list correctly on its own."
+  },
+  {
+   "name": "Astro and Cloudflare Pages",
+   "whatItIs": "Astro is a tool for building websites; Cloudflare Pages hosts them online.",
+   "howItWasUsed": "Outside of work, the AI updated settings so an old web address pointed to a new Astro site."
+  },
+  {
+   "name": "WordPress / Drupal",
+   "whatItIs": "Popular systems for publishing websites and blog posts.",
+   "howItWasUsed": "Mentioned as places where an AI could add posts, images, tags, and categories for you."
+  },
+  {
+   "name": "SharePoint and Power Automate",
+   "whatItIs": "Microsoft tools for intranet sites and for automating steps between apps.",
+   "howItWasUsed": "A participant logged into their SharePoint site with the AI and had it check for typos; another asked about building Power Automate flows."
+  },
+  {
+   "name": "curl",
+   "whatItIs": "A command-line tool that checks whether a web address responds and what status it returns.",
+   "howItWasUsed": "The AI used it in a Python script to test 445 social media links."
+  },
+  {
+   "name": "Python",
+   "whatItIs": "A popular programming language.",
+   "howItWasUsed": "The AI wrote a Python script to check links more reliably."
+  },
+  {
+   "name": "yt-dlp",
+   "whatItIs": "A free tool for downloading online videos, such as from YouTube.",
+   "howItWasUsed": "Dominique tried to show it, but it was blocked on the work network."
+  }
+ ],
+ "tips": [
+  "You don't need to know the command to open VS Code's browser; just type 'Please open your integrated browser,' then tell it which website to go to.",
+  "Create a new folder for each session before you start, so screenshots and exports have a place to go.",
+  "Install the Playwright plugin to let the AI click and navigate in the browser.",
+  "Switch to Sonnet for browser tasks to save tokens; move up to a stronger model only if it struggles.",
+  "Ask for suggestions with approval: 'Recommend a tag for each post and, if I approve, you can apply it.'",
+  "If you want the AI to cover more than what's on screen, say so, for example 'go week by week back to January 1st.'",
+  "When an MCP connection can't reach some data, have the AI use the website's screens to export a CSV, then ask it to analyze the file.",
+  "Give the AI the exact web address of the page you want it to work on, or it may wander back to the wrong page.",
+  "For link checks, spell out how to verify: open each link, take a screenshot, and confirm the account or page really exists.",
+  "Type /compact when the context indicator turns red or the conversation gets long.",
+  "When you see an unfamiliar term (like CORS or curl), ask the AI or look it up instead of staying confused.",
+  "Use the AI to check your own site for broken links or typos; who has time to click every link?"
+ ],
+ "examplePrompts": [
+  "Please open your integrated browser.",
+  "Go to hootsuite.com.",
+  "Go to the plan, please.",
+  "Can you please find me the post about caregivers?",
+  "Is it tagged with the caregiver tag?",
+  "Can you go through post by post and find me appropriate tags that could go with each post? Recommend a tag from the tags list for each post, and if I approve, you can apply it.",
+  "Go week by week all the way back to January 1st, find every post about [topic], and add the [tag] tag to it.",
+  "My boss wants me to get an engagement report for my X account. Can you set that up in the analytics tab for me? I need data for the past three months. Also, compare it to the previous three months.",
+  "Open a new tab and navigate to news.va.gov. Please check the site for broken links.",
+  "Please go through the social media channels on this list and tell me if any of them are broken.",
+  "Click through every link on my site and tell me if anything's broken.",
+  "/compact"
+ ],
+ "cautions": [
+  "When the AI uses your logged-in browser, it can do anything you can do there, including posting or publishing. Watch what it does.",
+  "Autopilot may approve the AI's own suggested changes; keep approval steps on when you want a human check.",
+  "Vague instructions can produce confident but wrong results, such as reporting that a deleted account's link 'works' because a page still loads.",
+  "Some sites block automated visitors, which can make working links look broken; double-check results.",
+  "Cheaper models may fail at complex browser tasks (Haiku struggled in an earlier test).",
+  "Browser tasks and long conversations use up tokens; Dominique's demo used a noticeable share of the monthly allowance.",
+  "Claude Desktop and the ChatGPT desktop work app are not available for work use; in VS Code you need Playwright instead.",
+  "A good sign: when a participant's AI found a typo in a file name, it asked before renaming it because that could break other links. Keep a human in the loop for changes like that.",
+  "The video download tool yt-dlp was blocked on the work network during the demo."
+ ],
+ "qa": [
+  {
+   "question": "Could it write Power Automate flows in SharePoint?",
+   "answer": "Dominique believed it could, and might be better at it than a person. You could go back and forth with it, explain what you want to accomplish, and give it access. SharePoint is heavily documented online, so the AI likely knows how."
+  },
+  {
+   "question": "Do I need to be connected to an MCP server before I can do this?",
+   "answer": "No. The MCP server connects behind the scenes and pulls data directly. Browser control connects to the human interface, the website itself, so it can click buttons and even post for you without any MCP."
+  },
+  {
+   "question": "Did you give it a date range?",
+   "answer": "No, it only worked on the week showing on screen. You could tell it to go week by week all the way back to a certain date."
+  },
+  {
+   "question": "What is a curl check?",
+   "answer": "It's a command-line test that sends a request to a web address to see if the site responds, and shows the status code, such as 200 for OK or 404 for not found."
+  },
+  {
+   "question": "If a social media account no longer exists, would the link show a 404 error?",
+   "answer": "Not necessarily. Many sites still load a normal page saying the account doesn't exist, so a simple check could say the link works. You'd need to tell the AI to open each link and look at the result, for example by taking a screenshot."
+  },
+  {
+   "question": "Do you need a paid YouTube account to use yt-dlp?",
+   "answer": "No. It's a separate free tool that pulls videos from YouTube; it isn't made by YouTube."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Signing into a smart-card website inside VS Code",
+   "steps": [
+    "Switch the AI model to Sonnet 5 to save tokens.",
+    "Type 'Please open your integrated browser.'",
+    "Tell it to go to hootsuite.com.",
+    "Sign in with your smart card certificate when prompted."
+   ],
+   "outcome": "It worked: Dominique was logged into Hootsuite inside VS Code, where the AI could see and use the site."
+  },
+  {
+   "what": "Finding a post and tagging all related posts",
+   "steps": [
+    "Ask the AI to go to the planner.",
+    "Ask it to find the post about caregivers.",
+    "Ask whether it has the caregiver tag (it takes screenshots to check).",
+    "Ask it to apply the caregiver tag to every caregiver post on the page."
+   ],
+   "outcome": "The AI found four caregiver posts, typed the tag, clicked Apply, and tagged them all without Dominique touching the mouse."
+  },
+  {
+   "what": "Suggesting tags for every post by reading the page's HTML",
+   "steps": [
+    "Ask the AI to recommend a tag from the tag list for each post and wait for approval.",
+    "The AI reads the page's hidden HTML instead of opening each post.",
+    "Review its list and approve specific tags, like tagging research-related posts."
+   ],
+   "outcome": "A full list of tag suggestions in one go, and approved tags applied."
+  },
+  {
+   "what": "Setting up an X engagement report in Hootsuite analytics",
+   "steps": [
+    "Ask the AI to set up an engagement report for the X account covering three months, compared with the previous three months.",
+    "The AI tries the MCP connection, finds no X data, and switches to the website's analytics screens.",
+    "It builds the report, which can then be exported as a CSV for analysis."
+   ],
+   "outcome": "The AI started building the report on its own; Dominique noted you can review what it built afterward."
+  },
+  {
+   "what": "Checking a public social media directory for broken links",
+   "steps": [
+    "Open the directory page in the browser and give the AI the exact page.",
+    "The AI pulls all the social media links out of the page.",
+    "It writes a Python script that uses curl to test each link.",
+    "It reviews which links didn't return a normal response."
+   ],
+   "outcome": "445 links checked; one genuinely broken account found, and Facebook 'errors' identified as bot blocking. The group noted that deleted accounts might not show as broken without more specific instructions."
+  },
+  {
+   "what": "Downloading a video with yt-dlp",
+   "steps": [
+    "Ask the AI whether it has access to yt-dlp.",
+    "Paste a video link and ask it to download the video."
+   ],
+   "outcome": "Blocked by permission errors on the work network."
+  }
+ ],
+ "publicLinks": [
+  "https://playwright.dev",
+  "https://www.hootsuite.com",
+  "https://news.va.gov",
+  "https://www.va.gov (the VA social media directory is linked in the footer)"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260806_130336-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

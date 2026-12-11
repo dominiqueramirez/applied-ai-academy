@@ -1,0 +1,277 @@
+{
+ "slug": "2026-08-20-spreadsheet-to-pdf-report",
+ "date": "2026-08-20",
+ "title": "Turning a webinar spreadsheet into a polished PDF report with AI",
+ "oneLiner": "Dominique shows several everyday AI wins, then live-builds a professional PDF report from a participant's webinar spreadsheet and walks a colleague through requesting VS Code and its helper tools.",
+ "type": "office-hours",
+ "durationMin": 61,
+ "topics": [
+  "data",
+  "agents"
+ ],
+ "summary": "This office hours started with Dominique sharing small, real examples of what a desktop AI can do. First, the AI helped back up files to OneDrive after an IT notice asked Mac users to do so: it surveyed every folder in read-only mode, made a plan, then copied (not moved) the files and pointed out junk that did not need saving. Dominique used that story to explain the difference between Plan mode and Autopilot. Next came a tool that cleans messy code left behind when people paste Word documents into WordPress, a news note that some AI models now have a 1,000,000-token memory, and a working demo of HyperFrames, where the AI turned a video and its transcript into an animated, editable video, built like a web page. Dominique then explained how a social media campaign report was made: the AI searched Hootsuite posts by their caption text, pulled each post's analytics, and styled the PDF using the public VA Design System. When the requesters kept asking for more sections, each change took only minutes. The main live demo used a participant's four-tab webinar spreadsheet. Dominique made a fresh project folder, asked the AI for a professional report in the VA Design System style, steered it to produce a PDF instead of a web page, and got a four-page report with charts, an executive summary, and flagged data-quality problems. The participant said it looked like the report they normally build by hand, only prettier and faster. Along the way Dominique helped a colleague find the hidden place on the VA software request form for VS Code, Git, GitHub CLI, Python, and Node.js. The session ended with advice on choosing models to save tokens, reusing a report as a template, and using /clear plus a handoff README to keep chats short.",
+ "chapters": [
+  {
+   "time": "00:07",
+   "title": "Letting the AI back up your files",
+   "explanation": "An IT notice asked Mac users to back up their local files to OneDrive. Dominique admitted copying files by hand is not hard, but handed the job to the AI anyway, giving it the email and explained that some work was already saved on GitHub. The AI first did a read-only survey, meaning it looked at every folder without touching anything, and found about 28 folders worth saving. Then it made copies in OneDrive (not moves, an important difference) and pointed out junk files that did not need backing up. It is a simple example of an AI doing a boring chore on your computer for you."
+  },
+  {
+   "time": "02:30",
+   "title": "Plan mode versus Autopilot",
+   "explanation": "While backing up files, Dominique noticed the AI was in Autopilot. In Autopilot, when the AI has a question, it answers the question itself with a note like 'the user is not available, work autonomously and make a good decision' and keeps going. It happened to make good choices, but Dominique wanted to be asked first. Dominique's advice: when you are still figuring out what to do, switch the chat to Plan mode. The AI will ask you questions and build a step-by-step plan. Once the plan looks right, switch to Agent mode and tell it to go."
+  },
+  {
+   "time": "04:20",
+   "title": "A cleaner for messy WordPress posts",
+   "explanation": "People were copying text from Microsoft Word and pasting it straight into WordPress blog posts. Word sneaks in hidden formatting code that leaves junk behind in the post. Dominique built a small tool that finds the common problems, and it also lets the AI look at the post in the browser to search the code for other trouble spots. The tool then lists suggested fixes, and you pick which ones to apply. It has only been used once so far, but it works."
+  },
+  {
+   "time": "06:35",
+   "title": "Bigger AI memory, and why to still keep chats short",
+   "explanation": "Dominique pointed out that several AI models in VS Code now have a 1,000,000-token context window, up from about 260,000 just two weeks earlier. A context window is how much the AI can hold in its short-term memory during one conversation. Bigger means longer conversations are possible. But Dominique warned against keeping one chat going forever: the longer the chat, the more text gets sent back and forth every time, and that burns through tokens, which are the units your AI usage is measured in."
+  },
+  {
+   "time": "08:40",
+   "title": "HyperFrames: editing video like a web page",
+   "explanation": "After a hiccup the week before, Dominique got HyperFrames running. The AI read the transcript of a recorded panel event and created animated title cards for each question, with flash transitions, text that slides in, soft moving color blobs in the background, and little sparks floating upward. Dominique did not write the text or design any of it; the instruction was simply to make it look nice and professional. Every element can be clicked and changed, like editing a web page. Dominique even fixed a misspelled word on screen. The point: people who do not know video editing can now describe what they want and get it."
+  },
+  {
+   "time": "13:10",
+   "title": "Building a campaign report from social media data",
+   "explanation": "Dominique was asked to report on how well a social media campaign did. Finding old posts in Hootsuite after the fact is usually slow, manual work because nobody tagged them. Using a Hootsuite MCP connection, the AI read the captions of every post in a date range, found the ones about the campaign, and pulled the analytics for each. X (formerly Twitter) does not allow that kind of AI access, so Dominique exported an X report as a CSV file and gave it to the AI too. The report looked polished because Dominique pointed the AI at the VA Design System, a public collection of VA colors, fonts, layouts, and brand guidance on GitHub and at design.va.gov. Dominique's tip: give the AI that link and ask it to use that style, so you never have to pick colors or fonts yourself."
+  },
+  {
+   "time": "18:55",
+   "title": "Which AI will we keep, and does it matter?",
+   "explanation": "A participant asked whether Claude would still be available after the fiscal year. Dominique said the decisions were still being made. Dominique's bigger point was that inside VS Code it matters less than people think which AI you use: ChatGPT is also very powerful, and a lot comes down to preference. Dominique uses Claude for work and ChatGPT for personal things, mostly out of habit from Claude's early desktop app. Skills you build are not hard to move to another AI. They also discussed that a locked-down web version of Claude had recently gained a web search feature."
+  },
+  {
+   "time": "24:25",
+   "title": "Quick changes as requests keep coming",
+   "explanation": "Dominique sent back the first part of the campaign report in about half an hour. The requesters loved it and kept asking for more: a section for another account's posts, a list of news links, and a newsletter item. Each time Dominique pasted the new material into the AI, including a block of text, an image, and the message explaining it, and the AI added a new section in the same style. It even named one section 'Earned Media Coverage.' Each change took minutes. The lesson: you rarely get everything in one shot, but making changes is fast."
+  },
+  {
+   "time": "27:46",
+   "title": "Live demo: start a fresh project folder",
+   "explanation": "A participant had shared a spreadsheet from a webinar they ran, with four tabs: registration, attendance, survey, and Q&A. Before starting, Dominique made a new folder with the date and a clear name, then used File > Open Folder in VS Code. The reason: everything in your project folder becomes context for the AI. A fresh folder means a fresh chat and fewer files for the AI to read and think about, so you burn fewer tokens. Dominique then put the spreadsheet in the folder."
+  },
+  {
+   "time": "29:54",
+   "title": "Asking for the report, and steering mid-task",
+   "explanation": "Dominique typed a plain request: the spreadsheet is data from a recent webinar, make a professional report highlighting it, and use the VA Design System, with the GitHub link. VS Code crashed once, so Dominique restarted it and dragged the spreadsheet into the chat to be sure the AI knew which file was meant. The AI reviewed all four tabs and even flagged data problems, like a joke survey answer. Remembering the AI had once made a web page instead, Dominique added 'make sure the report is a PDF, not a web page.' Messages typed while the AI works are queued as 'steering'; press the interrupt button to make it consider them right away."
+  },
+  {
+   "time": "38:12",
+   "title": "Finding VS Code on the software request form",
+   "explanation": "While the report was building, Dominique walked a colleague through the VA IT software request form. The trick that trips everyone up: the AI-related tools are not in the main search box. You have to check a box labeled for additional approved software options, and then search inside that box. There you can add Visual Studio Code, GitHub CLI, Git, Python, and Node.js all in one request, add a justification, and submit. IT then installs them. Dominique admitted finding that box only by luck."
+  },
+  {
+   "time": "42:16",
+   "title": "Reviewing the finished PDF",
+   "explanation": "The AI checked its own work, fixed nearly empty pages, and sorted chart bars by value. The finished four-page PDF had a VA-style header, a row of key-number cards, an executive summary, an attendance funnel, audience charts, a satisfaction donut chart, and a page of common Q&A themes, plus notes on data problems like swapped dates and label typos. It also saved every chart as a separate PNG image you can reuse elsewhere. Dominique reminded everyone to check the numbers before sending it anywhere, and suggested asking for a top-10 list of the most common questions."
+  },
+  {
+   "time": "50:12",
+   "title": "Making edits, and models that save tokens",
+   "explanation": "Dominique asked the AI to add the VA seal to the header without making the header bigger, and to change the footer text. The AI tried to download the seal from Wikimedia, got blocked for asking too often, and a participant dropped an SVG of the seal into the chat to help. Asked which AI uses fewer tokens, Dominique said to use the most powerful model (Claude Opus) the first time you build something you want to look great, then switch to a lighter one like Sonnet for changes. Dominique rarely uses Haiku and had used only about 30% of the month's credits."
+  },
+  {
+   "time": "55:19",
+   "title": "Reusing the report every week",
+   "explanation": "A participant asked how to run the same report weekly. Dominique's answer: the best workflow is the one that works for you, but Dominique would keep one project folder and tell the AI to treat this report as a template, then save each new report into a subfolder named for that week. To avoid a too-long chat, type /clear to start fresh in the same folder. Before clearing, ask the AI to write a handoff document or README explaining how to make the report. Next time, tell the new chat to read that file and it will be ready to go."
+  }
+ ],
+ "keyTakeaways": [
+  "Use Plan mode when you want the AI to ask you questions before it acts; switch to Agent mode only after the plan looks right. Autopilot will answer its own questions and keep going.",
+  "Start each new project in its own new folder and open it with File > Open Folder. Fewer files in the folder means less for the AI to read and fewer tokens used.",
+  "You can get a professional, on-brand report by pointing the AI at the public VA Design System (design.va.gov or its GitHub repository) and asking it to use that style.",
+  "Tell the AI exactly what file type you want (for example 'a PDF, not a web page'), or it may pick something else.",
+  "You do not need to merge several spreadsheets first; the AI can read data spread across multiple files.",
+  "Expect to go back and forth. Adding sections and changes to an existing report takes minutes once the first version exists.",
+  "Always review the numbers and the executive summary the AI writes before you share a report.",
+  "Use the most powerful model for a first important build, then a lighter model for small edits to save tokens.",
+  "Do not keep one chat going forever. Ask for a handoff README, type /clear, and have the new chat read the README.",
+  "On the VA software request form, the AI tools (VS Code, Git, GitHub CLI, Python, Node.js) are hidden behind an 'additional approved software options' checkbox, and you can request them all at once."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free code editor from Microsoft that has an AI chat built into it.",
+   "howItWasUsed": "Dominique ran every demo from the AI chat inside VS Code, working on files in a project folder on the computer."
+  },
+  {
+   "name": "GitHub Copilot chat modes (Agent, Plan, Autopilot)",
+   "whatItIs": "Settings in the VS Code AI chat that control how independently the AI works.",
+   "howItWasUsed": "Dominique recommended Plan mode for figuring out a task, Agent mode for doing it, and warned that Autopilot answers its own questions."
+  },
+  {
+   "name": "Claude (Opus, Sonnet, Haiku)",
+   "whatItIs": "A family of AI models from Anthropic; Opus is the most powerful, Sonnet is lighter, and Haiku is the lightest.",
+   "howItWasUsed": "Dominique used Claude Opus 4.8 to build the report and suggested Sonnet for later edits to save tokens."
+  },
+  {
+   "name": "ChatGPT",
+   "whatItIs": "An AI chatbot from OpenAI.",
+   "howItWasUsed": "Mentioned as equally powerful; Dominique uses it for personal tasks and Claude for work."
+  },
+  {
+   "name": "OneDrive",
+   "whatItIs": "Microsoft's cloud storage for your files.",
+   "howItWasUsed": "The AI copied Dominique's local files into OneDrive as a backup."
+  },
+  {
+   "name": "GitHub",
+   "whatItIs": "A website where people store and share code and documents, with full version history.",
+   "howItWasUsed": "Some of Dominique's work was already backed up there, and the VA Design System style files live there."
+  },
+  {
+   "name": "WordPress",
+   "whatItIs": "A popular tool for building websites and blogs.",
+   "howItWasUsed": "Dominique built a tool that cleans junk code left in WordPress posts pasted from Word."
+  },
+  {
+   "name": "HyperFrames",
+   "whatItIs": "A tool for creating and editing videos using web page code (HTML), so every element can be edited like part of a web page.",
+   "howItWasUsed": "The AI created animated title cards and effects for a recorded panel video, run in a local 'video studio' in the browser."
+  },
+  {
+   "name": "Hootsuite (with an MCP connection)",
+   "whatItIs": "A tool for scheduling and measuring social media posts.",
+   "howItWasUsed": "The AI searched post captions to find campaign posts and pulled each post's analytics; X data had to be exported as a CSV instead."
+  },
+  {
+   "name": "VA Design System",
+   "whatItIs": "A public set of VA colors, fonts, page layouts, components, and brand rules, published on GitHub and at design.va.gov.",
+   "howItWasUsed": "Dominique gave the AI the link so it would style the reports to look official."
+  },
+  {
+   "name": "Git, GitHub CLI, Python, Node.js",
+   "whatItIs": "Helper programs that let the AI save versions of your work, talk to GitHub, and run small programs on your computer.",
+   "howItWasUsed": "Dominique showed a colleague how to request them along with VS Code in one software request."
+  }
+ ],
+ "tips": [
+  "Before the AI moves or changes files, ask it to do a read-only survey first so it only looks and reports back.",
+  "Ask the AI to copy files rather than move them when backing things up.",
+  "Put the chat in Plan mode while you work out the task, review the plan list, then switch to Agent mode and say go.",
+  "Name new project folders with the date and the purpose (for example '20 Aug 2026 AI training report creation') and open that folder in VS Code.",
+  "Drag the file you mean into the chat so the AI knows exactly which one you are talking about.",
+  "To find the VA Design System, search for 'vets design system GitHub' or go to design.va.gov, then paste the link into your prompt.",
+  "If you need the AI to see a new instruction while it is still working, press the interrupt button instead of just typing.",
+  "When a source the AI needs is blocked (like an image site), give it the file yourself by dropping it into the chat.",
+  "Ask the AI to save charts as separate image files so you can reuse them in other documents.",
+  "For recurring reports, tell the AI to treat the first report as a template and save each new one to a subfolder named for that week.",
+  "Before clearing a chat, ask the AI to write a handoff document or README; start the next chat by telling it to read that file.",
+  "If the AI cannot reach some data through a connection (like X posts in Hootsuite), export that data as a CSV yourself and give it to the AI."
+ ],
+ "examplePrompts": [
+  "The spreadsheet in the project folder is data from a recent webinar. Can you make a professional report highlighting the data contained in the spreadsheet? Please use the VA Design System: [link to the GitHub repository].",
+  "Before you continue, please make sure the report is a PDF, not a web page.",
+  "I would like the VA seal to be included in the header. Don't increase the size of the header, just add the VA seal. Also, I would like the footer to say 'Prepared by [your name].'",
+  "We're looking for social media content related to [campaign topic]. Here is the date range. Can you go post by post, find every post about this campaign, and pull the analytics for each one?",
+  "Now that we've created this report, I would like it to be a template for future reports. I am going to give you updated spreadsheets with the same kind of data for a different time frame. Generate new reports in the exact same style, change only the contents and charts, and save each one to a folder named for that week.",
+  "Create a handoff document (README) that tells future sessions how to make these reports.",
+  "Can you make these things bigger and faster, and make more of them?"
+ ],
+ "cautions": [
+  "Autopilot mode will make decisions for you without asking; do not use it when you want to approve steps first.",
+  "Long-running chats use up many more tokens because the whole conversation is sent back and forth; start fresh chats regularly.",
+  "Review AI-written numbers, summaries, and insights before sending a report to anyone.",
+  "Do not edit or open a file while the AI is still writing to it; wait until it is finished.",
+  "The AI can make the wrong output type (such as a web page instead of a PDF) unless you say exactly what you want.",
+  "Some data sources block AI access (for example, X data through Hootsuite), so you may need to export that data manually.",
+  "Using the most powerful model for every small change wastes credits; save it for the first important build.",
+  "Which AI tools stay available at VA was still being decided at the time; only use tools VA has approved."
+ ],
+ "qa": [
+  {
+   "question": "Do we know yet whether we will keep Claude after this fiscal year?",
+   "answer": "Not yet; the options were still being evaluated. Dominique added that inside VS Code it does not matter much which AI you use, since ChatGPT is also very powerful, and skills you build can be moved between platforms without much trouble."
+  },
+  {
+   "question": "Is the report being built with Claude?",
+   "answer": "Yes, Claude Opus running inside VS Code."
+  },
+  {
+   "question": "I have to download four separate spreadsheets from the webinar tool and combine them by hand. Can Claude help with that?",
+   "answer": "If the goal is a report, you do not need to combine them; Claude can read the data from all the files at once. If you still want one combined spreadsheet to share with leadership, the AI can make that too."
+  },
+  {
+   "question": "Which AI model should we use so we don't use more tokens than necessary?",
+   "answer": "Use the most powerful model, like Opus, the first time you build something you want to look as good as possible. After that, switch to a lighter model like Sonnet for changes. Dominique rarely uses Haiku and had only used about 30% of the month's credits."
+  },
+  {
+   "question": "If a report has to be run every week, should I make a new folder and repeat the prompt, or reuse the same folder?",
+   "answer": "The best workflow is whatever works for you, but Dominique would keep one report folder, tell the AI to use the first report as a template, and have it save each new report into a subfolder named for that week."
+  },
+  {
+   "question": "Won't reusing the same folder make the chat too long?",
+   "answer": "You can type /clear to start a brand-new chat in the same folder with the same files. Before clearing, have the AI write a handoff document or README; then tell the new chat to read it so it knows how to make the next report."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Backing up local files to OneDrive with the AI",
+   "steps": [
+    "Gave the AI the IT notice and explained what was already saved on GitHub.",
+    "The AI did a read-only survey of every folder and OneDrive.",
+    "It made a plan listing about 28 folders to back up and flagged junk.",
+    "It copied the files into OneDrive."
+   ],
+   "outcome": "Everything important was backed up without doing it by hand; Dominique learned to use Plan mode next time so Dominique would be asked before actions."
+  },
+  {
+   "what": "Animated, editable video made with HyperFrames",
+   "steps": [
+    "Asked the AI to load the video studio on localhost.",
+    "The AI read the video's transcript and created title cards for each question.",
+    "Dominique asked only that it look nice and professional; the AI added transitions, moving background blobs, and sparks.",
+    "Clicked on individual text elements to change size and fix a typo."
+   ],
+   "outcome": "A polished, animated video that can be edited like a web page, made without video-editing skills."
+  },
+  {
+   "what": "Social media campaign report from Hootsuite data",
+   "steps": [
+    "Described the campaign and gave the AI a date range.",
+    "The AI read post captions through the Hootsuite MCP connection and found the matching posts.",
+    "It pulled analytics for each post.",
+    "Exported X data from Hootsuite as a CSV and gave it to the AI.",
+    "Pointed the AI at the VA Design System for styling and had it build a PDF.",
+    "Added new sections each time the requesters sent more material."
+   ],
+   "outcome": "A polished PDF report delivered in about 45 minutes total, with quick turnarounds on every added request."
+  },
+  {
+   "what": "Professional PDF report from a four-tab webinar spreadsheet",
+   "steps": [
+    "Created a new dated project folder and opened it in VS Code with File > Open Folder.",
+    "Saved the spreadsheet into that folder and dragged it into the chat.",
+    "Asked the AI to review the spreadsheet; it summarized the four tabs and flagged data problems.",
+    "Asked for a professional report using the VA Design System, with the GitHub link.",
+    "Steered it to produce a PDF, not a web page.",
+    "The AI checked its own layout, fixed near-empty pages, and sorted the charts.",
+    "Asked for edits: add the VA seal to the header and change the footer."
+   ],
+   "outcome": "A four-page, VA-styled PDF with key numbers, an executive summary, charts saved as reusable images, and notes on data issues. The participant said it matched the report they build by hand, only prettier and faster."
+  },
+  {
+   "what": "Requesting VS Code and helper tools on the VA software request form",
+   "steps": [
+    "Open the IT portal and choose Submit a request, then Software request.",
+    "Do not type in the first search box; check the box for additional approved software options.",
+    "In that box, search for and add Visual Studio Code, GitHub CLI, Git, Python, and Node.js.",
+    "Add a professional justification and submit."
+   ],
+   "outcome": "A colleague learned where the hidden AI tools are on the form so IT can install them."
+  }
+ ],
+ "publicLinks": [
+  "https://design.va.gov"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260820_130048-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

@@ -1,0 +1,272 @@
+{
+ "slug": "2026-04-23-ai-basics-and-homemade-tools",
+ "date": "2026-04-23",
+ "title": "AI basics, the week's AI news, and a tour of Dominique's homemade AI tools",
+ "oneLiner": "A broad-overview office hours where Dominique explains core AI vocabulary, rounds up recent AI news, and shows off apps and tools Dominique personally built with AI.",
+ "type": "office-hours",
+ "durationMin": 58,
+ "topics": [
+  "basics",
+  "prompting",
+  "tools"
+ ],
+ "summary": "This was a 'broad overview' office hours for a group that included newcomers from public affairs and social media teams. Dominique opened by asking what tools people already used; answers ranged from Claude and ChatGPT to Gemini, Perplexity and an internal VA chatbot. Dominique explained the session would also talk about tools that aren't currently available at VA, because the field moves fast and knowing what exists keeps you from falling behind, while noting that many of those tools are blocked on the VA network. Dominique then walked through an AI vocabulary slide deck generated with Google's NotebookLM: tokens, context windows, why long chats get worse, how to structure a prompt (role, goal, context, format, constraints), multimodal input, hallucinations, RAG and MCP. A participant asked whether VA can use Gemini; at that time the answer was no, but Dominique showed how to use Claude models inside VS Code through GitHub Copilot. Next came a news roundup: a UK government warning that AI tools serve outdated web content as if it were current (a real worry for benefits information), AI agents coming to Microsoft Office and Google Workspace, Anthropic's new Claude Design and Opus 4.7, ChatGPT Images 2.0, and 'always-on' agents such as ChatGPT workspace agents and Claude routines. Dominique explained how to choose between Claude's Opus, Sonnet and Haiku models to save tokens. Finally Dominique toured homemade tools: a Daily News app for finding AI stories, an 'App Store' page on Dominique's GitHub that collects those tools, Claude artifacts (small web apps made inside a chat), and a custom task board on Replit that an AI can read and update. The group agreed future sessions should go deep on one topic each week.",
+ "chapters": [
+  {
+   "time": "00:10",
+   "title": "Welcome, and why look beyond today's approved tools",
+   "explanation": "As people joined, Dominique asked what AI tools everyone used. Answers covered a lot: one person mostly used Claude, another listed ChatGPT, Gemini, Claude, Perplexity and the video tool Kling, and another used an internal VA chatbot. Dominique joked about using AI to write the agenda for this AI training, which is 'a bit meta.' Dominique explained that covering only tools available at VA wasn't the plan, because VA's AI options were limited at the time and the field changes quickly. Knowing the platforms, features and new releases keeps you from falling behind, and many tools are genuinely useful in your home life, too."
+  },
+  {
+   "time": "06:21",
+   "title": "NotebookLM: an AI that only knows what you give it",
+   "explanation": "Dominique introduced NotebookLM (notebooklm.google.com), calling it amazing for research. You add your own sources, like pasted text, documents or links, and it builds a knowledge base from only those sources. That keeps it focused on what you gave it instead of pulling random things from the internet. From those sources it can generate audio 'podcast' overviews, video overviews, flashcards, quizzes, infographics, reports, mind maps and slide decks with almost no effort. Dominique pasted the training notes into NotebookLM and used it to create the slide deck shown in the session. Dominique tried to play an audio overview live, but the audio sharing didn't cooperate."
+  },
+  {
+   "time": "08:59",
+   "title": "Tokens and context windows",
+   "explanation": "A token is a small chunk of text an AI reads and writes; as a rule of thumb, think of one token as about one word. The context window is how many tokens an AI can keep in mind at once, like its short-term memory. These have grown from around 100,000 to 200,000 tokens to 1 million on some models. The catch: every time you send a message, the AI rereads the whole conversation so far, so the load grows fast and answers start going 'sideways.' Dominique's habit is to have a goal for each chat, and once it's reached (or the chat drifts), ask the AI to summarize, copy that summary, and start a fresh chat. Claude does something similar automatically, called 'compacting.'"
+  },
+  {
+   "time": "13:14",
+   "title": "How to write a good prompt",
+   "explanation": "Dominique shared a personal go-to prompt structure, which is even built into a ChatGPT project that writes prompts on demand: Role (who the AI should act as), Goal (what you're trying to achieve), Context (what it needs to know to help you), Format (what the output should look like) and Constraints (what it should avoid). Dominique skipped 'temperature,' a setting most chat users never touch. Dominique also explained 'multimodal,' which means modern AIs accept more than text. You can give them screenshots, pictures, sometimes audio, and in Gemini's case video or YouTube links, and get answers based on them."
+  },
+  {
+   "time": "15:04",
+   "title": "Hallucinations, RAG and MCP",
+   "explanation": "A hallucination is when AI confidently makes something up. Dominique's first experience: asking an AI to help write about an Iraq War Veteran, only for it to describe the Veteran's service in Afghanistan, which never happened. Lesson: don't trust output without checking it. RAG (retrieval-augmented generation) connects an AI to a searchable database so it can look things up, which effectively expands its memory. MCP (Model Context Protocol), created by Anthropic, is a standard way for an AI to connect to online services. For example, to let an AI read your Gmail, you'd look for a Gmail MCP. MCPs can connect AI to email, calendars, customer-relationship tools and more."
+  },
+  {
+   "time": "18:36",
+   "title": "Can VA use Gemini? Getting Claude inside VS Code",
+   "explanation": "A participant asked whether VA can use Gemini. Dominique said likely not at that time, though there were discussions about broader access. Dominique showed another go-to route: VS Code, a free coding program, with GitHub Copilot inside it, which lets you choose from several AI models, including Claude Opus and Sonnet and OpenAI's GPT models. A live check confirmed Gemini wasn't on the list. A newer participant said, 'Wait a minute, you have access to Claude through something, something, Copilot?' which was exactly the right question. Dominique added that this setup can give you some of the 'do work on your computer' abilities of Claude's Cowork feature."
+  },
+  {
+   "time": "21:26",
+   "title": "News: AI repeating outdated info, and AI agents in Office apps",
+   "explanation": "Dominique flagged a story about the UK government noticing AI tools serving old web content as if it were current, such as an outdated fee for registering a charity. Since Dominique's team manages public VA websites, this raises a worry: is AI telling Veterans accurate, current information about benefits? Next, Microsoft is bringing an AI 'agent mode' to Office apps, so Copilot can directly edit your documents instead of only suggesting changes. The caution: you must stay 'the human in the loop' and check the work, because an AI could make mistakes or report incorrect data. Google is doing something similar through Chrome for Google Workspace documents, slides and spreadsheets."
+  },
+  {
+   "time": "25:36",
+   "title": "Claude Design and Canva",
+   "explanation": "Claude Design launched April 17, and Dominique called it 'flipping amazing.' You feed it your brand, including colors, logos, fonts and even a full design-guide PDF or website, and it builds a reusable brand guide and template. Then you can make graphics, and even short videos, just by describing them and asking for tweaks. Dominique used it to create an animated lower third (a name and title that slides in at the bottom of a video) with a shimmer effect. It can hand designs off to Canva, whose new features Dominique also praised, offering a future session on it. Warning: Claude Design burns through tokens fast, and many users end up spending more money."
+  },
+  {
+   "time": "28:56",
+   "title": "Opus, Sonnet or Haiku? Choosing a model",
+   "explanation": "Anthropic had just released Opus 4.7. Dominique explained Claude's model family: Opus for hard, complex work that needs lots of thinking; Sonnet for everyday tasks; and Haiku for simple, quick jobs at the lowest cost. Why it matters: everyone gets a limited amount of usage, and Opus uses it up much faster. Dominique's strategy is to use Opus when planning something important, like the first version of an app, so the plan is right, then switch to Sonnet for tweaks. Dominique also mentioned Anthropic's announcement of an even more powerful model called Mythos, which it shared only with major companies through an effort called Project Glasswing, to help them find and fix security holes."
+  },
+  {
+   "time": "32:04",
+   "title": "Better AI images, and AI agents that work while you're away",
+   "explanation": "ChatGPT Images 2.0 had launched, and Dominique said early reviews show it's especially good at accurate text inside images, a long-time weakness of image generators. Before this, Google's Nano Banana 2 was considered the best. Dominique thinks it may now be good enough for social media graphics with correct text. Then Dominique explained a trend: AI agents that keep working online even when your computer is off. Examples include ChatGPT workspace agents that connect to tools like Slack and calendars, Claude 'routines,' and the open-source project OpenClaw that made the idea popular. By contrast, Claude Cowork's scheduled tasks need your computer on and Cowork open. The news segment closed with items on government agencies, AI and data privacy."
+  },
+  {
+   "time": "40:14",
+   "title": "Tour of Dominique's homemade tools",
+   "explanation": "Dominique showed VS Code, an 'integrated development environment' listed on VA's Technical Reference Model, with GitHub Copilot available by request, and recalled using it to organize a personal Downloads folder. Dominique showed a homemade Daily News app, built with Claude in VS Code, which runs on 'localhost' (privately on Dominique's own computer) and lists AI news articles; starring one moves it to the top, which helps with prep for these calls. Dominique showed Marp, a 'Markdown Presentation Ecosystem' that turns markdown text files into editable slides, and explained markdown: plain text with simple symbols for headings and subheadings. And Dominique showed the App Store page on GitHub, modeled after Apple's App Store, which links to all the tools Dominique has built for the team."
+  },
+  {
+   "time": "44:44",
+   "title": "Claude artifacts: little apps made inside a chat",
+   "explanation": "An artifact is a small web app that Claude builds and runs right in your browser. Dominique's Hootsuite tweet metrics selector takes a zip file of exported data, pulls out the CSV files, allows picking tweets for a weekly report, and creates an email-ready summary to copy. At home, Dominique built a college decision tool where the family ranked schools on many criteria and got scores and a full analytics dashboard. Other artifacts include a tool that finds churches offering confession right now and a tool that reads metrics from a screenshot. Dominique also showed that Gemini can now pull in NotebookLM notebooks as extra background for a chat."
+  },
+  {
+   "time": "49:42",
+   "title": "A custom task board an AI can manage",
+   "explanation": "When the free plan of the note-taking app Notion ran out and it wanted about $54 a month, Dominique built a custom task board on Replit, a platform that provides a web server and a database so an app can save information. When a card gets dragged to 'waiting,' it stays there because it's stored in the database. Dominique also opened an API (a doorway that lets other programs talk to the app) and built a 'Task Board Commander' in Claude Code. Dominique typed a request to add a high-priority task due today, and it appeared on the board. The real goal is for the AI to brief Dominique on open tasks, flag overdue items, ask for status updates, and even add tasks from email."
+  },
+  {
+   "time": "53:10",
+   "title": "Q&A and what's next",
+   "explanation": "Participants said it was a lot of information and asked how often these calls happen: weekly. Dominique proposed a theme each week, such as Claude's features, Canva, or setting up VS Code with GitHub Copilot from scratch (who to ask for access and what to install). Dominique admitted VS Code was complicated to set up, but used AI to explain how to set up the AI: 'There's nothing I don't know how to do, because I know that I can ask an AI.' Not a coder, Dominique said, but someone who does social media for a living. Asked for good YouTube channels on AI, Dominique named a few favorites and promised to post links in the chat."
+  }
+ ],
+ "keyTakeaways": [
+  "Think of a token as roughly one word; AI tools limit how many tokens you can use.",
+  "Long chats get worse because the AI rereads everything each time; when you reach your goal, summarize and start a fresh chat.",
+  "Structure prompts with Role, Goal, Context, Format and Constraints.",
+  "Always check AI output; hallucinations (made-up facts) still happen.",
+  "NotebookLM keeps an AI focused on only the sources you give it, and can turn them into slides, audio overviews, quizzes and more.",
+  "Pick the right model: Opus for hard planning, Sonnet for everyday work, Haiku for quick simple tasks, so you don't burn through your usage.",
+  "MCP is the standard way an AI connects to other services like email or calendars.",
+  "A Claude artifact is a small working web app you can create just by describing it.",
+  "When AI edits documents for you, you're still responsible; stay the human in the loop.",
+  "You don't need to be a coder to build tools; ask the AI to walk you through setting things up."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "NotebookLM",
+   "whatItIs": "A free Google tool that answers questions and creates study materials using only the sources you upload.",
+   "howItWasUsed": "Dominique used it to turn the training notes into the slide deck for the session."
+  },
+  {
+   "name": "Claude",
+   "whatItIs": "Anthropic's AI assistant, offered in several models (Opus, Sonnet, Haiku).",
+   "howItWasUsed": "Discussed throughout; Dominique uses it to build apps, artifacts and the task board helper."
+  },
+  {
+   "name": "ChatGPT",
+   "whatItIs": "OpenAI's AI chat assistant.",
+   "howItWasUsed": "Dominique keeps a ChatGPT project that writes prompts in the Role/Goal/Context/Format/Constraints format; the session also covered its new Images 2.0 and workspace agents."
+  },
+  {
+   "name": "Gemini",
+   "whatItIs": "Google's AI assistant.",
+   "howItWasUsed": "A participant asked whether VA can use it; Dominique showed that Gemini can now pull in NotebookLM notebooks as context."
+  },
+  {
+   "name": "VS Code",
+   "whatItIs": "A free program for writing code, also called an integrated development environment (IDE).",
+   "howItWasUsed": "Dominique builds apps in it and runs AI models inside it through GitHub Copilot."
+  },
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "An AI assistant inside VS Code that lets you pick from several AI models.",
+   "howItWasUsed": "Dominique showed its model list, which included Claude and GPT models but not Gemini."
+  },
+  {
+   "name": "Claude Design",
+   "whatItIs": "An Anthropic tool, launched April 17, that builds brand guides, graphics and short videos from your brand assets.",
+   "howItWasUsed": "Dominique described using it to make an animated lower-third title for a video."
+  },
+  {
+   "name": "Canva",
+   "whatItIs": "A popular online design tool for graphics and presentations.",
+   "howItWasUsed": "Mentioned as a hand-off destination from Claude Design and as a possible future session topic."
+  },
+  {
+   "name": "ChatGPT Images 2.0",
+   "whatItIs": "OpenAI's upgraded image generator, noted for accurate text inside images.",
+   "howItWasUsed": "Dominique played its launch video and suggested it could help with social graphics."
+  },
+  {
+   "name": "Claude routines, ChatGPT workspace agents and OpenClaw",
+   "whatItIs": "Ways to run AI agents online that keep working even when your computer is off.",
+   "howItWasUsed": "Discussed as a growing trend, compared with Claude Cowork, which needs your computer on."
+  },
+  {
+   "name": "Microsoft 365 Copilot agent mode",
+   "whatItIs": "A coming feature that lets Copilot directly edit Word, Excel and PowerPoint files.",
+   "howItWasUsed": "Covered in the news roundup, with a reminder to check AI's edits."
+  },
+  {
+   "name": "Marp",
+   "whatItIs": "A 'Markdown Presentation Ecosystem' that turns markdown text files into slide decks you can export and edit.",
+   "howItWasUsed": "Dominique showed it as a way to build presentations from text files."
+  },
+  {
+   "name": "Replit",
+   "whatItIs": "An online platform for building apps that includes a web server and database.",
+   "howItWasUsed": "Dominique built the custom task board on it."
+  },
+  {
+   "name": "Claude Code",
+   "whatItIs": "A version of Claude that can run commands and work with files and apps on your computer.",
+   "howItWasUsed": "Dominique used it as a 'Task Board Commander' to add a task to the board through its API."
+  },
+  {
+   "name": "Hootsuite",
+   "whatItIs": "A social media management and analytics tool.",
+   "howItWasUsed": "Its exported data feeds Dominique's tweet metrics selector artifact."
+  }
+ ],
+ "tips": [
+  "Give each chat one goal; when you reach it, start a new conversation.",
+  "When a chat starts going sideways, ask the AI to summarize the conversation so far, copy the summary, and paste it into a new chat.",
+  "Write prompts using Role, Goal, Context, Format and Constraints; consider setting up a project that rewrites your rough requests into that format.",
+  "Load your own documents into NotebookLM so answers stick to your sources, then generate slides, flashcards, quizzes or an audio overview.",
+  "Use Opus to plan something important the first time, then switch to Sonnet for smaller changes to save usage.",
+  "Give the AI screenshots or pictures, not just text, when that's easier to explain.",
+  "Keep all your homemade tools on one page, like an 'App Store' on GitHub Pages, so you can point people to them.",
+  "If a subscription tool gets too expensive for what you need, consider having AI help you build a simple version yourself.",
+  "If you don't know how to set something up, ask the AI to walk you through it step by step."
+ ],
+ "examplePrompts": [
+  "Add a task for Dom: 'End this meeting on a high note,' due today, high urgency, in the blog and editorial board category.",
+  "Brief me on my open tasks. What's the most urgent thing right now, and what's overdue? (the kind of request Dominique described using with the task board)",
+  "Summarize what we've discussed so far so I can start a new chat. (Dominique's habit before switching to a fresh conversation)"
+ ],
+ "cautions": [
+  "Many AI tools and features are blocked on the VA network or not approved for VA work. Personal accounts are for personal use; don't put VA information into tools that aren't approved for it.",
+  "AI can hallucinate. Verify facts, especially details about a person's service history or benefits.",
+  "AI chatbots may present outdated web information as current, which is a real concern for benefits information.",
+  "When AI edits your documents, you're still responsible for the result; check for mistakes and incorrect data.",
+  "Claude Design and the Opus model burn through tokens quickly, and heavy use can cost more money.",
+  "Writing and deleting files is risky; keep permission prompts on unless you're sure, and be cautious with Autopilot.",
+  "Long conversations lower answer quality and use up more of your allowance.",
+  "Don't show client, family or other private information when screen sharing; Dominique skipped one demo for this reason."
+ ],
+ "qa": [
+  {
+   "question": "Can VA use Gemini?",
+   "answer": "Dominique believed not at that time, though there were discussions about broader access to AI platforms. Dominique checked the GitHub Copilot model list in VS Code and confirmed Gemini wasn't there, while Claude and GPT models were."
+  },
+  {
+   "question": "Wait, you can get Claude through GitHub Copilot?",
+   "answer": "Yes. With VS Code installed and a GitHub Copilot license, you can pick Claude models such as Opus and Sonnet, as well as GPT models, right inside VS Code."
+  },
+  {
+   "question": "How often are these meetings?",
+   "answer": "Once a week. Dominique suggested picking a theme each week based on what people want to learn."
+  },
+  {
+   "question": "Could we focus on one topic each week and show how to do things?",
+   "answer": "Dominique agreed. Ideas included Claude features, Canva, and setting up VS Code and GitHub Copilot from the beginning, including who to ask for access."
+  },
+  {
+   "question": "Do you recommend a good YouTube channel for deep dives on AI topics?",
+   "answer": "Dominique named a few favorite AI-focused channels and promised to post links in the chat."
+  }
+ ],
+ "demos": [
+  {
+   "what": "A slide deck about AI basics generated with NotebookLM",
+   "steps": [
+    "Pasted training notes and agenda text into NotebookLM as sources.",
+    "Asked NotebookLM to create a slide deck from those sources.",
+    "Presented the deck, skipping slides that weren't needed.",
+    "Tried to generate and play an audio overview live."
+   ],
+   "outcome": "A ready-made slide deck on tokens, context windows, prompting, hallucinations, RAG and MCP; the audio playback didn't work during the call."
+  },
+  {
+   "what": "Daily News app",
+   "steps": [
+    "Opened the project folder in VS Code and asked the AI to run the app.",
+    "Clicked the localhost link to open the daily brief in the browser.",
+    "Starred interesting AI articles, which moved them to the top of the list."
+   ],
+   "outcome": "A personal, easy-to-scan list of AI news used to prepare for office hours."
+  },
+  {
+   "what": "Claude artifacts, including a Hootsuite tweet metrics selector and a college decision tool",
+   "steps": [
+    "Exported data from Hootsuite as a zip file and dropped it into the artifact.",
+    "Selected which tweets to include in the weekly report.",
+    "Copied the generated email template to the clipboard.",
+    "Showed a separate artifact that scores colleges on many criteria."
+   ],
+   "outcome": "Showed that small, useful tools can be built just by describing them to Claude."
+  },
+  {
+   "what": "Custom task board on Replit controlled by an AI",
+   "steps": [
+    "Dragged a task card to a new column to show it saves to a database.",
+    "Opened the 'Task Board Commander' in Claude Code.",
+    "Typed a request to add a high-priority task due today.",
+    "Approved the permission prompts and refreshed the board."
+   ],
+   "outcome": "The new task appeared on the board, assigned and dated correctly, showing how an AI can manage your to-do list through an API."
+  }
+ ],
+ "publicLinks": [
+  "https://notebooklm.google.com",
+  "https://dominiqueramirez.github.io"
+ ],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260423_130153-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

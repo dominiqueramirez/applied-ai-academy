@@ -1,0 +1,309 @@
+{
+ "slug": "2026-10-15-research-assistant-and-vs-code-tour",
+ "date": "2026-10-15",
+ "title": "AI as your research assistant, plus a beginner's tour of VS Code",
+ "oneLiner": "Dominique shows how an AI with its own browser helped draft a performance appraisal from a personal 'second brain' and parallel Microsoft 365 Copilot searches, then gives beginners a plain-language tour of VS Code: what it is, the software you need, modes, models, effort, credits, and the rules for sensitive data.",
+ "type": "office-hours",
+ "durationMin": 62,
+ "topics": [
+  "m365",
+  "browser",
+  "setup"
+ ],
+ "summary": "Dominique opened with a pro tip: record your meetings, because transcripts give the AI something to search later. Then came a story from the night before. Dominique gave the AI the official quick reference guide for VA's online performance appraisal system, plus past signed appraisals (to copy the writing style) and a 'second brain' folder holding a year of work. The AI drafted a list of accomplishments with citations, then a narrative, and typed each write-up into the right spot in the system. To find more evidence, it opened eight Microsoft 365 Copilot browser tabs at once and ran a different search in each: one AI directing another. Dominique repeated this live, asking the AI to find every time Dominique had helped someone get access to Hootsuite, and it produced a summary file with links. Along the way Dominique explained Playwright (the tool that lets the AI drive a browser), MCP (a way for AI to connect to online services), and how a quick reference guide can teach the AI to operate almost any web app, as long as a human stays in the loop and the AI doesn't press Submit. A supervisor asked how to verify employees' accomplishments, and Dominique suggested searching your own records for supporting evidence. Then Dominique kept a promise to cover the basics: VS Code is the program where the AI lives on your computer; you also need Git, Node.js, and Python; start each project in its own folder; choose Agent, Ask, or Plan mode; use bigger models only for harder jobs; and remember that higher effort uses more credits. The session closed with an important rule: VS Code is not authorized for PII or PHI.",
+ "chapters": [
+  {
+   "time": "00:05",
+   "title": "Record your meetings, and an appraisal drafted with AI",
+   "explanation": "Pro tip: record your meetings. The transcripts give the AI something to search later, which is very handy when you're hunting for accomplishments at appraisal time. The night before, Dominique gave the AI the employee quick reference guide for VA's online appraisal system. That guide spells out every click: open your plan, go to the elements tab, open each element, find the final review box, type your comments, save, repeat. The AI did exactly that, element by element. The write-ups came from a 'second brain' folder of the year's work, plus past signed appraisals Dominique fed in so the style would match what the supervisor likes. The AI made a list of accomplishments with citations, then a narrative, then a final version."
+  },
+  {
+   "time": "04:42",
+   "title": "One AI directing another",
+   "explanation": "To add more detail, Dominique had the AI open Microsoft 365 Copilot, which can search your own email, Teams messages, SharePoint, and OneDrive. The AI opened eight Microsoft 365 Copilot pages at the same time and ran a different search in each, then pulled everything into the draft. A participant asked if eight was the most. Dominique didn't even know it could do that until asking, 'Why don't you open more than one browser tab and run these searches in parallel?' As Dominique put it, 'my brain prompted me to prompt the AI.' The bigger idea: an AI running on your computer, with its own browser, can direct other AI tools for you."
+  },
+  {
+   "time": "06:14",
+   "title": "Live demo: searching your own work history",
+   "explanation": "Dominique asked the AI to search Microsoft 365 Copilot for every time Dominique had helped someone connect to Hootsuite, VA's social media management tool. The screen showed 'running Playwright code' as the AI typed searches into the message box on its own. Dominique explained this was browser automation, not MCP. MCP (Model Context Protocol) lets an AI talk directly to online services, but you don't need to know how to set one up; just tell the AI where the MCP server is and it figures out the rest. The results came back as a markdown (.md) file, which is just a plain text file, listing the messages with links. Dominique realized it would have made a nice customer-service accomplishment."
+  },
+  {
+   "time": "09:42",
+   "title": "What Hootsuite is for",
+   "explanation": "Someone asked what Hootsuite is. Dominique explained it's VA's enterprise social media management platform. Without it, a team would have to log into Facebook, Instagram, X, Threads, Bluesky, YouTube, Pinterest, and more one by one, and coordinating a posting calendar across all of them would be hard. Hootsuite lets you connect all those accounts once, then build one shared calendar to schedule posts in advance. That's how the team can publish on weekends and holidays without working then; posts go out automatically at the scheduled time. It also handles analytics and replying to comments."
+  },
+  {
+   "time": "11:42",
+   "title": "Teaching the AI any web app",
+   "explanation": "A participant said this browser control would be great for another web system. Dominique agreed: for nearly any online application, a quick reference guide covering the most common tasks is enough for the AI to guide a new employee, or do the task. Even without a guide, it already knows tools like Google Analytics, Meta Business Suite, X Analytics, YouTube Analytics, and Google Search Console, and if it doesn't know something it explores until it finds it. It can add date ranges straight into a web address instead of fiddling with a date picker. Dominique once helped a team pull statistics for every video they posted in a fiscal year by having the AI visit each video's analytics page in YouTube Studio."
+  },
+  {
+   "time": "14:33",
+   "title": "Leave entry, and checking requests at scale",
+   "explanation": "Dominique built a skill that enters leave in the timekeeping system: give it a list of dates and it fills them in. That sparked a bigger idea. Someone who monitors leave for a whole office could have an AI review every request against ground rules, for example 'if a request spans the holiday leave period, flag it to me,' and also 'do not reject anything yourself.' For one person it saves maybe half an hour; for a department it could save hours and catch more mistakes. How accurate is it? Very, in Dominique's experience. It fills in fields but doesn't submit, and you can make that a rule in your skill. You also watch it work: a human stays in the loop."
+  },
+  {
+   "time": "17:15",
+   "title": "A supervisor's question: backing up accomplishments",
+   "explanation": "A supervisor asked how to use a folder of documents an employee provides to support a high self-rating. Dominique's suggestion: give the AI the employee's write-up and have it search your own Microsoft 365 for anything that confirms the claims or adds context, metrics, or impact. Supervisors can see things employees can't, like praise sent to the supervisor about someone's work. In the past this meant digging through notes and emails by hand. Now you can have the AI mine a whole year of your own communications. Dominique was clear this was a personal take on the question, not official guidance."
+  },
+  {
+   "time": "20:45",
+   "title": "What VS Code is, and the software you need",
+   "explanation": "Dominique built a setup guide after stumbling through the process, saying it was hard even for 'a big tech nerd,' and has helped at least a dozen people connect. Dominique stressed: this isn't my job, and I'm not IT. VS Code is an IDE, a program coders use to build software, and it's on VA's approved software list, with conditions to follow. You join VA's GitHub (VA's GitHub Enterprise Cloud), request GitHub Copilot (the AI that lives on your computer), then connect it to VS Code. You also need Git (keeps track of file versions), Node.js (runs a little web server on your computer), and Python (runs small scripts the AI writes). Without Python, the AI struggles."
+  },
+  {
+   "time": "25:35",
+   "title": "Do I need the terminal? And what's a 'harness'?",
+   "explanation": "A participant asked about the terminal, the text-only window where you type commands. VS Code has one built in, and the AI can use it, but you don't have to. If the AI ever tells you to run a command, just say 'no, you do it,' and it will. Another participant described giving the AI a file path, approving some permissions, and watching it update an app on its own, similar to another AI coding app called Cursor. Dominique called this kind of setup a 'harness.' Someone in the chat pointed out that a 'wrapper' is something different. Dominique welcomed the correction: 'I'm self-taught; if I make a mistake, feel free to correct me.'"
+  },
+  {
+   "time": "30:36",
+   "title": "Start fresh: a folder per project, and why VS Code beats web chat",
+   "explanation": "Dominique's best practice: keep one main folder for all your VS Code work, and make a new folder inside it for each new project. Then use File, Open Folder to open it. That way all the files, skills, and memory notes the AI creates for that project stay together. Next, a comparison with chatting with AI on a website, like Claude's chat website. Web chat is great for questions, and Claude even added 'artifacts' (small apps it builds), but the files live on the company's servers, so you'd have to download everything and set it up yourself. In VS Code, every file lands right in your project folder."
+  },
+  {
+   "time": "36:31",
+   "title": "Modes, models, and effort",
+   "explanation": "In the chat box you choose a mode: Agent (it does the work), Ask (a back-and-forth chatbot), or Plan (you talk it through and it writes a full plan, handy before building an app; then you switch to Agent). Next to that, choose the model: Opus 5.5 for complicated work, Sonnet 5.5 for everyday tasks, and Haiku for simple jobs like changing fonts, colors, or drop shadows. Opus costs about twice as much as Sonnet per token, and Haiku far less. Then there's effort: the price per token doesn't change, but higher effort means more thinking, which means more tokens and more time. Dominique usually leaves it around High."
+  },
+  {
+   "time": "41:42",
+   "title": "Carousels, seal animations, and Autopilot",
+   "explanation": "Dominique showed a skill that turns any VA News post into a social media carousel: it pulls the images, sets the fonts, colors, and sizes, adds arrows and a background gradient, and summarizes the story. A carousel takes about one or two minutes. Asked about token use, Dominique said it's minimal because it runs on Sonnet 5.5. Then a reminder about Autopilot, which lets the AI act without asking each time; the default setting asks permission constantly. Dominique always uses Autopilot without problems but calls it a personal choice. Finally, a replay of the VA seal animations Opus 5.5 made from a vector file, opened in an external browser."
+  },
+  {
+   "time": "47:16",
+   "title": "Understanding credits, and a team member's custom web app",
+   "explanation": "In VS Code, usage is counted in 'credits.' Dominique's guess is that credits act as a common currency because each model has different prices. Hover over the icon at the bottom of VS Code to see how many you've used. One credit is not one token. Dominique had used about a quarter of the monthly allowance by mid-month; if you have more than half left halfway through, you can safely take on a big project. Dominique also described a team member's homemade web app: an MCP connection pulls comments out of Hootsuite into an app on their own computer with custom analytics, saved notes, and links that jump straight to each comment in Hootsuite, already signed in."
+  },
+  {
+   "time": "51:27",
+   "title": "You can do this too, plus updates, computers, and data safety",
+   "explanation": "The best way to learn is to install everything, connect it, and play. Getting the software installed and the account created is the slow part; connecting is easy. Dominique repeated: 'I'm not a software engineer. I was a social media manager... I just asked the AI to do it.' Later, a participant said a VS Code update removed a 'local' option and things seemed slower; Dominique suggested posting in the GitHub enterprise users community and noted VA expects software to stay updated. A faster computer helps with heavy AI work. Most important: VS Code is not authorized for PII or PHI. Don't put that data in, and check with IT or privacy staff before building tools near it."
+  }
+ ],
+ "keyTakeaways": [
+  "Record your meetings. Transcripts give the AI material to search later, for example when you're writing your appraisal.",
+  "An AI with its own browser can use other tools for you, such as running several Microsoft 365 Copilot searches at once and collecting the results.",
+  "A quick reference guide for any web app is often enough for the AI to walk through common tasks in that app.",
+  "Write ground rules into your skills, like 'fill in the fields but don't submit' or 'flag problems but don't reject anything,' and watch the AI work.",
+  "To use AI in VS Code at VA you need: VS Code, VA's GitHub, GitHub Copilot access, plus Git, Node.js, and Python.",
+  "You don't have to use the terminal. If the AI asks you to run a command, tell it to do it.",
+  "Make a new folder for every project and open that folder in VS Code, so everything the AI creates stays together.",
+  "Choose the mode for the task (Agent, Ask, or Plan) and the smallest model that can do the job well. Higher effort uses more credits.",
+  "Check your credit usage by hovering over the icon at the bottom of VS Code. One credit is not the same as one token.",
+  "VS Code is not authorized for PII or PHI. Keep that kind of data out of it."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "VS Code",
+   "whatItIs": "A free Microsoft program for working with files, where the AI assistant runs on your own computer.",
+   "howItWasUsed": "Dominique ran all the demos in it and gave a beginner's tour of its AI features."
+  },
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "The AI assistant service VA provides to approved employees; it plugs into VS Code.",
+   "howItWasUsed": "It powered the AI in VS Code; Dominique explained how to request access."
+  },
+  {
+   "name": "GitHub Enterprise Cloud (VA's GitHub)",
+   "whatItIs": "VA's organization on GitHub, where employee accounts are created so they can use Copilot.",
+   "howItWasUsed": "Dominique explained that joining it is the first step toward getting Copilot."
+  },
+  {
+   "name": "Claude Opus 5.5, Sonnet 5.5, and Haiku",
+   "whatItIs": "AI models from Anthropic, from most powerful and expensive (Opus) to cheapest and simplest (Haiku).",
+   "howItWasUsed": "Dominique explained when to pick each one; the carousel skill runs on Sonnet 5.5."
+  },
+  {
+   "name": "Microsoft 365 Copilot",
+   "whatItIs": "Microsoft's AI chat that can search your own work email, Teams messages, and files.",
+   "howItWasUsed": "The AI in VS Code opened it in several browser tabs and ran searches in each to gather accomplishments."
+  },
+  {
+   "name": "Playwright",
+   "whatItIs": "A tool that lets an AI open and control a web browser.",
+   "howItWasUsed": "It let the AI type searches into Microsoft 365 Copilot and work in web apps on Dominique's behalf."
+  },
+  {
+   "name": "MCP (Model Context Protocol)",
+   "whatItIs": "A standard way for an AI to connect directly to online services.",
+   "howItWasUsed": "Explained as an option; a team member uses it to pull Hootsuite comments into their own app."
+  },
+  {
+   "name": "Hootsuite",
+   "whatItIs": "A social media management platform for scheduling posts, seeing analytics, and answering comments across many accounts.",
+   "howItWasUsed": "It was the subject of the live search demo and of a team member's custom comment app."
+  },
+  {
+   "name": "Markdown (.md file)",
+   "whatItIs": "A plain text file that uses simple symbols for headings and lists.",
+   "howItWasUsed": "The AI saved the search results as a markdown file with links."
+  },
+  {
+   "name": "Git",
+   "whatItIs": "A free program that keeps track of every version of your files.",
+   "howItWasUsed": "Listed as required software for using AI in VS Code."
+  },
+  {
+   "name": "Node.js",
+   "whatItIs": "A free program that can run a small web server on your own computer.",
+   "howItWasUsed": "Listed as required so the AI can preview web apps on your computer (localhost)."
+  },
+  {
+   "name": "Python",
+   "whatItIs": "A popular programming language used for small automation scripts.",
+   "howItWasUsed": "Listed as required because the AI writes and runs scripts and struggles without it."
+  },
+  {
+   "name": "Terminal",
+   "whatItIs": "A text-only window where you type commands to the computer.",
+   "howItWasUsed": "Dominique showed it exists inside VS Code but said beginners can let the AI use it instead."
+  },
+  {
+   "name": "Cursor",
+   "whatItIs": "Another AI-powered coding program similar to VS Code with Copilot.",
+   "howItWasUsed": "A participant compared their VS Code experience to it."
+  },
+  {
+   "name": "Claude on the web",
+   "whatItIs": "Anthropic's chat website for Claude.",
+   "howItWasUsed": "Dominique compared it with VS Code: good for chatting, but files don't end up on your computer."
+  },
+  {
+   "name": "YouTube Studio and other analytics sites",
+   "whatItIs": "Websites that show performance numbers, such as YouTube Studio, Google Analytics, Meta Business Suite, X Analytics, and Google Search Console.",
+   "howItWasUsed": "Mentioned as sites the AI already knows how to navigate, including pulling stats for every video in a year."
+  },
+  {
+   "name": "Gemini",
+   "whatItIs": "Google's family of AI models.",
+   "howItWasUsed": "Dominique mentioned Google had just released a new Gemini model and hoped it would come to VA's VS Code."
+  }
+ ],
+ "tips": [
+  "Record meetings you may want to search later; the AI can comb through transcripts for you.",
+  "When writing an appraisal, give the AI your past approved write-ups so it can match the expected style, and ask it to cite where each accomplishment came from.",
+  "If a task involves many searches, ask the AI to open several browser tabs and run them in parallel.",
+  "For any web app you use, give the AI the official quick reference guide so it knows the exact steps.",
+  "Add ground rules to skills that touch official systems: fill in fields but never submit; flag problems but never reject.",
+  "Watch the AI while it works so you can catch mistakes.",
+  "If the AI tells you to run something in the terminal, reply 'No, you do it.'",
+  "Create a new folder for each project inside one main VS Code folder, then use File, Open Folder to open it.",
+  "Use Plan mode to talk through a new app idea first, then switch to Agent mode to build it.",
+  "Pick Opus for complicated work, Sonnet for everyday tasks, and Haiku for simple styling changes.",
+  "Leave effort around High for most work; save Max for special experiments.",
+  "Hover over the icon at the bottom of VS Code to check your credit usage. If you have more than half left mid-month, it's a good time for a bigger project.",
+  "You can pop a page out of VS Code's built-in browser into an external browser for full-screen viewing.",
+  "If an update changes how VS Code behaves, post in the GitHub enterprise users community to see if others have the same issue."
+ ],
+ "examplePrompts": [
+  "Can you search Copilot for any instance in which I helped someone connect to Hootsuite, such as emails or Teams messages, or people asking me for Hootsuite access?",
+  "Why don't you try opening more than one browser tab and run these searches in parallel?",
+  "Fill out all the fields, but do not submit my leave request.",
+  "If a leave request spans the holiday leave period, flag it to me. Do not reject any leave request.",
+  "No, I don't want to run that in the terminal. You do it.",
+  "Open the seal animations page so I can show the animations.",
+  "Animate this. Wow me. Make it the most amazing animation you can."
+ ],
+ "cautions": [
+  "VS Code with GitHub Copilot is not authorized for PII or PHI. Never put Veteran personal or health information into it. If you want to build a tool that will later handle such data, check with IT or privacy staff first.",
+  "Don't let the AI submit forms or make decisions in official systems on its own. Have it fill things in, and you review and submit.",
+  "Keep a human in the loop. Watch the AI and check its results.",
+  "VS Code is approved on VA's software list with conditions; follow those conditions.",
+  "Dominique is not IT. For account or access problems, use official channels and the GitHub community groups.",
+  "Stronger models and higher effort settings use more of your monthly credits, and some people have hit their limits.",
+  "Autopilot gives the AI more freedom. If you're more cautious, use the default setting that asks permission.",
+  "Software updates can change or remove features. Check community channels if something stops working.",
+  "Abbreviations can mean different things in different fields. Spell terms out when people might misread them."
+ ],
+ "qa": [
+  {
+   "question": "Do you have a data-mining prompt you can share?",
+   "answer": "Dominique has shared them before, and instead showed a live example of the AI searching Microsoft 365 Copilot through the browser. This was not MCP."
+  },
+  {
+   "question": "How many tabs have you run at once? Have you done more than eight?",
+   "answer": "Eight was the first time. Dominique didn't know it was possible until asking the AI to open more tabs and run searches in parallel."
+  },
+  {
+   "question": "What is Hootsuite used for?",
+   "answer": "It's VA's enterprise social media management platform. You connect many social accounts once, schedule posts on a shared calendar (including weekends and holidays), see analytics, and reply to comments."
+  },
+  {
+   "question": "How accurate is the leave-entry automation?",
+   "answer": "Very accurate in Dominique's experience. It fills in the fields but doesn't submit, and you can make that a rule in your skill. You still watch it work."
+  },
+  {
+   "question": "As a supervisor, how could I use an employee's folder of supporting documents to verify or build their narrative?",
+   "answer": "Give the AI the employee's write-up and have it search your own Microsoft 365 for evidence, metrics, and context that support it. Supervisors can see information employees can't."
+  },
+  {
+   "question": "Do you use the terminal (or MS-DOS) for this?",
+   "answer": "There's a terminal inside VS Code and the AI can use it, but you don't need to. If it asks you to run a command, tell it to do it."
+  },
+  {
+   "question": "Are you keeping track of token usage per output?",
+   "answer": "No, but the carousel skill uses very little because it runs on Sonnet 5.5."
+  },
+  {
+   "question": "Does it make GIFs too?",
+   "answer": "Yes."
+  },
+  {
+   "question": "What video formats and file sizes can the animations be exported in?",
+   "answer": "You can export them in whatever format you need, and because they're built from vector graphics, at whatever size you want."
+  },
+  {
+   "question": "After I updated VS Code, the 'local' option disappeared and things seem slower. Have you seen that?",
+   "answer": "Dominique hadn't updated recently and hadn't seen it, but noted AI companies seem to be pushing more work to the cloud. Post the issue in the GitHub enterprise users community to find out its status."
+  },
+  {
+   "question": "How did you end up with a Mac for work?",
+   "answer": "Dominique inherited it when a coworker who edited video left. A fast computer with lots of memory helps with heavy AI work done on your own machine."
+  },
+  {
+   "question": "Wouldn't security be an issue with everything in the cloud?",
+   "answer": "VS Code isn't authorized for PII or PHI anyway, so that data shouldn't be in it. Check with IT or privacy staff before doing anything involving that kind of information."
+  }
+ ],
+ "demos": [
+  {
+   "what": "Drafting a performance appraisal with AI (described from the night before)",
+   "steps": [
+    "Give the AI the official quick reference guide for the appraisal system.",
+    "Give it past approved appraisals so it can match the writing style.",
+    "Have it search your second brain folder and list your accomplishments with citations.",
+    "Have it open several Microsoft 365 Copilot tabs and search your email, Teams, and files for more context.",
+    "Go back and forth on drafts, then a final narrative.",
+    "Let the AI enter each write-up into the right element of the system, following the guide's steps."
+   ],
+   "outcome": "A full draft appraisal, with sources, was entered element by element into the system."
+  },
+  {
+   "what": "Live search of Dominique's own work history through Microsoft 365 Copilot",
+   "steps": [
+    "Ask the AI in VS Code to search Microsoft 365 Copilot for every time you helped people get access to a tool.",
+    "Watch it use Playwright to type searches into Microsoft 365 Copilot in its browser.",
+    "Open the markdown file it creates with the results and links."
+   ],
+   "outcome": "The AI found dozens of related messages and the people Dominique had helped, with links to each, in a few minutes."
+  },
+  {
+   "what": "Starting a new project in VS Code the right way",
+   "steps": [
+    "Open your main VS Code projects folder.",
+    "Create a new folder named for the project or date.",
+    "In VS Code, choose File, then Open Folder, and pick the new folder.",
+    "Pick a mode (Agent, Ask, or Plan), a model, and an effort level in the chat box."
+   ],
+   "outcome": "A clean workspace where every file the AI creates for the project stays in one place."
+  }
+ ],
+ "publicLinks": [],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20261015_130557-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

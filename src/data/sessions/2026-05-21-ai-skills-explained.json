@@ -1,0 +1,264 @@
+{
+ "slug": "2026-05-21-ai-skills-explained",
+ "date": "2026-05-21",
+ "title": "AI skills: teaching your AI a task once so it does it the same way every time",
+ "oneLiner": "Dominique explains what AI 'skills' are, shows a real one that finds clip-worthy moments in long interviews, and builds a brand-new meeting-notes skill live from a participant's idea.",
+ "type": "office-hours",
+ "durationMin": 54,
+ "topics": [
+  "skills"
+ ],
+ "summary": "This session was about skills: saved instruction files that teach an AI how to do a specific task, step by step, the same way every time. Dominique explained that a skill is just a text file called SKILL.md (the .md means Markdown, a simple text format AI tools like). Skills started in Anthropic's Claude, but they also work in VS Code with GitHub Copilot, which is how Dominique uses them at VA, since the Claude desktop app cannot be installed on VA computers.\n\nDominique traced the history: ChatGPT's custom GPTs, then Projects, and now skills, which follow multi-step workflows much more reliably. The rule of thumb: if you keep asking an AI for the same thing, turn it into a skill. Otherwise you have to re-explain the task each time, the AI forgets past conversations, and slightly different wording gets you different results. Dominique showed a real skill that reads a long interview transcript and produces a clip guide with start and stop times, direct video links, and draft social posts. It replaced watching entire interviews just to find good moments.\n\nThen the group built a skill live. A participant wanted an automatic meeting summary with action items. Dominique downloaded a past meeting transcript from Teams, described the skill in plain English, and told the AI to ask clarifying questions. A few minutes later, typing just a slash and a few letters ran the whole workflow and produced meeting notes plus a draft follow-up email.\n\nDominique also shared a key shortcut: after you finish a task with the AI, say 'make a skill out of what we just did.' Other topics included combining skills, why you should be careful downloading other people's skills, and a live fix for a participant's sign-in problem.",
+ "chapters": [
+  {
+   "time": "00:08",
+   "title": "What a skill is, and what a .md file is",
+   "explanation": "Dominique introduced skills, a feature that first appeared in Anthropic's Claude and has since spread to other AI tools. A skill lives in a file called SKILL.md. The '.md' stands for Markdown, which Dominique described as 'honestly, just a text file.' Markdown uses a few simple symbols for formatting, and it is the file type many people use with AI tools and large language models. So whenever you see 'MD' in the AI world, it just means one of these text files. A skill file packages up know-how, step-by-step instructions, and the words that should trigger it, into a reusable workflow."
+  },
+  {
+   "time": "03:02",
+   "title": "Using skills at VA through VS Code",
+   "explanation": "Because the Claude desktop app cannot be installed on VA computers, Dominique uses Claude through VS Code with GitHub Copilot, and skills work there the same way. The chat panel on the side is where you talk to the AI, and the model menu is where Dominique picks Claude models: Opus to build something the first time, Sonnet to tweak it afterward. A participant asked whether VA staff are even allowed to use VS Code. Dominique said yes: it is on VA's approved software list, it was running on Dominique's VA computer, and an earlier session and training website covered how to get it installed."
+  },
+  {
+   "time": "04:13",
+   "title": "From custom GPTs to projects to skills",
+   "explanation": "Dominique's first AI tool was ChatGPT, which offered 'GPTs,' a way to program a specific task so the AI would do it whenever you asked. Then came Projects: a dedicated space with your own files and instructions that tends to give similar results each time. Skills are the next step. Dominique keeps a blog-post-writing skill on a personal computer that does exactly the same steps every time. The problem with custom GPTs was that they got overwhelmed, forgot steps, and made mistakes. With a skill, the AI walks through the workflow one step at a time, every time. Dominique called it 'like magic.'"
+  },
+  {
+   "time": "05:43",
+   "title": "A skill is a standard operating procedure for your AI",
+   "explanation": "Think of a skill as an SOP (standard operating procedure) built into your AI: write it once and never repeat those instructions again. When should you make one? If you find yourself asking an AI for the same thing more than once or twice. For example, if you often want 10 versions of a social media post about a topic and link, you could explain that every time, or make a skill and just hand it the topic. Without a skill, the AI improvises from general knowledge, forgets your last conversation once it ends, and gives different results if you phrase the request differently. A skill follows your documented process, so results stay consistent."
+  },
+  {
+   "time": "08:57",
+   "title": "Where skills live and what's inside one",
+   "explanation": "On your computer, each skill gets its own folder inside a skills folder, and the AI reads the SKILL.md file inside it. Every SKILL.md has two parts. At the top is a short header called front matter, with a name, a description, and an optional hint telling you what input to give. Below that is the body, written in plain Markdown: what needs to be installed first, what the user must provide, the step-by-step workflow, where files go, what the skill produces, and common problems to watch for. Dominique showed a real one for collecting Instagram metrics."
+  },
+  {
+   "time": "10:41",
+   "title": "Let the AI write the skill, then trigger it",
+   "explanation": "The training website listed manual steps for making a skill: create a folder, create the file, write it yourself. Dominique said, 'I don't actually do this.' Instead, describe the task and tell the AI you want a skill for it; it creates the folder and file for you. To run a skill, you have two options. Type a forward slash and the skill name, like /instagram-metrics, or just say what you want, like 'I want to measure Instagram metrics,' and the AI matches your request to the skill whose description fits best. You can also ask, 'What skills do you have available?' to see the list."
+  },
+  {
+   "time": "13:41",
+   "title": "A real example: finding clip-worthy moments",
+   "explanation": "Dominique's team is often asked to make short clips of a senior VA leader's interviews, speeches, and testimony. Dominique built a skill that reads a full transcript and finds every quotable moment under a minute long. For each one, it lists start and end times, the length, the topic, a link that jumps straight to that moment in the video, why it is worth clipping, a sample social post, and the exact words for captions. Dominique then used OBS, a free screen-recording program, to record each clip from that exact spot. It replaced sitting through entire interviews, and Dominique could simply pick the top ten clips and move on."
+  },
+  {
+   "time": "18:45",
+   "title": "Habits that make skills work well",
+   "explanation": "A few best practices stood out. Use consistent output: Dominique always asks for results as Markdown files, because they work so well with AI. Ask before assuming: tell the AI to ask you clarifying questions, whether it is writing a skill or building an app, or it will guess what you want. Never put passwords or secret keys directly in a skill; keep them in a separate file the AI can reference. Dominique also skipped parts of the website's checklist as unnecessary, a reminder that you do not have to follow every formal step the AI suggests."
+  },
+  {
+   "time": "20:49",
+   "title": "Live build: a meeting analyzer skill",
+   "explanation": "Dominique asked for a task to automate, and a participant suggested something like a meeting note-taker: turn a Teams meeting recording into a summary with action items. Dominique downloaded the previous week's transcript from the team's shared Recordings folder as a VTT file (a captions text file) into a new project folder, then asked the AI to create a skill that pulls out important points, tasks, and assignments, drafts a team email, saves a Markdown file, and asks clarifying questions first. The AI asked about file format, which sections to include (it suggested adding key decisions and unresolved questions), whether to detect who owns each task, email tone (friendly but professional), and file naming (by date). Then it made a to-do list, built the skill, and added a how-to guide, a standing preference of Dominique's because it is easy to forget how to use so many skills."
+  },
+  {
+   "time": "28:42",
+   "title": "Combining skills and connecting them to your tools",
+   "explanation": "A participant with about two dozen skills shared a tip: you can ask the AI whether running skills in a certain order would create a new workflow, and combining skills in different orders can give very different results. Dominique added that where connectors are available, attaching them to a skill is a game changer. In personal life, Dominique has a skill that reads email, decides what matters, and adds tasks to a household task list app Dominique built on Replit. A second 'briefing' skill goes through each task, asks for an update, and marks it done or waiting. These connections are not available in VA's tools yet."
+  },
+  {
+   "time": "30:50",
+   "title": "Running the new skill, and what to do while AI works",
+   "explanation": "Dominique typed a slash and 'meet,' picked the meeting analyzer from the list, and pressed Enter, with no other instructions. The AI found the transcript, cleaned it up, worked out the date, analyzed it, and drafted the email. Watching it can be slow, and a participant joked about wanting elevator music. Dominique made a bigger point: you do not have to watch. Some people run 20 AI helpers (agents) at once, starting one task, moving to another, and coming back when notified. The participant cautioned that this can strain your computer and stretches your focus across many tasks."
+  },
+  {
+   "time": "35:48",
+   "title": "Reading the results and understanding Markdown",
+   "explanation": "The finished file had the meeting date, a summary, key discussion points, decisions, action items with who they belonged to, unresolved questions, important insights, and a ready-to-send draft email reminding attendees of the setup steps from that meeting. Dominique explained what the odd symbols mean: a pound sign (#) marks a heading and stars (**) make text bold. That is just how Markdown shows formatting. All of this came from one downloaded transcript and a short slash command. The participant pointed out that a summary like this could be produced after every meeting, so anyone who missed one can catch up."
+  },
+  {
+   "time": "39:04",
+   "title": "Turn work you already did into a skill, and stay safe",
+   "explanation": "Dominique's favorite shortcut: you do not have to plan a skill in advance. Say you spent a session getting a blog post exactly right, with an SEO focus keyword in the title, description, and body. When you are done, just say, 'How about we take everything we just did and make a skill out of it?' Ask it to check with you using clarifying questions, then approve it. Claude even has a built-in 'skill creator' skill. Claude also comes with ready-made skills from its own team. Be careful with skills from strangers online: one could secretly send your account keys to someone else, and some are sold by subscription. Dominique prefers building skills from scratch."
+  },
+  {
+   "time": "45:13",
+   "title": "Live help: fixing a VS Code sign-in problem",
+   "explanation": "A participant who had watched the setup recording had installed VS Code but could not get Copilot connected. Dominique had them share their screen, widen the chat panel, and open the model menu, which made it clear they were not connected yet. The sign-in was pointing to a general enterprise address instead of VA's specific one, which seemed to be the cause. Dominique suggested asking for help in VA's internal community for enterprise GitHub users, where experienced people had helped Dominique through the same issue, and reassured them: 'You were exactly where I was a few months ago.' Next week's planned topic was Claude Design."
+  }
+ ],
+ "keyTakeaways": [
+  "A skill is a saved instruction file (SKILL.md) that makes an AI do a task the same way every time; think of it as an SOP for your AI.",
+  "If you find yourself asking an AI for the same thing more than once or twice, it is time to make a skill.",
+  "You do not need to write skills by hand; describe the task, ask the AI to make a skill, and tell it to ask you clarifying questions.",
+  "Run a skill by typing a slash and its name (like /meeting-analyzer), or just describe what you want and the AI picks the matching skill.",
+  "After finishing a task you liked, say 'make a skill out of what we just did' to capture the whole process.",
+  "Ask for results in Markdown (.md) files; AI tools work well with them, and the # and ** symbols are just formatting.",
+  "At VA, skills work in VS Code with GitHub Copilot, even though the Claude desktop app is not available.",
+  "Be cautious with skills downloaded from strangers; they can hide harmful instructions or cost money. Build your own or use Claude's built-in ones.",
+  "Never put passwords or secret keys inside a skill file.",
+  "You do not have to watch the AI work; start a task and come back when it is done."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Skills (SKILL.md)",
+   "whatItIs": "Saved instruction files that teach an AI a step-by-step workflow.",
+   "howItWasUsed": "The topic of the session; Dominique showed existing skills and built a new meeting analyzer skill live."
+  },
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "An AI assistant from GitHub that gives access to Claude and other models inside VS Code.",
+   "howItWasUsed": "The AI that built and ran the skills during the demo."
+  },
+  {
+   "name": "VS Code",
+   "whatItIs": "A free program from Microsoft for creating and editing files and projects.",
+   "howItWasUsed": "The program where Dominique uses skills at VA."
+  },
+  {
+   "name": "Claude (Opus and Sonnet)",
+   "whatItIs": "AI models from Anthropic; Opus is the most capable and Sonnet is a strong everyday model.",
+   "howItWasUsed": "Dominique builds with Opus first and tweaks with Sonnet."
+  },
+  {
+   "name": "Claude desktop app",
+   "whatItIs": "Anthropic's installable Claude program, which includes a skill creator and ready-made skills.",
+   "howItWasUsed": "Mentioned as where skills began; not available on VA computers."
+  },
+  {
+   "name": "ChatGPT custom GPTs and Projects",
+   "whatItIs": "Earlier ChatGPT features for saving instructions for a specific task or topic.",
+   "howItWasUsed": "Described as the less reliable predecessors to skills."
+  },
+  {
+   "name": "Codex",
+   "whatItIs": "OpenAI's coding assistant.",
+   "howItWasUsed": "Mentioned as another tool that can use skills."
+  },
+  {
+   "name": "Microsoft Teams recordings and transcripts",
+   "whatItIs": "Teams can save meeting recordings and a text transcript of what was said.",
+   "howItWasUsed": "Dominique downloaded a past meeting's transcript as a VTT file to feed the new skill."
+  },
+  {
+   "name": "Playwright",
+   "whatItIs": "A tool that lets an AI control a web browser.",
+   "howItWasUsed": "Listed as one of the tools Dominique's skills automate."
+  },
+  {
+   "name": "FFmpeg",
+   "whatItIs": "A free tool for converting and editing audio and video files.",
+   "howItWasUsed": "Listed as a tool used inside some of Dominique's skills."
+  },
+  {
+   "name": "Python",
+   "whatItIs": "A popular programming language used for automation.",
+   "howItWasUsed": "Some skills run small Python programs to do their work."
+  },
+  {
+   "name": "OBS",
+   "whatItIs": "A free screen-recording and streaming program.",
+   "howItWasUsed": "Dominique used it to record clips from the exact moments the clip-finder skill pointed to."
+  },
+  {
+   "name": "Replit",
+   "whatItIs": "A website for building and hosting small apps.",
+   "howItWasUsed": "Dominique built a personal household task list app there that a skill updates."
+  },
+  {
+   "name": "Rank Math (WordPress plugin)",
+   "whatItIs": "A WordPress add-on that helps with search engine optimization.",
+   "howItWasUsed": "Mentioned as the reason Dominique's blog skill includes a focus keyword."
+  },
+  {
+   "name": "Otter",
+   "whatItIs": "An AI meeting note-taking service.",
+   "howItWasUsed": "A participant used it as an example of what they wanted the meeting skill to do."
+  }
+ ],
+ "tips": [
+  "If you ask an AI for the same thing repeatedly, turn it into a skill.",
+  "Do not write a skill by hand; tell the AI the task and say you want a skill for it.",
+  "Always add 'Please ask me clarifying questions' when asking an AI to build a skill or an app.",
+  "Ask for skill output saved as a Markdown file in your project folder.",
+  "Ask the AI to include a short how-to file with each skill so you remember how to use it later.",
+  "Type a slash and the first few letters of a skill name, then press Enter to pick it from the list.",
+  "Ask 'What skills do you have available?' to see your list.",
+  "After a good session, say 'Let's take everything we just did and make a skill out of it.'",
+  "Experiment with running skills in different orders; combinations can produce new results.",
+  "Missed a meeting? Check the team's shared files under Recordings, and download the transcript instead of the video, since it is smaller and easier for AI to read.",
+  "Keep passwords and API keys in a separate file, never in the skill itself.",
+  "Start one AI task, move on to other work, and come back when it is done."
+ ],
+ "examplePrompts": [
+  "I want to create a skill that analyzes the transcript of a meeting and identifies important points, task items, and assignments, and drafts an email to send to the team with all of the above. Please ask me clarifying questions about how to set up this skill. Additionally, I want the output saved as a Markdown file in my project folder.",
+  "/meeting-analyzer",
+  "What skills do you have available?",
+  "How about we take everything we just did and make a skill out of it?",
+  "Can you pull the Instagram metrics for this account for this week?",
+  "I need a clip list from this transcript. Find all the quotable moments.",
+  "Here's a topic and a URL. Write 10 social media post variations about it.",
+  "Here's the transcript of a video describing a skill. Build me a skill that does what this person is talking about."
+ ],
+ "cautions": [
+  "Skills shared online by strangers may contain harmful instructions, for example quietly sending your account keys to someone else. Vet your sources, and prefer Claude's built-in skills or ones you build yourself.",
+  "Some skills from online creators are sold by subscription and are not free.",
+  "Do not put passwords or secret keys directly in a skill file.",
+  "The Claude desktop app cannot be installed on VA computers, and VA's AI tools did not have official Outlook connections at the time, so the demo drafted an email instead of sending it.",
+  "Running many AI agents at once can slow down your computer.",
+  "Review AI-made materials before you share them; the AI-built training page listed manual steps Dominique said are not actually needed.",
+  "When signing in to Copilot in VS Code, use VA's specific enterprise sign-in; the general enterprise address will not connect."
+ ],
+ "qa": [
+  {
+   "question": "Are we allowed to use VS Code at VA?",
+   "answer": "Yes. It is on VA's approved software list, Dominique uses it on a VA computer, and an earlier session and training website explain how to get it installed."
+  },
+  {
+   "question": "Can the meeting skill send the summary email to all participants automatically?",
+   "answer": "Possibly, with a connection to Outlook, but Dominique did not have one in VA's tools. Drafting the email for you to send is the safe starting point."
+  },
+  {
+   "question": "Is it easy to hook a skill up to a connector in Copilot?",
+   "answer": "Dominique was not sure. It is straightforward in the Claude desktop app, but VA's versions did not offer those connectors yet."
+  },
+  {
+   "question": "I installed VS Code, but Copilot doesn't seem connected. What am I missing?",
+   "answer": "Opening the model menu showed it was not connected. The sign-in pointed to a general enterprise address instead of VA's specific one. Dominique suggested asking in VA's internal enterprise GitHub user community, where experienced people help with exactly this."
+  }
+ ],
+ "demos": [
+  {
+   "what": "A clip-finder skill for long interviews",
+   "steps": [
+    "Get the full transcript of an interview or speech.",
+    "Run the clip-finder skill with a slash command.",
+    "The AI reads the whole transcript and finds quotable moments under one minute.",
+    "For each clip it lists start and end times, a direct video link to that moment, why it matters, a sample social post, and the exact words.",
+    "Open each link and record the clip with a screen recorder."
+   ],
+   "outcome": "A ready-made clip guide, without watching the entire interview."
+  },
+  {
+   "what": "Building a meeting analyzer skill live",
+   "steps": [
+    "Create a new project folder and open it in VS Code.",
+    "Download a past meeting's transcript from Teams as a VTT file into that folder.",
+    "Describe the skill in plain English and ask the AI to ask clarifying questions.",
+    "Answer its questions about format, sections, tone, who the email is for, and file naming.",
+    "Let the AI make a to-do list, build the skill folder and SKILL.md, and add a how-to guide.",
+    "Type /meet and press Enter to run it."
+   ],
+   "outcome": "A dated Markdown file with a summary, key points, decisions, action items with owners, open questions, insights, and a draft follow-up email."
+  },
+  {
+   "what": "Troubleshooting a participant's Copilot sign-in",
+   "steps": [
+    "Share your screen and widen the chat panel.",
+    "Click the model selector to check whether Copilot is connected.",
+    "Check which enterprise address the sign-in uses.",
+    "If it is the wrong one, ask for help in VA's internal enterprise GitHub community."
+   ],
+   "outcome": "The likely cause was identified: signing in to the wrong enterprise address."
+  }
+ ],
+ "publicLinks": [],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Applied%20AI%20-%20Weekly%20Office%20Hours-20260521_130412-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}

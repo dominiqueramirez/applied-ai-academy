@@ -1,0 +1,182 @@
+{
+  "slug": "computer-basics",
+  "order": 7,
+  "module": "Tools & setup",
+  "level": "Beginner",
+  "title": "Computer basics for AI: files, folders, the terminal, and VS Code",
+  "subtitle": "The handful of computer ideas that make working with AI click.",
+  "minutes": 11,
+  "icon": "Monitor",
+  "summary": "AI that works on your computer saves files, opens folders, and runs commands. This lesson explains files, folders, paths, and extensions in plain English, shows why every AI project gets its own empty folder, and tours the terminal and the VS Code window so nothing on screen feels scary.",
+  "youWillLearn": [
+    "What files, folders, paths, and file extensions are",
+    "Why every AI project gets its own new, empty folder",
+    "Why code projects shouldn't live in OneDrive",
+    "What a terminal is, and why you rarely need to touch it",
+    "Where everything is in the VS Code window"
+  ],
+  "sections": [
+    {
+      "id": "why-basics",
+      "heading": "Why a few computer basics matter",
+      "body": "A web chatbot lives on a company's website. When it makes something, you have to download it and set it up yourself.\n\nAn AI that runs *on your computer*, like GitHub Copilot in VS Code, can read your files, create new ones, and organize folders for you. In one of Dominique's first experiments, the AI sorted a messy Downloads folder into sensible folders for logos, templates, reports, and more.\n\nYou don't need to code to work this way. Dominique is self-taught and spent years as a social media manager, not a software engineer: \"I just asked the AI to do it.\" You just need a few basics."
+    },
+    {
+      "id": "files-folders-paths",
+      "heading": "Files, folders, paths, and extensions",
+      "body": "**Files** are single documents: a spreadsheet, a photo, a web page. **{{folder|Folders}}** (also called *directories*) hold files and other folders.\n\nA **{{file-path|path}}** is a file's full address: every folder you'd open to reach it, separated by slashes, like `Documents/VS Code Apps/hello/index.html`. When the AI says it saved something, the path tells you where to look.\n\nA **{{file-extension|file extension}}** is the short tag after the dot in a file name. It says what kind of file it is. You'll see these a lot:\n\n- `.csv`: a plain-text spreadsheet\n- `.md`: a Markdown note (plain text with simple formatting)\n- `.html`: a web page\n- `.py`: a Python script (a small program)\n- `.zip`: a compressed folder",
+      "callout": {
+        "type": "analogy",
+        "title": "A path is a mailing address",
+        "body": "A mailing address goes from big to small: state, city, street, house. A path does the same: drive, folder, smaller folder, and finally the file name, which is the front door."
+      }
+    },
+    {
+      "id": "one-folder-per-project",
+      "heading": "Every AI project gets its own new, empty folder",
+      "body": "Dominique repeats this habit in almost every session, because **the folder you open decides what the AI can see.** Everything inside it becomes part of the AI's {{context-window|context}}, the background it reads before helping you.\n\nA fresh, empty folder means a clean start. The AI isn't distracted by old files, it reads less (so it uses fewer tokens), and everything it makes stays in one place. Dominique keeps one main folder, *VS Code Apps*, with a new subfolder for every project, named with the date and purpose.",
+      "steps": [
+        {
+          "title": "Make a main projects folder",
+          "body": "One folder for all your AI work. On Windows, pin it to Quick Access so it's easy to find. On a Mac, Dominique gives it a color tag."
+        },
+        {
+          "title": "Make a new folder for this project",
+          "body": "Inside the main folder, create an empty subfolder, like `20 Aug 2026 training report`."
+        },
+        {
+          "title": "Open it in VS Code",
+          "body": "Choose `File > Open Folder` and pick the new folder. The Explorer panel on the left now shows it, and anything the AI creates lands there."
+        },
+        {
+          "title": "Trust the folder",
+          "body": "If a light gray bar says *Restricted Mode*, click `Manage`, then `Trust`. Only trust folders you created or know."
+        },
+        {
+          "title": "Add your files and start chatting",
+          "body": "Copy in any spreadsheet or document you want the AI to use, then type your request in the chat."
+        }
+      ]
+    },
+    {
+      "id": "onedrive",
+      "heading": "Keep code projects off OneDrive",
+      "body": "OneDrive is great for Word documents and slides. For code projects, it can cause headaches:\n\n- **Two backup systems fight.** {{git|Git}} and GitHub already keep every version of your app. While the AI writes files quickly, OneDrive tries to sync them too, and they can clash.\n- **Locked files.** If a file is syncing or open somewhere else, the AI can hit permission errors and stall.\n- **Long names.** OneDrive sometimes rejects file names or paths as too long, and code projects are full of long ones.\n\nYou *can* keep projects in OneDrive, and some people do. But for apps, Dominique treats GitHub as the real backup and keeps the working folder on the computer itself. Either way, know where your folder lives. One colleague's project folder ended up in an odd spot near installation files, and finding it took a while."
+    },
+    {
+      "id": "terminal",
+      "heading": "The terminal: a text window you can mostly ignore",
+      "animation": "terminal-demo",
+      "body": "A **{{terminal|terminal}}** is a plain text window where you type commands instead of clicking: usually a dark box with a blinking cursor. VS Code has one built in at the bottom.\n\nAI helpers use it constantly. You'll see commands fly by like `cd` (move into a folder), `grep` (search inside files), and `git commit` (save a snapshot of your changes). The demo below translates common ones into plain English.\n\nThe good news: **you don't have to type any of them.** If the AI tells you to run a command, reply: `No, you do it.` It will.\n\nWant to learn as you go? Tell the AI: `Whenever you run a command, explain what it does in plain words.` That's how Dominique picked up the vocabulary, just by watching.",
+      "callout": {
+        "type": "warning",
+        "title": "Terminal vs. VS Code",
+        "body": "Beginners often open a terminal when they mean to open VS Code. VS Code has a sidebar, an editor, and a chat panel. If all you see is a blinking cursor, close it and open the app named *Visual Studio Code*."
+      }
+    },
+    {
+      "id": "vscode-tour",
+      "heading": "A tour of the VS Code window",
+      "animation": "vscode-anatomy",
+      "body": "{{vs-code|VS Code}} (Visual Studio Code) is a free Microsoft program. Coders call it an **{{ide|IDE}}**, a workspace for building software. For you, it's where you talk to the AI and where the AI does its work. Hover over or tap each area of the mock window below:\n\n- **Explorer (left):** the files in your open folder. Narrow or hide it when you need room.\n- **Editor (middle):** where files open and the AI's changes appear.\n- **Chat panel (side):** GitHub Copilot. Type, or talk, to the AI here.\n- **Terminal (bottom):** where the AI runs commands.\n- **Copilot icon (bottom right):** shows whether you're signed in. Hover to see how much of your monthly credits you've used.\n\nUnder the chat box are three pickers:\n\n- **{{agent-mode|Mode}}:** *Ask* answers questions without changing anything. *Plan* designs the job step by step. *Agent* does the work.\n- **Model:** which AI brain to use. It starts on *Auto*.\n- **Permissions:** *Default* asks before each step. *{{autopilot|Autopilot}}* keeps going without asking. Switch anytime.\n\nThe chat box also has a **microphone**: click it, speak, and click it again, and the AI tidies your words into clean sentences. And `View > Browser` opens a built-in web browser the AI can use.",
+      "callout": {
+        "type": "dominique",
+        "title": "Dominique's tip: let it ask you questions",
+        "body": "Before the AI builds anything, tell it: `Ask me clarifying questions before you start, one at a time.` Otherwise, Dominique warns, it may build a perfect tool that does exactly what you didn't want."
+      }
+    },
+    {
+      "id": "csv-zip-localhost",
+      "heading": "Three things you'll meet early: CSV, zip, and localhost",
+      "body": "**{{csv|CSV}}** (comma-separated values) is a plain-text spreadsheet. Small AI-built apps love them. As Dominique put it: \"I give them data, and then they work.\" In Excel, use *Save a copy* and choose CSV. A CSV saves only the tab you're on, so each tab needs its own file.\n\nA **{{zip|zip file}}** is a folder squeezed into one smaller file. Right-click a folder and compress it. Dominique once zipped a finished dashboard (just 7 KB), dropped it in a chat, and a colleague opened it on their own computer with nothing to install.\n\n**{{localhost|Localhost}}** is your own computer acting as a tiny, private web server. When the AI builds a web app, it often runs it at a `localhost` address so you can preview it in your browser. Only you can see it. {{nodejs|Node.js}} makes this work, which is one reason it's on the setup list.",
+      "callout": {
+        "type": "tip",
+        "title": "Name the technology, even if you don't know it",
+        "body": "Try: `Can you build me a React app and put it up on a localhost using Vite?` You don't need to know what React or Vite are. The AI does."
+      }
+    }
+  ],
+  "tryIt": [
+    {
+      "title": "Set up your projects folder",
+      "body": "Create a main folder for AI projects, and inside it a new folder named with today's date and `practice`. If you have VS Code, open it with `File > Open Folder` and click `Trust` if asked. The Explorer panel is empty and ready."
+    },
+    {
+      "title": "Peek inside a CSV",
+      "body": "Make a tiny spreadsheet of made-up data (three months, one number each). Save a copy as CSV, then open it in Notepad (Windows) or TextEdit (Mac). It's just text with commas. That's all a CSV is."
+    },
+    {
+      "title": "Let the AI run the terminal for you",
+      "body": "In VS Code chat (Agent mode), type: `Are Python, Node.js, and Git set up and running? Explain each command in plain words before you run it.` Click Allow when asked, and notice you never typed a command yourself."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Why should every AI project get its own new, empty folder?",
+      "a": "The folder you open decides what the AI can see. A fresh folder gives it a clean, focused context, uses fewer tokens, and keeps the project's files together."
+    },
+    {
+      "q": "What's a file extension, and what does `.csv` mean?",
+      "a": "It's the tag after the dot in a file name that says what kind of file it is. `.csv` is a plain-text spreadsheet with values separated by commas."
+    },
+    {
+      "q": "Why can keeping code projects in OneDrive cause problems?",
+      "a": "OneDrive and Git both back up files and can clash while the AI writes quickly. Syncing can lock files, and OneDrive may reject long file names."
+    },
+    {
+      "q": "The AI asks you to run a terminal command. What can you say?",
+      "a": "\"No, you do it.\" The AI can run commands itself, and you can ask it to explain each one."
+    },
+    {
+      "q": "What's the difference between Ask, Plan, and Agent mode?",
+      "a": "Ask answers questions without changing anything. Plan designs the work step by step. Agent actually does it, like creating and editing files."
+    }
+  ],
+  "keyTerms": [
+    "folder",
+    "file-path",
+    "file-extension",
+    "terminal",
+    "vs-code",
+    "ide",
+    "agent-mode",
+    "autopilot",
+    "context-window",
+    "csv",
+    "zip",
+    "localhost",
+    "markdown",
+    "git",
+    "nodejs"
+  ],
+  "relatedSessions": [
+    "2026-10-15-research-assistant-and-vs-code-tour",
+    "2026-09-11-github-copilot-setup-part-2",
+    "2026-06-11-show-and-tell-first-builds",
+    "2025-12-15-spreadsheet-to-dashboard",
+    "2026-08-20-spreadsheet-to-pdf-report",
+    "2026-11-05-skills-projects-and-analytics"
+  ],
+  "links": [
+    {
+      "label": "Download VS Code (official page)",
+      "url": "https://code.visualstudio.com/download",
+      "note": "At VA, request it through IT instead of installing it yourself."
+    },
+    {
+      "label": "Dominique's VA Copilot guide",
+      "url": "https://dominiqueramirez.github.io/va-copilot-guide-v2/",
+      "note": "Step-by-step setup with screenshots."
+    },
+    {
+      "label": "Next: Getting AI on your VA computer",
+      "url": "/learn/getting-set-up",
+      "note": "The five-step setup journey."
+    },
+    {
+      "label": "Glossary",
+      "url": "/glossary",
+      "note": "Look up any word that's new to you."
+    }
+  ]
+}

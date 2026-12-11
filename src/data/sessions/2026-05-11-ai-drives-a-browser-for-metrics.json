@@ -1,0 +1,224 @@
+{
+ "slug": "2026-05-11-ai-drives-a-browser-for-metrics",
+ "date": "2026-05-11",
+ "title": "Letting AI drive a web browser to collect social media metrics",
+ "oneLiner": "Dominique uses a Claude skill and Playwright in VS Code to have an AI open a browser on its own, visit a week of Instagram reels, and build a metrics table, then talks through other ways AI can do browser busywork.",
+ "type": "demo-video",
+ "durationMin": 36,
+ "topics": [
+  "browser",
+  "skills"
+ ],
+ "summary": "Dominique recorded a session testing Playwright, a tool that lets an AI open and control a real web browser, to solve a reporting headache. Dominique's weekly social media report starts with numbers exported from Hootsuite, and a homemade tool turns the exported CSV file into a report. But for Instagram reels that are cross-posted to Facebook, the analytics only count Instagram's comments, while the post itself shows many more coming from Facebook. Checking each post by hand is tedious, so Dominique built a Claude 'skill' (a saved set of instructions you start with a slash command) that uses Playwright to visit the account's reels and gather the numbers. In VS Code with GitHub Copilot, Dominique typed the slash command plus the account and a one-week time window. After switching approvals to Autopilot, a browser window opened and moved on its own: hovering over reels to read likes and comments, scrolling to find the seven-day cutoff, collecting each reel's link, opening them in new tabs, and finally saving a markdown table with totals and averages. A participant who joined asked about Dominique's setup, which led to stories about using Playwright at home to export hundreds of voice notes into a personal 'second brain,' a custom task board an AI keeps updated, and using the Claude desktop app to pull the relevant pages out of a 600-page document. Dominique explained the approved path at VA (VS Code, Node.js and Git Bash from the VA Technical Reference Model, plus a GitHub Copilot license), showed the training website running on localhost, and described the next idea: letting AI publish blog posts to WordPress, either through the browser or through WordPress's REST API, with permission limited to saving drafts.",
+ "chapters": [
+  {
+   "time": "00:15",
+   "title": "What Playwright is",
+   "explanation": "Dominique introduced Playwright, a tool you can add to VS Code that works with Claude and lets an AI control a web browser to 'scrape' information, meaning collect it from web pages automatically. Dominique had only used it once before, so this was a live test. It runs through a skill, a saved set of instructions for a specific job. Skills hadn't been covered in earlier sessions because the version of Claude the group had looked at the week before didn't support them, so this was the first chance to show one in action."
+  },
+  {
+   "time": "01:45",
+   "title": "The reporting problem",
+   "explanation": "Dominique's weekly report starts in Hootsuite Analytics: a CSV file gets exported and dropped into a homemade tool that turns it into a report. Dominique had also asked an AI to build a similar report for an Instagram account. The problem is cross-posts. When a reel is shared to both Instagram and Facebook, the analytics count only the Instagram comments, but the post itself shows many more, most of them coming from Facebook. To get the true number, Dominique would have to click into each post, scroll to the bottom and add things up by hand. After hunting for an example on screen, Dominique joked, 'I'm not crazy, I promise.'"
+  },
+  {
+   "time": "05:40",
+   "title": "The idea: let an AI check every post",
+   "explanation": "Instead of counting by hand, Dominique decided to have Playwright do the clicking and counting. For every skill Dominique builds, a 'how to use' markdown file (a simple text file) also gets written explaining how to start it, because with so many skills built, it's easy to forget how each one works, or sometimes that one exists at all. Dominique said a skills tracker or library is needed, maybe posted on GitHub, to keep track of everything made so far."
+  },
+  {
+   "time": "07:58",
+   "title": "Starting a skill with a slash command",
+   "explanation": "In VS Code's GitHub Copilot chat, described as working essentially like Claude Code, Dominique typed the skill's slash command, followed by 'one week' and the account handle. Typing a slash and the skill's name is how you start a skill. The AI read the skill's instructions and began following them: 'gathering one week of metrics.' Dominique noted a confusing message saying the user wasn't logged in even though everything worked, and decided it wasn't important."
+  },
+  {
+   "time": "10:00",
+   "title": "Approvals and Autopilot",
+   "explanation": "With Default Approvals on, the AI paused to ask permission before each step, so it stalled. Dominique switched to Autopilot so it could run without needing to click 'approve' over and over, while warning that this is dangerous because it can basically run on its own. Dominique chose to allow actions for this workspace. Then a new browser window launched by itself. Dominique pointed out that the mouse was nowhere near it; the AI was the one controlling the browser. Dominique rearranged the screens so viewers could see the chat and the browser side by side."
+  },
+  {
+   "time": "10:44",
+   "title": "Watching the AI browse",
+   "explanation": "The AI showed a to-do list: scroll through the reels grid, find the seven-day boundary, get detailed metrics for each reel, then compile and save the results. In the browser, it hovered over reels to read likes and comments without anyone clicking. It overshot at first, going back 14 days, then narrowed in until it found the reel from exactly seven days earlier. It grabbed each reel's web link from the page, then opened those links directly in new tabs to read the details. Dominique kept emphasizing, 'I'm not doing any of that. My mouse is over here.'"
+  },
+  {
+   "time": "12:41",
+   "title": "The results, and other ways to use this",
+   "explanation": "The AI collected six reels, with captions, links, views, likes and comments, and computed totals and an average views-per-reel figure, saving everything as a markdown table in a results file. Dominique encouraged viewers to imagine other uses: anything you can point a browser at, such as a Google search or your own social media posts. For example, you could have it gather every comment on a post and put them in a spreadsheet. 'You could do a lot,' Dominique said. The demo itself took about 15 minutes."
+  },
+  {
+   "time": "15:37",
+   "title": "A personal use: rescuing voice notes into a second brain",
+   "explanation": "A participant who joined said they were watching and learning for the future. Dominique shared a home use for Playwright: a digital voice recorder (Plaud) transcribes and summarizes recordings, but keeps them on its own website. Playwright spent the morning opening each note and downloading it to a folder on Dominique's computer, about 350 notes, which went into a personal 'second brain,' a set of interconnected notes an AI can search. Unable to remember which medication the dog was on, Dominique asked the AI, and it found the answer in a recording from a vet visit."
+  },
+  {
+   "time": "18:58",
+   "title": "A task board that talks back",
+   "explanation": "Dominique's AI setup takes what's in the recordings and adds items to the calendar and task list, so there's never a need to remember to write things down. 'The only thing I have to remember is to record.' Dominique uses Google Calendar because nearly every AI connects to it, but built a custom Trello-style task board that Claude can read and change. Dominique asks Claude for a briefing on upcoming tasks; it picks the overdue or high-priority ones and asks for status updates, then updates the board based on the answers. Dominique laughed about being lectured by it, and confessed to liking 'a scolding AI.'"
+  },
+  {
+   "time": "20:34",
+   "title": "Why the Claude desktop app is so handy with files",
+   "explanation": "Asked whether Claude is the main tool, Dominique said other tools work too, but for personal computer use the Claude desktop app is the top choice because it can do work on your computer: reach into folders, edit files and create new ones. Dominique's example: putting a 600-page personal document in a folder and asking Claude to find every page related to one topic. It found 60, extracted them into a new PDF with a table of contents and an explanation for each page, then built a timeline. That was done on a personal computer because it was personal information."
+  },
+  {
+   "time": "24:07",
+   "title": "The approved-at-work route: VS Code and GitHub Copilot",
+   "explanation": "Dominique said you can do a lot of the same at work in VS Code, which is approved on the VA Technical Reference Model (TRM). With a GitHub Copilot license, which you request through a Microsoft Teams team, you get many AI models, including GPT and Claude models. Dominique noted Opus uses premium credits several times faster than other models. Each model also lists a context size, the amount of back-and-forth it can hold: most were around 200K tokens, while one GPT coding model offered 400K for long projects. The participant recalled the earlier advice to start a new chat for each new task, and Dominique agreed: otherwise 'it gets really dumb.'"
+  },
+  {
+   "time": "26:53",
+   "title": "Running the training website on localhost",
+   "explanation": "Dominique opened the project for the Claude training website presented the week before and asked the AI, 'Can you start up my website on a localhost?' It checked the project's settings, installed what it needed and started a private preview at a localhost address. Dominique explained the minimum software needed: VS Code, Node.js and Git Bash, all on the VA TRM. Dominique showed how to check: search Google for the tool name plus 'VA TRM.' Dominique prefers interactive training websites over PowerPoint because people can click around, and posted the GitHub version so people could explore on their own."
+  },
+  {
+   "time": "31:20",
+   "title": "Next experiment: an AI that posts to WordPress",
+   "explanation": "Asked about working with WordPress, Dominique said all the time, and that WordPress runs over a third of the internet, so AI knows it well. Posting a finished blog post involves lots of copy-and-paste grunt work: SEO description, tags, category, author, featured image, alt text. Dominique imagines a skill that writes the post and then uses Playwright to fill in all of it. Dominique also found that Claude can use the WordPress REST API to talk directly to the site's back end, and tested it successfully. That's a little scary because you can't watch what it's doing, so its permission was limited to saving drafts only."
+  }
+ ],
+ "keyTakeaways": [
+  "Playwright lets an AI open and control a real web browser to collect information from websites for you.",
+  "A skill is a saved set of instructions you start with a slash command, so a multi-step job runs the same way every time.",
+  "Write a short 'how to use' file for each skill, and keep a list of all your skills so you remember what you've built.",
+  "Default Approvals make the AI ask before each step; Autopilot lets it run on its own, which is faster but riskier.",
+  "Browser automation helps when your analytics tool misses numbers you can plainly see on the page.",
+  "Ask the AI to save its results in a simple file, like a markdown table, with totals and averages.",
+  "At VA, VS Code, Node.js and Git Bash are on the Technical Reference Model, and a GitHub Copilot license can be requested.",
+  "Choose models with their context size and cost in mind, and start a new chat for each new task.",
+  "When you give an AI access to publish on a website, limit what it can do (for example, drafts only) and review its work."
+ ],
+ "toolsMentioned": [
+  {
+   "name": "Playwright",
+   "whatItIs": "A free tool that lets software, including an AI, open and control a web browser.",
+   "howItWasUsed": "Dominique's skill used it to browse a week of Instagram reels and collect their metrics; at home it downloads Dominique's voice notes."
+  },
+  {
+   "name": "VS Code",
+   "whatItIs": "A free coding program where AI assistants can run and use add-on tools.",
+   "howItWasUsed": "It was where Dominique started the skill and watched the AI work, and where the training website ran."
+  },
+  {
+   "name": "GitHub Copilot",
+   "whatItIs": "An AI assistant inside VS Code that offers many AI models.",
+   "howItWasUsed": "Dominique started the skill from its chat and showed its model list and context sizes."
+  },
+  {
+   "name": "Claude (Claude Code and the Claude desktop app)",
+   "whatItIs": "Anthropic's AI, available in versions that can work with the files and apps on your computer.",
+   "howItWasUsed": "Claude models ran the skill; Dominique described using the desktop app on a personal computer to sort a 600-page PDF."
+  },
+  {
+   "name": "Hootsuite Analytics",
+   "whatItIs": "The analytics part of a social media management tool.",
+   "howItWasUsed": "Dominique exports CSV data from it for the weekly report and noticed it misses cross-posted comments."
+  },
+  {
+   "name": "Plaud",
+   "whatItIs": "A digital voice recorder that transcribes and summarizes recordings using AI.",
+   "howItWasUsed": "Playwright exported about 350 of Dominique's Plaud notes to add to a personal second brain."
+  },
+  {
+   "name": "Google Calendar",
+   "whatItIs": "Google's online calendar.",
+   "howItWasUsed": "Dominique uses it personally because nearly every AI tool can connect to it."
+  },
+  {
+   "name": "Node.js",
+   "whatItIs": "Free software that lets your computer run JavaScript programs, which many web apps need.",
+   "howItWasUsed": "Listed as required software for running the training website locally."
+  },
+  {
+   "name": "Git Bash",
+   "whatItIs": "A command-line tool for Windows that comes with Git, used to manage code and run commands.",
+   "howItWasUsed": "Listed as required software alongside VS Code and Node.js."
+  },
+  {
+   "name": "VA Technical Reference Model (TRM)",
+   "whatItIs": "VA's public list of software and whether it's approved for use.",
+   "howItWasUsed": "Dominique searched it to confirm VS Code, Node.js and Git Bash are approved."
+  },
+  {
+   "name": "WordPress and the WordPress REST API",
+   "whatItIs": "WordPress is popular website software; its REST API lets other programs create and manage content without using the browser.",
+   "howItWasUsed": "Dominique tested having Claude save blog posts as drafts through the REST API."
+  }
+ ],
+ "tips": [
+  "Create a 'how to use' markdown file for every skill you build, including the exact slash command to start it.",
+  "Keep a skills tracker or library listing every skill you've made.",
+  "Put the AI's browser window next to your chat so you can watch what it's doing.",
+  "Start a skill by typing a slash, the skill name, and what you want, such as the time window and account.",
+  "Ask the AI to save results as a markdown table with totals and averages.",
+  "To see whether software is approved at VA, search Google for the tool name plus 'VA TRM.'",
+  "For long, back-and-forth projects, pick a model with a larger context size; for each new task, start a new chat.",
+  "Ask the AI to 'start up my website on a localhost' to preview a site you're building.",
+  "If you let AI publish to a website, give it draft-only permission so you can review before anything goes live."
+ ],
+ "examplePrompts": [
+  "/instagram-metrics one week [account handle]",
+  "I got this report from Hootsuite for an X account for the period of May 5 to 11. Can you help me create a similar report for the Instagram account?",
+  "Can you start up my website on a localhost?",
+  "Can you find all of the pages that relate to [topic] and put them in a new PDF with a table of contents? (the kind of request Dominique described for a 600-page document)",
+  "What is the medication my dog is taking? (asked of Dominique's personal second brain)",
+  "Brief me on my upcoming tasks. (Dominique's daily check-in with the task board)"
+ ],
+ "cautions": [
+  "Autopilot lets the AI run on its own without asking permission; Dominique called it dangerous, so use it only for tasks you trust.",
+  "Analytics tools can miss engagement on cross-posted content; check numbers against the actual post.",
+  "Keep personal information on personal devices and work information in approved work tools; Dominique processed personal records on a personal computer.",
+  "At VA you can't install whatever you want; use software on the TRM and request licenses through the proper channels.",
+  "Powerful models like Opus use up premium credits several times faster.",
+  "API access lets an AI act on a website without you seeing it; limit permissions, such as drafts only.",
+  "Dominique expected Playwright probably couldn't be used to manage a WordPress site at VA; check what's allowed before automating work systems.",
+  "Long chats make AI less accurate; start a new chat for each task."
+ ],
+ "qa": [
+  {
+   "question": "So you mostly use Claude?",
+   "answer": "Yes, though you can use other tools, like GPT models, too. On a personal computer, Dominique uses the Claude desktop app because of how well it's integrated and because it can work directly with files on your computer."
+  },
+  {
+   "question": "And the Claude desktop app is on your personal computer?",
+   "answer": "Yes, because VA computers don't allow installing just anything. But much of the same can be done at work in VS Code with GitHub Copilot, which is approved."
+  },
+  {
+   "question": "You said it's wise to start a new chat instead of keeping one going too long?",
+   "answer": "Yes. Start a new chat for a new task; otherwise the AI 'gets really dumb.'"
+  },
+  {
+   "question": "Do you personally work with WordPress?",
+   "answer": "All the time. Dominique is excited about using Playwright, or the WordPress REST API, to handle the repetitive steps of publishing posts, with permissions limited to drafts."
+  }
+ ],
+ "demos": [
+  {
+   "what": "A Playwright-powered skill that collects one week of Instagram reel metrics",
+   "steps": [
+    "Opened VS Code and the GitHub Copilot chat.",
+    "Typed the skill's slash command with 'one week' and the account handle.",
+    "Switched from Default Approvals to Autopilot so it could run without repeated prompts.",
+    "Watched a browser launch and scroll the account's reels on its own.",
+    "The AI found the seven-day cutoff, collected each reel's link, and opened each one in a new tab.",
+    "It gathered views, likes and comments, computed totals and averages, and saved a markdown results file."
+   ],
+   "outcome": "A table of six reels with totals and an average, collected without Dominique touching the browser."
+  },
+  {
+   "what": "Running the Claude training website on localhost",
+   "steps": [
+    "Opened the website project in VS Code.",
+    "Asked the AI to start the website on localhost.",
+    "The AI checked the project settings, installed what was needed and started a local server.",
+    "Opened the local address to show the interactive training site."
+   ],
+   "outcome": "The training site ran privately on Dominique's computer, showing what's needed (VS Code, Node.js, Git Bash) to build and preview sites."
+  }
+ ],
+ "publicLinks": [],
+ "recording": {
+  "url": "https://dvagov.sharepoint.com/sites/VibeCoding/Shared%20Documents/General/Recordings/Testing%20AI%20Browser%20Automation%20Using%20Playwright-20260511_093323-Meeting%20Recording.mp4",
+  "inFolder": false
+ }
+}
