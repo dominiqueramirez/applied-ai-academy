@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, MessageSquareText, Hammer, Bot, ShieldAlert, MousePointerClick, PlayCircle, BookA, Lock, Coffee } from 'lucide-react'
 import Term from '../components/Term.jsx'
+import JoinTeamCard from '../components/JoinTeamCard.jsx'
 import { PageHeader, SectionTitle, Callout, LessonCard, Reveal } from '../components/ui.jsx'
 import { lessonBySlug } from '../data/lessons.js'
 import usePageTitle from '../hooks/usePageTitle.js'
@@ -57,6 +58,7 @@ export default function StartHere() {
                 <li className="flex gap-2"><Lock className="mt-0.5 h-5 w-5 shrink-0 text-primary" aria-hidden="true" /><span>Original recordings are linked on each session page (VA staff only).</span></li>
               </ul>
             </div>
+            <JoinTeamCard />
           </aside>
         </div>
 

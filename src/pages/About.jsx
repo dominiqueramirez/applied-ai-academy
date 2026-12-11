@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { PageHeader, Callout } from '../components/ui.jsx'
 import sessions from '../data/sessions-index.json'
 import usePageTitle from '../hooks/usePageTitle.js'
+import JoinTeamCard from '../components/JoinTeamCard.jsx'
 
 export default function About() {
   usePageTitle('About this site')
@@ -35,6 +36,7 @@ export default function About() {
         <Callout type="va" title="Not an official VA website">
           <p className="mt-1">Applied AI Academy is an unofficial, community-made learning resource. It does not represent official VA policy or endorse any product. AI tools, approvals, and rules change quickly. Always follow current VA guidance, use only approved tools for VA data, and complete any required training.</p>
         </Callout>
+        <JoinTeamCard className="mt-8" />
         <div className="mt-8 flex flex-wrap gap-3"><Link to="/start" className="btn btn-primary">Start learning</Link><Link to="/timeline" className="btn btn-secondary">Read the story so far</Link></div>
       </div>
     </>

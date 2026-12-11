@@ -7,6 +7,7 @@ import sessions from '../data/sessions-index.json'
 import { sessionTypes, topics } from '../data/topics.js'
 import { fmtMonth } from '../lib/format.js'
 import usePageTitle from '../hooks/usePageTitle.js'
+import JoinTeamCard from '../components/JoinTeamCard.jsx'
 
 const fuse = new Fuse(sessions, { keys: ['title', 'oneLiner'], threshold: 0.35, ignoreLocation: true })
 const usedTopics = Object.keys(topics).filter((t) => sessions.some((s) => s.topics.includes(t)))
@@ -90,6 +91,7 @@ export default function Sessions() {
             </section>
           ))}
         </div>
+        <JoinTeamCard wide className="mt-16" />
       </div>
     </>
   )

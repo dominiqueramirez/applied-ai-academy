@@ -71,7 +71,7 @@ export function Figure({ src, alt, caption, className = '' }) {
   const [zoom, setZoom] = useState(false)
   return (
     <figure className={`my-8 ${className}`}>
-      <button type="button" onClick={() => setZoom(true)} className="group relative block w-full overflow-hidden rounded-lg border border-base-lighter bg-base-lightest shadow-sm" aria-label={`Enlarge image: ${alt}`}>
+      <button type="button" onClick={() => setZoom(true)} className="group relative block min-h-12 w-full overflow-hidden rounded-lg border border-base-lighter bg-base-lightest shadow-sm" aria-label={`Enlarge image: ${alt}`}>
         <img src={asset(src)} alt={alt} loading="lazy" className="w-full transition duration-300 group-hover:scale-[1.01]" />
         <span className="absolute right-2 bottom-2 rounded-full bg-ink/70 p-1.5 text-white opacity-0 transition group-hover:opacity-100 group-focus-visible:opacity-100">
           <ZoomIn className="h-4 w-4" aria-hidden="true" />

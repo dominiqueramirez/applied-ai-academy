@@ -4,6 +4,7 @@ import { LessonCard, PageHeader, Reveal } from '../components/ui.jsx'
 import { lessons } from '../data/lessons.js'
 import { modules } from '../data/modules.js'
 import usePageTitle from '../hooks/usePageTitle.js'
+import JoinTeamCard from '../components/JoinTeamCard.jsx'
 import useProgress from '../hooks/useProgress.js'
 
 export default function Lessons() {
@@ -64,6 +65,7 @@ export default function Lessons() {
             </section>
           )
         })}
+        <JoinTeamCard wide className="mt-16" />
       </div>
     </>
   )

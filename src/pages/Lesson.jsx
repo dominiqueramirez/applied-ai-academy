@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { ArrowLeft, ArrowRight, CheckCircle2, Circle, Clock, ExternalLink, Hand, HelpCircle, ListChecks, Target, BookA, Video } from 'lucide-react'
 import AnimationFrame from '../components/AnimationFrame.jsx'
+import JoinTeamCard from '../components/JoinTeamCard.jsx'
 import Term from '../components/Term.jsx'
 import { Callout, Compare, Figure, LevelBadge, PageHeader, SessionCard, Steps, Video as VideoPlayer } from '../components/ui.jsx'
 import { Rich, Inline } from '../lib/rich.jsx'
@@ -192,6 +193,8 @@ export default function Lesson() {
             </button>
           </div>
 
+          <JoinTeamCard className="mt-8 lg:hidden" />
+
           <nav aria-label="Lesson navigation" className="mt-8 grid gap-4 sm:grid-cols-2">
             {prev ? (
               <Link to={`/learn/${prev.slug}`} className="card card-link group p-5">
@@ -209,7 +212,7 @@ export default function Lesson() {
         </article>
 
         <aside className="hidden lg:block">
-          <div className="sticky top-28 space-y-6">
+          <div className="sticky top-28 -mx-1 max-h-[calc(100vh-8rem)] space-y-6 overflow-y-auto px-1 pb-4">
             <Toc sections={lesson.sections} active={active} />
             <div className="rounded-lg border border-base-lighter p-4 text-sm">
               <p className="flex items-center gap-2 font-bold text-primary-darker"><ListChecks className="h-4 w-4" aria-hidden="true" /> Lesson {lesson.order} of {lessons.length}</p>
@@ -217,6 +220,7 @@ export default function Lesson() {
                 {done ? <CheckCircle2 className="h-4 w-4 text-success-dark" aria-hidden="true" /> : <Circle className="h-4 w-4" aria-hidden="true" />} {done ? 'Completed' : 'Mark complete'}
               </button>
             </div>
+            <JoinTeamCard />
           </div>
         </aside>
       </div>

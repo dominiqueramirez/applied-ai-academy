@@ -51,7 +51,7 @@ export default function HeroChat() {
                   <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-primary-darker text-gold"><Bot className="h-4 w-4" aria-hidden="true" /></span>
                   <div className="max-w-[85%] rounded-2xl rounded-bl-sm bg-base-lightest px-4 py-2.5 text-[0.95rem] text-ink">
                     {phase === 'thinking' ? (
-                      <span className="flex gap-1 py-1.5" aria-label="AI is thinking">
+                      <span className="flex gap-1 py-1.5" role="status" aria-label="AI is thinking">
                         {[0, 1, 2].map((d) => (
                           <motion.span key={d} className="h-2 w-2 rounded-full bg-base-medium" animate={{ opacity: [0.3, 1, 0.3] }} transition={{ repeat: Infinity, duration: 1, delay: d * 0.2 }} />
                         ))}

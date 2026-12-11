@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { AlertTriangle, ArrowLeft, ArrowRight, BookOpen, CalendarDays, Clock, ExternalLink, Lightbulb, ListOrdered, Lock, MessageCircleQuestion, MessageSquareText, PlayCircle, Sparkles, Wrench, MonitorPlay } from 'lucide-react'
 import { CopyButton, LessonCard, PageHeader } from '../components/ui.jsx'
+import JoinTeamCard from '../components/JoinTeamCard.jsx'
 import { Rich, Inline } from '../lib/rich.jsx'
 import index from '../data/sessions-index.json'
 import { lessonsForSession } from '../data/lessons.js'
@@ -183,7 +184,7 @@ export default function Session() {
           </nav>
         </article>
 
-        <aside className="space-y-6 lg:sticky lg:top-28 lg:self-start">
+        <aside className="space-y-6 lg:sticky lg:top-28 lg:-mx-1 lg:max-h-[calc(100vh-8rem)] lg:self-start lg:overflow-y-auto lg:px-1 lg:pb-4">
           <div className="rounded-xl border border-primary-lighter bg-primary-lighter/40 p-5">
             <p className="flex items-center gap-2 font-bold text-primary-darker"><PlayCircle className="h-5 w-5 text-primary" aria-hidden="true" /> Watch the recording</p>
             <p className="mt-2 text-sm text-base-darker">
@@ -198,6 +199,7 @@ export default function Session() {
               </a>
             )}
           </div>
+          <JoinTeamCard />
           {data && (
             <nav aria-label="Jump to" className="hidden rounded-xl border border-base-lighter p-5 text-sm lg:block">
               <p className="eyebrow mb-2 text-base-dark">Jump to</p>

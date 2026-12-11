@@ -1,7 +1,8 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
 import { TermScopeContext } from '../lib/termScope.js'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
-import { Menu, X, Search, Sparkles, Info } from 'lucide-react'
+import { Menu, X, Search, Sparkles, Info, Users } from 'lucide-react'
+import { LINKS } from '../data/links.js'
 
 const SearchDialog = lazy(() => import('./SearchDialog.jsx'))
 
@@ -53,11 +54,22 @@ export default function Layout() {
       </a>
 
       <div className="bg-ink text-white">
-        <div className="container-va flex items-center gap-2 py-1.5 text-xs">
-          <Info className="h-3.5 w-3.5 shrink-0 text-gold" aria-hidden="true" />
-          <span>
-            An <strong className="text-gold">unofficial</strong> learning resource made by and for the VA Applied AI community. Not an official VA website.
+        <div className="container-va flex flex-wrap items-center gap-x-4 gap-y-1 py-1.5 text-xs">
+          <span className="flex items-center gap-2">
+            <Info className="h-3.5 w-3.5 shrink-0 text-gold" aria-hidden="true" />
+            <span>
+              An <strong className="text-gold">unofficial</strong> learning resource made by and for the VA Applied AI community. Not an official VA website.
+            </span>
           </span>
+          <a
+            href={LINKS.appliedAiTeam}
+            target="_blank"
+            rel="noreferrer"
+            className="ml-auto inline-flex items-center gap-1.5 font-bold text-gold no-underline hover:text-gold-light hover:underline"
+          >
+            <Users className="h-3.5 w-3.5" aria-hidden="true" /> Join Applied AI in Teams
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
         </div>
       </div>
 
@@ -69,7 +81,7 @@ export default function Layout() {
             </span>
             <span className="leading-tight">
               <span className="block text-lg font-bold tracking-tight">Applied AI Academy</span>
-              <span className="hidden text-xs text-primary-alt-light sm:block">AI explained from the very beginning</span>
+              <span className="hidden text-xs text-primary-alt-light sm:block lg:hidden xl:block">AI explained from the very beginning</span>
             </span>
           </Link>
 
@@ -80,7 +92,7 @@ export default function Layout() {
                   <NavLink
                     to={n.to}
                     className={({ isActive }) =>
-                      `rounded px-3 py-2 text-[0.95rem] font-semibold no-underline transition ${isActive ? 'bg-white/10 text-gold' : 'text-white hover:bg-white/10 hover:text-white'}`
+                      `whitespace-nowrap rounded px-3 py-2 text-[0.95rem] font-semibold no-underline transition ${isActive ? 'bg-white/10 text-gold' : 'text-white hover:bg-white/10 hover:text-white'}`
                     }
                   >
                     {n.label}
@@ -126,6 +138,11 @@ export default function Layout() {
                   </NavLink>
                 </li>
               ))}
+              <li>
+                <a href={LINKS.appliedAiTeam} target="_blank" rel="noreferrer" className="mt-2 flex items-center justify-center gap-2 rounded bg-gold px-3 py-2.5 font-bold text-primary-darkest no-underline hover:bg-gold-dark hover:text-primary-darkest">
+                  <Users className="h-5 w-5" aria-hidden="true" /> Join Applied AI in Teams<span className="sr-only"> (opens in a new tab)</span>
+                </a>
+              </li>
             </ul>
           </nav>
         )}
@@ -166,6 +183,11 @@ export default function Layout() {
               {[['/sessions', 'Session library'], ['/prompts', 'Prompt library'], ['/showcase', 'Showcase'], ['/timeline', 'The story so far'], ['/about', 'About this site']].map(([to, l]) => (
                 <li key={to}><Link to={to} className="text-white/90 no-underline hover:text-gold hover:underline">{l}</Link></li>
               ))}
+              <li>
+                <a href={LINKS.appliedAiTeam} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 font-bold text-gold no-underline hover:underline">
+                  <Users className="h-4 w-4" aria-hidden="true" /> Join Applied AI in Teams<span className="sr-only"> (opens in a new tab)</span>
+                </a>
+              </li>
             </ul>
           </div>
         </div>

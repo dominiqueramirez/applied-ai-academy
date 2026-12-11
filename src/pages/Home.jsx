@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, BookOpen, MousePointerClick, ShieldCheck, Video, MessagesSquare, Users, Clock, Sparkles, PlayCircle } from 'lucide-react'
 import HeroChat from '../components/HeroChat.jsx'
+import JoinTeamCard from '../components/JoinTeamCard.jsx'
 import AnimationFrame from '../components/AnimationFrame.jsx'
 import Term from '../components/Term.jsx'
 import { LessonCard, SessionCard, SectionTitle, Reveal } from '../components/ui.jsx'
@@ -76,6 +77,10 @@ export default function Home() {
             </div>
           ))}
         </div>
+      </section>
+
+      <section className="container-va pt-12">
+        <JoinTeamCard wide />
       </section>
 
       <section className="container-va py-16 sm:py-20">
