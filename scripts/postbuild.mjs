@@ -1,29 +1,40 @@
-// Writes dist/<route>/index.html for every known route so deep links return HTTP 200 on GitHub Pages.
+// Writes dist/<route>/index.html for every known route (HTTP 200 deep links on GitHub Pages)
+// with page-specific title, description, canonical, Open Graph, and Twitter tags.
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { getPages } from './seo-pages.mjs'
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)))
 const dist = path.join(root, 'dist')
-const html = fs.readFileSync(path.join(dist, 'index.html'), 'utf8')
-const read = (p) => JSON.parse(fs.readFileSync(path.join(root, p), 'utf8'))
-const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
+const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8')
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
+const setMeta = (html, attr, name, value) => {
+  const re = new RegExp(`(<meta ${attr}="${name}" content=")[^"]*(")`)
+  if (!re.test(html)) throw new Error(`missing <meta ${attr}="${name}"> in index.html`)
+  return html.replace(re, `$1${esc(value)}$2`)
+}
 
-const routes = [
-  ['start', 'Start here'], ['learn', 'All lessons'], ['sessions', 'Session library'], ['glossary', 'Glossary'], ['prompts', 'Prompt library'],
-  ['showcase', 'Showcase'], ['faq', 'Frequently asked questions'], ['timeline', 'The story so far'], ['about', 'About this site'],
-  ...read('src/data/lessons-index.json').map((l) => [`learn/${l.slug}`, l.title, l.subtitle]),
-  ...read('src/data/sessions-index.json').map((s) => [`sessions/${s.slug}`, s.title, s.oneLiner]),
-]
-for (const [route, title, desc] of routes) {
-  let page = html.replace(/<title>[^<]*<\/title>/, `<title>${esc(title)} | Applied AI Academy</title>`)
-  page = page.replace(/<meta property="og:title" content="[^"]*" \/>/, `<meta property="og:title" content="${esc(title)} | Applied AI Academy" />`)
-  if (desc) {
-    page = page.replace(/<meta name="description" content="[^"]*" \/>/, `<meta name="description" content="${esc(desc)}" />`)
-    page = page.replace(/<meta property="og:description" content="[^"]*" \/>/, `<meta property="og:description" content="${esc(desc)}" />`)
-  }
-  fs.mkdirSync(path.join(dist, route), { recursive: true })
-  fs.writeFileSync(path.join(dist, route, 'index.html'), page)
+let missingImages = 0
+for (const p of getPages()) {
+  if (!fs.existsSync(path.join(root, 'public/media/og', `${p.key}.jpg`))) missingImages++
+  let html = template.replace(/<title>[^<]*<\/title>/, `<title>${esc(p.fullTitle)}</title>`)
+  html = html.replace(/(<link rel="canonical" href=")[^"]*(")/, `$1${esc(p.url)}$2`)
+  html = setMeta(html, 'name', 'description', p.desc)
+  html = setMeta(html, 'property', 'og:type', p.type)
+  html = setMeta(html, 'property', 'og:url', p.url)
+  html = setMeta(html, 'property', 'og:title', p.fullTitle)
+  html = setMeta(html, 'property', 'og:description', p.desc)
+  html = setMeta(html, 'property', 'og:image', p.image)
+  html = setMeta(html, 'property', 'og:image:alt', p.imageAlt)
+  html = setMeta(html, 'name', 'twitter:title', p.fullTitle)
+  html = setMeta(html, 'name', 'twitter:description', p.desc)
+  html = setMeta(html, 'name', 'twitter:image', p.image)
+  html = setMeta(html, 'name', 'twitter:image:alt', p.imageAlt)
+  const dir = path.join(dist, p.route)
+  fs.mkdirSync(dir, { recursive: true })
+  fs.writeFileSync(path.join(dir, 'index.html'), html)
 }
 fs.copyFileSync(path.join(dist, 'index.html'), path.join(dist, '404.html'))
-console.log(`postbuild: wrote ${routes.length} route pages + 404.html`)
+console.log(`postbuild: wrote ${getPages().length} pages with SEO tags + 404.html`)
+if (missingImages) console.warn(`postbuild: WARNING ${missingImages} pages have no OG image in public/media/og (run: node scripts/og-images.mjs)`)

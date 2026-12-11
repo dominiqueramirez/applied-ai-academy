@@ -25,7 +25,12 @@ npm run dev        # http://localhost:5173/applied-ai-academy/
 npm run build      # outputs dist/ (postbuild writes a page per route so deep links return 200)
 python3 scripts/validate_lessons.py   # check lesson JSON (schema, glossary ids, links, privacy)
 npx vite --config vite.preview.config.js   # preview all interactive animations on one page
+npm run og         # regenerate social share images (public/media/og) after adding or renaming pages
 ```
+
+### SEO and social sharing
+
+Every page is pre-rendered at build time (`scripts/postbuild.mjs`) with its own title, meta description, canonical URL, Open Graph and Twitter tags, and a 1200×630 share image. Page metadata comes from `scripts/seo-pages.mjs`; hand-written descriptions live in `src/data/seo-descriptions.json`. When you add a lesson or session, add a description there and run `npm run og`.
 
 - Stack: React 19, Vite, Tailwind CSS v4, framer-motion, Floating UI, Fuse.js, lucide-react
 - Styling follows the [VA Design System](https://design.va.gov) tokens (colors, Public Sans, spacing)

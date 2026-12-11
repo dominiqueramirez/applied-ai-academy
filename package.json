@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "predev": "node scripts/build-lesson-index.mjs",
     "prebuild": "node scripts/build-lesson-index.mjs",
-    "postbuild": "node scripts/postbuild.mjs"
+    "postbuild": "node scripts/postbuild.mjs",
+    "og": "node scripts/og-images.mjs"
   },
   "dependencies": {
     "@floating-ui/react": "^0.27.20",
@@ -28,6 +29,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
     "oxlint": "^1.94.0",
+    "playwright-core": "^1.66.0",
     "tailwindcss": "^4.3.5",
     "vite": "^8.4.0"
   }
