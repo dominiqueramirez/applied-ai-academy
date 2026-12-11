@@ -65,9 +65,11 @@ export default function HeroChat() {
             </motion.div>
           </AnimatePresence>
         </div>
-        <div className="flex gap-1.5 border-t border-base-lighter px-5 py-3">
+        <div className="flex gap-1 border-t border-base-lighter px-4 py-1.5">
           {convo.map((_, n) => (
-            <button key={n} type="button" onClick={() => { setI(n); setTyped(''); setPhase('q') }} aria-label={`Show question ${n + 1}`} className={`h-2 rounded-full transition-all ${n === i ? 'w-6 bg-primary' : 'w-2 bg-base-lighter hover:bg-base-light'}`} />
+            <button key={n} type="button" onClick={() => { setI(n); setTyped(''); setPhase('q') }} aria-label={`Show question ${n + 1}`} aria-pressed={n === i} className="group grid h-6 min-w-6 place-items-center">
+              <span className={`block h-2 rounded-full transition-all ${n === i ? 'w-6 bg-primary' : 'w-2 bg-base-lighter group-hover:bg-base-light'}`} />
+            </button>
           ))}
         </div>
       </div>

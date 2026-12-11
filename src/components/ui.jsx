@@ -214,10 +214,11 @@ export function SectionTitle({ eyebrow, title, intro, center = false, id }) {
   )
 }
 
-export function Reveal({ children, delay = 0, className = '' }) {
+export function Reveal({ children, delay = 0, className = '', as = 'div' }) {
+  const Tag = as === 'li' ? motion.li : motion.div
   return (
-    <motion.div className={className} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-60px' }} transition={{ duration: 0.45, delay }}>
+    <Tag className={className} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-60px' }} transition={{ duration: 0.45, delay }}>
       {children}
-    </motion.div>
+    </Tag>
   )
 }

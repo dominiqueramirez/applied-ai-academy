@@ -13,8 +13,7 @@ export default function Timeline() {
       <div className="container-va grid gap-12 py-14 lg:grid-cols-[minmax(0,1fr)_22rem]">
         <ol className="relative border-l-4 border-primary-lighter pl-8">
           {timeline.map((e) => (
-            <Reveal key={e.date + e.title}>
-              <li className="relative pb-10">
+            <Reveal key={e.date + e.title} as="li" className="relative pb-10">
                 <span className={`absolute top-0.5 -left-[2.85rem] grid h-8 w-8 place-items-center rounded-full border-4 border-white shadow ${e.tag === 'milestone' ? 'bg-gold' : 'bg-primary'}`} aria-hidden="true">
                   {e.tag === 'milestone' && <Flag className="h-3.5 w-3.5 text-primary-darker" />}
                 </span>
@@ -23,7 +22,6 @@ export default function Timeline() {
                 <p className="mt-2 text-base-darker">{e.text}</p>
                 {e.session && <Link to={`/sessions/${e.session}`} className="mt-2 inline-block text-sm font-semibold">Read the session summary →</Link>}
                 {e.lesson && <Link to={`/learn/${e.lesson}`} className="mt-2 inline-block text-sm font-semibold">Go to the lesson →</Link>}
-              </li>
             </Reveal>
           ))}
         </ol>

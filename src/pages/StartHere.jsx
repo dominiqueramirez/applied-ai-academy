@@ -31,11 +31,9 @@ export default function StartHere() {
             <SectionTitle id="five" eyebrow={<span className="inline-flex items-center gap-1.5"><Coffee className="h-4 w-4" aria-hidden="true" /> The five-minute version</span>} title="Everything you need to know to get started" />
             <ol className="mt-8 space-y-5">
               {fiveMinutes.map((f, i) => (
-                <Reveal key={i}>
-                  <li className="flex gap-4 rounded-xl border border-base-lighter bg-white p-5 shadow-sm">
+                <Reveal key={i} as="li" className="flex gap-4 rounded-xl border border-base-lighter bg-white p-5 shadow-sm">
                     <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-gold text-lg font-bold text-primary-darker">{i + 1}</span>
                     <div><p className="text-lg font-bold text-primary-darker">{f.t}</p><p className="mt-1 text-base-darker">{f.d}</p></div>
-                  </li>
                 </Reveal>
               ))}
             </ol>

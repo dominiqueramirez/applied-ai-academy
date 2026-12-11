@@ -5,11 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && cp dist/index.html dist/404.html",
+    "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview",
     "predev": "node scripts/build-lesson-index.mjs",
-    "prebuild": "node scripts/build-lesson-index.mjs"
+    "prebuild": "node scripts/build-lesson-index.mjs",
+    "postbuild": "node scripts/postbuild.mjs"
   },
   "dependencies": {
     "@floating-ui/react": "^0.27.20",

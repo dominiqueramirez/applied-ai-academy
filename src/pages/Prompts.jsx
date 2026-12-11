@@ -45,7 +45,7 @@ export default function Prompts() {
                 </div>
               </div>
               <p className="mt-3 text-[0.97rem] text-base-darker">{p.whenToUse}</p>
-              <pre className="mt-3 max-h-80 flex-1 overflow-auto rounded-lg border border-base-lighter bg-base-lightest/70 p-4 font-mono text-[0.85rem] leading-relaxed whitespace-pre-wrap text-ink">{p.prompt}</pre>
+              <pre tabIndex={0} aria-label={`Prompt text: ${p.title}`} className="mt-3 max-h-80 flex-1 overflow-auto rounded-lg border border-base-lighter bg-base-lightest/70 p-4 font-mono text-[0.85rem] leading-relaxed whitespace-pre-wrap text-ink">{p.prompt}</pre>
               <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
                 <CopyButton text={p.prompt} label="Copy prompt" />
                 {p.session && <Link to={`/sessions/${p.session}`} className="text-sm">From this session →</Link>}

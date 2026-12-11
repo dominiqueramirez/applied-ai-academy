@@ -22,7 +22,7 @@ The site is public, so only the community host is named; other participants are 
 ```bash
 npm install
 npm run dev        # http://localhost:5173/applied-ai-academy/
-npm run build      # outputs dist/ (404.html copy enables deep links on GitHub Pages)
+npm run build      # outputs dist/ (postbuild writes a page per route so deep links return 200)
 python3 scripts/validate_lessons.py   # check lesson JSON (schema, glossary ids, links, privacy)
 npx vite --config vite.preview.config.js   # preview all interactive animations on one page
 ```

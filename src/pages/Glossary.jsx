@@ -33,7 +33,7 @@ export default function Glossary() {
               <button key={c.id} type="button" aria-pressed={cat === c.id} onClick={() => setCat(cat === c.id ? '' : c.id)} className={`rounded-full border px-3 py-1 text-sm font-semibold ${cat === c.id ? 'border-primary bg-primary text-white' : 'border-base-lighter hover:border-primary'}`}>{c.label}</button>
             ))}
           </div>
-          {!q && <p className="mt-3 flex flex-wrap gap-1 text-sm">{letters.map((l) => <a key={l} href={`#letter-${l}`} className="rounded px-1.5 font-bold no-underline hover:bg-primary-lighter">{l}</a>)}</p>}
+          {!q && <p className="mt-3 flex flex-wrap gap-1 text-sm">{letters.map((l) => <a key={l} href={`#letter-${l}`} className="grid h-7 min-w-7 place-items-center rounded px-1 font-bold no-underline hover:bg-primary-lighter">{l}</a>)}</p>}
         </div>
         <p className="mt-6 text-sm text-base-dark" aria-live="polite">{list.length} terms</p>
         <dl className="mt-4 grid gap-4 md:grid-cols-2">
@@ -42,8 +42,8 @@ export default function Glossary() {
             const first = i === 0 || list[i - 1].term[0].toUpperCase().replace(/[^A-Z]/, '#') !== letter
             return (
               <div key={g.id} id={g.id} className="card scroll-mt-48 p-5 target:border-primary target:ring-4 target:ring-gold/60">
-                {first && !q && <span id={`letter-${letter}`} className="block scroll-mt-48" />}
                 <dt className="flex flex-wrap items-baseline gap-x-2">
+                  {first && !q && <span id={`letter-${letter}`} className="sr-only scroll-mt-48">{letter}</span>}
                   <span className="text-xl font-bold text-primary-darker">{g.term}</span>
                   {g.full && <span className="text-sm text-base-dark">{g.full}</span>}
                   <a href={`#${g.id}`} className="ml-auto text-base-light hover:text-primary" aria-label={`Link to ${g.term}`}><Link2 className="h-4 w-4" aria-hidden="true" /></a>
